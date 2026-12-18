@@ -1,0 +1,155 @@
+<!doctype html>
+<!-- m2m private adjudication -->
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src file:; base-uri 'none'; form-action 'none'">
+<title>见意 · 争议复核</title>
+<style>@@STYLE@@
+#switch{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+#switch button[aria-pressed=true]{background:var(--mint);border-color:var(--accent);font-weight:700}
+#switch button{font-size:14px;min-height:38px;padding:7px 12px}
+#target{font-size:21px;overflow-wrap:anywhere}
+#reader{margin-top:13px}
+#clips{margin-bottom:16px}
+#notes .stack label{display:grid;gap:6px}
+#id{display:block;margin-top:8px}
+#export{margin-left:auto}
+#message{min-height:1.6em}
+#jump{max-width:100%}
+.grid{grid-template-columns:1.22fr 1fr}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="wrap"><div><b>见</b>Motion2Meaning</div><span>组织者专用 · 请勿分发</span></div></header>
+<main class="wrap">
+<div class="row"><h1>争议片段复核</h1><strong id="count"></strong></div>
+<p class="hint">这里记录材料复查意见。原参考、读者答案和得分均保持不变。表格不含读者身份、备注原文或模型答案。</p>
+<progress id="progress" aria-label="复核进度"></progress>
+<p class="alert" id="empty" hidden>未发现需要复核的片段。</p>
+<section id="work" class="grid">
+<div>
+<section id="clips" class="surface">
+<div class="row"><h2 id="heading"></h2><span id="why" class="tag"></span></div>
+<div id="switch" aria-label="切换本对视频"></div>
+<video id="video" playsinline muted controls preload="metadata" aria-label="当前复查视频"></video>
+<div id="moments" class="stack" hidden></div>
+<div id="message" class="review" role="status"></div>
+<div class="row"><button id="reveal">查看录制提示</button><strong id="target" hidden></strong></div>
+<p id="which" class="hint"></p>
+<code id="id"></code>
+</section>
+<p class="hint">画面取自本机已核验的材料。请和原目录一起使用，勿向盲读者提供本页或录制提示。复查语言变体时请相应的熟练使用者参与。</p>
+</div>
+<div id="notes" class="surface">
+<label for="jump"><strong>选择复核项</strong></label>
+<select id="jump"></select>
+<h2 id="reader">本段的三人判断</h2>
+<p id="summary"></p>
+<p class="review" id="screen"></p>
+<div class="stack">
+<label>主要原因<select id="reason"></select></label>
+<label>建议处理<select id="action"></select></label>
+</div>
+<div class="actions"><button class="primary" id="record">记录本项</button><button id="reset">清除本项</button></div>
+<p class="hint" id="feedback" role="status"></p>
+<nav><button id="prev">上一项</button><button id="next">下一待查项</button></nav>
+</div>
+</section>
+<div class="row"><button id="export" class="primary">下载已记录意见</button></div>
+<details open>
+<summary>保存与继续</summary>
+<p>选择“记录本项”后再下载，可以分次复核。刷新或关闭会丢失尚未下载的改动。组织者用 <code>panel --adjudicate --decisions</code> 加上保存的文件和原参数，重新核验分工、回执与意见后再打开本页。</p>
+<p>本轮标识 <code id="round"></code></p>
+</details>
+</main>
+<script>
+'use strict';
+const {version,round,decisions,issues,reasons,actions}=@@DATA@@;
+const $=id=>document.getElementById(id);
+const mode={lip:'口型',sign:'手语',write:'书写'};
+const family={digits:'报数',words:'认词',continuous:'连续号码',messages:'长消息'};
+const problem={unanimous:'全票正确，有备注',majority:'两票正确',undecided:'没有多数答案',other_side:'认成另一侧',other_error:'其他答案',screen:'画面提示'};
+@@CONTROLS@@
+let active=0,clipIndex=0,dirty=false;
+$('round').textContent=round;
+for(const [key,values] of [['reason',reasons],['action',actions]]){
+  $(key).add(new Option('请选择',''));
+  for(const [value,label] of Object.entries(values))$(key).add(new Option(label,value));
+}
+function progress(){
+  const done=Object.keys(decisions).length;
+  $('count').textContent='已复核 '+done+' / '+issues.length;
+  $('progress').max=issues.length||1;$('progress').value=done;
+  $('jump').replaceChildren();
+  issues.forEach((item,i)=>$('jump').add(new Option((decisions[item.task]?'✓ ':'')+(i+1)+' · '+mode[item.mode]+' · '+problem[item.reason],String(i))));
+  $('jump').value=String(active);
+  $('empty').hidden=!!issues.length;$('work').hidden=!issues.length;
+  $('prev').disabled=active===0;
+  $('next').disabled=!issues.some((r,i)=>i!==active&&!decisions[r.task]);
+  $('reset').disabled=!issues.length||!decisions[issues[active].task];
+  $('export').disabled=!issues.length;
+}
+function play(j){
+  const c=issues[active].clips[j];clipIndex=j;
+  $('video').src=c.url;
+  showMoments($('moments'),$('video'),c.moments);
+  $('message').textContent='';
+  $('which').textContent=c.current?'正在查看待复核片段':'正在查看同一对的比较片段，意见仍记录在待复核项下';
+  $('id').textContent='m2m-'+c.sha256.slice(0,16);
+  $('target').textContent='';$('target').hidden=true;
+  $('reveal').textContent='查看录制提示';
+  Array.from($('switch').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===j)));
+}
+$('video').onerror=()=>{$('message').textContent='无法播放。请在本机打开本页，保持视频和研究目录的相对位置。'};
+$('reveal').onclick=()=>{
+  const hidden=$('target').hidden;
+  $('target').textContent=hidden?issues[active].clips[clipIndex].text:'';
+  $('target').hidden=!hidden;$('reveal').textContent=hidden?'隐藏提示':'查看录制提示';
+};
+function show(i){
+  if(i<0||i>=issues.length)return;
+  active=i;progress();
+  const q=issues[i],state=decisions[q.task];
+  $('heading').textContent=family[q.family]+' · '+mode[q.mode];
+  $('why').textContent=problem[q.reason];
+  $('summary').textContent='正确 '+q.correct+' 人，无法辨认 '+q.abstained+' 人，有备注 '+q.noted+' 人。';
+  if(q.different_majorities)$('summary').textContent+=' 这对的两侧各有两票正确，只有一人两侧都答对。';
+  $('screen').textContent=q.flags.map(v=>flags[v]).join('、');
+  $('reason').value=state?.reason||'';$('action').value=state?.action||'';
+  $('feedback').textContent=state?'本项已有意见。':'尚未记录。';
+  $('switch').replaceChildren();
+  q.clips.forEach((c,i)=>{
+    const b=document.createElement('button');
+    b.textContent=(c.current?'待查 · ':'')+c.side+' / 录次 '+c.take;
+    b.onclick=()=>play(i);$('switch').append(b);
+  });
+  play(0);
+}
+for(const id of ['reason','action'])$(id).onchange=()=>{
+  $('feedback').textContent='尚未记录新选择，请点击“记录本项”。';
+};
+$('record').onclick=()=>{
+  const reason=$('reason').value,action=$('action').value;
+  if(!reason||!action){$('feedback').textContent='请选择原因和建议处理方式。';return}
+  decisions[issues[active].task]={reason,action};dirty=true;progress();
+  $('feedback').textContent='本项已记录。离开前请下载意见。';
+};
+$('reset').onclick=()=>{delete decisions[issues[active].task];dirty=true;show(active)};
+$('jump').onchange=e=>show(Number(e.target.value));
+$('prev').onclick=()=>show(active-1);
+$('next').onclick=()=>{
+  for(let n=1;n<issues.length;n++){
+    const i=(active+n)%issues.length;
+    if(!decisions[issues[i].task]){show(i);return}
+  }
+};
+$('export').onclick=()=>{
+  const file=new Blob([JSON.stringify({version,round,decisions})],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download='adjudication-'+round.slice(0,12)+'.json';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),10000);dirty=false;
+  $('feedback').textContent='请确认意见文件已下载。';
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+progress();show(0);
+</script>
+</html>

@@ -1,0 +1,4 @@
+# The idle process in the task container has no work to flush after execution.
+services:
+  main:
+    stop_grace_period: 1s

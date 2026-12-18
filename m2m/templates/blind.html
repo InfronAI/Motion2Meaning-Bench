@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data:; base-uri 'none'; form-action 'none'">
+<title>见意 · 独立盲读</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:24px;max-width:850px;font:16px/1.6 system-ui,sans-serif;background:#f4f6f4;color:#18362d}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:16px 0 8px}
+small,footer{color:#53665d;font-size:13px;overflow-wrap:anywhere}progress{width:100%;accent-color:#086247}
+main{background:white;border:1px solid #d8dfd9;border-radius:16px;padding:20px;margin:12px 0}
+video{width:100%;height:min(37vh,376px);background:#11241f;border-radius:10px;display:block}
+button,input{font:inherit;color:inherit;border-radius:8px;border:1px solid #bdcdc5;padding:8px 16px;background:white}
+button{cursor:pointer;min-height:44px}button:hover{border-color:#086247}button:disabled{cursor:default;opacity:.45}
+button[aria-pressed=true],.primary{background:#086247;color:white;border-color:#086247}
+#words{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}#words button{font-size:20px;padding:6px}
+input{width:100%;margin:6px 0 12px}#unknown{margin:10px 0}#status{color:#974c11}
+@media(max-width:600px){body{padding:12px}main{padding:12px}#words{grid-template-columns:repeat(4,1fr)}button{padding:7px 10px}}
+</style>
+<header><h1>@@TITLE@@</h1><small>见意　/　独立盲读</small></header>
+<p>请独立观看当前视频，可暂停或重播。请勿查阅题库或与他人讨论。看不清时可选“无法辨认”。答完后下载结果交给组织者，页面不会上传数据。</p>
+<div class="row"><strong id="position"></strong><span id="count" aria-live="polite"></span></div>
+<progress id="progress" aria-label="已答题数"></progress>
+<main>
+<video id="clip" controls playsinline muted preload="auto" aria-label="当前无声视频"></video>
+<h2 id="question"></h2>
+<div id="words"></div>
+<input id="number" inputmode="numeric" maxlength="64" autocomplete="off" placeholder="按顺序填写数字，保留 0 和重复位" aria-label="数字串">
+<button id="unknown" aria-pressed="false">无法辨认</button>
+<div><label for="note">补充说明（可选）</label><small>　可记录其他译法或不清楚之处，请勿填写个人信息</small></div>
+<input id="note" maxlength="200" autocomplete="off">
+<nav><button id="prev">上一段</button><button id="next" class="primary">下一段</button></nav>
+</main>
+<div id="status" role="status"></div>
+<div class="row"><small>刷新或关闭将清空未下载的作答。</small><button id="save" class="primary" disabled>下载结果</button></div>
+<footer><p>素材与改动　@@CREDIT@@</p></footer>
+<script>
+'use strict';
+const {items, bank, packet} = @@DATA@@;
+const el = id => document.getElementById(id);
+const answers = items.map(() => ({value: undefined, note: ''}));
+let i = 0, dirty = false;
+const valid = v => v === null || (bank.length ? bank.includes(v) : typeof v === 'string' && /^[0-9]{1,64}$/.test(v));
+const missing = () => answers.findIndex(a => !valid(a.value));
+el('question').textContent = bank.length ? '选择一个最符合视频的字' : '用阿拉伯数字写出号码';
+el('number').hidden = !!bank.length;
+for (const word of bank) {
+  const button = document.createElement('button');
+  button.textContent = word;
+  button.onclick = () => choose(word);
+  el('words').append(button);
+}
+function update() {
+  const n = answers.filter(a => valid(a.value)).length;
+  el('count').textContent = '已答 ' + n + ' / ' + items.length;
+  el('progress').max = items.length;
+  el('progress').value = n;
+  el('save').disabled = n !== items.length;
+  el('next').disabled = i === items.length - 1 && missing() < 0;
+  el('next').textContent = i === items.length - 1 ? '定位未答题' : '下一段';
+  for (const b of el('words').children) b.setAttribute('aria-pressed', b.textContent === answers[i].value);
+  el('unknown').setAttribute('aria-pressed', answers[i].value === null);
+  el('status').textContent = n === items.length ? '已全部作答，请下载结果。' :
+    answers[i].value && !valid(answers[i].value) ? '请输入连续的 0 到 9 数字。' : '';
+}
+function choose(v) {
+  dirty = true;
+  answers[i].value = v;
+  if (v === null) el('number').value = '';
+  update();
+}
+function show(index) {
+  i = index;
+  el('clip').src = 'data:video/mp4;base64,' + items[i].mp4;
+  el('position').textContent = '第 ' + (i + 1) + ' 段';
+  el('note').value = answers[i].note;
+  el('number').value = answers[i].value ?? '';
+  el('prev').disabled = i === 0;
+  update();
+}
+el('number').oninput = e => choose(e.target.value);
+el('unknown').onclick = () => choose(null);
+el('note').oninput = e => { answers[i].note = e.target.value; dirty = true; update(); };
+el('prev').onclick = () => show(i - 1);
+el('next').onclick = () => show(i + 1 < items.length ? i + 1 : missing());
+el('save').onclick = () => {
+  if (missing() !== -1) return;
+  const doc = {packet, answers: Object.fromEntries(items.map(({id}, j) => [id, answers[j]]))};
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(doc)], {type:'application/json'}));
+  a.download = packet + '.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  dirty = false;
+  el('status').textContent = '请确认下载成功，再关闭此页。';
+};
+window.onbeforeunload = e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } };
+show(0);
+</script>
+</html>

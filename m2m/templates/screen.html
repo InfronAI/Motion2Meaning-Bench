@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- m2m private screen -->
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src file:; base-uri 'none'; form-action 'none'">
+<title>见意 · 采集画面复核</title>
+<style>@@STYLE@@
+#list{display:grid;gap:8px;max-height:48vh;overflow:auto;padding:3px}
+#list button{text-align:left}#list button[aria-pressed=true]{background:var(--mint);border-color:var(--accent)}
+#list small{display:block;overflow-wrap:anywhere}#list code{font-size:12px}
+#moments select{width:100%}.grid{grid-template-columns:1.5fr 1fr}
+#results{margin-bottom:14px}#filters{margin:10px 0}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="wrap"><div><b>见</b>Motion2Meaning</div><span>组织者专用 · 请勿分发</span></div></header>
+<main class="wrap">
+<div class="row"><h1 id="heading"></h1><span id="stats" class="tag"></span></div>
+<p class="hint">仅引用此分集的已复核无声视频。画面提示用于安排复看，不能证明剪辑或连续性。这里的播放不会更改审核结果。</p>
+<div class="grid">
+<section class="surface">
+  <div class="row"><h2 id="mode"></h2><span id="duration" class="hint"></span></div>
+  <code id="name"></code>
+  <video id="player" playsinline muted controls preload="metadata" aria-label="规范化无声视频"></video>
+  <p id="feedback" role="status"></p>
+  <div id="moments" class="stack"></div>
+  <div class="actions"><button id="prev">上一段</button><button id="next" class="primary">下一段</button></div>
+  <details><summary>媒体摘要与复核说明</summary><code id="sha"></code>
+  <p class="hint">帧号从 1 开始。时间按规范化视频的显示时间戳计算，浏览器定位可能受播放精度影响。若拍摄有问题，请在原审批流程复看，保留旧批次并将重拍素材另行送审。</p></details>
+</section>
+<section class="surface">
+  <h2>复看列表</h2>
+  <div id="filters" class="actions compact">
+    <select id="filter" aria-label="提示类型"><option value="flagged">有提示</option><option value="all">全部片段</option></select>
+    <select id="channel" aria-label="表达方式"><option value="all">全部表达</option></select>
+  </div>
+  <p id="results" class="hint" aria-live="polite"></p>
+  <div id="list" role="group" aria-label="复看列表"></div>
+</section>
+</div>
+<details><summary>批次回执 SHA-256</summary><code id="digest"></code>
+<p class="hint">请用 verify-intake 和单独保存的摘要重验文件。网页播放时不再计算媒体摘要。</p></details>
+</main>
+<script>
+'use strict';
+@@CONTROLS@@
+const {split,digest,clips} = @@DATA@@;
+const byId = (id) => document.getElementById(id);
+const modes = {lip:'普通话口型',write:'无墨书写',sign:'手语'};
+const movie=byId('player');
+byId('heading').textContent=(split==='dev'?'开发集':'测试集')+'画面复核';
+byId('digest').textContent=digest;
+const flagged=clips.filter(r=>r.flags.length).length;
+byId('stats').textContent=flagged+' / '+clips.length+' 段有提示';
+if(!flagged)byId('filter').value='all';
+for(const [key,name] of Object.entries(flags)){
+  const n=clips.filter(r=>r.flags.includes(key)).length;
+  if(n)byId('filter').add(new Option(name+' · '+n,key));
+}
+for(const [key,name] of Object.entries(modes)){
+  if(clips.some(r=>r.mode===key))byId('channel').add(new Option(name,key));
+}
+let visible=[], index=0;
+const describe=(r)=>r.flags.map(k=>flags[k]).join('、')||'未发现提示';
+function show(i){
+  index=i;
+  movie.pause();movie.removeAttribute('src');movie.load();
+  const r=visible[i];
+  byId('prev').disabled=i===0;
+  byId('next').disabled=i>=visible.length-1;
+  byId('name').textContent=r?.clip||'';
+  byId('mode').textContent=r?modes[r.mode]+' · 录次 '+r.take:'没有符合的片段';
+  byId('duration').textContent=r?r.frames+' 帧 · 末帧 '+(r.span_us/1e6).toFixed(3)+' 秒':'';
+  byId('feedback').textContent=r?describe(r):'';
+  byId('sha').textContent=r?.sha256||'';
+  byId('results').textContent='共 '+visible.length+' 段'+(r?'，当前第 '+(i+1)+' 段':'');
+  if(r)movie.src=r.url;
+  showMoments(byId('moments'),movie,r?.moments||[]);
+  Array.from(byId('list').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+  const selected=byId('list').children[i];
+  if(selected)byId('list').scrollTop=selected.offsetTop-byId('list').firstChild.offsetTop;
+}
+function filter(){
+  const k=byId('filter').value,m=byId('channel').value;
+  visible=clips.filter(r=>(m==='all'||r.mode===m)&&(k==='all'||(k==='flagged'?r.flags.length:r.flags.includes(k))));
+  byId('list').replaceChildren();
+  visible.forEach((r,i)=>{
+    const b=document.createElement('button');
+    b.textContent=modes[r.mode]+' · 录次 '+r.take;
+    const desc=document.createElement('small');desc.textContent=describe(r);
+    const id=document.createElement('code');id.textContent=r.clip;
+    b.append(desc,id);b.onclick=()=>show(i);
+    byId('list').append(b);
+  });
+  show(0);
+}
+byId('filter').onchange=byId('channel').onchange=filter;
+byId('next').onclick=()=>show(index+1);byId('prev').onclick=()=>show(index-1);
+movie.onerror=()=>{if(movie.getAttribute('src'))byId('feedback').textContent='加载失败。请保持复核页与视频的相对位置。'};
+filter();
+</script>
+</html>

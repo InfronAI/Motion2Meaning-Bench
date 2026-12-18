@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+build/
+jobs/
+recordings/
+private/
+.env
+
+# Restored Hugging Face artifacts (see release/README.md)
+/release/huggingface/Motion2Meaning-Bench/*.zip
+/release/huggingface/Motion2Meaning-Bench/*.png
+/release/huggingface/Motion2Meaning-Bench/data/*.parquet

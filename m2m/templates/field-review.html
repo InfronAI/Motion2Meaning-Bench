@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
+<title>见意 · 逐段复核</title>
+<style>@@STYLE@@
+#candidate{width:100%}.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.center{align-items:center}.space{margin:12px 0}#expected{font-weight:650;font-size:22px;letter-spacing:.025em}#callout{padding:12px 16px;border-radius:10px;background:var(--mint)}
+</style>
+<header><div class="wrap"><div><b>见</b>逐段复核</div><span>内部审核 · 含参考答案</span></div></header>
+<main class="wrap">
+<div class="row"><h1 id="title"></h1><button class="primary" id="export" disabled>导出审核记录</button></div>
+<p id="stats" class="hint" aria-live="polite"></p>
+<p class="alert">这里只能由获得授权的复核人员操作。请先确认每一段的保存和使用范围。请勿转给盲读人员。所有文件均在本机处理，原始文件不会被修改。</p>
+<section class="surface">
+<div class="row"><label>选择本分集的录像，可分批添加<br><input type="file" multiple accept=".mp4,.mov,.webm" id="source"></label>
+<label>继续此前的审核<br><input type="file" accept=".json" id="prior"></label></div>
+<div class="line"></div>
+<div class="row"><select id="role" aria-label="拍摄角色"></select><select aria-label="审核片段" id="pick"></select><button id="next">下一段待查</button></div>
+<div id="feedback" role="status"></div>
+</section>
+<div class="grid">
+<section class="surface">
+<div class="row"><h2 id="label">独立解读</h2><span id="status" class="tag"></span></div>
+<code id="filename"></code>
+<video id="player" controls muted playsinline class="space" aria-label="录像预览"></video>
+<p class="hint">先看录像并独立解读，再显示提示。手语请由相应的熟练使用者复核。输入的解读不会留在审核文件中。</p>
+<div class="stack">
+<label>你的解读<input type="text" id="candidate" autocomplete="off" maxlength="256"></label>
+<div class="row"><button id="skip" disabled>无法辨认</button><button class="primary" id="reveal" disabled>核对提示</button></div>
+<div id="callout" hidden><small>本段提示</small><div id="expected"></div><p id="match"></p></div>
+</div>
+</section>
+<section class="surface">
+<h2>授权与质量</h2>
+<p id="why" class="hint">授权确认前不会读取视频内容。若未获授权，移出本次清单并按原约定处理。</p>
+<div class="stack">
+<label>拍摄者匿名代号<br><input type="text" id="person" maxlength="48" autocomplete="off" placeholder="按角色固定"></label>
+<label class="check"><input type="checkbox" id="consent">已核实本段的同意记录，允许本轮处理与复核</label>
+<button id="load" disabled>读取本段并核对摘要</button>
+<div class="line"></div>
+<label class="check"><input type="checkbox" id="visual" disabled>画面完整、无泄题信息，确认是一镜到底</label>
+<label class="check"><input type="checkbox" id="meaning" disabled>独立解读与提示的关键事实一致</label>
+<p class="hint" id="notes"></p>
+<div class="row"><button id="reject" disabled>标记重拍</button><button class="primary" id="pass" disabled>确认通过</button></div>
+</div>
+<p class="hint">如更换视频，先重新载入新文件，再重新审核。未下载的审核进度会在关闭时丢失。每次导出包含当前分集的全部已记录决定。</p>
+</section>
+</div>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const $=id=>document.getElementById(id),items=data.items,roles=[...new Set(items.map(r=>r.role))],known=new Map(items.map(r=>[r.clip,r]));
+const files=new Map(),reviews=new Map(),video=$('player');
+let current=items[0],dirty=false,hash='',url='',serial=0,shown=false,unreadable=false,played=false;
+const ok=r=>r&&['consent','visual_ok','meaning_ok'].every(k=>r[k]==='yes');
+const valid=p=>/^[a-zA-Z0-9_-]{1,48}$/.test(p);
+const message=t=>$('feedback').textContent=t;
+$('title').textContent=(data.number?'连续报数':'中文长消息')+' · '+(data.split==='dev'?'开发集':'测试集');
+if(data.number){$('candidate').inputMode='numeric';$('candidate').placeholder='连续阿拉伯数字，保留首零和重复位'}
+else $('candidate').placeholder='写下读到的内容和关键事实';
+for(const role of roles)$('role').add(new Option(items.find(x=>x.role===role).title+' · '+role,role));
+function progress(){
+ const n=[...reviews.values()].filter(ok).length;
+ $('stats').textContent=items.length+' 段计划　·　已选择 '+files.size+' 段　·　审核通过 '+n+' 段　·　重拍 '+(reviews.size-n)+' 段';
+ $('export').disabled=!reviews.size;
+}
+function loadStatus(){
+ const saved=reviews.get(current.clip);
+ $('status').textContent=saved?(ok(saved)?'已通过':'需重拍'):(files.has(current.clip)?'待复核':'无文件');
+ $('filename').textContent=files.get(current.clip)?.name||current.clip;
+}
+function controls(){
+ const auth=$('consent').checked&&valid($('person').value.trim());
+ const media=auth&&!!hash;
+ $('load').disabled=!auth||!files.has(current.clip)||!!hash;
+ $('candidate').disabled=!media||shown;
+ $('reveal').disabled=!media||shown||!played||!$('candidate').value.trim();
+ $('skip').disabled=!media||shown||!played;
+ $('visual').disabled=!media||!shown;$('meaning').disabled=!media||!shown||unreadable;
+ $('pass').disabled=!media||!shown||unreadable||!$('visual').checked||!$('meaning').checked;
+ $('reject').disabled=!media;
+}
+function clear(){
+ serial++;hash='';shown=false;played=false;unreadable=false;
+ video.pause();video.removeAttribute('src');video.load();
+ if(url)URL.revokeObjectURL(url);url='';
+ $('candidate').value='';$('callout').hidden=true;$('expected').textContent='';
+ $('consent').checked=$('visual').checked=$('meaning').checked=false;
+}
+function select(row){
+ clear();current=row;$('role').value=row.role;
+ const list=items.filter(r=>r.role===row.role);
+ $('pick').replaceChildren();
+ list.forEach((r,i)=>{const state=reviews.get(r.clip);$('pick').add(new Option((i+1)+' / '+list.length+' · '+(state?(ok(state)?'通过':'重拍'):files.has(r.clip)?'待查':'缺片')+' · '+r.clip.slice(0,6),r.clip))});
+ $('pick').value=row.clip;
+ const peer=list.find(r=>reviews.has(r.clip));
+ $('person').value=peer?reviews.get(peer.clip).participant:'';
+ $('label').textContent=row.title;
+ $('notes').textContent=row.role.startsWith('write')?(data.number?'应能看到无墨笔笔尖和完整运动范围，纸上无字迹。':'应遮挡笔尖和接触点，纸面无文字或压痕提示。'):(row.role.startsWith('lip')?'检查完整口型、有无反字或字幕。':'核对手势、非手部标记和口型是否自然，面部和双手是否完整。');
+ message('');loadStatus();progress();controls();
+}
+$('role').onchange=()=>select(items.find(r=>r.role===$('role').value));
+$('pick').onchange=()=>select(known.get($('pick').value));
+function next(){
+ const j=items.indexOf(current);
+ const seq=items.slice(j+1).concat(items.slice(0,j+1));
+ const target=seq.find(r=>files.has(r.clip)&&!reviews.has(r.clip));
+ if(target)select(target);else message('所选文件没有待查项。可添加其他片段或导出记录。');
+}
+$('next').onclick=next;
+$('source').onchange=e=>{
+ const chosen=[...e.target.files];e.target.value='';if(!chosen.length)return;
+ const additions=new Map();
+ for(const file of chosen){
+   const key=file.name.match(/^([a-f0-9]{16})\.(mp4|webm|mov)$/i)?.[1];
+   if(!known.has(key)||additions.has(key)||!file.size){message('本批未载入。请核对编号、分集、扩展名、重复文件或空文件。');return}
+   additions.set(key,file);
+ }
+ const replaced=[...additions.keys()].filter(k=>reviews.has(k));
+ if(replaced.length&&!confirm('重新选择的 '+replaced.length+' 段已有审核决定。清除这些决定并重审吗？'))return;
+ if(replaced.length)dirty=true;
+ for(const [key,file] of additions){files.set(key,file);reviews.delete(key)}
+ select(known.get(additions.keys().next().value));
+};
+function conflict(entries){
+ const people=new Map(),rolesByPerson=new Map();
+ for(const [id,r] of entries){
+  const role=known.get(id).role,code=r.participant.toLowerCase(),key=role.split('-')[0]+'|'+code;
+  if(people.has(role)&&people.get(role)!==code||rolesByPerson.has(key)&&rolesByPerson.get(key)!==role)return true;
+  people.set(role,code);rolesByPerson.set(key,role);
+ }
+ return false;
+}
+$('prior').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f||dirty&&!confirm('要用保存的审核表替换尚未导出的进度吗？'))return;
+ try{
+   if(f.size>2000000)throw Error();
+   const doc=JSON.parse(await f.text());
+   if(doc.version!==data.version||doc.split!==data.split||doc.plan!==data.plan||!doc.entries||Array.isArray(doc.entries)||typeof doc.entries!=='object')throw Error();
+   const prev=new Map(Object.entries(doc.entries));
+   for(const [k,r] of prev){
+    if(!known.has(k)||!r||typeof r.participant!=='string'||!valid(r.participant)||typeof r.sha256!=='string'||!/^[a-f0-9]{64}$/.test(r.sha256)||r.consent!=='yes'||!['yes','no'].includes(r.visual_ok)||!['yes','no'].includes(r.meaning_ok)||Object.keys(r).length!==5)throw Error();
+   }
+   if(conflict(prev))throw Error();
+   reviews.clear();for(const [k,v] of prev)reviews.set(k,v);
+   files.clear();dirty=false;select(items[0]);message('已载入历史决定。请只添加未审片或要重审的录像。打包时将核对原件摘要。');
+ }catch(err){message('审核记录不适用于当前计划，已保留原进度。')}
+};
+$('person').oninput=controls;
+$('consent').onchange=()=>{if(!$('consent').checked)clear();controls()};
+$('visual').onchange=$('meaning').onchange=$('candidate').oninput=controls;
+video.onended=()=>{if(url&&video.currentSrc===url){played=true;controls()}};
+video.onerror=()=>{if(url){played=false;shown=false;controls();message('此视频无法播放。请核对原件或标记重拍。')}};
+$('load').onclick=async()=>{
+ const stamp=++serial;const file=files.get(current.clip);
+ $('load').disabled=true;message('正在核对文件…');
+ try{
+  const raw=await file.arrayBuffer(),result=await crypto.subtle.digest('SHA-256',raw);
+  if(serial!==stamp)return;
+  hash=[...new Uint8Array(result)].map(c=>c.toString(16).padStart(2,'0')).join('');
+  if(reviews.has(current.clip)&&reviews.get(current.clip).sha256!==hash){reviews.delete(current.clip);dirty=true;progress();loadStatus()}
+  url=URL.createObjectURL(new Blob([raw],{type:file.type||({'mp4':'video/mp4','webm':'video/webm','mov':'video/quicktime'})[file.name.split('.').pop().toLowerCase()]}));
+  video.src=url;video.muted=true;controls();message('请完整播放本段，先独立解读，再显示参考提示。');
+ }catch(e){if(stamp===serial){clear();controls();message('无法读取或核对原件，请在支持本地文件摘要的浏览器中操作。')}}
+};
+function reveal(skip){
+ shown=true;const guess=$('candidate').value.trim();
+ unreadable=skip||(data.number&&guess!==current.digits);
+ $('expected').textContent=data.number?current.digits+'　'+current.text:current.text;
+ $('match').textContent=skip?'无法独立辨认，请复查或重拍。':(data.number?(unreadable?'号码不一致，请重拍。':'号码一致，请继续核对自然程度。'):'请按意义而非措辞核对数量、时间、方向、地点、否定和更正。');
+ $('callout').hidden=false;controls();
+}
+$('skip').onclick=()=>reveal(true);$('reveal').onclick=()=>reveal(false);
+function decide(pass){
+ const row={participant:$('person').value.trim(),consent:'yes',sha256:hash,visual_ok:pass?'yes':'no',meaning_ok:pass?'yes':'no'};
+ const proposed=new Map(reviews);proposed.set(current.clip,row);
+ if(conflict(proposed)){message('人员冲突。每个角色固定一人，同一路的不同录次须由不同人完成。');return}
+ reviews.set(current.clip,row);dirty=true;select(current);next();
+}
+$('pass').onclick=()=>decide(true);$('reject').onclick=()=>decide(false);
+$('export').onclick=()=>{
+ const doc={version:data.version,plan:data.plan,split:data.split,entries:Object.fromEntries(reviews)};
+ const a=document.createElement('a');a.download='review-'+data.split+'.json';
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+ dirty=false;message('请核对下载的审核记录。里面有内部代号和文件摘要，请勿公开。');
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+select(items[0]);
+</script></html>

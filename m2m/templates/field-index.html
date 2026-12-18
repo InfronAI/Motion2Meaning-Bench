@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>见意 · 采集工作台</title>
+<style>@@STYLE@@
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:16px;margin:17px 0 24px}.roles .surface{display:grid;gap:9px}.roles h3{font-size:19px}.roles .link{text-align:center;margin-top:8px}</style>
+<header><div class="wrap"><div><b>见</b>Motion2Meaning</div><span>组织者专用 · 私有采集</span></div></header>
+<main class="wrap">
+<div class="row"><h1 id="title"></h1><a class="link primary" href="review.html">打开逐段复核</a></div>
+<p id="scope" class="hint"></p>
+<p class="alert">请先确认采集授权和保管方式，再给每位拍摄者单独提供一个角色页面。不要转发整个目录、其他角色的文件或复核页。避免拍摄者接触盲读材料。</p>
+<h2>选择拍摄角色</h2>
+<div class="roles" id="roles"></div>
+<details open><summary>拍摄前</summary>
+<p>每个角色固定一人，同一路的两次拍摄应由不同人员完成。开发和测试使用不同人员。用于核对身份的映射与录像分开保管。让相应的手语使用者参与提示设计和内容复核。</p>
+<p>先确认用途、访问者、保存期限与退出方式。按角色文件里的顺序逐段录制。页面只在主动启用后申请摄像头，关闭麦克风。也可用单独设备录制。屏幕提示、字幕、反光和编号不能入镜。</p></details>
+<details><summary>回收和审核</summary>
+<p>把对应视频放在本分集的独立私有文件夹，每个编号仅保留一份。复核人员在本机载入文件，先独立解读，随后对照提示和关键事实。导出分集审核文件，保留单独的同意记录和原片。</p>
+<p>使用 <code>m2m intake</code> 先预检，再把完整分集打包到新的私有目录。工具复核文件摘要、人员代号与媒体格式，无法判断真实身份、授权效力或是否存在拼接。打包后再独立盲读。</p></details>
+</main>
+<script>
+const data=@@DATA@@;
+const split=data.split==='dev'?'开发集':'测试集';
+document.getElementById('title').textContent=(data.number?'连续报数':'中文长消息')+' · '+split;
+document.getElementById('scope').textContent='待采 '+data.roles.reduce((sum,r)=>sum+r.count,0)+' 段，'+data.roles.length+' 个角色。这里只列出计划数量。';
+for(const row of data.roles){
+ const block=document.createElement('section');block.className='surface';
+ const heading=document.createElement('h3'),ref=document.createElement('span'),link=document.createElement('a');
+ heading.textContent=row.title+' · 第 '+Number(row.role.slice(-2))+' 位';
+ ref.className='hint';ref.textContent=row.role+'　/　'+row.count+' 段';
+ link.className='link';link.href='record/'+row.role+'.html';link.textContent='打开角色页';
+ link.setAttribute('aria-label','打开'+heading.textContent+'的拍摄页');
+ block.append(heading,ref,link);document.getElementById('roles').append(block);
+}
+</script></html>

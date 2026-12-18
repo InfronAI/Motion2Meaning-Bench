@@ -1,0 +1,4786 @@
+{
+  "inputs": {
+    "data/holdout/index.jsonl": "cd1ccf54187974e44a68292d7667ee12646bb10b8e33f71790bdd0c18604ae6b",
+    "reports/holdout-scores.jsonl": "8b8153974c67d8de6ea73b52ab2e3707f3e3ffcbd44f777c166f1e072ba91244",
+    "reports/holdout-overlap.json": "ccbbca0dfd9a47b0298fe96793f5fca87dd5a0d1a56305e5026541314710fd63",
+    "reports/holdout.json": "3437714f9b396fa44ef66e108d8eb43f72dfaf4767f38e135d535d510eaf2db8"
+  },
+  "predictions": 27744,
+  "fits": 482,
+  "checks": {
+    "primary-shared": [
+      {
+        "omit_word": null,
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 80,
+          "sign_gain_pp": 12.291667,
+          "joint_original": 4.344444,
+          "joint_balanced": 2.978889,
+          "joint_change_pp": -1.706944,
+          "both_changed_pp": 3.181944
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -2.076389,
+            -0.963889
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 60,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.818611,
+              "joint_change_pp": -1.941204,
+              "both_changed_pp": 3.031019
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 60,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 3.477778,
+              "joint_balanced": 2.231944,
+              "joint_change_pp": -2.076389,
+              "both_changed_pp": 2.997685
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 60,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 3.022222,
+              "joint_balanced": 2.443889,
+              "joint_change_pp": -0.963889,
+              "both_changed_pp": 3.350926
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 60,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 3.55,
+              "joint_balanced": 2.442222,
+              "joint_change_pp": -1.846296,
+              "both_changed_pp": 3.348148
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 3,
+          "joint_tied": 0,
+          "joint_higher": 1,
+          "sign_higher": 4,
+          "reversal": 3,
+          "both_higher": 4,
+          "change_pp": [
+            -4.580556,
+            0.147685
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 60,
+              "sign_gain_pp": 6.611111,
+              "joint_original": 4.061111,
+              "joint_balanced": 1.312778,
+              "joint_change_pp": -4.580556,
+              "both_changed_pp": 1.465741
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 60,
+              "sign_gain_pp": 16.0,
+              "joint_original": 2.966667,
+              "joint_balanced": 2.478056,
+              "joint_change_pp": -0.814352,
+              "both_changed_pp": 3.630093
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 60,
+              "sign_gain_pp": 16.555556,
+              "joint_original": 2.677778,
+              "joint_balanced": 2.766389,
+              "joint_change_pp": 0.147685,
+              "both_changed_pp": 4.221759
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 60,
+              "sign_gain_pp": 10.0,
+              "joint_original": 3.327778,
+              "joint_balanced": 2.379444,
+              "joint_change_pp": -1.580556,
+              "both_changed_pp": 3.410185
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 14,
+          "joint_tied": 0,
+          "joint_higher": 2,
+          "sign_higher": 16,
+          "reversal": 14,
+          "both_higher": 16,
+          "change_pp": [
+            -5.237037,
+            0.62963
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 45,
+              "sign_gain_pp": 6.611111,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.61,
+              "joint_change_pp": -5.237037,
+              "both_changed_pp": 1.355556
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 45,
+              "sign_gain_pp": 16.0,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.6025,
+              "joint_change_pp": -1.043827,
+              "both_changed_pp": 3.561111
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 45,
+              "sign_gain_pp": 16.555556,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.764722,
+              "joint_change_pp": 0.329012,
+              "both_changed_pp": 3.921605
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 45,
+              "sign_gain_pp": 10.0,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.478611,
+              "joint_change_pp": -1.812963,
+              "both_changed_pp": 3.285802
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 45,
+              "sign_gain_pp": 6.611111,
+              "joint_original": 3.194444,
+              "joint_balanced": 1.053611,
+              "joint_change_pp": -4.757407,
+              "both_changed_pp": 1.378395
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 45,
+              "sign_gain_pp": 16.0,
+              "joint_original": 2.366667,
+              "joint_balanced": 1.865556,
+              "joint_change_pp": -1.11358,
+              "both_changed_pp": 3.479012
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 45,
+              "sign_gain_pp": 16.555556,
+              "joint_original": 2.211111,
+              "joint_balanced": 2.055833,
+              "joint_change_pp": -0.345062,
+              "both_changed_pp": 4.05
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 45,
+              "sign_gain_pp": 10.0,
+              "joint_original": 2.661111,
+              "joint_balanced": 1.720833,
+              "joint_change_pp": -2.089506,
+              "both_changed_pp": 3.083333
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 45,
+              "sign_gain_pp": 6.611111,
+              "joint_original": 2.755556,
+              "joint_balanced": 1.232778,
+              "joint_change_pp": -3.383951,
+              "both_changed_pp": 1.776543
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 45,
+              "sign_gain_pp": 16.0,
+              "joint_original": 2.044444,
+              "joint_balanced": 1.997222,
+              "joint_change_pp": -0.104938,
+              "both_changed_pp": 3.771605
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 45,
+              "sign_gain_pp": 16.555556,
+              "joint_original": 1.955556,
+              "joint_balanced": 2.238889,
+              "joint_change_pp": 0.62963,
+              "both_changed_pp": 4.45679
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 45,
+              "sign_gain_pp": 10.0,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.862778,
+              "joint_change_pp": -0.996296,
+              "both_changed_pp": 3.398765
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 45,
+              "sign_gain_pp": 6.611111,
+              "joint_original": 3.266667,
+              "joint_balanced": 1.041944,
+              "joint_change_pp": -4.943827,
+              "both_changed_pp": 1.352469
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 45,
+              "sign_gain_pp": 16.0,
+              "joint_original": 2.416667,
+              "joint_balanced": 1.968889,
+              "joint_change_pp": -0.995062,
+              "both_changed_pp": 3.708642
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 45,
+              "sign_gain_pp": 16.555556,
+              "joint_original": 2.25,
+              "joint_balanced": 2.239722,
+              "joint_change_pp": -0.02284,
+              "both_changed_pp": 4.458642
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 45,
+              "sign_gain_pp": 10.0,
+              "joint_original": 2.716667,
+              "joint_balanced": 2.076111,
+              "joint_change_pp": -1.423457,
+              "both_changed_pp": 3.87284
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "也",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 5.833333,
+          "joint_original": 4.344444,
+          "joint_balanced": 2.572222,
+          "joint_change_pp": -2.769097,
+          "both_changed_pp": 3.342014
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -3.273727,
+            -2.052083
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.833333,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.411944,
+              "joint_change_pp": -3.273727,
+              "both_changed_pp": 2.941551
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.833333,
+              "joint_original": 3.477778,
+              "joint_balanced": 2.231944,
+              "joint_change_pp": -2.595486,
+              "both_changed_pp": 3.747106
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.833333,
+              "joint_original": 3.022222,
+              "joint_balanced": 2.037222,
+              "joint_change_pp": -2.052083,
+              "both_changed_pp": 3.341435
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.833333,
+              "joint_original": 3.55,
+              "joint_balanced": 2.035556,
+              "joint_change_pp": -3.155093,
+              "both_changed_pp": 3.337963
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -6.16088,
+            -0.588542
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": 1.736111,
+              "joint_original": 4.061111,
+              "joint_balanced": 1.103889,
+              "joint_change_pp": -6.16088,
+              "both_changed_pp": 1.396991
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 10.555556,
+              "joint_original": 2.966667,
+              "joint_balanced": 2.175833,
+              "joint_change_pp": -1.647569,
+              "both_changed_pp": 3.907986
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 9.097222,
+              "joint_original": 2.677778,
+              "joint_balanced": 2.395278,
+              "joint_change_pp": -0.588542,
+              "both_changed_pp": 4.504051
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 1.944444,
+              "joint_original": 3.327778,
+              "joint_balanced": 2.041667,
+              "joint_change_pp": -2.679398,
+              "both_changed_pp": 3.559028
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 16,
+          "reversal": 16,
+          "both_higher": 16,
+          "change_pp": [
+            -7.126543,
+            -0.243827
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.736111,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.401111,
+              "joint_change_pp": -7.126543,
+              "both_changed_pp": 1.114198
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 10.555556,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.300278,
+              "joint_change_pp": -2.14429,
+              "both_changed_pp": 3.611883
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 9.097222,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.393611,
+              "joint_change_pp": -0.619599,
+              "both_changed_pp": 3.871142
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 1.944444,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.140833,
+              "joint_change_pp": -3.204475,
+              "both_changed_pp": 3.168981
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.736111,
+              "joint_original": 3.194444,
+              "joint_balanced": 1.053611,
+              "joint_change_pp": -5.946759,
+              "both_changed_pp": 1.722994
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 10.555556,
+              "joint_original": 2.366667,
+              "joint_balanced": 1.865556,
+              "joint_change_pp": -1.391975,
+              "both_changed_pp": 4.348765
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 9.097222,
+              "joint_original": 2.211111,
+              "joint_balanced": 2.055833,
+              "joint_change_pp": -0.431327,
+              "both_changed_pp": 5.0625
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 1.944444,
+              "joint_original": 2.661111,
+              "joint_balanced": 1.720833,
+              "joint_change_pp": -2.611883,
+              "both_changed_pp": 3.854167
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.736111,
+              "joint_original": 2.755556,
+              "joint_balanced": 1.023889,
+              "joint_change_pp": -4.810185,
+              "both_changed_pp": 1.640432
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 10.555556,
+              "joint_original": 2.044444,
+              "joint_balanced": 1.695,
+              "joint_change_pp": -0.970679,
+              "both_changed_pp": 3.875
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 9.097222,
+              "joint_original": 1.955556,
+              "joint_balanced": 1.867778,
+              "joint_change_pp": -0.243827,
+              "both_changed_pp": 4.540123
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 1.944444,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.525,
+              "joint_change_pp": -2.183642,
+              "both_changed_pp": 3.310185
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.736111,
+              "joint_original": 3.266667,
+              "joint_balanced": 0.833056,
+              "joint_change_pp": -6.760031,
+              "both_changed_pp": 1.11034
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 10.555556,
+              "joint_original": 2.416667,
+              "joint_balanced": 1.666667,
+              "joint_change_pp": -2.083333,
+              "both_changed_pp": 3.796296
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 9.097222,
+              "joint_original": 2.25,
+              "joint_balanced": 1.868611,
+              "joint_change_pp": -1.059414,
+              "both_changed_pp": 4.542438
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 1.944444,
+              "joint_original": 2.716667,
+              "joint_balanced": 1.738333,
+              "joint_change_pp": -2.717593,
+              "both_changed_pp": 3.902778
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "嫩",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 11.5625,
+          "joint_original": 4.344444,
+          "joint_balanced": 2.695,
+          "joint_change_pp": -2.577257,
+          "both_changed_pp": 3.533854
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -3.144676,
+            -1.796296
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 11.5625,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.555,
+              "joint_change_pp": -2.975694,
+              "both_changed_pp": 3.239583
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 11.5625,
+              "joint_original": 3.477778,
+              "joint_balanced": 1.968333,
+              "joint_change_pp": -3.144676,
+              "both_changed_pp": 3.197917
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 11.5625,
+              "joint_original": 3.022222,
+              "joint_balanced": 2.16,
+              "joint_change_pp": -1.796296,
+              "both_changed_pp": 3.597222
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 11.5625,
+              "joint_original": 3.55,
+              "joint_balanced": 2.401667,
+              "joint_change_pp": -2.392361,
+              "both_changed_pp": 4.100694
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -6.31713,
+            -0.382523
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": 3.194444,
+              "joint_original": 4.061111,
+              "joint_balanced": 1.028889,
+              "joint_change_pp": -6.31713,
+              "both_changed_pp": 1.240741
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 14.930556,
+              "joint_original": 2.966667,
+              "joint_balanced": 2.194167,
+              "joint_change_pp": -1.609375,
+              "both_changed_pp": 3.946181
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 15.833333,
+              "joint_original": 2.677778,
+              "joint_balanced": 2.494167,
+              "joint_change_pp": -0.382523,
+              "both_changed_pp": 4.710069
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 3.327778,
+              "joint_balanced": 2.367778,
+              "joint_change_pp": -2.0,
+              "both_changed_pp": 4.238426
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 15,
+          "joint_tied": 0,
+          "joint_higher": 1,
+          "sign_higher": 16,
+          "reversal": 15,
+          "both_higher": 16,
+          "change_pp": [
+            -7.278549,
+            0.030864
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 3.194444,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.346389,
+              "joint_change_pp": -7.278549,
+              "both_changed_pp": 0.962191
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.930556,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.338889,
+              "joint_change_pp": -2.037037,
+              "both_changed_pp": 3.719136
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 15.833333,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.511944,
+              "joint_change_pp": -0.290895,
+              "both_changed_pp": 4.199846
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.467778,
+              "joint_change_pp": -2.296296,
+              "both_changed_pp": 4.07716
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 3.194444,
+              "joint_original": 3.194444,
+              "joint_balanced": 0.79,
+              "joint_change_pp": -6.679012,
+              "both_changed_pp": 0.990741
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.930556,
+              "joint_original": 2.366667,
+              "joint_balanced": 1.601944,
+              "joint_change_pp": -2.124228,
+              "both_changed_pp": 3.616512
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 15.833333,
+              "joint_original": 2.211111,
+              "joint_balanced": 1.803056,
+              "joint_change_pp": -1.133488,
+              "both_changed_pp": 4.36034
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 2.661111,
+              "joint_balanced": 1.71,
+              "joint_change_pp": -2.641975,
+              "both_changed_pp": 3.824074
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 3.194444,
+              "joint_original": 2.755556,
+              "joint_balanced": 0.948889,
+              "joint_change_pp": -5.018519,
+              "both_changed_pp": 1.432099
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.930556,
+              "joint_original": 2.044444,
+              "joint_balanced": 1.713333,
+              "joint_change_pp": -0.919753,
+              "both_changed_pp": 3.925926
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 15.833333,
+              "joint_original": 1.955556,
+              "joint_balanced": 1.966667,
+              "joint_change_pp": 0.030864,
+              "both_changed_pp": 4.814815
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.851111,
+              "joint_change_pp": -1.277778,
+              "both_changed_pp": 4.216049
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 3.194444,
+              "joint_original": 3.266667,
+              "joint_balanced": 1.001389,
+              "joint_change_pp": -6.292438,
+              "both_changed_pp": 1.577932
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.930556,
+              "joint_original": 2.416667,
+              "joint_balanced": 1.928333,
+              "joint_change_pp": -1.356481,
+              "both_changed_pp": 4.523148
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 15.833333,
+              "joint_original": 2.25,
+              "joint_balanced": 2.200833,
+              "joint_change_pp": -0.136574,
+              "both_changed_pp": 5.465278
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 12.291667,
+              "joint_original": 2.716667,
+              "joint_balanced": 2.074444,
+              "joint_change_pp": -1.783951,
+              "both_changed_pp": 4.83642
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "撸",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 23.90625,
+          "joint_original": 0.733333,
+          "joint_balanced": 1.645556,
+          "joint_change_pp": 1.425347,
+          "both_changed_pp": 2.571181
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 4,
+          "sign_higher": 4,
+          "reversal": 0,
+          "both_higher": 4,
+          "change_pp": [
+            1.010995,
+            1.832176
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 23.90625,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.725278,
+              "joint_change_pp": 1.464699,
+              "both_changed_pp": 1.510995
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 23.90625,
+              "joint_original": 0.733333,
+              "joint_balanced": 1.218611,
+              "joint_change_pp": 1.010995,
+              "both_changed_pp": 2.538773
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 23.90625,
+              "joint_original": 0.711111,
+              "joint_balanced": 1.590556,
+              "joint_change_pp": 1.832176,
+              "both_changed_pp": 3.313657
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 23.90625,
+              "joint_original": 0.733333,
+              "joint_balanced": 1.402222,
+              "joint_change_pp": 1.393519,
+              "both_changed_pp": 2.921296
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 4,
+          "sign_higher": 4,
+          "reversal": 0,
+          "both_higher": 4,
+          "change_pp": [
+            1.033565,
+            1.673032
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": 25.694444,
+              "joint_original": 0.45,
+              "joint_balanced": 1.187778,
+              "joint_change_pp": 1.537037,
+              "both_changed_pp": 2.474537
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 26.458333,
+              "joint_original": 0.466667,
+              "joint_balanced": 1.269722,
+              "joint_change_pp": 1.673032,
+              "both_changed_pp": 2.645255
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 23.75,
+              "joint_original": 0.733333,
+              "joint_balanced": 1.433056,
+              "joint_change_pp": 1.457755,
+              "both_changed_pp": 2.985532
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 0.55,
+              "joint_balanced": 1.046111,
+              "joint_change_pp": 1.033565,
+              "both_changed_pp": 2.179398
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 16,
+          "sign_higher": 16,
+          "reversal": 0,
+          "both_higher": 16,
+          "change_pp": [
+            0.4375,
+            2.165123
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 25.694444,
+              "joint_original": 0.005556,
+              "joint_balanced": 0.5075,
+              "joint_change_pp": 1.39429,
+              "both_changed_pp": 1.409722
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 26.458333,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.611667,
+              "joint_change_pp": 1.637346,
+              "both_changed_pp": 1.699074
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 23.75,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.671389,
+              "joint_change_pp": 1.803241,
+              "both_changed_pp": 1.864969
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 0.016667,
+              "joint_balanced": 0.385278,
+              "joint_change_pp": 1.02392,
+              "both_changed_pp": 1.070216
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 25.694444,
+              "joint_original": 0.45,
+              "joint_balanced": 0.958611,
+              "joint_change_pp": 1.412809,
+              "both_changed_pp": 2.662809
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 26.458333,
+              "joint_original": 0.466667,
+              "joint_balanced": 0.947222,
+              "joint_change_pp": 1.334877,
+              "both_changed_pp": 2.631173
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 23.75,
+              "joint_original": 0.733333,
+              "joint_balanced": 1.0425,
+              "joint_change_pp": 0.858796,
+              "both_changed_pp": 2.895833
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 0.55,
+              "joint_balanced": 0.7075,
+              "joint_change_pp": 0.4375,
+              "both_changed_pp": 1.965278
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 25.694444,
+              "joint_original": 0.444444,
+              "joint_balanced": 1.152778,
+              "joint_change_pp": 1.967593,
+              "both_changed_pp": 3.20216
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 26.458333,
+              "joint_original": 0.444444,
+              "joint_balanced": 1.223889,
+              "joint_change_pp": 2.165123,
+              "both_changed_pp": 3.399691
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 23.75,
+              "joint_original": 0.711111,
+              "joint_balanced": 1.385556,
+              "joint_change_pp": 1.873457,
+              "both_changed_pp": 3.848765
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 0.533333,
+              "joint_balanced": 1.009444,
+              "joint_change_pp": 1.322531,
+              "both_changed_pp": 2.804012
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 25.694444,
+              "joint_original": 0.45,
+              "joint_balanced": 0.944444,
+              "joint_change_pp": 1.373457,
+              "both_changed_pp": 2.623457
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 26.458333,
+              "joint_original": 0.466667,
+              "joint_balanced": 1.026389,
+              "joint_change_pp": 1.554784,
+              "both_changed_pp": 2.85108
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 23.75,
+              "joint_original": 0.733333,
+              "joint_balanced": 1.199722,
+              "joint_change_pp": 1.295525,
+              "both_changed_pp": 3.332562
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 0.55,
+              "joint_balanced": 1.036111,
+              "joint_change_pp": 1.350309,
+              "both_changed_pp": 2.878086
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "耳",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 9.21875,
+          "joint_original": 4.322222,
+          "joint_balanced": 2.923889,
+          "joint_change_pp": -2.184896,
+          "both_changed_pp": 3.891493
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -2.663773,
+            -1.204861
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 9.21875,
+              "joint_original": 2.961111,
+              "joint_balanced": 1.763611,
+              "joint_change_pp": -2.494792,
+              "both_changed_pp": 3.67419
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 9.21875,
+              "joint_original": 3.455556,
+              "joint_balanced": 2.176944,
+              "joint_change_pp": -2.663773,
+              "both_changed_pp": 3.632523
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 9.21875,
+              "joint_original": 3.022222,
+              "joint_balanced": 2.443889,
+              "joint_change_pp": -1.204861,
+              "both_changed_pp": 4.188657
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 9.21875,
+              "joint_original": 3.527778,
+              "joint_balanced": 2.387222,
+              "joint_change_pp": -2.376157,
+              "both_changed_pp": 4.070602
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 3,
+          "joint_tied": 0,
+          "joint_higher": 1,
+          "sign_higher": 4,
+          "reversal": 3,
+          "both_higher": 4,
+          "change_pp": [
+            -5.787037,
+            0.131944
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": 0.902778,
+              "joint_original": 4.055556,
+              "joint_balanced": 1.277778,
+              "joint_change_pp": -5.787037,
+              "both_changed_pp": 1.759259
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 14.097222,
+              "joint_original": 2.944444,
+              "joint_balanced": 2.432222,
+              "joint_change_pp": -1.06713,
+              "both_changed_pp": 4.44213
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 14.375,
+              "joint_original": 2.655556,
+              "joint_balanced": 2.718889,
+              "joint_change_pp": 0.131944,
+              "both_changed_pp": 5.178241
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 7.5,
+              "joint_original": 3.311111,
+              "joint_balanced": 2.342778,
+              "joint_change_pp": -2.017361,
+              "both_changed_pp": 4.186343
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 14,
+          "joint_tied": 0,
+          "joint_higher": 2,
+          "sign_higher": 16,
+          "reversal": 14,
+          "both_higher": 16,
+          "change_pp": [
+            -6.628086,
+            0.787037
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 0.902778,
+              "joint_original": 2.961111,
+              "joint_balanced": 0.575,
+              "joint_change_pp": -6.628086,
+              "both_changed_pp": 1.597222
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.097222,
+              "joint_original": 2.05,
+              "joint_balanced": 1.556667,
+              "joint_change_pp": -1.37037,
+              "both_changed_pp": 4.324074
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 14.375,
+              "joint_original": 1.594444,
+              "joint_balanced": 1.717222,
+              "joint_change_pp": 0.341049,
+              "both_changed_pp": 4.770062
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 7.5,
+              "joint_original": 2.277778,
+              "joint_balanced": 1.441944,
+              "joint_change_pp": -2.321759,
+              "both_changed_pp": 4.005401
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 0.902778,
+              "joint_original": 3.188889,
+              "joint_balanced": 1.018611,
+              "joint_change_pp": -6.028549,
+              "both_changed_pp": 1.625772
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.097222,
+              "joint_original": 2.344444,
+              "joint_balanced": 1.819722,
+              "joint_change_pp": -1.457562,
+              "both_changed_pp": 4.221451
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 14.375,
+              "joint_original": 2.188889,
+              "joint_balanced": 2.008333,
+              "joint_change_pp": -0.501543,
+              "both_changed_pp": 4.930556
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 7.5,
+              "joint_original": 2.644444,
+              "joint_balanced": 1.684167,
+              "joint_change_pp": -2.667438,
+              "both_changed_pp": 3.752315
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 0.902778,
+              "joint_original": 2.755556,
+              "joint_balanced": 1.232778,
+              "joint_change_pp": -4.229938,
+              "both_changed_pp": 2.220679
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.097222,
+              "joint_original": 2.044444,
+              "joint_balanced": 1.997222,
+              "joint_change_pp": -0.131173,
+              "both_changed_pp": 4.714506
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 14.375,
+              "joint_original": 1.955556,
+              "joint_balanced": 2.238889,
+              "joint_change_pp": 0.787037,
+              "both_changed_pp": 5.570988
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 7.5,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.862778,
+              "joint_change_pp": -1.24537,
+              "both_changed_pp": 4.248457
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 0.902778,
+              "joint_original": 3.261111,
+              "joint_balanced": 1.006944,
+              "joint_change_pp": -6.261574,
+              "both_changed_pp": 1.593364
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 14.097222,
+              "joint_original": 2.394444,
+              "joint_balanced": 1.923056,
+              "joint_change_pp": -1.309414,
+              "both_changed_pp": 4.508488
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 14.375,
+              "joint_original": 2.227778,
+              "joint_balanced": 2.192222,
+              "joint_change_pp": -0.098765,
+              "both_changed_pp": 5.441358
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 7.5,
+              "joint_original": 2.7,
+              "joint_balanced": 2.039444,
+              "joint_change_pp": -1.834877,
+              "both_changed_pp": 4.739198
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "饿",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 10.9375,
+          "joint_original": 3.633333,
+          "joint_balanced": 2.078889,
+          "joint_change_pp": -2.428819,
+          "both_changed_pp": 2.571181
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -2.989005,
+            -1.59838
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.818611,
+              "joint_change_pp": -2.426505,
+              "both_changed_pp": 3.788773
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.766667,
+              "joint_balanced": 1.331944,
+              "joint_change_pp": -2.989005,
+              "both_changed_pp": 1.872106
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.543889,
+              "joint_change_pp": -1.59838,
+              "both_changed_pp": 2.313657
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.838889,
+              "joint_balanced": 1.542222,
+              "joint_change_pp": -2.701389,
+              "both_changed_pp": 2.310185
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 3,
+          "joint_tied": 0,
+          "joint_higher": 1,
+          "sign_higher": 4,
+          "reversal": 3,
+          "both_higher": 4,
+          "change_pp": [
+            -6.174769,
+            0.119792
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 3.616667,
+              "joint_balanced": 0.652778,
+              "joint_change_pp": -6.174769,
+              "both_changed_pp": 0.457176
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 2.522222,
+              "joint_balanced": 1.840278,
+              "joint_change_pp": -1.420718,
+              "both_changed_pp": 3.208912
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.966667,
+              "joint_balanced": 2.024167,
+              "joint_change_pp": 0.119792,
+              "both_changed_pp": 3.730903
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.794444,
+              "joint_balanced": 1.719444,
+              "joint_change_pp": -2.239583,
+              "both_changed_pp": 2.887731
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 14,
+          "joint_tied": 0,
+          "joint_higher": 2,
+          "sign_higher": 16,
+          "reversal": 14,
+          "both_higher": 14,
+          "change_pp": [
+            -6.778549,
+            0.700617
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.61,
+              "joint_change_pp": -6.546296,
+              "both_changed_pp": 1.694444
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.6025,
+              "joint_change_pp": -1.304784,
+              "both_changed_pp": 4.451389
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.764722,
+              "joint_change_pp": 0.411265,
+              "both_changed_pp": 4.902006
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.478611,
+              "joint_change_pp": -2.266204,
+              "both_changed_pp": 4.107253
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.75,
+              "joint_balanced": 0.393611,
+              "joint_change_pp": -6.545525,
+              "both_changed_pp": -0.11034
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 1.922222,
+              "joint_balanced": 1.227778,
+              "joint_change_pp": -1.929012,
+              "both_changed_pp": 2.57716
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.5,
+              "joint_balanced": 1.313611,
+              "joint_change_pp": -0.517747,
+              "both_changed_pp": 3.000772
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.127778,
+              "joint_balanced": 1.060833,
+              "joint_change_pp": -2.963735,
+              "both_changed_pp": 2.020833
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.311111,
+              "joint_balanced": 0.572778,
+              "joint_change_pp": -4.828704,
+              "both_changed_pp": 0.387346
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 1.6,
+              "joint_balanced": 1.359444,
+              "joint_change_pp": -0.66821,
+              "both_changed_pp": 2.942901
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.244444,
+              "joint_balanced": 1.496667,
+              "joint_change_pp": 0.700617,
+              "both_changed_pp": 3.509259
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 1.777778,
+              "joint_balanced": 1.202778,
+              "joint_change_pp": -1.597222,
+              "both_changed_pp": 2.415123
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.822222,
+              "joint_balanced": 0.381944,
+              "joint_change_pp": -6.778549,
+              "both_changed_pp": -0.142747
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 1.972222,
+              "joint_balanced": 1.331111,
+              "joint_change_pp": -1.780864,
+              "both_changed_pp": 2.864198
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.538889,
+              "joint_balanced": 1.4975,
+              "joint_change_pp": -0.114969,
+              "both_changed_pp": 3.511574
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.183333,
+              "joint_balanced": 1.416111,
+              "joint_change_pp": -2.131173,
+              "both_changed_pp": 3.007716
+            }
+          ]
+        }
+      }
+    ],
+    "primary-without_e": [
+      {
+        "omit_word": null,
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 10.9375,
+          "joint_original": 3.633333,
+          "joint_balanced": 2.078889,
+          "joint_change_pp": -2.428819,
+          "both_changed_pp": 2.571181
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -2.989005,
+            -1.59838
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.818611,
+              "joint_change_pp": -2.426505,
+              "both_changed_pp": 3.788773
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.766667,
+              "joint_balanced": 1.331944,
+              "joint_change_pp": -2.989005,
+              "both_changed_pp": 1.872106
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.543889,
+              "joint_change_pp": -1.59838,
+              "both_changed_pp": 2.313657
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 10.9375,
+              "joint_original": 2.838889,
+              "joint_balanced": 1.542222,
+              "joint_change_pp": -2.701389,
+              "both_changed_pp": 2.310185
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 3,
+          "joint_tied": 0,
+          "joint_higher": 1,
+          "sign_higher": 4,
+          "reversal": 3,
+          "both_higher": 4,
+          "change_pp": [
+            -6.174769,
+            0.119792
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 3.616667,
+              "joint_balanced": 0.652778,
+              "joint_change_pp": -6.174769,
+              "both_changed_pp": 0.457176
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 2.522222,
+              "joint_balanced": 1.840278,
+              "joint_change_pp": -1.420718,
+              "both_changed_pp": 3.208912
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.966667,
+              "joint_balanced": 2.024167,
+              "joint_change_pp": 0.119792,
+              "both_changed_pp": 3.730903
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.794444,
+              "joint_balanced": 1.719444,
+              "joint_change_pp": -2.239583,
+              "both_changed_pp": 2.887731
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 14,
+          "joint_tied": 0,
+          "joint_higher": 2,
+          "sign_higher": 16,
+          "reversal": 14,
+          "both_higher": 14,
+          "change_pp": [
+            -6.778549,
+            0.700617
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.61,
+              "joint_change_pp": -6.546296,
+              "both_changed_pp": 1.694444
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.6025,
+              "joint_change_pp": -1.304784,
+              "both_changed_pp": 4.451389
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.764722,
+              "joint_change_pp": 0.411265,
+              "both_changed_pp": 4.902006
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.478611,
+              "joint_change_pp": -2.266204,
+              "both_changed_pp": 4.107253
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.75,
+              "joint_balanced": 0.393611,
+              "joint_change_pp": -6.545525,
+              "both_changed_pp": -0.11034
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 1.922222,
+              "joint_balanced": 1.227778,
+              "joint_change_pp": -1.929012,
+              "both_changed_pp": 2.57716
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.5,
+              "joint_balanced": 1.313611,
+              "joint_change_pp": -0.517747,
+              "both_changed_pp": 3.000772
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.127778,
+              "joint_balanced": 1.060833,
+              "joint_change_pp": -2.963735,
+              "both_changed_pp": 2.020833
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.311111,
+              "joint_balanced": 0.572778,
+              "joint_change_pp": -4.828704,
+              "both_changed_pp": 0.387346
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 1.6,
+              "joint_balanced": 1.359444,
+              "joint_change_pp": -0.66821,
+              "both_changed_pp": 2.942901
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.244444,
+              "joint_balanced": 1.496667,
+              "joint_change_pp": 0.700617,
+              "both_changed_pp": 3.509259
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 1.777778,
+              "joint_balanced": 1.202778,
+              "joint_change_pp": -1.597222,
+              "both_changed_pp": 2.415123
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 1.527778,
+              "joint_original": 2.822222,
+              "joint_balanced": 0.381944,
+              "joint_change_pp": -6.778549,
+              "both_changed_pp": -0.142747
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 13.958333,
+              "joint_original": 1.972222,
+              "joint_balanced": 1.331111,
+              "joint_change_pp": -1.780864,
+              "both_changed_pp": 2.864198
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.722222,
+              "joint_original": 1.538889,
+              "joint_balanced": 1.4975,
+              "joint_change_pp": -0.114969,
+              "both_changed_pp": 3.511574
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.183333,
+              "joint_balanced": 1.416111,
+              "joint_change_pp": -2.131173,
+              "both_changed_pp": 3.007716
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "也",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": 1.875,
+          "joint_original": 3.633333,
+          "joint_balanced": 1.672222,
+          "joint_change_pp": -4.085648,
+          "both_changed_pp": 2.581019
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -4.731481,
+            -3.260802
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 1.875,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.411944,
+              "joint_change_pp": -4.364969,
+              "both_changed_pp": 3.922068
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 1.875,
+              "joint_original": 2.766667,
+              "joint_balanced": 1.331944,
+              "joint_change_pp": -3.98534,
+              "both_changed_pp": 2.496142
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 1.875,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.137222,
+              "joint_change_pp": -3.260802,
+              "both_changed_pp": 1.955247
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 1.875,
+              "joint_original": 2.838889,
+              "joint_balanced": 1.135556,
+              "joint_change_pp": -4.731481,
+              "both_changed_pp": 1.950617
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 2,
+          "reversal": 2,
+          "both_higher": 4,
+          "change_pp": [
+            -8.813272,
+            -0.871142
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -6.666667,
+              "joint_original": 3.616667,
+              "joint_balanced": 0.443889,
+              "joint_change_pp": -8.813272,
+              "both_changed_pp": 0.029321
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 6.018519,
+              "joint_original": 2.522222,
+              "joint_balanced": 1.538056,
+              "joint_change_pp": -2.733796,
+              "both_changed_pp": 3.439043
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 10.833333,
+              "joint_original": 1.966667,
+              "joint_balanced": 1.653056,
+              "joint_change_pp": -0.871142,
+              "both_changed_pp": 3.943673
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": -2.685185,
+              "joint_original": 2.794444,
+              "joint_balanced": 1.381667,
+              "joint_change_pp": -3.924383,
+              "both_changed_pp": 2.912037
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 8,
+          "reversal": 8,
+          "both_higher": 13,
+          "change_pp": [
+            -9.811728,
+            -0.440329
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -6.666667,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.401111,
+              "joint_change_pp": -9.502058,
+              "both_changed_pp": 1.485597
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 6.018519,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.300278,
+              "joint_change_pp": -2.859053,
+              "both_changed_pp": 4.815844
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 10.833333,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.393611,
+              "joint_change_pp": -0.826132,
+              "both_changed_pp": 5.161523
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.685185,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.140833,
+              "joint_change_pp": -4.272634,
+              "both_changed_pp": 4.225309
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -6.666667,
+              "joint_original": 2.75,
+              "joint_balanced": 0.393611,
+              "joint_change_pp": -8.727366,
+              "both_changed_pp": -0.147119
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 6.018519,
+              "joint_original": 1.922222,
+              "joint_balanced": 1.227778,
+              "joint_change_pp": -2.572016,
+              "both_changed_pp": 3.436214
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 10.833333,
+              "joint_original": 1.5,
+              "joint_balanced": 1.313611,
+              "joint_change_pp": -0.690329,
+              "both_changed_pp": 4.001029
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.685185,
+              "joint_original": 2.127778,
+              "joint_balanced": 1.060833,
+              "joint_change_pp": -3.951646,
+              "both_changed_pp": 2.694444
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -6.666667,
+              "joint_original": 2.311111,
+              "joint_balanced": 0.363889,
+              "joint_change_pp": -7.211934,
+              "both_changed_pp": -0.257202
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 6.018519,
+              "joint_original": 1.6,
+              "joint_balanced": 1.057222,
+              "joint_change_pp": -2.010288,
+              "both_changed_pp": 2.804527
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 10.833333,
+              "joint_original": 1.244444,
+              "joint_balanced": 1.125556,
+              "joint_change_pp": -0.440329,
+              "both_changed_pp": 3.304527
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.685185,
+              "joint_original": 1.777778,
+              "joint_balanced": 0.865,
+              "joint_change_pp": -3.380658,
+              "both_changed_pp": 1.969136
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -6.666667,
+              "joint_original": 2.822222,
+              "joint_balanced": 0.173056,
+              "joint_change_pp": -9.811728,
+              "both_changed_pp": -0.963992
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 6.018519,
+              "joint_original": 1.972222,
+              "joint_balanced": 1.028889,
+              "joint_change_pp": -3.493827,
+              "both_changed_pp": 2.699588
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 10.833333,
+              "joint_original": 1.538889,
+              "joint_balanced": 1.126389,
+              "joint_change_pp": -1.527778,
+              "both_changed_pp": 3.307613
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.685185,
+              "joint_original": 2.183333,
+              "joint_balanced": 1.078333,
+              "joint_change_pp": -4.092593,
+              "both_changed_pp": 2.759259
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "嫩",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": 9.513889,
+          "joint_original": 3.633333,
+          "joint_balanced": 1.795,
+          "joint_change_pp": -3.829861,
+          "both_changed_pp": 2.836806
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -4.717593,
+            -2.919753
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 9.513889,
+              "joint_original": 2.983333,
+              "joint_balanced": 1.555,
+              "joint_change_pp": -3.967593,
+              "both_changed_pp": 4.319444
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 9.513889,
+              "joint_original": 2.766667,
+              "joint_balanced": 1.068333,
+              "joint_change_pp": -4.717593,
+              "both_changed_pp": 1.763889
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 9.513889,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.26,
+              "joint_change_pp": -2.919753,
+              "both_changed_pp": 2.296296
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 9.513889,
+              "joint_original": 2.838889,
+              "joint_balanced": 1.501667,
+              "joint_change_pp": -3.714506,
+              "both_changed_pp": 2.967593
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 3,
+          "reversal": 3,
+          "both_higher": 3,
+          "change_pp": [
+            -9.021605,
+            -0.596451
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -4.722222,
+              "joint_original": 3.616667,
+              "joint_balanced": 0.368889,
+              "joint_change_pp": -9.021605,
+              "both_changed_pp": -0.179012
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 11.851852,
+              "joint_original": 2.522222,
+              "joint_balanced": 1.556389,
+              "joint_change_pp": -2.68287,
+              "both_changed_pp": 3.489969
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 19.814815,
+              "joint_original": 1.966667,
+              "joint_balanced": 1.751944,
+              "joint_change_pp": -0.596451,
+              "both_changed_pp": 4.218364
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 11.111111,
+              "joint_original": 2.794444,
+              "joint_balanced": 1.707778,
+              "joint_change_pp": -3.018519,
+              "both_changed_pp": 3.817901
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 12,
+          "reversal": 12,
+          "both_higher": 13,
+          "change_pp": [
+            -9.704733,
+            -0.074074
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -4.722222,
+              "joint_original": 2.966667,
+              "joint_balanced": 0.346389,
+              "joint_change_pp": -9.704733,
+              "both_changed_pp": 1.282922
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 11.851852,
+              "joint_original": 2.072222,
+              "joint_balanced": 1.338889,
+              "joint_change_pp": -2.716049,
+              "both_changed_pp": 4.958848
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 19.814815,
+              "joint_original": 1.616667,
+              "joint_balanced": 1.511944,
+              "joint_change_pp": -0.38786,
+              "both_changed_pp": 5.599794
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 11.111111,
+              "joint_original": 2.294444,
+              "joint_balanced": 1.467778,
+              "joint_change_pp": -3.061728,
+              "both_changed_pp": 5.436214
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -4.722222,
+              "joint_original": 2.75,
+              "joint_balanced": 0.13,
+              "joint_change_pp": -9.703704,
+              "both_changed_pp": -1.123457
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 11.851852,
+              "joint_original": 1.922222,
+              "joint_balanced": 0.964167,
+              "joint_change_pp": -3.548354,
+              "both_changed_pp": 2.459877
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 19.814815,
+              "joint_original": 1.5,
+              "joint_balanced": 1.060833,
+              "joint_change_pp": -1.626543,
+              "both_changed_pp": 3.064815
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 11.111111,
+              "joint_original": 2.127778,
+              "joint_balanced": 1.05,
+              "joint_change_pp": -3.99177,
+              "both_changed_pp": 2.654321
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -4.722222,
+              "joint_original": 2.311111,
+              "joint_balanced": 0.288889,
+              "joint_change_pp": -7.489712,
+              "both_changed_pp": -0.534979
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 11.851852,
+              "joint_original": 1.6,
+              "joint_balanced": 1.075556,
+              "joint_change_pp": -1.942387,
+              "both_changed_pp": 2.872428
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 19.814815,
+              "joint_original": 1.244444,
+              "joint_balanced": 1.224444,
+              "joint_change_pp": -0.074074,
+              "both_changed_pp": 3.670782
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 11.111111,
+              "joint_original": 1.777778,
+              "joint_balanced": 1.191111,
+              "joint_change_pp": -2.17284,
+              "both_changed_pp": 3.176955
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -4.722222,
+              "joint_original": 2.822222,
+              "joint_balanced": 0.341389,
+              "joint_change_pp": -9.188272,
+              "both_changed_pp": -0.340535
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 11.851852,
+              "joint_original": 1.972222,
+              "joint_balanced": 1.290556,
+              "joint_change_pp": -2.524691,
+              "both_changed_pp": 3.668724
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 19.814815,
+              "joint_original": 1.538889,
+              "joint_balanced": 1.458611,
+              "joint_change_pp": -0.297325,
+              "both_changed_pp": 4.538066
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 11.111111,
+              "joint_original": 2.183333,
+              "joint_balanced": 1.414444,
+              "joint_change_pp": -2.847737,
+              "both_changed_pp": 4.004115
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "撸",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": 25.972222,
+          "joint_original": 0.022222,
+          "joint_balanced": 0.745556,
+          "joint_change_pp": 1.506944,
+          "both_changed_pp": 1.553241
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 4,
+          "sign_higher": 4,
+          "reversal": 0,
+          "both_higher": 4,
+          "change_pp": [
+            0.823302,
+            1.952932
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 25.972222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.725278,
+              "joint_change_pp": 1.952932,
+              "both_changed_pp": 2.01466
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 25.972222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.318611,
+              "joint_change_pp": 0.823302,
+              "both_changed_pp": 0.885031
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 25.972222,
+              "joint_original": 0.0,
+              "joint_balanced": 0.690556,
+              "joint_change_pp": 1.91821,
+              "both_changed_pp": 1.91821
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 25.972222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.502222,
+              "joint_change_pp": 1.333333,
+              "both_changed_pp": 1.395062
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 4,
+          "sign_higher": 4,
+          "reversal": 0,
+          "both_higher": 4,
+          "change_pp": [
+            1.026235,
+            1.857253
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 25.277778,
+              "joint_original": 0.005556,
+              "joint_balanced": 0.527778,
+              "joint_change_pp": 1.450617,
+              "both_changed_pp": 1.466049
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 27.222222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.631944,
+              "joint_change_pp": 1.693673,
+              "both_changed_pp": 1.755401
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 30.37037,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.690833,
+              "joint_change_pp": 1.857253,
+              "both_changed_pp": 1.918981
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 21.018519,
+              "joint_original": 0.016667,
+              "joint_balanced": 0.386111,
+              "joint_change_pp": 1.026235,
+              "both_changed_pp": 1.072531
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 16,
+          "sign_higher": 16,
+          "reversal": 0,
+          "both_higher": 16,
+          "change_pp": [
+            0.114198,
+            2.404321
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 25.277778,
+              "joint_original": 0.005556,
+              "joint_balanced": 0.5075,
+              "joint_change_pp": 1.859053,
+              "both_changed_pp": 1.87963
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 27.222222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.611667,
+              "joint_change_pp": 2.183128,
+              "both_changed_pp": 2.265432
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 30.37037,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.671389,
+              "joint_change_pp": 2.404321,
+              "both_changed_pp": 2.486626
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 21.018519,
+              "joint_original": 0.016667,
+              "joint_balanced": 0.385278,
+              "joint_change_pp": 1.365226,
+              "both_changed_pp": 1.426955
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 25.277778,
+              "joint_original": 0.005556,
+              "joint_balanced": 0.298611,
+              "joint_change_pp": 1.085391,
+              "both_changed_pp": 1.105967
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 27.222222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.309444,
+              "joint_change_pp": 1.063786,
+              "both_changed_pp": 1.146091
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 30.37037,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.300278,
+              "joint_change_pp": 1.029835,
+              "both_changed_pp": 1.11214
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 21.018519,
+              "joint_original": 0.016667,
+              "joint_balanced": 0.0475,
+              "joint_change_pp": 0.114198,
+              "both_changed_pp": 0.175926
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 25.277778,
+              "joint_original": 0.0,
+              "joint_balanced": 0.492778,
+              "joint_change_pp": 1.825103,
+              "both_changed_pp": 1.825103
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 27.222222,
+              "joint_original": 0.0,
+              "joint_balanced": 0.586111,
+              "joint_change_pp": 2.170782,
+              "both_changed_pp": 2.170782
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 30.37037,
+              "joint_original": 0.0,
+              "joint_balanced": 0.643333,
+              "joint_change_pp": 2.382716,
+              "both_changed_pp": 2.382716
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 21.018519,
+              "joint_original": 0.0,
+              "joint_balanced": 0.349444,
+              "joint_change_pp": 1.294239,
+              "both_changed_pp": 1.294239
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 25.277778,
+              "joint_original": 0.005556,
+              "joint_balanced": 0.284444,
+              "joint_change_pp": 1.032922,
+              "both_changed_pp": 1.053498
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 27.222222,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.388611,
+              "joint_change_pp": 1.356996,
+              "both_changed_pp": 1.4393
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 30.37037,
+              "joint_original": 0.022222,
+              "joint_balanced": 0.4575,
+              "joint_change_pp": 1.61214,
+              "both_changed_pp": 1.694444
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 21.018519,
+              "joint_original": 0.016667,
+              "joint_balanced": 0.376111,
+              "joint_change_pp": 1.331276,
+              "both_changed_pp": 1.393004
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "耳",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": 6.388889,
+          "joint_original": 3.611111,
+          "joint_balanced": 2.023889,
+          "joint_change_pp": -3.306713,
+          "both_changed_pp": 3.313657
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -4.076389,
+            -2.131173
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 6.388889,
+              "joint_original": 2.961111,
+              "joint_balanced": 1.763611,
+              "joint_change_pp": -3.326389,
+              "both_changed_pp": 4.89892
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 6.388889,
+              "joint_original": 2.744444,
+              "joint_balanced": 1.276944,
+              "joint_change_pp": -4.076389,
+              "both_changed_pp": 2.343364
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 6.388889,
+              "joint_original": 2.311111,
+              "joint_balanced": 1.543889,
+              "joint_change_pp": -2.131173,
+              "both_changed_pp": 3.084877
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 6.388889,
+              "joint_original": 2.816667,
+              "joint_balanced": 1.487222,
+              "joint_change_pp": -3.692901,
+              "both_changed_pp": 2.927469
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 3,
+          "joint_tied": 0,
+          "joint_higher": 1,
+          "sign_higher": 3,
+          "reversal": 2,
+          "both_higher": 4,
+          "change_pp": [
+            -8.314815,
+            0.089506
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -7.777778,
+              "joint_original": 3.611111,
+              "joint_balanced": 0.617778,
+              "joint_change_pp": -8.314815,
+              "both_changed_pp": 0.512346
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 10.740741,
+              "joint_original": 2.5,
+              "joint_balanced": 1.794444,
+              "joint_change_pp": -1.959877,
+              "both_changed_pp": 4.151235
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 17.87037,
+              "joint_original": 1.944444,
+              "joint_balanced": 1.976667,
+              "joint_change_pp": 0.089506,
+              "both_changed_pp": 4.842593
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 2.777778,
+              "joint_balanced": 1.682778,
+              "joint_change_pp": -3.041667,
+              "both_changed_pp": 3.748457
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 14,
+          "joint_tied": 0,
+          "joint_higher": 2,
+          "sign_higher": 12,
+          "reversal": 10,
+          "both_higher": 14,
+          "change_pp": [
+            -9.147119,
+            0.934156
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -7.777778,
+              "joint_original": 2.961111,
+              "joint_balanced": 0.575,
+              "joint_change_pp": -8.837449,
+              "both_changed_pp": 2.12963
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 10.740741,
+              "joint_original": 2.05,
+              "joint_balanced": 1.556667,
+              "joint_change_pp": -1.82716,
+              "both_changed_pp": 5.765432
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 17.87037,
+              "joint_original": 1.594444,
+              "joint_balanced": 1.717222,
+              "joint_change_pp": 0.454733,
+              "both_changed_pp": 6.360082
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 2.277778,
+              "joint_balanced": 1.441944,
+              "joint_change_pp": -3.095679,
+              "both_changed_pp": 5.340535
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -7.777778,
+              "joint_original": 2.744444,
+              "joint_balanced": 0.358611,
+              "joint_change_pp": -8.83642,
+              "both_changed_pp": -0.276749
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 10.740741,
+              "joint_original": 1.9,
+              "joint_balanced": 1.181944,
+              "joint_change_pp": -2.659465,
+              "both_changed_pp": 3.266461
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 17.87037,
+              "joint_original": 1.477778,
+              "joint_balanced": 1.266111,
+              "joint_change_pp": -0.783951,
+              "both_changed_pp": 3.825103
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 2.111111,
+              "joint_balanced": 1.024167,
+              "joint_change_pp": -4.02572,
+              "both_changed_pp": 2.558642
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -7.777778,
+              "joint_original": 2.311111,
+              "joint_balanced": 0.572778,
+              "joint_change_pp": -6.438272,
+              "both_changed_pp": 0.516461
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 10.740741,
+              "joint_original": 1.6,
+              "joint_balanced": 1.359444,
+              "joint_change_pp": -0.890947,
+              "both_changed_pp": 3.923868
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 17.87037,
+              "joint_original": 1.244444,
+              "joint_balanced": 1.496667,
+              "joint_change_pp": 0.934156,
+              "both_changed_pp": 4.679012
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 1.777778,
+              "joint_balanced": 1.202778,
+              "joint_change_pp": -2.12963,
+              "both_changed_pp": 3.220165
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -7.777778,
+              "joint_original": 2.816667,
+              "joint_balanced": 0.346944,
+              "joint_change_pp": -9.147119,
+              "both_changed_pp": -0.319959
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 10.740741,
+              "joint_original": 1.95,
+              "joint_balanced": 1.285278,
+              "joint_change_pp": -2.461934,
+              "both_changed_pp": 3.649177
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 17.87037,
+              "joint_original": 1.516667,
+              "joint_balanced": 1.45,
+              "joint_change_pp": -0.246914,
+              "both_changed_pp": 4.506173
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 2.166667,
+              "joint_balanced": 1.379444,
+              "joint_change_pp": -2.915638,
+              "both_changed_pp": 3.874486
+            }
+          ]
+        }
+      }
+    ],
+    "drop_word-shared": [
+      {
+        "omit_word": null,
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 64,
+          "sign_gain_pp": 5.3125,
+          "joint_original": 5.333333,
+          "joint_balanced": 2.595069,
+          "joint_change_pp": -4.278537,
+          "both_changed_pp": 2.145074
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -4.972946,
+            -3.216291
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.3125,
+              "joint_original": 4.422222,
+              "joint_balanced": 2.184375,
+              "joint_change_pp": -4.662182,
+              "both_changed_pp": 3.161892
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.3125,
+              "joint_original": 3.688889,
+              "joint_balanced": 1.642778,
+              "joint_change_pp": -4.262731,
+              "both_changed_pp": 2.265046
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.3125,
+              "joint_original": 3.555556,
+              "joint_balanced": 2.011736,
+              "joint_change_pp": -3.216291,
+              "both_changed_pp": 1.644821
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 48,
+              "sign_gain_pp": 5.3125,
+              "joint_original": 4.333333,
+              "joint_balanced": 1.946319,
+              "joint_change_pp": -4.972946,
+              "both_changed_pp": 1.508536
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 3,
+          "reversal": 3,
+          "both_higher": 4,
+          "change_pp": [
+            -8.740885,
+            -2.047309
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 48,
+              "sign_gain_pp": -1.666667,
+              "joint_original": 5.119444,
+              "joint_balanced": 0.923819,
+              "joint_change_pp": -8.740885,
+              "both_changed_pp": 0.246383
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 48,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 3.9,
+              "joint_balanced": 2.192778,
+              "joint_change_pp": -3.556713,
+              "both_changed_pp": 2.947917
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 48,
+              "sign_gain_pp": 10.208333,
+              "joint_original": 3.491667,
+              "joint_balanced": 2.508958,
+              "joint_change_pp": -2.047309,
+              "both_changed_pp": 3.027922
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 48,
+              "sign_gain_pp": 4.166667,
+              "joint_original": 3.488889,
+              "joint_balanced": 2.159653,
+              "joint_change_pp": -2.769242,
+              "both_changed_pp": 2.358073
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 12,
+          "reversal": 12,
+          "both_higher": 15,
+          "change_pp": [
+            -9.914931,
+            -1.263696
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -1.666667,
+              "joint_original": 4.244444,
+              "joint_balanced": 0.799028,
+              "joint_change_pp": -9.570602,
+              "both_changed_pp": 1.293596
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 3.227778,
+              "joint_balanced": 1.846181,
+              "joint_change_pp": -3.83777,
+              "both_changed_pp": 4.202353
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 10.208333,
+              "joint_original": 2.897222,
+              "joint_balanced": 2.113681,
+              "joint_change_pp": -2.176505,
+              "both_changed_pp": 4.019483
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 4.166667,
+              "joint_original": 2.897222,
+              "joint_balanced": 1.794236,
+              "joint_change_pp": -3.06385,
+              "both_changed_pp": 3.132137
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -1.666667,
+              "joint_original": 3.619444,
+              "joint_balanced": 0.542986,
+              "joint_change_pp": -8.545718,
+              "both_changed_pp": 0.196566
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.738889,
+              "joint_balanced": 1.454375,
+              "joint_change_pp": -3.568094,
+              "both_changed_pp": 2.805363
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 10.208333,
+              "joint_original": 2.355556,
+              "joint_balanced": 1.601389,
+              "joint_change_pp": -2.094907,
+              "both_changed_pp": 3.368056
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 4.166667,
+              "joint_original": 2.352778,
+              "joint_balanced": 1.329583,
+              "joint_change_pp": -2.842207,
+              "both_changed_pp": 2.690201
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -1.666667,
+              "joint_original": 3.341667,
+              "joint_balanced": 0.846042,
+              "joint_change_pp": -6.932292,
+              "both_changed_pp": 0.112461
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 2.566667,
+              "joint_balanced": 1.665,
+              "joint_change_pp": -2.50463,
+              "both_changed_pp": 2.464506
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 10.208333,
+              "joint_original": 2.380556,
+              "joint_balanced": 1.925625,
+              "joint_change_pp": -1.263696,
+              "both_changed_pp": 2.41686
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 4.166667,
+              "joint_original": 2.377778,
+              "joint_balanced": 1.598542,
+              "joint_change_pp": -2.164545,
+              "both_changed_pp": 1.585455
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -1.666667,
+              "joint_original": 4.152778,
+              "joint_balanced": 0.583403,
+              "joint_change_pp": -9.914931,
+              "both_changed_pp": -0.617091
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 8.541667,
+              "joint_original": 3.166667,
+              "joint_balanced": 1.612778,
+              "joint_change_pp": -4.316358,
+              "both_changed_pp": 2.319444
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 10.208333,
+              "joint_original": 2.841667,
+              "joint_balanced": 1.886181,
+              "joint_change_pp": -2.654128,
+              "both_changed_pp": 2.307292
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 4.166667,
+              "joint_original": 2.838889,
+              "joint_balanced": 1.756597,
+              "joint_change_pp": -3.006366,
+              "both_changed_pp": 2.024498
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "也",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": -0.555556,
+          "joint_original": 4.922222,
+          "joint_balanced": 1.901319,
+          "joint_change_pp": -6.293547,
+          "both_changed_pp": 2.803675
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 0,
+          "reversal": 0,
+          "both_higher": 4,
+          "change_pp": [
+            -7.288387,
+            -5.073495
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -0.555556,
+              "joint_original": 4.066667,
+              "joint_balanced": 1.584375,
+              "joint_change_pp": -6.895255,
+              "both_changed_pp": 4.401042
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -0.555556,
+              "joint_original": 3.566667,
+              "joint_balanced": 1.436528,
+              "joint_change_pp": -5.917052,
+              "both_changed_pp": 2.447145
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -0.555556,
+              "joint_original": 3.144444,
+              "joint_balanced": 1.317986,
+              "joint_change_pp": -5.073495,
+              "both_changed_pp": 2.117863
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -0.555556,
+              "joint_original": 3.988889,
+              "joint_balanced": 1.365069,
+              "joint_change_pp": -7.288387,
+              "both_changed_pp": 2.24865
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 2,
+          "reversal": 2,
+          "both_higher": 4,
+          "change_pp": [
+            -12.275463,
+            -3.343557
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -10.277778,
+              "joint_original": 4.913889,
+              "joint_balanced": 0.494722,
+              "joint_change_pp": -12.275463,
+              "both_changed_pp": 0.0625
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 2.592593,
+              "joint_original": 3.694444,
+              "joint_balanced": 1.743125,
+              "joint_change_pp": -5.420332,
+              "both_changed_pp": 3.607446
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 5.648148,
+              "joint_original": 3.080556,
+              "joint_balanced": 1.876875,
+              "joint_change_pp": -3.343557,
+              "both_changed_pp": 4.133295
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": -0.185185,
+              "joint_original": 3.077778,
+              "joint_balanced": 1.589236,
+              "joint_change_pp": -4.134838,
+              "both_changed_pp": 3.411458
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 8,
+          "reversal": 8,
+          "both_higher": 13,
+          "change_pp": [
+            -13.91358,
+            -2.503344
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -10.277778,
+              "joint_original": 4.066667,
+              "joint_balanced": 0.427917,
+              "joint_change_pp": -13.476852,
+              "both_changed_pp": 1.584877
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.592593,
+              "joint_original": 3.05,
+              "joint_balanced": 1.457292,
+              "joint_change_pp": -5.89892,
+              "both_changed_pp": 5.397377
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.648148,
+              "joint_original": 2.541667,
+              "joint_balanced": 1.567014,
+              "joint_change_pp": -3.609825,
+              "both_changed_pp": 5.803755
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -0.185185,
+              "joint_original": 2.541667,
+              "joint_balanced": 1.300903,
+              "joint_change_pp": -4.595422,
+              "both_changed_pp": 4.818158
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -10.277778,
+              "joint_original": 3.558333,
+              "joint_balanced": 0.415417,
+              "joint_change_pp": -11.640432,
+              "both_changed_pp": -0.210391
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.592593,
+              "joint_original": 2.677778,
+              "joint_balanced": 1.320694,
+              "joint_change_pp": -5.026235,
+              "both_changed_pp": 3.24537
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.648148,
+              "joint_original": 2.233333,
+              "joint_balanced": 1.413472,
+              "joint_change_pp": -3.036523,
+              "both_changed_pp": 3.794753
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -0.185185,
+              "joint_original": 2.230556,
+              "joint_balanced": 1.16,
+              "joint_change_pp": -3.965021,
+              "both_changed_pp": 2.958848
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -10.277778,
+              "joint_original": 3.136111,
+              "joint_balanced": 0.416944,
+              "joint_change_pp": -10.070988,
+              "both_changed_pp": -0.204733
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.592593,
+              "joint_original": 2.361111,
+              "joint_balanced": 1.215347,
+              "joint_change_pp": -4.24357,
+              "both_changed_pp": 2.855195
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.648148,
+              "joint_original": 1.969444,
+              "joint_balanced": 1.293542,
+              "joint_change_pp": -2.503344,
+              "both_changed_pp": 3.350566
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -0.185185,
+              "joint_original": 1.966667,
+              "joint_balanced": 1.028125,
+              "joint_change_pp": -3.47608,
+              "both_changed_pp": 2.470422
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -10.277778,
+              "joint_original": 3.980556,
+              "joint_balanced": 0.223889,
+              "joint_change_pp": -13.91358,
+              "both_changed_pp": -0.919753
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.592593,
+              "joint_original": 2.994444,
+              "joint_balanced": 1.236042,
+              "joint_change_pp": -6.512603,
+              "both_changed_pp": 2.931842
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.648148,
+              "joint_original": 2.497222,
+              "joint_balanced": 1.356597,
+              "joint_change_pp": -4.224537,
+              "both_changed_pp": 3.584105
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -0.185185,
+              "joint_original": 2.494444,
+              "joint_balanced": 1.278681,
+              "joint_change_pp": -4.502829,
+              "both_changed_pp": 3.398405
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "嫩",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": 2.083333,
+          "joint_original": 5.333333,
+          "joint_balanced": 2.335069,
+          "joint_change_pp": -6.246383,
+          "both_changed_pp": 2.318432
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 4,
+          "reversal": 4,
+          "both_higher": 4,
+          "change_pp": [
+            -6.910687,
+            -5.01061
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 2.083333,
+              "joint_original": 4.422222,
+              "joint_balanced": 1.934375,
+              "joint_change_pp": -6.910687,
+              "both_changed_pp": 3.521412
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 2.083333,
+              "joint_original": 3.688889,
+              "joint_balanced": 1.402778,
+              "joint_change_pp": -6.350309,
+              "both_changed_pp": 2.353395
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 2.083333,
+              "joint_original": 3.555556,
+              "joint_balanced": 1.751736,
+              "joint_change_pp": -5.01061,
+              "both_changed_pp": 1.470872
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 2.083333,
+              "joint_original": 4.333333,
+              "joint_balanced": 1.916319,
+              "joint_change_pp": -6.713927,
+              "both_changed_pp": 1.928048
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 3,
+          "reversal": 3,
+          "both_higher": 3,
+          "change_pp": [
+            -12.376736,
+            -3.401813
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -8.888889,
+              "joint_original": 5.119444,
+              "joint_balanced": 0.663819,
+              "joint_change_pp": -12.376736,
+              "both_changed_pp": -0.393711
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 3.9,
+              "joint_balanced": 1.932778,
+              "joint_change_pp": -5.464506,
+              "both_changed_pp": 3.208333
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 7.407407,
+              "joint_original": 3.491667,
+              "joint_balanced": 2.267014,
+              "joint_change_pp": -3.401813,
+              "both_changed_pp": 3.365162
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 5.092593,
+              "joint_original": 3.488889,
+              "joint_balanced": 2.141597,
+              "joint_change_pp": -3.742477,
+              "both_changed_pp": 3.093943
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 12,
+          "reversal": 12,
+          "both_higher": 13,
+          "change_pp": [
+            -13.686728,
+            -2.581019
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -8.888889,
+              "joint_original": 4.244444,
+              "joint_balanced": 0.549028,
+              "joint_change_pp": -13.686728,
+              "both_changed_pp": 0.798868
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 3.227778,
+              "joint_balanced": 1.596181,
+              "joint_change_pp": -6.042953,
+              "both_changed_pp": 4.677212
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 7.407407,
+              "joint_original": 2.897222,
+              "joint_balanced": 1.881042,
+              "joint_change_pp": -3.763632,
+              "both_changed_pp": 4.497685
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 5.092593,
+              "joint_original": 2.897222,
+              "joint_balanced": 1.776875,
+              "joint_change_pp": -4.149434,
+              "both_changed_pp": 4.111883
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -8.888889,
+              "joint_original": 3.619444,
+              "joint_balanced": 0.302986,
+              "joint_change_pp": -12.283179,
+              "both_changed_pp": -0.6268
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 2.738889,
+              "joint_balanced": 1.214375,
+              "joint_change_pp": -5.646348,
+              "both_changed_pp": 2.851595
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 7.407407,
+              "joint_original": 2.355556,
+              "joint_balanced": 1.378056,
+              "joint_change_pp": -3.62037,
+              "both_changed_pp": 3.66358
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 5.092593,
+              "joint_original": 2.352778,
+              "joint_balanced": 1.312917,
+              "joint_change_pp": -3.851337,
+              "both_changed_pp": 3.525206
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -8.888889,
+              "joint_original": 3.341667,
+              "joint_balanced": 0.586042,
+              "joint_change_pp": -10.206019,
+              "both_changed_pp": -0.813014
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 2.566667,
+              "joint_balanced": 1.405,
+              "joint_change_pp": -4.302469,
+              "both_changed_pp": 2.323045
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 7.407407,
+              "joint_original": 2.380556,
+              "joint_balanced": 1.683681,
+              "joint_change_pp": -2.581019,
+              "both_changed_pp": 2.326389
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 5.092593,
+              "joint_original": 2.377778,
+              "joint_balanced": 1.580486,
+              "joint_change_pp": -2.952932,
+              "both_changed_pp": 2.047068
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -8.888889,
+              "joint_original": 4.152778,
+              "joint_balanced": 0.553403,
+              "joint_change_pp": -13.331019,
+              "both_changed_pp": -0.933899
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 4.722222,
+              "joint_original": 3.166667,
+              "joint_balanced": 1.582778,
+              "joint_change_pp": -5.866255,
+              "both_changed_pp": 2.981481
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 7.407407,
+              "joint_original": 2.841667,
+              "joint_balanced": 1.858264,
+              "joint_change_pp": -3.642233,
+              "both_changed_pp": 2.972994
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 5.092593,
+              "joint_original": 2.838889,
+              "joint_balanced": 1.754514,
+              "joint_change_pp": -4.016204,
+              "both_changed_pp": 2.691615
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "撸",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": 22.013889,
+          "joint_original": 0.422222,
+          "joint_balanced": 0.983611,
+          "joint_change_pp": 1.16956,
+          "both_changed_pp": 0.428819
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 4,
+          "sign_higher": 4,
+          "reversal": 0,
+          "both_higher": 3,
+          "change_pp": [
+            0.79321,
+            1.559414
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 22.013889,
+              "joint_original": 0.355556,
+              "joint_balanced": 0.85,
+              "joint_change_pp": 1.373457,
+              "both_changed_pp": 0.509259
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 22.013889,
+              "joint_original": 0.133333,
+              "joint_balanced": 0.476111,
+              "joint_change_pp": 0.95216,
+              "both_changed_pp": 1.013889
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 22.013889,
+              "joint_original": 0.422222,
+              "joint_balanced": 0.983611,
+              "joint_change_pp": 1.559414,
+              "both_changed_pp": 0.571759
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": 22.013889,
+              "joint_original": 0.355556,
+              "joint_balanced": 0.641111,
+              "joint_change_pp": 0.79321,
+              "both_changed_pp": -0.37963
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 4,
+          "sign_higher": 4,
+          "reversal": 0,
+          "both_higher": 3,
+          "change_pp": [
+            0.528164,
+            1.439236
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": 26.111111,
+              "joint_original": 0.208333,
+              "joint_balanced": 0.708958,
+              "joint_change_pp": 1.390625,
+              "both_changed_pp": 0.966242
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 24.814815,
+              "joint_original": 0.216667,
+              "joint_balanced": 0.734792,
+              "joint_change_pp": 1.439236,
+              "both_changed_pp": 0.80652
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 22.407407,
+              "joint_original": 0.422222,
+              "joint_balanced": 0.8975,
+              "joint_change_pp": 1.320216,
+              "both_changed_pp": 0.332562
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": 14.722222,
+              "joint_original": 0.419444,
+              "joint_balanced": 0.609583,
+              "joint_change_pp": 0.528164,
+              "both_changed_pp": -0.390046
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 0,
+          "joint_tied": 0,
+          "joint_higher": 16,
+          "sign_higher": 16,
+          "reversal": 0,
+          "both_higher": 11,
+          "change_pp": [
+            0.284465,
+            1.918981
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 26.111111,
+              "joint_original": 0.177778,
+              "joint_balanced": 0.621111,
+              "joint_change_pp": 1.641975,
+              "both_changed_pp": 1.065844
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 24.814815,
+              "joint_original": 0.177778,
+              "joint_balanced": 0.638889,
+              "joint_change_pp": 1.707819,
+              "both_changed_pp": 1.131687
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 22.407407,
+              "joint_original": 0.355556,
+              "joint_balanced": 0.779306,
+              "joint_change_pp": 1.569444,
+              "both_changed_pp": 0.417181
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 14.722222,
+              "joint_original": 0.355556,
+              "joint_balanced": 0.510694,
+              "joint_change_pp": 0.574588,
+              "both_changed_pp": -0.577675
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 26.111111,
+              "joint_original": 0.063889,
+              "joint_balanced": 0.387431,
+              "joint_change_pp": 1.198302,
+              "both_changed_pp": 1.332047
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 24.814815,
+              "joint_original": 0.072222,
+              "joint_balanced": 0.398819,
+              "joint_change_pp": 1.209619,
+              "both_changed_pp": 1.065586
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 22.407407,
+              "joint_original": 0.133333,
+              "joint_balanced": 0.434722,
+              "joint_change_pp": 1.116255,
+              "both_changed_pp": 1.19856
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 14.722222,
+              "joint_original": 0.130556,
+              "joint_balanced": 0.207361,
+              "joint_change_pp": 0.284465,
+              "both_changed_pp": 0.459362
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 26.111111,
+              "joint_original": 0.208333,
+              "joint_balanced": 0.708958,
+              "joint_change_pp": 1.854167,
+              "both_changed_pp": 1.288323
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 24.814815,
+              "joint_original": 0.216667,
+              "joint_balanced": 0.734792,
+              "joint_change_pp": 1.918981,
+              "both_changed_pp": 1.07536
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 22.407407,
+              "joint_original": 0.422222,
+              "joint_balanced": 0.8975,
+              "joint_change_pp": 1.760288,
+              "both_changed_pp": 0.443416
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 14.722222,
+              "joint_original": 0.419444,
+              "joint_balanced": 0.609583,
+              "joint_change_pp": 0.704218,
+              "both_changed_pp": -0.520062
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": 26.111111,
+              "joint_original": 0.175,
+              "joint_balanced": 0.409375,
+              "joint_change_pp": 0.868056,
+              "both_changed_pp": 0.178755
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 24.814815,
+              "joint_original": 0.183333,
+              "joint_balanced": 0.431875,
+              "joint_change_pp": 0.920525,
+              "both_changed_pp": -0.046553
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 22.407407,
+              "joint_original": 0.355556,
+              "joint_balanced": 0.580972,
+              "joint_change_pp": 0.834877,
+              "both_changed_pp": -0.728909
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": 14.722222,
+              "joint_original": 0.352778,
+              "joint_balanced": 0.501111,
+              "joint_change_pp": 0.549383,
+              "both_changed_pp": -0.921811
+            }
+          ]
+        }
+      },
+      {
+        "omit_word": "耳",
+        "full": {
+          "omit_speaker": null,
+          "omit_signer": null,
+          "n": 48,
+          "sign_gain_pp": -2.291667,
+          "joint_original": 5.322222,
+          "joint_balanced": 2.565208,
+          "joint_change_pp": -5.743779,
+          "both_changed_pp": 3.029369
+        },
+        "one_speaker": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 0,
+          "reversal": 0,
+          "both_higher": 4,
+          "change_pp": [
+            -6.682677,
+            -4.340471
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -2.291667,
+              "joint_original": 4.422222,
+              "joint_balanced": 2.184375,
+              "joint_change_pp": -6.216242,
+              "both_changed_pp": 4.215856
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -2.291667,
+              "joint_original": 3.677778,
+              "joint_balanced": 1.612917,
+              "joint_change_pp": -5.735725,
+              "both_changed_pp": 3.245756
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -2.291667,
+              "joint_original": 3.544444,
+              "joint_balanced": 1.981875,
+              "joint_change_pp": -4.340471,
+              "both_changed_pp": 2.418789
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": null,
+              "n": 36,
+              "sign_gain_pp": -2.291667,
+              "joint_original": 4.322222,
+              "joint_balanced": 1.916458,
+              "joint_change_pp": -6.682677,
+              "both_changed_pp": 2.237076
+            }
+          ]
+        },
+        "one_signer": {
+          "n": 4,
+          "joint_lower": 4,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 2,
+          "reversal": 2,
+          "both_higher": 4,
+          "change_pp": [
+            -11.701968,
+            -2.764082
+          ],
+          "details": [
+            {
+              "omit_speaker": null,
+              "omit_signer": "01",
+              "n": 36,
+              "sign_gain_pp": -13.611111,
+              "joint_original": 5.116667,
+              "joint_balanced": 0.903958,
+              "joint_change_pp": -11.701968,
+              "both_changed_pp": 0.350502
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "02",
+              "n": 36,
+              "sign_gain_pp": 2.037037,
+              "joint_original": 3.888889,
+              "joint_balanced": 2.167639,
+              "joint_change_pp": -4.78125,
+              "both_changed_pp": 4.169367
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "03",
+              "n": 36,
+              "sign_gain_pp": 5.37037,
+              "joint_original": 3.480556,
+              "joint_balanced": 2.485486,
+              "joint_change_pp": -2.764082,
+              "both_changed_pp": 4.280671
+            },
+            {
+              "omit_speaker": null,
+              "omit_signer": "04",
+              "n": 36,
+              "sign_gain_pp": -2.962963,
+              "joint_original": 3.480556,
+              "joint_balanced": 2.138542,
+              "joint_change_pp": -3.727816,
+              "both_changed_pp": 3.316937
+            }
+          ]
+        },
+        "one_each": {
+          "n": 16,
+          "joint_lower": 16,
+          "joint_tied": 0,
+          "joint_higher": 0,
+          "sign_higher": 8,
+          "reversal": 8,
+          "both_higher": 15,
+          "change_pp": [
+            -13.283179,
+            -1.73071
+          ],
+          "details": [
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -13.611111,
+              "joint_original": 4.244444,
+              "joint_balanced": 0.799028,
+              "joint_change_pp": -12.760802,
+              "both_changed_pp": 1.724794
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.037037,
+              "joint_original": 3.227778,
+              "joint_balanced": 1.846181,
+              "joint_change_pp": -5.117027,
+              "both_changed_pp": 5.603138
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.37037,
+              "joint_original": 2.897222,
+              "joint_balanced": 2.113681,
+              "joint_change_pp": -2.902006,
+              "both_changed_pp": 5.359311
+            },
+            {
+              "omit_speaker": "Fdx",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.962963,
+              "joint_original": 2.897222,
+              "joint_balanced": 1.794236,
+              "joint_change_pp": -4.085134,
+              "both_changed_pp": 4.176183
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -13.611111,
+              "joint_original": 3.616667,
+              "joint_balanced": 0.523125,
+              "joint_change_pp": -11.457562,
+              "both_changed_pp": 0.291409
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.037037,
+              "joint_original": 2.727778,
+              "joint_balanced": 1.429236,
+              "joint_change_pp": -4.809414,
+              "both_changed_pp": 4.058899
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.37037,
+              "joint_original": 2.344444,
+              "joint_balanced": 1.577917,
+              "joint_change_pp": -2.838992,
+              "both_changed_pp": 4.815329
+            },
+            {
+              "omit_speaker": "Fhy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.962963,
+              "joint_original": 2.344444,
+              "joint_balanced": 1.308472,
+              "joint_change_pp": -3.836934,
+              "both_changed_pp": 3.817387
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -13.611111,
+              "joint_original": 3.338889,
+              "joint_balanced": 0.826181,
+              "joint_change_pp": -9.306327,
+              "both_changed_pp": 0.17927
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.037037,
+              "joint_original": 2.555556,
+              "joint_balanced": 1.639861,
+              "joint_change_pp": -3.391461,
+              "both_changed_pp": 3.604424
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.37037,
+              "joint_original": 2.369444,
+              "joint_balanced": 1.902153,
+              "joint_change_pp": -1.73071,
+              "both_changed_pp": 3.547068
+            },
+            {
+              "omit_speaker": "Mccy",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.962963,
+              "joint_original": 2.369444,
+              "joint_balanced": 1.577431,
+              "joint_change_pp": -2.933385,
+              "both_changed_pp": 2.344393
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "01",
+              "n": 27,
+              "sign_gain_pp": -13.611111,
+              "joint_original": 4.15,
+              "joint_balanced": 0.563542,
+              "joint_change_pp": -13.283179,
+              "both_changed_pp": -0.793467
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "02",
+              "n": 27,
+              "sign_gain_pp": 2.037037,
+              "joint_original": 3.155556,
+              "joint_balanced": 1.587639,
+              "joint_change_pp": -5.807099,
+              "both_changed_pp": 3.411008
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "03",
+              "n": 27,
+              "sign_gain_pp": 5.37037,
+              "joint_original": 2.830556,
+              "joint_balanced": 1.862708,
+              "joint_change_pp": -3.584619,
+              "both_changed_pp": 3.400977
+            },
+            {
+              "omit_speaker": "Mdyf",
+              "omit_signer": "04",
+              "n": 27,
+              "sign_gain_pp": -2.962963,
+              "joint_original": 2.830556,
+              "joint_balanced": 1.735486,
+              "joint_change_pp": -4.055813,
+              "both_changed_pp": 2.929784
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

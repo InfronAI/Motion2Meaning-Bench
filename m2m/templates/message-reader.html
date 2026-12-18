@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data:; base-uri 'none'; form-action 'none'">
+<title>见意 · 长消息独立盲读</title>
+<style>@@STYLE@@
+.fields{display:grid;gap:10px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.fields label,.field{display:grid;gap:3px;align-content:start;min-width:0;font-size:14px;font-weight:550}
+input[type=text],select{width:100%;min-width:0;font-weight:400;font-size:16px}
+#unknown[aria-pressed=true]{border-color:#bd743a;background:#fff2df;color:#753811}
+#feedback{margin:0;font-size:14px}
+#box{display:grid;gap:13px}
+#box.inactive .field:not(.optional),#box.inactive .fields{opacity:.64}
+#watch{display:grid;gap:16px;align-content:start}
+@media(min-width:800px){#watch{position:sticky;top:16px;align-self:start}video{height:clamp(230px,32vh,350px)}}
+@media(max-width:480px){input[type=text],select{padding:8px;font-size:16px}}
+</style>
+<header><div class="wrap"><div><b>见</b>Motion2Meaning</div><span>独立盲读 · 本机作答</span></div></header>
+<main class="wrap">
+<div class="row"><h1>@@TITLE@@</h1><strong id="progressLabel" role="status"></strong></div>
+<progress id="progress" aria-label="已完成的片段"></progress>
+<div class="grid">
+<section class="surface" id="watch">
+<div class="row"><h2 id="position" tabindex="-1"></h2><span class="tag">长消息</span></div>
+<video id="clip" controls muted playsinline preload="auto" aria-label="当前无声视频"></video>
+<p>请独立观看并写下你理解的意思，可以暂停、回放。请勿查阅题库、与他人讨论、截图或转发。</p>
+<div class="row"><button id="unknown" aria-pressed="false">无法辨认</button><small>选择后可取消，保留本段草稿</small></div>
+<div id="feedback" role="status"></div>
+</section>
+<section class="surface" id="box">
+<h2>你读到了什么？</h2>
+<label class="field">整句意思（必填）<input id="text" type="text" maxlength="512" autocomplete="off" placeholder="用自己的话写下这条消息"></label>
+<p class="hint">把主要动作写在“事项”。只填写明确读到的信息，未表达的字段留空。时间有更改时请区分原时间与最后时间。</p>
+<div class="fields" id="fields">
+<label>事项（必填）<input id="action" type="text" data-key="事项" maxlength="64" autocomplete="off"></label>
+<label>语气（必填）<select id="polarity" data-key="否定" autocomplete="off"><option value="">请选择</option><option value="0">肯定</option><option value="1">否定</option></select></label>
+</div>
+<label class="field optional">备注（选填，请勿写个人信息）<input id="note" type="text" maxlength="200" autocomplete="off" placeholder="其他译法或看不清的部分"></label>
+<nav><button id="prev">上一段</button><button id="next" class="primary">下一段</button></nav>
+</section>
+</div>
+<div class="row"><p class="hint">答完后请下载 JSON 交给组织者。刷新或关闭会清空本页，页面不会上传。</p><button class="primary" id="save" disabled>下载结果</button></div>
+</main>
+<script>
+'use strict';
+const {items,packet}=@@DATA@@;
+const $=id=>document.getElementById(id);
+for(const name of ['对象','地点','数量','单位','方向','星期','原时间','时间']){
+  const label=document.createElement('label'),field=document.createElement('input');
+  field.type='text';field.maxLength=64;field.dataset.key=name;field.autocomplete='off';
+  label.textContent=name;label.append(field);$('fields').append(label);
+}
+const fields=Array.from($('fields').querySelectorAll('[data-key]'));
+const answers=items.map(()=>({unknown:false,text:'',facts:{},note:''}));
+let i=0,dirty=false;
+function valid(a){
+  return a.unknown||Boolean(/[\p{L}\p{N}]/u.test(a.text)&&a.facts['事项']&&a.facts['否定']);
+}
+function missing(){return answers.findIndex(a=>!valid(a))}
+function update(){
+  const a=answers[i],n=answers.filter(valid).length;
+  $('progressLabel').textContent='已答 '+n+' / '+items.length;
+  $('progress').max=items.length;$('progress').value=n;
+  $('save').disabled=n!==items.length;
+  $('prev').disabled=i===0;
+  const last=i===items.length-1;
+  $('next').textContent=last?'定位未答题':'下一段';
+  $('next').disabled=last&&(missing()<0||i===missing());
+  $('unknown').setAttribute('aria-pressed',String(a.unknown));
+  $('box').classList.toggle('inactive',a.unknown);
+  for(const field of [ $('text'),...fields ])field.disabled=a.unknown;
+  $('feedback').textContent=n===items.length?'已全部完成，请下载结果。':a.unknown?'已选择无法辨认，草稿不会导出。':valid(a)?'已记录本段。':'请填写整句、事项和语气，或选择无法辨认。';
+}
+function show(index){
+  if(index<0||index>=items.length)return;
+  i=index;
+  const a=answers[i];
+  $('position').textContent='第 '+(i+1)+' 段';
+  $('clip').src='data:video/mp4;base64,'+items[i].mp4;
+  $('text').value=a.text;$('note').value=a.note;
+  for(const field of fields)field.value=a.facts[field.dataset.key]??'';
+  update();
+}
+function edit(){
+  const a=answers[i];
+  dirty=true;
+  a.text=$('text').value;
+  a.note=$('note').value;
+  a.facts=Object.fromEntries(fields.filter(e=>e.value.trim()).map(e=>[e.dataset.key,e.value.trim()]));
+  update();
+}
+function navigate(index){
+  show(index);$('position').focus({preventScroll:true});
+  $('watch').scrollIntoView({block:'start'});
+}
+for(const field of [$('text'),$('note'),...fields])field.oninput=edit;
+$('polarity').onchange=edit;
+$('unknown').onclick=()=>{dirty=true;answers[i].unknown=!answers[i].unknown;update()};
+$('next').onclick=()=>navigate(i<items.length-1?i+1:missing());
+$('prev').onclick=()=>navigate(i-1);
+$('save').onclick=()=>{
+  if(missing()>=0)return;
+  const entries=items.map(({id},j)=>{
+    const a=answers[j];
+    return [id,{value:a.unknown?null:{text:a.text.trim(),facts:a.facts},note:a.note}];
+  });
+  const file=new Blob([JSON.stringify({packet,answers:Object.fromEntries(entries)})],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=packet+'.json';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+  dirty=false;$('feedback').textContent='请确认已下载结果，再关闭本页。';
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+show(0);
+</script>
+</html>

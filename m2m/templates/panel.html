@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- m2m private panel -->
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>见意 · 盲读工作台</title>
+<style>
+:root{font:16px/1.65 system-ui,"PingFang SC",sans-serif;background:#f6f8f4;color:#173d33;--line:#d8e4db;--dark:#113e35;--muted:#52685e;--accent:#12694f}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}.wrap{width:min(1120px,100% - 56px);margin:auto}header{background:var(--dark);color:white}header .wrap,.row,nav,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header .wrap{padding:16px 0;font-weight:600}.brand{display:flex;gap:10px;align-items:center}.brand b{display:grid;place-items:center;width:32px;height:32px;background:#c3f1d5;color:var(--dark);border-radius:9px}header small{color:#b4e3cb}main{padding:34px 0 60px}
+h1{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.03em;margin:4px 0}h2{font-size:21px;margin:24px 0 12px}h3{font-size:18px;margin:18px 0 6px}small,.hint{color:var(--muted);font-size:14px}.warning{color:#80431b;background:#fff4df;padding:13px 16px;border-left:3px solid #d98a46;margin:18px 0;font-size:15px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:26px 0}.meter{border-top:1px solid #a5c5b5;padding-top:12px}.meter b{font-size:30px;line-height:1.35;font-weight:650}.meter label{display:block;color:var(--muted);font-size:14px}.meter span{color:var(--muted);font-variant-numeric:tabular-nums}progress{height:9px;display:block;accent-color:var(--accent);width:100%;margin:7px 0 0}.surface{background:white;border-radius:16px;border:1px solid var(--line);overflow:hidden;margin:18px 0}.surface>nav{padding:16px 20px;gap:14px;border-bottom:1px solid var(--line)}.surface h2{margin:0}.pad{padding:18px 20px}
+button,input,select,a{font:inherit;color:inherit}button,select,input[type=text],.link{border:1px solid #b5cec0;padding:7px 12px;min-height:40px;border-radius:8px;background:white;font-size:14px}button,.link,select{cursor:pointer;font-weight:550}button:hover,.link:hover,select:hover{background:#e8f4ea}.primary{background:var(--accent);color:white;border-color:var(--accent)}.primary:hover{background:var(--dark)}:focus-visible{outline:3px solid #d47e2c;outline-offset:3px}a{color:#00634b;text-underline-offset:3px}button:disabled{opacity:.6;cursor:default}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:left;font-size:14px}td,th{padding:12px 18px;border-bottom:1px solid #e4ebe6}th{background:#edf3ed;color:#335449;font-weight:600}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#f7faf7}.scroll{overflow:auto}tr[hidden],section[hidden],[hidden]{display:none!important}.tag{color:#64512b;background:#fbf3df;padding:4px 9px;font-size:13px;border-radius:6px}.ok{color:#0b5a3b;background:#ddf5df}.note{color:#984e22}.break,code{word-break:break-all}details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0}input[type=text]{min-width:0;width:144px}input[type=checkbox]{width:21px;height:21px;accent-color:var(--accent)}.center{text-align:center}#edit td,#edit th{padding:10px}#bar{padding:14px 20px;background:#f3f8f3;border-top:1px solid var(--line);position:sticky;bottom:0;z-index:1}#edit{overflow:visible}#edit .scroll{max-height:60vh}#edit thead th{position:sticky;top:0}#feedback{min-height:24px;margin:8px 0}.editable [aria-invalid=true]{border-color:#bd512a;background:#fff3ee}code{font-size:13px}.actions{justify-content:start}
+@media(max-width:720px){.wrap{width:calc(100% - 28px)}body{font-size:15px}header small{font-size:12px}main{padding:20px 0}.metrics{gap:10px;margin:18px 0}.meter b{font-size:24px}.meter span,.meter label{font-size:13px}.pad,.surface>nav{padding:14px}h2{font-size:18px}#list table,#list tbody{display:block;white-space:normal}#list thead{display:none}#list tr{display:grid;grid-template-columns:1fr auto;align-items:center;gap:9px 12px;padding:14px;border-bottom:1px solid var(--line)}#list td{border:0;padding:0}#list td:nth-child(2){grid-row:2;grid-column:1}#list td:nth-child(3){grid-row:2;grid-column:2}#list td:nth-child(4){grid-column:1}#list td:nth-child(5){grid-row:1;grid-column:2}#list td:last-child{grid-column:2;text-align:right}.link{display:inline-block}#bar{position:static}td,th{padding:11px}.surface>nav .actions{gap:8px}#edit .scroll{max-height:70vh}#edit th:first-child,#edit td:first-child{position:sticky;left:0;background:#f1f6ef}#edit th:first-child{z-index:2}}
+</style>
+<header><div class="wrap"><div class="brand"><b>见</b> Motion2Meaning</div><small>组织者专用 · 请勿转发</small></div></header>
+<main class="wrap">
+<div class="row"><div><small id="scope"></small><h1>盲读工作台</h1></div><button id="toggle" class="primary" aria-expanded="false" aria-controls="edit">编辑分工表</button></div>
+<p id="intro" class="hint"></p>
+<div class="metrics" id="stats"></div>
+<div class="warning" id="warning" role="status"></div>
+<p class="hint" id="commit" style="overflow-wrap:anywhere"></p>
+<details id="order">
+<summary id="orderSummary">核对阅读顺序</summary>
+<p class="hint">每个内容对有三份页面。相邻次数按每份页面分别计数，三份同侧在前按内容对计数。下面是发放页面的初始顺序。读者可以回看，页面不会记录观看过程。</p>
+<p id="orderNote" class="hint"></p>
+</details>
+<section class="surface" id="edit" hidden>
+<div class="pad">
+<h2>指定独立读者</h2>
+<p>每人使用固定匿名代号。同一题组的不同表达和录次不能交给同一人。每项均由组织者核实，未确认请留空。</p>
+<p class="hint">资格合适指具备该项语言或识读能力。未见题指事前没有看过本组答案、卡片或样本。独立指独立作答，不相互提示。同意指已确认参与及本轮结果使用范围。</p>
+<p class="hint">分工表保留在本机。已有记录时先载入原 CSV。代号以字母或数字开头，可使用短横线和下划线，最多 48 位。请勿填写真实姓名或联系方式。</p>
+<div id="feedback" class="note" aria-live="polite"></div>
+<label class="link" for="upload">载入 roster.csv</label> <input id="upload" type="file" accept=".csv" style="max-width:100%">
+</div>
+<div class="scroll"><table class="editable"><thead><tr><th>阅读包</th><th>匿名代号</th><th>资格合适</th><th>未见题</th><th>独立</th><th>同意</th><th>检查</th></tr></thead><tbody id="assign"></tbody></table></div>
+<div class="row" id="bar"><small id="draft" aria-live="polite"></small><button id="save" class="primary">导出分工表</button></div>
+</section>
+<section class="surface" id="list">
+<nav><h2>发放与回收</h2><div class="actions"><select aria-label="筛选任务" id="group"><option value="">所有任务</option></select><select aria-label="筛选状态" id="status"><option value="">所有状态</option><option value="unassigned">分工待核对</option><option value="pending">未回收</option><option value="done">已回收</option></select></div></nav>
+<div class="scroll"><table><thead><tr><th>内容</th><th>需要的专长</th><th>分工</th><th>视频数</th><th>回执</th><th>发放文件</th></tr></thead><tbody id="packs"></tbody></table></div>
+<p class="hint pad" id="shown"></p>
+</section>
+<section id="analysis" hidden></section>
+<h2>怎样更新进度</h2>
+<details open><summary>1　确认分工，分别发放</summary>
+<p>用上方编辑器导出并核对分工表，或直接编辑目录里的 <code>roster.csv</code>。确认资格和同意后，单独提供对应的 HTML 文件。不要发送整个目录、本页、组织者对照表或其他人的回执。按素材使用范围保留署名。</p></details>
+<details><summary>2　收齐作答，刷新本页</summary>
+<p>读者交回下载的 JSON。用 <code>panel</code> 的 <code>--inbox</code> 参数导入只含本批新回执的目录。本批有分工未核实、同意未确认、重复或不属于本研究的回执，整批不导入。导出 CSV 不会自动写回本研究目录，需先核实并保存为本目录的 <code>roster.csv</code>。</p>
+<p>本页显示最近一次核验的状态。用原研究目录和原分集重跑 <code>panel</code> 并加上 <code>--desk</code>，然后重新打开页面。结果仅供内部复查，不进入模型排名。</p></details>
+<details><summary>3　保管与复核</summary><p>只在获准的范围内保留回执。系统可检查代号重复和文件完整性，无法验证真实身份、资格或作答时是否确实独立。研究标识用于防止混用分工表。</p><code id="hash"></code></details>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const tag=(name,text,cls='')=>{const n=document.createElement(name);n.textContent=text;n.className=cls;return n};
+const cell=(tr,text,cls='')=>{const td=tag('td',text,cls);tr.append(td);return td};
+const heading={words:'认词',digits:'报数',continuous:'连续号码',messages:'长消息'};
+const mode={lip:'口型',write:'书写',sign:'手语'};
+const checks=['qualified','unexposed','independent','consent'];
+const cols=['study','packet','reader',...checks];
+const labels=['资格合适','未见题','独立','同意'];
+const personal=p=>p.family==='continuous'||p.family==='messages';
+const skill=p=>p.mode==='lip'?'普通话口型':p.mode==='sign'?({words:'国家通用手语',messages:'自然中国手语'}[p.family]||'台湾手语'):(personal(p)?'真人无墨迹书写':'合成书写 · 落笔标记');
+const group=p=>heading[p.family]+(personal(p)?' · 录次 '+p.take:'');
+const compact=p=>group(p)+' · '+mode[p.mode]+' '+p.slot;
+$('hash').textContent=data.study;
+if(data.assignment){
+ $('toggle').hidden=true;
+ $('commit').textContent='已核对发包前保存的分工、阅读包与当时绑定的验收信息。'+
+   (data.assignment.externally_checked?'外部摘要相符。':'本次未提供外部摘要。')+' 分工摘要 '+data.assignment.sha256;
+}else{
+ $('commit').textContent=data.received?'本研究未保存发包前的分工摘要。':'分工核实后可在收件前运行 panel 的 --freeze 选项，另存摘要，之后用 --assignment 复核。';
+}
+$('scope').textContent=(data.split==='test'?'测试集':'开发集')+'　/　已核验 '+data.verified_pages+' 份阅读包';
+if(data.development){
+ $('commit').textContent+=' 开发盲读材料与外部摘要相符。已对照 '+data.development.readers+' 个开发读者代号，冲突见下表。';
+}
+if(data.panel_sha256){
+ $('commit').textContent+=' 盲读完成摘要 '+data.panel_sha256+'。请单独保管。';
+}
+$('intro').textContent=data.expected/3+' 段视频，每段由三人独立判断。分工已记录 '+data.readers+' 个匿名代号。';
+$('warning').textContent=data.ready?'分工与回收齐备。请先核对资格与独立性，再查看下方分歧记录。':'本轮还差 '+(data.verified_pages-data.received)+' 份回执，'+(data.verified_pages-data.assigned)+' 份分工待核实。完成前只显示进度。';
+for(const [label,n,m] of [['分工合格',data.assigned,data.verified_pages],['回执收齐',data.received,data.verified_pages],['判断已收',data.judgments,data.expected]]){
+ const d=tag('div','','meter'),bar=tag('progress','');
+ bar.max=m;bar.value=n;bar.setAttribute('aria-label',label);
+ d.append(tag('label',label),tag('b',n),tag('span',' / '+m),bar);$('stats').append(d);
+}
+const packs=data.packets;
+for(const key of new Set(packs.map(p=>p.family))) $('group').add(new Option(heading[key],key));
+function display(){
+ const active=$('group').value,type=$('status').value;
+ const chosen=packs.filter(p=>(!active||active===p.family)&&(!type||({done:p.returned,pending:!p.returned,unassigned:p.issues.length>0})[type]));
+ $('packs').replaceChildren();
+ for(const p of chosen){
+   const tr=tag('tr','');
+   cell(tr,group(p)+' · 第 '+p.slot+' 份');cell(tr,skill(p));
+   const issue=p.issues.includes('also_recorded')?'参与过录制':p.issues.includes('read_development')?'参与过开发盲读':p.issues.includes('repeated_reader')?'代号冲突':p.issues.includes('invalid_code')?'代号格式':p.issues.includes('not_assigned')?'未指定':p.issues.length?'待确认':'已核实';
+   cell(tr,issue, p.issues.length?'note':'');
+   cell(tr,p.clips+' 段');
+   cell(tr,'').append(tag('span',p.returned?'已收到':'未回收','tag'+(p.returned?' ok':'')));
+   const a=tag('a','单份文件','link');
+   a.href=p.packet+'.html';a.download=p.packet+'.html';a.title=a.download;
+   a.setAttribute('aria-label','下载'+compact(p));cell(tr,'').append(a);
+   $('packs').append(tr);
+ }
+ $('shown').textContent='显示 '+chosen.length+' / '+packs.length+' 份。每个文件仅对应一位读者。';
+}
+$('group').onchange=$('status').onchange=display;display();
+let dirty=false;
+const entries=packs.map(p=>{
+ const tr=tag('tr',''),field=tag('input','');
+ field.type='text';field.maxLength=48;field.autocomplete='off';field.setAttribute('aria-label',compact(p)+' 匿名代号');
+ cell(tr,compact(p));cell(tr,'').append(field);
+ const flags=labels.map(label=>{const box=tag('input','');box.type='checkbox';box.setAttribute('aria-label',compact(p)+' '+label);cell(tr,'','center').append(box);return box});
+ const status=cell(tr,'');$('assign').append(tr);
+ return {p,field,flags,status};
+});
+const codeOK=s=>/^[A-Za-z0-9][A-Za-z0-9_-]{0,47}$/.test(s);
+function review(){
+ const seen=new Map();
+ for(const r of entries){
+   r.code=r.field.value.trim();r.key=r.p.family+'|'+r.code.toLowerCase();
+   if(r.code)seen.set(r.key,(seen.get(r.key)||0)+1);
+ }
+ let accepted=0,invalid=0;
+ for(const r of entries){
+   const error=r.code&&(!codeOK(r.code)?'格式错误':seen.get(r.key)>1?'代号重复':'');
+   const good=!error&&r.code&&r.flags.every(c=>c.checked);
+   if(error)invalid++;if(good)accepted++;
+   r.field.setAttribute('aria-invalid',String(!!error));
+   r.status.textContent=error||(good?'已核实':r.code?'待确认':'未指定');r.status.className=error?'note':'';
+ }
+ $('draft').textContent='当前表格　'+accepted+' / '+entries.length+' 份合格'+(invalid?'，请修正 '+invalid+' 处代号问题':'');
+ $('save').disabled=invalid>0;
+}
+$('toggle').onclick=()=>{const show=$('edit').hidden;$('edit').hidden=!show;$('toggle').textContent=show?'收起分工表':'编辑分工表';$('toggle').setAttribute('aria-expanded',String(show));review();if(show)$('edit').scrollIntoView({block:'start'})};
+$('assign').oninput=()=>{dirty=true;review()};
+$('upload').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;
+ if(dirty&&!confirm('载入后会替换尚未导出的编辑，继续吗？'))return;
+ try{
+   if(f.size>100000)throw Error();
+   const list=(await f.text()).replace(/^\uFEFF/,'').trimEnd().split(/\r?\n/).map(line=>line.split(',').map(v=>v.trim().replace(/^"([^"]*)"$/,'$1')));
+   const header=list.shift();
+   const byName=new Map(list.map(row=>[row[1],row]));
+   if(header.join(',')!==cols.join(',')||list.length!==entries.length||list.some(row=>row.length!==7||row[0]!==data.study||row[2]&&!codeOK(row[2])||row.slice(3).some(v=>!['','yes','no'].includes(v.toLowerCase())))||entries.some(r=>!byName.has(r.p.packet)))throw Error();
+   for(const r of entries){const row=byName.get(r.p.packet);r.field.value=row[2];r.flags.forEach((b,i)=>b.checked=row[i+3].toLowerCase()==='yes')}
+   dirty=false;review();$('feedback').textContent='已载入本研究的分工表。';
+ }catch(err){$('feedback').textContent='无法载入。请核对研究标识、列名、匿名代号和文件格式。'}
+};
+$('save').onclick=()=>{
+ review();if($('save').disabled)return;
+ const rows=[cols,...entries.map(r=>[data.study,r.p.packet,r.code,...r.flags.map(b=>b.checked?'yes':'')])];
+ const file=new Blob(['\uFEFF'+rows.map(row=>row.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'});
+ const a=tag('a','');a.href=URL.createObjectURL(file);a.download='roster.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+ dirty=false;$('feedback').textContent='请确认下载成功，核对后保存到本研究目录。';
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+function table(head,rows,target=$('analysis')){
+ const sc=tag('div','','surface scroll'),t=tag('table',''),hr=tag('tr','');
+ for(const label of head)hr.append(tag('th',label));t.createTHead().append(hr);
+ const body=t.createTBody();
+ for(const row of rows){const tr=tag('tr','');for(const x of row)cell(tr,x);body.append(tr)}
+ sc.append(t);target.append(sc);
+}
+const layout=data.order.by_role;
+const sumOrder=k=>layout.reduce((sum,r)=>sum+r[k],0);
+const spaced=data.order.design==='spaced-v1';
+$('orderSummary').textContent='阅读顺序 · '+(spaced?'随机间隔':'独立乱序')+'　同对相邻 '+sumOrder('adjacent')+' / '+sumOrder('appearances')+' 次';
+$('orderNote').textContent=spaced?'同一对的三份页面覆盖两种先后顺序。每包至少 12 段时，中间至少隔两段。6 至 10 段时至少隔一段。更短的包允许相邻。':'三份页面各自打乱。同对可能相邻，也可能三份都先列相同一侧。请保留首次发放的顺序。';
+table(['内容','表达','录次','相邻 / 出现次数','中间隔一段','最少间隔段数','三份同侧在前 / 对数'],
+ layout.map(r=>[heading[r.family],mode[r.mode],r.take,r.adjacent+' / '+r.appearances,r.one_between,r.min_distance-1,r.same_first+' / '+r.pairs]),$('order'));
+if(data.ready){
+ const area=$('analysis');area.hidden=false;
+ area.append(tag('h2','读者分歧与逐题复核'),tag('p','未形成多数按未命中处理。κ 仅计算三人都给出了可读答案的题，样本不足或只出现一个类别时显示空缺。','hint'));
+ if(data.intake)area.append(tag('p','已核对验收材料和录制、盲读代号。'+(data.intake.externally_checked?'另存摘要相符。':'未提供另存的验收摘要。')));
+ else if(packs.some(personal))area.append(tag('p','本次未关联采集验收表，无法核对录制与盲读代号是否重合。','note'));
+ if(data.adjudication){
+   const q=data.adjudication;
+   area.append(tag('p','已记录复核意见 '+q.reviewed+' / '+q.issues+'。仍待处理 '+q.pending+' 段。'));
+   if(q.page){const link=tag('a','打开组织者复核页','link');link.href='adjudicate.html';area.append(link)}
+ }
+ for(const [family,s] of Object.entries(data.analysis)){
+   area.append(tag('h3',heading[family]+' · 多数表决'));
+   const a=s.majority.three_way,b=s.majority.six_of_six;
+   area.append(tag('p','三路均正确 '+a.exact+' / '+a.n+'，A、B 两侧的三路都正确 '+b.exact+' / '+b.n+'。'));
+   const overlaps=[];
+   table(['表达','题数','全票正确','两票正确','无多数','认作另一侧','其他错误','κ','κ 题数'],Object.entries(s.by_mode).map(([m,row])=>{
+    const o=row.outcomes,c=row.agreement;
+    for(const [model,x] of Object.entries(row.overlap)){
+      const p=row.pair_overlap[model];
+      overlaps.push([mode[m],model,x.both,x.reader_only,x.model_only,x.neither,p.both,p.reader_only,p.model_only,p.neither]);
+    }
+    return [mode[m],row.n,o.unanimous||0,o.majority||0,o.undecided||0,o.other_side||0,o.other_error||0,c.fleiss_kappa===null?'—':c.fleiss_kappa.toFixed(3),c.all_readable];
+   }));
+   const support=s.pair_support, all=support.all_modes, joint=support.all_takes;
+   area.append(tag('h3','同一批人能否读对两侧'));
+   area.append(tag('p','先在每路、每个录次里数出 A 和 B 都读对的人。两侧各有两票时，可能只有一人两侧都对。下表按整对读对的人数列出内容对数。','hint'));
+   table(['表达','录次','内容对','0 人','1 人','2 人','3 人','两侧各过半','至少两人整对正确'],
+     support.by_role.map(r=>[mode[r.mode],r.take,r.n,...r.histogram,r.per_side,r.same_readers]));
+   area.append(tag('p','三路各有至少两人读对整对 '+all.same_readers+' / '+all.n+'，按两侧分别投票为 '+all.per_side+' / '+all.n+'。'));
+   if(joint.n!==all.n)area.append(tag('p','要求同一内容对的每路、每次录制均满足条件，分别为 '+joint.same_readers+' / '+joint.n+' 和 '+joint.per_side+' / '+joint.n+'。各路和各录次使用不同读者。'));
+   if(support.different_majorities.length)area.append(tag('p','有 '+support.different_majorities.length+' 对的两侧各自过半，但只有一人整对正确。见待查任务。','note'));
+   area.append(tag('h3',heading[family]+' · 先列与后列的命中差异'));
+   area.append(tag('p','每对各有一段先列、一段后列。前两项汇总全部判断，弃答算未中。仅对两种顺序都有的片段，分别计算先列和后列时的命中率，再按片段等权平均。','hint'));
+   const percent=v=>v===null?'—':(100*v).toFixed(1)+'%';
+   table(['表达','录次','先列正确','后列正确','可比片段','可比先列','可比后列','后列减先列（百分点）'],
+     s.by_order.map(r=>[mode[r.mode],r.take,r.first_correct+' / '+r.appearances,r.later_correct+' / '+r.appearances,r.comparable+' / '+r.clips,percent(r.first_rate),percent(r.later_rate),r.delta_pp===null?'—':r.delta_pp.toFixed(1)]));
+   area.append(tag('p','初始顺序和实际观看顺序可能不同。不同读者也会影响差值，不能据此判断顺序导致了成绩变化。','hint'));
+   if(overlaps.length){
+     area.append(tag('p','同题对照只定位错误。模型用受限解码，读者取三人多数，输入和作答方式不同。video 为旧原片输入，board 为工具图。matched-ordered 为同一批 16 帧，matched-board 为新约束下的工具图。整对要求 A、B 两侧都正确。','hint'));
+     table(['表达','模型与输入','都对','仅读者对','仅模型对','都未命中','整对均过','整对仅读者','整对仅模型','整对均未过'],overlaps);
+     if(support.different_majorities.length){
+       area.append(tag('p','下表要求至少两名相同读者在 A、B 都答对。只列受影响的表达，模型判分保持不变。','hint'));
+       const changed=support.different_majorities.map(r=>r.mode);
+       table(['表达','模型与输入','整对均过','整对仅读者','整对仅模型','整对均未过'],
+         Object.entries(s.by_mode).filter(([m])=>changed.includes(m)).flatMap(([m,row])=>
+           Object.entries(row.same_reader_overlap).map(([model,p])=>[mode[m],model,p.both,p.reader_only,p.model_only,p.neither])));
+     }
+   }
+   if(s.majority.paired_takes){
+     const p=s.majority.paired_takes;
+     area.append(tag('p','两组表达者都通过的号码 '+p.three_way.both+' / '+p.three_way.n+'，整对都通过 '+p.all_cells.both+' / '+p.all_cells.n+'。'));
+   }
+   if(s.number_errors){
+     const label={all:'全部',...mode,leading_zero:'首零',repeat:'含重复位',adjacent:'连续重复位'};
+     const key=k=>label[k]||k.replace('order-','换位 · 位数 ').replace('substitution-','单位置换 · 位数 ').replace('position-','首个差异位 ');
+     area.append(tag('p','每个号码在每路有两人录制。两次同错仅计两组读者均有多数且给出同一错误答案。首零、重复位等分组可重叠。','hint'));
+     table(['范围','录像','多数正确','无多数','认作另一侧','位数错误','其他错','两人都对 / 同路号码','两次同错'],Object.entries(s.number_errors).map(([k,o])=>[key(k),o.clips,o.exact,o.no_majority,o.other_side,o.wrong_length,o.other_error,o.both_correct+' / '+o.messages,o.same_wrong_answer]));
+   }
+   if(s.by_dimension){
+     const label={quantity:'数量',time:'时间',correction:'时间更正',direction:'方向',negation:'否定',location:'地点'};
+     area.append(tag('p','整句要求至少两人提交完全相同的规范化事实。另看目标字段有几人读对，定位是关键差异难辨，还是其他字段不一致。','hint'));
+     table(['内容','片段','弃答 / 判断','目标两人读对','整句多数正确'],Object.entries(s.by_dimension).map(([d,r])=>[label[d]||d,r.clips,r.abstained+' / '+r.judgments,r.majority_target_hits,r.majority_facts_hits]));
+     table(['转录','判断','原文相同','编辑数 / 参考字数'],Object.entries(s.transcription).map(([m,r])=>[mode[m],r.judgments,r.exact,r.edits+' / '+r.characters]));
+   }
+   const reason={unanimous:'有备注',majority:'两票正确',undecided:'无多数',other_side:'另一侧',other_error:'其他错误'};
+   if(s.review.length)table(['待查任务','表达','录次','原因','正确人数','无法辨认','含备注'],s.review.map(r=>[r.task,mode[r.mode],r.take,r.different_majorities?'仅一人整对正确':reason[r.reason],r.correct,r.abstained,r.noted]));
+   else area.append(tag('p','该组全票正确且无备注。'));
+ }
+}
+</script>
+</html>

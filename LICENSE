@@ -1,6 +1,7 @@
 MIT License
 
 Copyright (c) 2026 InfronAI
+Copyright (c) 2026 Motion2Meaning Contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +20,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Third-Party Data and Asset Notices:
+- Packaged video clips and frame sequences derive from public Creative Commons
+  corpora (CC BY 4.0 and CC BY 3.0 TW +) as attributed per clip in
+  `data/scenes/collections.json`, `data/scenes/assets.json`, `docs/scenes.md`,
+  and each task's `solution/SOURCES.md`.
+- Synthetic Chinese stroke medians in `data/strokes/medians.json` derive from
+  `hanzi-writer-data` 2.0.1 / Make Me a Hanzi under the Arphic Public License
+  (`data/strokes/ARPHICPL.TXT`).
+- WebUI icons in `m2m/webui/icons.svg` derive from Lucide under the ISC License
+  (`m2m/webui/LICENSE-Lucide`).

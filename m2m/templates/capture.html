@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
+<title>见意 · 单人拍摄</title>
+<style>@@STYLE@@
+.grid{grid-template-columns:minmax(280px,.8fr) minmax(350px,1.2fr);align-items:start}#cue{text-align:center;color:var(--deep);margin:22px 0}#text{font-weight:600;line-height:1.47;font-size:clamp(24px,3vw,36px);overflow-wrap:anywhere}#digits{font:680 clamp(54px,6vw,80px)/1.22 system-ui;font-variant-numeric:tabular-nums;letter-spacing:.05em}.frame{position:relative;background:#102921;border-radius:10px;color:#c8e0d5}#empty{display:grid;place-items:center;position:absolute;inset:0;text-align:center;font-size:15px}#timer{position:absolute;left:16px;top:16px;padding:4px 12px;border-radius:9px;background:#a3312a;color:white;font-size:18px;font-variant-numeric:tabular-nums}#timer.count{display:grid;place-items:center;inset:0;background:#0b2a2388;font-size:54px}#devices{margin-top:12px}.frame video{height:clamp(200px,37vh,360px)}#record,#stop,#download{flex:1}.controls{margin-top:12px}#index{font-variant-numeric:tabular-nums}#filename{color:var(--accent)}.focus #tip,.focus #welcome,.focus #privacy{display:none}
+@media(max-width:815px){.grid{grid-template-columns:minmax(0,1fr)}#cue{margin:10px 0}#text{font-size:23px}#digits{font-size:42px}.frame video{height:min(33vh,310px)}main.focus{padding-top:3px}.focus .grid{margin:5px 0;gap:6px}.focus .surface{padding:10px}.focus #move,.focus #caption,.focus #details{display:none}.focus #cue{margin:3px auto}.focus #tip{display:none}}
+</style>
+<header><div class="wrap"><div><b>见</b>单人拍摄</div><span id="role"></span></div></header>
+<main class="wrap" id="page">
+<div id="welcome"><h1 id="heading"></h1><p id="guide"></p></div>
+<div class="grid">
+<section class="surface">
+<nav id="caption"><span class="tag" id="done"></span><select aria-label="当前片段" id="pick"></select></nav>
+<div id="cue" aria-live="polite"><div id="digits"></div><div id="text"></div></div>
+<div id="details"><p class="hint">文件编号</p><code id="filename"></code><div class="line"></div></div>
+<nav id="move"><button id="prev">上一段</button><button id="next">下一段</button></nav>
+<p id="tip" class="hint" style="margin-top:12px">按提示一镜到底，前后各留一小段停顿。保持相同背景、光线和角度。提示和倒计时不得出现在画面或反光中。每段单独下载，不会自动上传。</p>
+</section>
+<section class="surface">
+<div class="frame">
+<video id="movie" muted playsinline aria-label="本机预览及回放"></video>
+<div id="empty">摄像头未开启</div><div id="timer" hidden aria-live="polite"></div>
+</div>
+<div id="devices" class="row compact">
+<select id="facing" aria-label="摄像头方向"><option value="user">前置摄像头</option><option value="environment">后置摄像头</option></select>
+<span class="hint" id="spec">仅录画面 · 不录音</span></div>
+<div id="privacy" class="stack"><label class="check"><input id="consent" type="checkbox" autocomplete="off">我已了解本轮拍摄用途、可见范围、保存与退出方式，并同意拍摄。</label></div>
+<div class="row controls"><button id="enable" disabled>开启预览</button>
+<button id="record" class="primary" hidden>开始录制</button>
+<button id="stop" class="stop" hidden>结束录制</button>
+<button id="download" class="primary" hidden>下载本段</button>
+<button id="discard" hidden>放弃重拍</button>
+<button id="off" hidden>关闭摄像头</button></div>
+<div id="feedback" role="status"></div>
+</section>
+</div>
+<details><summary>用另一台设备录制</summary><p>若本机无法录制，使用本页作为提示卡。确认授权，关闭录音、滤镜和字幕。视频至少 20 帧/秒，短边至少 320 像素，建议使用稳定机位。以当前 16 位编号作为文件名，保留真实的 .mp4、.webm 或 .mov 后缀。</p></details>
+<details><summary>怎样保存与重拍</summary><p>回放检查画面后下载本段，确认文件已保存在本机，再继续下一段。下载计数只记录本次打开页面后点过的下载按钮。若重拍，核对文件名并仅提交选定的一份。请按约定交给组织者，不要公开或分享提示。离开页面将丢失未下载的录像和进度。</p></details>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@,items=data.items,$=id=>document.getElementById(id),movie=$('movie');
+const saved=new Set();
+let pos=0,stream=null,rec=null,stage='idle',url='',timer=null,serial=0,unsaved=false,filename='';
+$('role').textContent=data.role;
+$('heading').textContent=data.title+' · '+(data.number?'连续报数':'中文长消息');
+$('guide').textContent=data.tips;
+$('facing').value=data.role.startsWith('write')?'environment':'user';
+items.forEach((item,i)=>$('pick').add(new Option((i+1)+' / '+items.length,i)));
+function feedback(s){$('feedback').textContent=s}
+function change(s){
+ stage=s;
+ const busy=['starting','counting','recording','finishing'].includes(s);
+ const active=s==='recording'||s==='counting';
+ $('page').classList.toggle('focus',active);
+ $('enable').hidden=s!=='idle';$('enable').disabled=!$('consent').checked||s!=='idle';
+ $('record').hidden=s!=='preview';$('off').hidden=s!=='preview'&&s!=='starting';
+ $('download').hidden=$('discard').hidden=s!=='ready';$('stop').hidden=!active;
+ $('stop').textContent=s==='counting'?'取消倒计时':'结束录制';
+ $('timer').hidden=!active;$('timer').className=s==='counting'?'count':'';
+ $('devices').hidden=active;$('facing').disabled=s!=='idle';
+ $('prev').disabled=busy||!pos;$('next').disabled=busy||pos===items.length-1;$('pick').disabled=busy;
+ $('empty').hidden=!['idle','starting'].includes(s);
+ $('empty').textContent=s==='starting'?'正在请求摄像头权限':'摄像头未开启';
+ $('consent').disabled=busy||s==='ready';
+ $('done').textContent='点过下载 '+saved.size+' / '+items.length;
+}
+function shutdown(){
+ clearInterval(timer);timer=null;
+ const old=stream;stream=null;
+ if(old)old.getTracks().forEach(t=>t.stop());
+ movie.srcObject=null;
+}
+function clear(){
+ serial++;
+ if(rec && rec.state!=='inactive')rec.stop();
+ rec=null;shutdown();movie.pause();movie.removeAttribute('src');movie.controls=false;movie.load();
+ if(url)URL.revokeObjectURL(url);
+ url='';unsaved=false;filename='';$('spec').textContent='仅录画面 · 不录音';change('idle');
+}
+function fail(msg){clear();feedback(msg)}
+function pick(i){
+ if(unsaved&&!confirm('这一段尚未下载。放弃本段并切换吗？')){$('pick').selectedIndex=pos;return}
+ if(stage==='ready')clear();
+ pos=i;const item=items[pos];$('pick').selectedIndex=i;
+ $('digits').textContent=item.digits||'';$('text').textContent=item.text;
+ $('filename').textContent=item.clip;change(stage);
+ feedback(saved.has(i)?'本次已点过下载，请核对本机文件。':'');
+}
+$('prev').onclick=()=>pick(pos-1);$('next').onclick=()=>pick(pos+1);
+$('pick').onchange=e=>pick(e.target.selectedIndex);
+$('consent').onchange=()=>{if(!$('consent').checked)clear();else change(stage)};
+$('off').onclick=()=>{clear();feedback('摄像头已关闭。')};
+$('enable').onclick=async()=>{
+ if(stage!=='idle'||!$('consent').checked)return;
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){feedback('浏览器无法录制，可使用另一台设备。');return}
+ const stamp=++serial;change('starting');feedback('');
+ try{
+  const media=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:$('facing').value},width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30,min:20}}});
+  if(stamp!==serial){media.getTracks().forEach(t=>t.stop());return}
+  stream=media;
+  if(media.getAudioTracks().length||media.getVideoTracks().length!==1)throw Error();
+  const track=media.getVideoTracks()[0];
+  track.onended=()=>{if(stream===media)fail('摄像头连接中断，请重新拍摄。')};
+  movie.srcObject=media;movie.muted=true;await movie.play();
+  if(stamp!==serial)return;
+  const settings=track.getSettings();
+  if(Math.min(movie.videoWidth,movie.videoHeight)<320||(settings.frameRate&&settings.frameRate<20)){
+    fail('分辨率或帧率偏低。请使用短边至少 320 像素、每秒至少 20 帧的摄像头。');return;
+  }
+  $('spec').textContent=movie.videoWidth+' × '+movie.videoHeight+(settings.frameRate?' · '+Math.round(settings.frameRate)+' 帧/秒':'');
+  change('preview');feedback('检查取景。点击开始后倒数三秒，只录画面。');
+ }catch(e){if(stamp===serial)fail('未能开启预览。可核对权限、关闭占用摄像头的应用，或使用另一台设备。')}
+};
+function start(){
+ const stamp=serial,chunks=[];
+ try{
+   const type=['video/mp4;codecs=avc1.42E01E','video/mp4','video/webm;codecs=vp8','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
+   if(!type){fail('没有可用录制格式，请使用另一台设备。');return}
+   const active=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:6000000});
+   let firstFrame,lastFrame,longGap=false;
+   function monitor(now,meta){
+     if(stamp!==serial||active.state!=='recording')return;
+     if(!firstFrame)firstFrame=meta;
+     if(lastFrame&&meta.mediaTime-lastFrame.mediaTime>=.25)longGap=true;
+     lastFrame=meta;
+     movie.requestVideoFrameCallback(monitor);
+   }
+   rec=active;active.ondataavailable=e=>{if(stamp===serial&&e.data.size)chunks.push(e.data)};
+   active.onerror=()=>{if(stamp===serial)fail('录像中断，请重拍。')};
+   active.onstop=()=>{
+     if(stamp!==serial)return;
+     shutdown();rec=null;
+     const actual=active.mimeType||type;
+     const blob=new Blob(chunks,{type:actual});
+     if(!blob.size){fail('录像为空，请重拍。');return}
+     filename=items[pos].clip+(actual.startsWith('video/mp4')?'.mp4':'.webm');
+     url=URL.createObjectURL(blob);movie.controls=true;movie.src=url;unsaved=true;
+     let warning='';
+     if(firstFrame&&lastFrame.mediaTime>firstFrame.mediaTime){
+       const fps=(lastFrame.presentedFrames-firstFrame.presentedFrames)/(lastFrame.mediaTime-firstFrame.mediaTime);
+       if(Number.isFinite(fps)){
+         $('spec').textContent='预览约 '+fps.toFixed(1)+' 帧/秒 · 以文件核验为准';
+         if(fps<20||longGap)warning='预览帧率偏低或有卡顿，建议降低设备负载后重拍。';
+       }
+     }
+     change('ready');feedback(warning||'摄像头已关闭。回放检查后下载 '+filename+'。');
+   };
+   active.start();const since=performance.now();change('recording');feedback('正在录制。完成后请点击结束录制。');
+   if(movie.requestVideoFrameCallback)movie.requestVideoFrameCallback(monitor);
+   $('timer').textContent='● 0 秒';timer=setInterval(()=>{$('timer').textContent='● '+Math.floor((performance.now()-since)/1000)+' 秒'},250);
+ }catch(err){fail('此设备无法使用所选录制格式，可改用另一台设备。')}
+}
+$('record').onclick=()=>{
+ if(stage!=='preview'||!stream)return;
+ let n=3;change('counting');$('timer').textContent=n;feedback('准备开始');
+ timer=setInterval(()=>{n--;if(n>0)$('timer').textContent=n;else{clearInterval(timer);start()}},1000);
+};
+$('stop').onclick=()=>{
+ clearInterval(timer);
+ if(stage==='counting'){change('preview');feedback('已取消。摄像头仍在预览。');return}
+ if(stage!=='recording')return;
+ change('finishing');feedback('正在准备回放…');rec.stop();
+};
+$('download').onclick=()=>{
+ if(!url||stage!=='ready')return;
+ const a=document.createElement('a');a.href=url;a.download=filename;a.click();
+ saved.add(pos);unsaved=false;change('ready');feedback('请确认文件已保存到本机，再进入下一段。');
+};
+$('discard').onclick=()=>{if(!unsaved||confirm('放弃这段未保存的录像吗？')){clear();feedback('可重新开启预览。')}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&['preview','starting','counting','recording'].includes(stage))fail('已停止摄像头。切换页面时中断的录像请重拍。')});
+window.addEventListener('pagehide',clear);
+window.onbeforeunload=e=>{if(unsaved||stage==='recording'||stage==='finishing'){e.preventDefault();e.returnValue=''}};
+pick(0);
+</script></html>

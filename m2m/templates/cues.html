@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>见意 · 连续报数拍摄卡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:clamp(16px,4vw,36px);max-width:700px;font:16px/1.65 system-ui,sans-serif;background:#f4f6f4;color:#18362d}
+small{color:#46655d}
+h1{font-size:22px;margin:5px 0 14px}
+main{background:white;padding:24px 14px;border-radius:14px;text-align:center;border:1px solid #d8e4df}
+strong{display:block;font-size:clamp(52px,15vw,96px);font-variant-numeric:tabular-nums;letter-spacing:.1em;line-height:1.2;margin-top:10px}
+#word{font-size:24px;letter-spacing:.2em;margin:4px auto 22px}
+code{display:block;user-select:all;font-size:clamp(14px,4vw,20px);word-break:break-all}
+progress{width:100%;accent-color:#145342;margin-bottom:12px}
+nav{display:flex;justify-content:space-between;gap:14px;margin-top:20px}
+button{background:#145342;border:none;border-radius:9px;color:white;min-height:46px;font:inherit;flex:1;cursor:pointer}
+button:disabled{opacity:.42;cursor:default}
+select{font:inherit;background:white;color:inherit;padding:4px 12px;border:1px solid #c6d8d1;border-radius:6px}
+</style>
+<small>见意　/　连续报数　/　私密拍摄卡</small>
+<h1 id="title"></h1>
+<p id="guide"></p>
+<main>
+<progress id="progress" aria-label="当前拍摄位置"></progress>
+<label>当前片段　<select id="pick"></select></label>
+<div aria-live="polite"><strong id="number"></strong><div id="word"></div>
+<small>保存文件名</small><code id="file"></code></div>
+<nav><button id="prev">上一段</button><button id="next">下一段</button></nav>
+</main>
+<p>一段只录一个号码，一镜到底。保留开头的零和重复位，号码、提示屏和文件名均不得入镜。请在开始和结束时各留短暂停顿。</p>
+<small>本页只显示提示，不录制、不上传、不保存进度。请使用单独的拍摄设备，按上方名称保存对应视频，仅交给本次组织者。请勿向盲读人员展示本页。</small>
+<script>
+'use strict';
+const {title, guide, items} = @@DATA@@;
+const el = id => document.getElementById(id);
+el('title').textContent = title;
+el('guide').textContent = guide;
+const pick = el('pick');
+items.forEach((_, i) => pick.add(new Option((i + 1) + ' / ' + items.length, i)));
+el('progress').max = items.length;
+function show(i) {
+  const item = items[i];
+  pick.selectedIndex = i;
+  el('number').textContent = item.number;
+  el('word').textContent = item.word;
+  el('file').textContent = item.clip + '.mp4';
+  el('progress').value = i + 1;
+  el('prev').disabled = i === 0;
+  el('next').disabled = i === items.length - 1;
+}
+pick.onchange = () => show(pick.selectedIndex);
+el('prev').onclick = () => show(pick.selectedIndex - 1);
+el('next').onclick = () => show(pick.selectedIndex + 1);
+show(0);
+</script>
+</html>
