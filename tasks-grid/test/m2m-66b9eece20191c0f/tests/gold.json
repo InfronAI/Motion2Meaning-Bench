@@ -1,0 +1,1 @@
+{"text": "lay green by m zero now", "facts": {"动作": "lay", "颜色": "green", "字母": "m", "数字": "0"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"zero": "0"}}}}

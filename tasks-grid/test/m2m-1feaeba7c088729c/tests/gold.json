@@ -1,0 +1,1 @@
+{"text": "bin blue at k one now", "facts": {"动作": "bin", "颜色": "blue", "字母": "k", "数字": "1"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"one": "1"}}}}

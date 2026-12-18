@@ -1,0 +1,1 @@
+{"text": "set green by c eight again", "facts": {"动作": "set", "颜色": "green", "字母": "c", "数字": "8"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"eight": "8"}}}}

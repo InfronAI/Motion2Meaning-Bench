@@ -1,0 +1,1 @@
+{"text": "place white in p six soon", "facts": {"动作": "place", "颜色": "white", "字母": "p", "数字": "6"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"six": "6"}}}}

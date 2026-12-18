@@ -1,0 +1,1 @@
+{"text": "set blue in r six now", "facts": {"动作": "set", "颜色": "blue", "字母": "r", "数字": "6"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"six": "6"}}}}

@@ -1,0 +1,1 @@
+{"text": "lay red by e four soon", "facts": {"动作": "lay", "颜色": "red", "字母": "e", "数字": "4"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"four": "4"}}}}

@@ -1,0 +1,1 @@
+{"text": "lay white in r three please", "facts": {"动作": "lay", "颜色": "white", "字母": "r", "数字": "3"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"three": "3"}}}}

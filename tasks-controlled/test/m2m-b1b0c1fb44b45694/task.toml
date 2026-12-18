@@ -1,0 +1,26 @@
+schema_version = "1.4"
+artifacts = ["/app/output/answer.json"]
+
+[task]
+name = "motion2meaning/m2m-b1b0c1fb44b45694"
+description = "Recover a Mandarin message from a single silent video."
+keywords = ["video", "zh", "write", "synthetic"]
+
+[metadata]
+category = "visual-communication"
+modality = "write"
+source_type = "synthetic"
+
+[agent]
+timeout_sec = 300.0
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+network_mode = "no-network"

@@ -1,0 +1,1 @@
+{"text": "bin white by l eight please", "facts": {"动作": "bin", "颜色": "white", "字母": "l", "数字": "8"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"eight": "8"}}}}

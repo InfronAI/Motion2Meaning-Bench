@@ -1,0 +1,1 @@
+{"text": "set green with x one please", "facts": {"动作": "set", "颜色": "green", "字母": "x", "数字": "1"}, "target": "数字", "rules": {"slots": ["动作", "颜色", "字母", "数字"], "aliases": {"数字": {"one": "1"}}}}
