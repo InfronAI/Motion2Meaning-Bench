@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+
+      - name: Install uv and Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync locked Python dependencies
+        run: uv sync --locked --python 3.12
+
+      - name: Run Python unit and protocol tests
+        run: .venv/bin/python -m unittest discover -s tests -v
+
+      - name: Verify inventory and published leaderboard consistency
+        run: |
+          .venv/bin/python -m m2m inventory > /tmp/inventory.json
+          diff -u reports/inventory.json /tmp/inventory.json
+          .venv/bin/python -m m2m leaderboard --published > /tmp/leaderboard.json
+          diff -u reports/leaderboard.json /tmp/leaderboard.json
+
+      - name: Rebuild unranked requests, results and source-reuse controls
+        run: |
+          .venv/bin/python scripts/verify_core.py
+          .venv/bin/python scripts/verify_transfer.py
+          .venv/bin/python scripts/verify_newwords.py --refit
+          .venv/bin/python -m experiments.holdout --refit
+          .venv/bin/python -m experiments.holdout_overlap
+          .venv/bin/python scripts/verify_video.py
+          .venv/bin/python -m experiments.canvas_analysis
+          .venv/bin/python -m experiments.placement_analysis
+          .venv/bin/python -m experiments.screening --decode
+          .venv/bin/python -m experiments.number_design
+          .venv/bin/python -m experiments.reading_order
+          .venv/bin/python -m experiments.ink_study verify
+          .venv/bin/python reports/reproduce_assessment.py > /tmp/assessment-data.json
+          diff -u reports/assessment-data.json /tmp/assessment-data.json
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run WebUI unit tests
+        run: node --test tests/ui.test.mjs
