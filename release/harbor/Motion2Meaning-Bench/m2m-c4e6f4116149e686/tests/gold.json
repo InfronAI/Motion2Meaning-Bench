@@ -1,0 +1,1 @@
+{"text":"今天","facts":{"meaning":"今天"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"今日":"今天"}}}}

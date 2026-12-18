@@ -1,0 +1,1 @@
+{"text":"我","facts":{"meaning":"我"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"我自己":"我"}}}}

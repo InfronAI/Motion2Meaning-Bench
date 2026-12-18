@@ -1,0 +1,1 @@
+{"text":"bin white by l nine please","facts":{"action":"bin","color":"white","letter":"l","digit":"9"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"nine":"9"}}}}

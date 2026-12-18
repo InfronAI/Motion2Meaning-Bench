@@ -1,0 +1,1 @@
+{"text":"公元","facts":{"meaning":"公元"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"西元":"公元"}}}}

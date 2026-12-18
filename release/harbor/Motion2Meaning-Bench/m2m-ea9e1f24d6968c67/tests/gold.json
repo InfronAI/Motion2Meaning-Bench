@@ -1,0 +1,1 @@
+{"text":"台南","facts":{"meaning":"台南"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"台南市":"台南","臺南":"台南","臺南市":"台南"}}}}

@@ -1,0 +1,1 @@
+{"text":"高兴","facts":{"meaning":"高兴"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"快乐":"高兴","开心":"高兴","高興":"高兴","快樂":"高兴","開心":"高兴"}}}}

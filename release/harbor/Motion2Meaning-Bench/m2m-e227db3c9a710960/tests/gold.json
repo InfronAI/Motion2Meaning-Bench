@@ -1,0 +1,1 @@
+{"text":"双指向下滑动","facts":{"action":"双指滑动","direction":"下"},"target":"direction","rules":{"slots":["action","direction"]}}

@@ -1,0 +1,1 @@
+{"text":"烟囱冒出浓烟","facts":{"action":"冒出"},"target":"action","rules":{"slots":["action"],"aliases":{"action":{"冒":"冒出"}}}}

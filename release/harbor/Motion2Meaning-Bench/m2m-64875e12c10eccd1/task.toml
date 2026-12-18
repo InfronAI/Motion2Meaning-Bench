@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = [ "/app/output/answer.json",]
+
+[task]
+name = "infronai/m2m-64875e12c10eccd1"
+description = "Recover a message from a single silent video."
+keywords = [ "video", "zh", "lip", "public", "syllables", "test",]
+version = "0.5.0-en.1"
+
+[metadata]
+category = "visual-communication"
+modality = "lip"
+source_type = "public"
+family = "syllables"
+split = "test"
+protocol = "english-v1"
+
+[agent]
+timeout_sec = 300.0
+user = "participant"
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+network_mode = "no-network"

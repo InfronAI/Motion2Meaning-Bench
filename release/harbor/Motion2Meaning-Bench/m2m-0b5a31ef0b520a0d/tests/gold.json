@@ -1,0 +1,1 @@
+{"text":"lay red at j one soon","facts":{"action":"lay","color":"red","letter":"j","digit":"1"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"one":"1"}}}}

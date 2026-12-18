@@ -1,0 +1,1 @@
+{"text":"lay green by m one now","facts":{"action":"lay","color":"green","letter":"m","digit":"1"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"one":"1"}}}}

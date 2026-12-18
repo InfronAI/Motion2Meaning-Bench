@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = [ "/app/output/answer.json",]
+
+[task]
+name = "infronai/m2m-af5a3a25dd48fea2"
+description = "Read a message from a synthetic pen moving without ink."
+keywords = [ "video", "zh", "write", "public", "digits", "test",]
+version = "0.5.0-en.1"
+
+[metadata]
+category = "visual-communication"
+modality = "write"
+source_type = "public"
+family = "digits"
+split = "test"
+protocol = "english-v1"
+
+[agent]
+timeout_sec = 300.0
+user = "participant"
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+network_mode = "no-network"

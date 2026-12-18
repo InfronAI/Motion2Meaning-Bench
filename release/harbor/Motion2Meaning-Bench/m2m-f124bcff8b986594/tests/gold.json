@@ -1,0 +1,1 @@
+{"text":"飞机","facts":{"meaning":"飞机"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"飛機":"飞机"}}}}

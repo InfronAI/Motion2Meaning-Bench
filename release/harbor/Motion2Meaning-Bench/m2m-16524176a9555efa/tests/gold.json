@@ -1,0 +1,1 @@
+{"text":"白天","facts":{"meaning":"白天"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"白日":"白天"}}}}

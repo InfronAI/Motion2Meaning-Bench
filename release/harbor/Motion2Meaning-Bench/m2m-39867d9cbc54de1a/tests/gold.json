@@ -1,0 +1,1 @@
+{"text":"lay white in r two please","facts":{"action":"lay","color":"white","letter":"r","digit":"2"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"two":"2"}}}}

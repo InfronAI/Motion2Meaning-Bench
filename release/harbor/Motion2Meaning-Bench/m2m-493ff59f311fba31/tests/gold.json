@@ -1,0 +1,1 @@
+{"text":"打电话","facts":{"meaning":"打电话"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"拨电话":"打电话","打電話":"打电话","打电话给人":"打电话"}}}}

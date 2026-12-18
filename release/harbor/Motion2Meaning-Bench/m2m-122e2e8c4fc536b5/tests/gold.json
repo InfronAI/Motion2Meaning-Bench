@@ -1,0 +1,1 @@
+{"text":"台北","facts":{"meaning":"台北"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"台北市":"台北","臺北":"台北","臺北市":"台北"}}}}

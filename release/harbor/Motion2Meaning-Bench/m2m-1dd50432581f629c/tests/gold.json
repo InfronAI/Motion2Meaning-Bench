@@ -1,0 +1,1 @@
+{"text":"农民盖起厂房","facts":{"action":"盖起"},"target":"action","rules":{"slots":["action"],"aliases":{"action":{"盖":"盖起"}}}}

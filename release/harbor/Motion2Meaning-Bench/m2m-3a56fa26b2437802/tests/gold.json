@@ -1,0 +1,1 @@
+{"text":"下班","facts":{"meaning":"下班"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"下班了":"下班"}}}}

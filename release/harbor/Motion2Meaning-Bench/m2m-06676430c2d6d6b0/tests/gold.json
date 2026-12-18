@@ -1,0 +1,1 @@
+{"text":"起床","facts":{"meaning":"起床"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"起身":"起床"}}}}

@@ -1,0 +1,1 @@
+{"text":"手掌向右滑动","facts":{"action":"手掌滑动","direction":"右"},"target":"direction","rules":{"slots":["action","direction"]}}

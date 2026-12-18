@@ -1,0 +1,1 @@
+{"text":"昨天","facts":{"meaning":"昨天"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"昨日":"昨天"}}}}

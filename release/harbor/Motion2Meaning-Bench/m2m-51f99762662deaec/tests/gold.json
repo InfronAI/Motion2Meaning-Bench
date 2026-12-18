@@ -1,0 +1,1 @@
+{"text":"bin blue at f one soon","facts":{"action":"bin","color":"blue","letter":"f","digit":"1"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"one":"1"}}}}

@@ -1,0 +1,1 @@
+{"text":"北京","facts":{"meaning":"北京"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"北京市":"北京"}}}}

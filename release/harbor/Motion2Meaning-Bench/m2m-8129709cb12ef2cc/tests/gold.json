@@ -1,0 +1,1 @@
+{"text":"上海","facts":{"meaning":"上海"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"上海市":"上海"}}}}

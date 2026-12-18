@@ -1,0 +1,1 @@
+{"text":"bin blue at k zero now","facts":{"action":"bin","color":"blue","letter":"k","digit":"0"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"zero":"0"}}}}

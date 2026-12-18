@@ -1,0 +1,1 @@
+{"text":"place green with d four again","facts":{"action":"place","color":"green","letter":"d","digit":"4"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"four":"4"}}}}

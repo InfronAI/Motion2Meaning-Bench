@@ -1,0 +1,1 @@
+{"text":"lay red by e four soon","facts":{"action":"lay","color":"red","letter":"e","digit":"4"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"four":"4"}}}}

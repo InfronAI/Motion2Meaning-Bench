@@ -1,0 +1,1 @@
+{"text":"博士","facts":{"meaning":"博士"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"博":"博士"}}}}

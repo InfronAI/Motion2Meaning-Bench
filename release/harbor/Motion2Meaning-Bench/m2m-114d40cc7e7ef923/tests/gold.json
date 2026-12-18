@@ -1,0 +1,1 @@
+{"text":"朋友","facts":{"meaning":"朋友"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"好友":"朋友"}}}}

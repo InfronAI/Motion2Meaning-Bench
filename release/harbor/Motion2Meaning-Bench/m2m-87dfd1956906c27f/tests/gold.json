@@ -1,0 +1,1 @@
+{"text":"大学","facts":{"meaning":"大学"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"大學":"大学"}}}}

@@ -1,0 +1,1 @@
+{"text":"手掌靠近镜头","facts":{"action":"推拉","direction":"靠近"},"target":"direction","rules":{"slots":["action","direction"]}}

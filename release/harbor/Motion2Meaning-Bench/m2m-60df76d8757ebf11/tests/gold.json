@@ -1,0 +1,1 @@
+{"text":"汽车排出尾气","facts":{"action":"排出"},"target":"action","rules":{"slots":["action"],"aliases":{"action":{"排":"排出"}}}}

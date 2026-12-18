@@ -1,0 +1,1 @@
+{"text":"员工询问老板","facts":{"action":"询问"},"target":"action","rules":{"slots":["action"]}}

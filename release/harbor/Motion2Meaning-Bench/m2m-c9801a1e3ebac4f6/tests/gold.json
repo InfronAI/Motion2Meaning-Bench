@@ -1,0 +1,1 @@
+{"text":"借","facts":{"meaning":"借"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"借用":"借","借入":"借","借出":"借"}}}}

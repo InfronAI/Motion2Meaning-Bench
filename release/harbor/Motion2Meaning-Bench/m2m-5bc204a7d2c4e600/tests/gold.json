@@ -1,0 +1,1 @@
+{"text":"晚上","facts":{"meaning":"晚上"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"夜晚":"晚上","晚间":"晚上","夜间":"晚上"}}}}

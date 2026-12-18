@@ -1,0 +1,1 @@
+{"text":"set green by c seven again","facts":{"action":"set","color":"green","letter":"c","digit":"7"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"seven":"7"}}}}

@@ -1,0 +1,1 @@
+{"text":"出事","facts":{"meaning":"出事"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"出事故":"出事","发生事故":"出事"}}}}

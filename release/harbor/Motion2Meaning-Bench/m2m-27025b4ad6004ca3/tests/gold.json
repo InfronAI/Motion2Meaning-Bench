@@ -1,0 +1,1 @@
+{"text":"喝","facts":{"meaning":"喝"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"喝水":"喝","饮用":"喝","飲用":"喝"}}}}

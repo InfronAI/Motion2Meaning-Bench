@@ -1,0 +1,1 @@
+{"text":"东方","facts":{"meaning":"东方"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"东边":"东方","东":"东方","東方":"东方"}}}}

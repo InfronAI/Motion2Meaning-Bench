@@ -1,0 +1,1 @@
+{"text":"停止","facts":{"meaning":"停止"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"停":"停止","停下":"停止","停下來":"停止","停下来":"停止"}}}}

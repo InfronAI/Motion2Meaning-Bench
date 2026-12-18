@@ -1,0 +1,1 @@
+{"text":"place red with x five now","facts":{"action":"place","color":"red","letter":"x","digit":"5"},"target":"digit","rules":{"slots":["action","color","letter","digit"],"aliases":{"digit":{"five":"5"}}}}

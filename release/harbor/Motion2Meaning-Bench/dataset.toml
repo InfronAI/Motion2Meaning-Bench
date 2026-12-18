@@ -1,0 +1,2920 @@
+[dataset]
+name = "infronai/Motion2Meaning-Bench"
+version = "0.5.0-en.1"
+description = "Read silent videos and distinguish closely related messages."
+authors = []
+keywords = [ "video", "visual-speech", "sign-language", "gesture", "handwriting", "paired-evaluation",]
+
+[[tasks]]
+name = "infronai/m2m-035be8bc56e31570"
+digest = "sha256:46e6db45828f663177f5abe3dbd86fc4f9591928ae39a6e6d64ca4db6092ac4b"
+
+[[tasks]]
+name = "infronai/m2m-146705d9502c43df"
+digest = "sha256:ad1382c6a2cf6eb69b3f6773c7542b70b94e5823a7506f76abec09c38eb8e4c6"
+
+[[tasks]]
+name = "infronai/m2m-3422d47c54a19202"
+digest = "sha256:dbafa033b74b59e8511f1f71d18c897fd27353b84f4b75a95fdf64da5e742f62"
+
+[[tasks]]
+name = "infronai/m2m-53df37b408b17b4f"
+digest = "sha256:cac5f750374c5c0245858de59c8239634c0721751dac9368ac21594d25149c13"
+
+[[tasks]]
+name = "infronai/m2m-90149357ebe934aa"
+digest = "sha256:f7805e047bf40c666789fad89facc6d2cff7603aa012101b85fe1fc3112fa643"
+
+[[tasks]]
+name = "infronai/m2m-9681a8ecae0e0396"
+digest = "sha256:39861f74df3581bc1265fcdaac4d8a6fb04d54693635311ffef174220994501f"
+
+[[tasks]]
+name = "infronai/m2m-a2afb2a03b934c1a"
+digest = "sha256:c148f9e71debc897b2fb729585d737b6f89ef961fcf8158a7bf2f7d048a0e525"
+
+[[tasks]]
+name = "infronai/m2m-a6a1c34e0ee184d9"
+digest = "sha256:3487ae0985c1662517c020c16ae7d2ea8f2b6cdf7efa551de02980d76d7d7d11"
+
+[[tasks]]
+name = "infronai/m2m-bb9bc3ab0e42c702"
+digest = "sha256:ec24a858e1038328f4bbe0ce4798982d38d86453360675cf79b5646a33bc53d8"
+
+[[tasks]]
+name = "infronai/m2m-f34ac53637e9b6a9"
+digest = "sha256:8e6039efb72f078122d4fcba272bf9d752192e5629d36d858897aad0710f2e5a"
+
+[[tasks]]
+name = "infronai/m2m-f8cf86a9a9804679"
+digest = "sha256:c485bdb4b66279de3b05ea3d08fed78a1c715408f5c7eb5b427fdcec26e95066"
+
+[[tasks]]
+name = "infronai/m2m-fe3012acf5467c9e"
+digest = "sha256:5ed4c07d39e81e86b8d9cc0f949b2cae86171aae62e4fe469bc1c1b274bd3277"
+
+[[tasks]]
+name = "infronai/m2m-382a888edc311144"
+digest = "sha256:f7320e765522dfc5adbfc36b79eb9c46a293d72e2b4af181bf57ca1fc5cad29e"
+
+[[tasks]]
+name = "infronai/m2m-690d630a9a67cb97"
+digest = "sha256:4a2ca35558d9296b2a78cfcb01ae749c8b3f2add6deab8cd177d99e6a64535cd"
+
+[[tasks]]
+name = "infronai/m2m-71277aa242c98105"
+digest = "sha256:157fc9acbb70f1121cee8848b6df5c67febb28ed4ec7bfd14e682ce6a43c4e2e"
+
+[[tasks]]
+name = "infronai/m2m-9910b773e26afcdd"
+digest = "sha256:099a07f6fa68e860de2e6bf9e0dcd25a968579a6fd56c6c11704c4ce3f5dc8f0"
+
+[[tasks]]
+name = "infronai/m2m-9fc439bb2e1a532c"
+digest = "sha256:541e919dad9fe568b03476f9f083075665ca50462bc22d2645cee4261d1dee6e"
+
+[[tasks]]
+name = "infronai/m2m-ab9321623e0c3dbd"
+digest = "sha256:f6c20abf37ec79e4744d79c7ce281582dd58e8936055426589020d1dfef7cb61"
+
+[[tasks]]
+name = "infronai/m2m-b2e01d07bc438b24"
+digest = "sha256:99e756cd9e29f693e9f427385e9f8f2ff881e361f3fac338dc0ece1c0aae9501"
+
+[[tasks]]
+name = "infronai/m2m-cf46a78162a9026b"
+digest = "sha256:d1f871454a5b508acfd7694444f5ee51617f642e6bf3ed7d302168e50676841b"
+
+[[tasks]]
+name = "infronai/m2m-d8c435e0a80a475b"
+digest = "sha256:3d7f436efdebf41308c62a4d39ef724e244feafc8318a57923209f64fd66ccd2"
+
+[[tasks]]
+name = "infronai/m2m-db95565ea37cf525"
+digest = "sha256:7af5c066b964a96a6b09bc6cd777d419b90cc992bf3f7b65a92de7928744adaa"
+
+[[tasks]]
+name = "infronai/m2m-e32ef12d5a96e46a"
+digest = "sha256:c516b6055af4c97782f73d881865753f2d4524b63d295e268d81f766b13ac18a"
+
+[[tasks]]
+name = "infronai/m2m-e54e96fbac41b634"
+digest = "sha256:f11759e74adb8049cb7eb0b8521148e47f35f46cf88dd008bf7051e7e94182f0"
+
+[[tasks]]
+name = "infronai/m2m-136eef52896a4ea5"
+digest = "sha256:8f558899afd3697b536c434ce6feb47b8e7dab6b7507bdad316bd5696e6a5979"
+
+[[tasks]]
+name = "infronai/m2m-199f97540a043d37"
+digest = "sha256:0f1d932d1e0e169ea867a03c64d82b8d36bd110bad1e6caf6feaa8477ac97577"
+
+[[tasks]]
+name = "infronai/m2m-2ae382ab16ef6f54"
+digest = "sha256:383917a5bc90110ddbf4778ce9b4c82b038b6492d2b43c82318ff0bd441e1f5d"
+
+[[tasks]]
+name = "infronai/m2m-300699f9fabb0fa7"
+digest = "sha256:86d2b77dd505cb6885be35b4490c376f7925574c4ddcd9e455de63294d6d8378"
+
+[[tasks]]
+name = "infronai/m2m-3446f73790a28b07"
+digest = "sha256:facab0a2266e79b93ea92a762c3282a31f5180afd8790a8acbeef853f8935427"
+
+[[tasks]]
+name = "infronai/m2m-5428e4b496a992da"
+digest = "sha256:3a52b4e2270a073f4bdc710f9a20282fa8c20be9608d0923409ab38231e72e4c"
+
+[[tasks]]
+name = "infronai/m2m-5e3970e550abf0ae"
+digest = "sha256:1da7e47f187ed5fd0bd2d04c9e9dfcfa21fff43e0ced669bc4feda71e8af36f6"
+
+[[tasks]]
+name = "infronai/m2m-8622d751c6113d95"
+digest = "sha256:c3c0b61ad183daded96e6a0c7ff45205cffab389a47f641ac3dbbc5368021625"
+
+[[tasks]]
+name = "infronai/m2m-8d83c68de9e1980c"
+digest = "sha256:d161d001f22a283c75c26cc1c14b4895494a743bd7df9a116f1999cde5269f9a"
+
+[[tasks]]
+name = "infronai/m2m-90a81ad0f3fc5e8d"
+digest = "sha256:18e37f75c3e207484102b4a5e8afc4b8c66d8e5f9f1d0280ffc4fd65ce8af2ad"
+
+[[tasks]]
+name = "infronai/m2m-9cc84ac2ee2f2cd0"
+digest = "sha256:bc6a60a532714f508c20cc95bd69c564c9c674991d47e4e4f9bd679d3e57cdf7"
+
+[[tasks]]
+name = "infronai/m2m-9fbe4af27ca32c0b"
+digest = "sha256:dc6fa7f9586cd06d68a815f1869e59ea8df142ae2eb58d5af08213b5aba0893e"
+
+[[tasks]]
+name = "infronai/m2m-bb09fbcd10b79808"
+digest = "sha256:a712606314c1bc60d205bee44e1e87ca69f546109d93ad759850245e3dd4bdbd"
+
+[[tasks]]
+name = "infronai/m2m-bede47fb8ee2d583"
+digest = "sha256:b5ff20e3c387590b59e89f3b509cbaf130d132e46730372f229e204d92a0799b"
+
+[[tasks]]
+name = "infronai/m2m-bf37a85c3d90af59"
+digest = "sha256:d91debe523e1505d9ac1ae3fb9ea3584e795acbe780d77d76e31ffbf5571da4f"
+
+[[tasks]]
+name = "infronai/m2m-c56ab78e70e956a1"
+digest = "sha256:743c723ffd1f2571eb82c062218cd29b63bd803587b52ec5c207a969b264a989"
+
+[[tasks]]
+name = "infronai/m2m-c9801a1e3ebac4f6"
+digest = "sha256:9c5153da5497596138e35ee0ee42115772546b146aeafca671bdcf19f617d6bb"
+
+[[tasks]]
+name = "infronai/m2m-d50ab7ad66a309e3"
+digest = "sha256:663f13208f12a2e7fa1979618e835e73a231f8acfd76ffd41b2765606dd83151"
+
+[[tasks]]
+name = "infronai/m2m-dd2ea6de2a3ae606"
+digest = "sha256:40868ac3e779994c7db9d2dc67d87573db43471220dc7c0cb8e43236252a4a50"
+
+[[tasks]]
+name = "infronai/m2m-f66fa78aa754754b"
+digest = "sha256:ea998c17ab349c97d2a22d0054edb7a96e05da7a5b45344b278cb6f54a7a53f9"
+
+[[tasks]]
+name = "infronai/m2m-0cf0335921b10141"
+digest = "sha256:6f5f88d0d80c65bee495525b71cf8f9e3e45ffc88193c60252a74cc061a72fca"
+
+[[tasks]]
+name = "infronai/m2m-0f42e886a6c9888c"
+digest = "sha256:fa06c31040ba76b9ad99c9e6a6abd4e4764a21cf67c97d5ae780bc0e845f8525"
+
+[[tasks]]
+name = "infronai/m2m-134b541be6a11275"
+digest = "sha256:b22c972a98c7cfbaf4dd73075ef7c853995e33ac56f163feec2e1dc9a8d5761c"
+
+[[tasks]]
+name = "infronai/m2m-1f3162ae503254e5"
+digest = "sha256:8c0ad981fbf8b9f2f14d74ada94bff4965c37a4f43f948b72f19143dea4a2aae"
+
+[[tasks]]
+name = "infronai/m2m-26de1a0742128d6a"
+digest = "sha256:784f235450977916b7a0768c8288d6cf5e10a3f98f998aba6c9f7651c74032c5"
+
+[[tasks]]
+name = "infronai/m2m-2b3228e7e19dc1d9"
+digest = "sha256:80e3b8d6d79a9988d5f7b81f20f7f8bcfb7407a390a650556eb015777e6d6917"
+
+[[tasks]]
+name = "infronai/m2m-2beefc5bdf7359b5"
+digest = "sha256:7a71a73bc7de09785fc2ddfc898ff5cb767bd52f953a89bbfc5d1bd03224ac6b"
+
+[[tasks]]
+name = "infronai/m2m-30c582541301f670"
+digest = "sha256:0baea3ede2930a8bed27590f16494edbfaa5fea51e1d93726dcd7579fc02f907"
+
+[[tasks]]
+name = "infronai/m2m-342f4fdf06db18a7"
+digest = "sha256:9301e51084f3f512a4969cda0c4db62bd5911ad70f2cecadf51c03721801ae37"
+
+[[tasks]]
+name = "infronai/m2m-3530752fdf88b77b"
+digest = "sha256:2e67c695fe71df97c5d5cdb661381cb66dd20665026cf395f13858f69382fb06"
+
+[[tasks]]
+name = "infronai/m2m-3b1fe402132d49b5"
+digest = "sha256:279b92d7c79ce695c39708d7ce11c4b364e250f0d116a0cce2a6fe84a56cbca9"
+
+[[tasks]]
+name = "infronai/m2m-3c26bc7c6787ec0b"
+digest = "sha256:d15a7a7d351fff040dfb7259d688fb83e79419f71a9748223a64d1a0548f7f5f"
+
+[[tasks]]
+name = "infronai/m2m-3dac4389eafcc47a"
+digest = "sha256:20c576c08e8f1ca23e17038bd5196ca58cca7d9cbc17db19c5f8ad6fc7c92653"
+
+[[tasks]]
+name = "infronai/m2m-4847e798a892dfd8"
+digest = "sha256:afa0712b52b9f12fc069a93e20a6a75088d7762b47114197747b26663740e488"
+
+[[tasks]]
+name = "infronai/m2m-4bbc6637b5b71d93"
+digest = "sha256:b9e2d0593250bd9ccef8e50f0fdbf9cf0247d20f3010a0a25fe3fc65321344f4"
+
+[[tasks]]
+name = "infronai/m2m-4be779b2942fd369"
+digest = "sha256:73fb911ad15a7843d7a7e1deb6ee3f07585c0d40ddd59d18e1af6150ceb396f7"
+
+[[tasks]]
+name = "infronai/m2m-4c78f75c63cc0822"
+digest = "sha256:6c560a23b7b0f97cb8271e5b1e69602d1041c0bfdedb6b2b02abd987dc06813e"
+
+[[tasks]]
+name = "infronai/m2m-69f7e85612053edb"
+digest = "sha256:8d89ba10ae9dbd316a8761b6786ac4e689644cbf02b3035bfe7485362c381662"
+
+[[tasks]]
+name = "infronai/m2m-70838e7ec64266e0"
+digest = "sha256:604c31059c9b4b7c0de0ae4bd2ba1ba832d3213c3c5cd2a093f810b3379adf83"
+
+[[tasks]]
+name = "infronai/m2m-71a8fa654d7ac2b1"
+digest = "sha256:196507865c64ab5ec43704683821ff63b3473f624034ea89770f30fcc8a64c31"
+
+[[tasks]]
+name = "infronai/m2m-7661ac493552bbba"
+digest = "sha256:43ebecf3bd6b74e040e01c8fd05dc12f57dc916ba79574d391b0c619047d2d83"
+
+[[tasks]]
+name = "infronai/m2m-8670c2cf0032cbc6"
+digest = "sha256:04c426474fd1e7b6523f89e5bb5ab67bc23b2d11d3ba6b512fd594897f2ca9c7"
+
+[[tasks]]
+name = "infronai/m2m-86aa080d0200a44b"
+digest = "sha256:58b2ff7a134071b701d02d9ce4f761f892382f171f5fe5889da7dc130ddc0ade"
+
+[[tasks]]
+name = "infronai/m2m-89395e976c106b9e"
+digest = "sha256:79f050dccf657861f3bdc16061e2ec8f12de6e570ea38652bd40e220a9217dbc"
+
+[[tasks]]
+name = "infronai/m2m-8e2a576d2c2209bb"
+digest = "sha256:3c2f1d6270180e7d31a6df6811761872b015a09985cbf5b1a9758d6efdcf3c95"
+
+[[tasks]]
+name = "infronai/m2m-94472c46357c9b9c"
+digest = "sha256:00a84d33b019adc50e8ba2a5b3c980508c6f160b7175c2c8260cd91c935f0351"
+
+[[tasks]]
+name = "infronai/m2m-9b696ced37c76cd3"
+digest = "sha256:2c7bd88ce17d3e05db77dd4c090010d0b44136d114b8428a9b2a715f32be0628"
+
+[[tasks]]
+name = "infronai/m2m-9e4dde859c27f7b8"
+digest = "sha256:6679dbf77363b6b868ecd4f57fc7947d393619d25a2fb04e7d1b3846013fa1c3"
+
+[[tasks]]
+name = "infronai/m2m-a14d8689e7c96901"
+digest = "sha256:deae34f9004e72d43250a99940554597a997d8ed230653e54b9ab412e60e7897"
+
+[[tasks]]
+name = "infronai/m2m-a606e7ddd6e0618f"
+digest = "sha256:8eebebd62a1576e0a0a1d7eb738b60f2945313d2257b0ad584b90b78dcba8b7a"
+
+[[tasks]]
+name = "infronai/m2m-a7dc69acedf0ac4d"
+digest = "sha256:69ae4c7e947161567fe1658035a2038ee47a1ee591d7de1d5ee318b77d5c2f41"
+
+[[tasks]]
+name = "infronai/m2m-a9c3dc6d63688769"
+digest = "sha256:c802ecf960a3f391e1c259ffb51af3c41fd1eeaceeb8d43d7e91fa57a963d5e7"
+
+[[tasks]]
+name = "infronai/m2m-b0743c07b7f8a35a"
+digest = "sha256:68be5c02911f1366b03fbcb789090270c625a42fe1ce20d7fc3778ddf0b06aff"
+
+[[tasks]]
+name = "infronai/m2m-b08f0a19e37965af"
+digest = "sha256:7bd1d0169667ce9639157a1fd541d54bff2d6cf4668b47f3bdc0558fb4e1aa3d"
+
+[[tasks]]
+name = "infronai/m2m-b3c8ef4f8f902d18"
+digest = "sha256:3e1eb00a7b0106dc59dd8cc960c8716fbd7b4308d4be25751d49acfcd0a72dc5"
+
+[[tasks]]
+name = "infronai/m2m-b96793afef84adc9"
+digest = "sha256:eb080ada6fcef6a2587878c389ccb4ea9642773eee1ca96105cd03e9abdefb61"
+
+[[tasks]]
+name = "infronai/m2m-c2b6aab8a2017ecc"
+digest = "sha256:328ab6d67b9f405ecd932ccad72ed07561d43e156860f7b2addbca93fd861b27"
+
+[[tasks]]
+name = "infronai/m2m-c5da96ece3a4a6b1"
+digest = "sha256:04005b658d1c087fee5b18a38f7bb5557dd68438327c4b4d73db9bb13ebab921"
+
+[[tasks]]
+name = "infronai/m2m-cfc8972fbf3bf1e1"
+digest = "sha256:3b963884098baa9d4e2a4a7fdf7565295b0b058f871e7b6c24d4f5e74898b51c"
+
+[[tasks]]
+name = "infronai/m2m-d72c8e072ad07af3"
+digest = "sha256:4d03b6f6257d98d073aafb7834d7960c281d999b771688b4dc7d3d5d56161635"
+
+[[tasks]]
+name = "infronai/m2m-e4c4bd8d413573f6"
+digest = "sha256:70973c7711045666284e3b309569b0569b92228e2844558060362f94c9460ecb"
+
+[[tasks]]
+name = "infronai/m2m-e5e599b81f72deff"
+digest = "sha256:828896228d3b057036d63d0ff75e5c8e341c5ca6c68a441f5540209db97c323e"
+
+[[tasks]]
+name = "infronai/m2m-eb1fe7f38c457666"
+digest = "sha256:eef42b019f67a572a0e65aabfc5a8513857608a3f869b93ccf4ecace0c9b0880"
+
+[[tasks]]
+name = "infronai/m2m-f124bcff8b986594"
+digest = "sha256:a712eb7bad13b613def9f4aa15c66f900c1b28b559391307cf57ed11ea5b7868"
+
+[[tasks]]
+name = "infronai/m2m-f2a06bce8e4d3dfd"
+digest = "sha256:a4e967a6caaf1538a464fc9e3cc5d432a0516a8a0bf02069e87d5aadeefd4b80"
+
+[[tasks]]
+name = "infronai/m2m-f2b3b0c858c04e58"
+digest = "sha256:b19e0e93cf1c919d001764ed96ee7a68587c9be00fa4086fe7beb3cb558fa83d"
+
+[[tasks]]
+name = "infronai/m2m-f307f58c18ba987e"
+digest = "sha256:89c712c43d7d28fa510c726273889042aeb69c5ce8635d202dc08053986a5986"
+
+[[tasks]]
+name = "infronai/m2m-f5eba14f69745e33"
+digest = "sha256:7c0679efff6c065a3fe141bc709dcd634f0bb089383722d1d9864f1d9b526a1f"
+
+[[tasks]]
+name = "infronai/m2m-04027aa8f2a3d0e8"
+digest = "sha256:fb13fe83085ee36544a57a235ebc396688b7939be5595a3636aab3103127f957"
+
+[[tasks]]
+name = "infronai/m2m-0dc535117b2b765e"
+digest = "sha256:9aa55c7ea3dbb30dfcc7b503e08b4253c39f2a0ae07f2b519a07aba46e443b93"
+
+[[tasks]]
+name = "infronai/m2m-2f4befcd81f595b1"
+digest = "sha256:234b73ac4bc83a9ccc768732142d66890ce83267a0f9303cbcb783e0800cc8bf"
+
+[[tasks]]
+name = "infronai/m2m-31c5f31edf7495ac"
+digest = "sha256:3c08453be83f131e2b70c0675861da7ad5094c9e411b057789d46aaaf237772e"
+
+[[tasks]]
+name = "infronai/m2m-39bfb9330c01d19e"
+digest = "sha256:2d24bb5b59483bc16dfca67e404c8a5aa47c21acc05595cc4409d29e290cdb9b"
+
+[[tasks]]
+name = "infronai/m2m-3ebccbf844873687"
+digest = "sha256:74fbbea8afb76b8c8cb08039852f06c68cfb7b416d1512df8b2661fadb7d3489"
+
+[[tasks]]
+name = "infronai/m2m-47e67717adf62289"
+digest = "sha256:7ef72644bc13ecb5b9dd5f4b7c16efc418b5424a91602768c008586a8928f9e7"
+
+[[tasks]]
+name = "infronai/m2m-531159eab1c15e45"
+digest = "sha256:e4062b46efe6bddaf4578051e896c7b2689e012e83002f69ceff76e2d4cc838c"
+
+[[tasks]]
+name = "infronai/m2m-55266f191cf0f0b8"
+digest = "sha256:b621b521409af9a2a7628aa98a576a0d34826af4ecb8c47b382a39cb90680966"
+
+[[tasks]]
+name = "infronai/m2m-6f5b77c626085c6b"
+digest = "sha256:c55e435368a7491e3dcd67c8ed9b86c0590671d6af49ee5a36a2542491efd09d"
+
+[[tasks]]
+name = "infronai/m2m-721246b6e6752096"
+digest = "sha256:5834fd0ce42adb29e0f5e21457399d66a241eb2bc87292dab05703a51274c01f"
+
+[[tasks]]
+name = "infronai/m2m-766532821163e965"
+digest = "sha256:27875ebb72c046ea73e8b86a3fc3ab5d962188f305f9f9e60e4ce65248553c1f"
+
+[[tasks]]
+name = "infronai/m2m-877d28f2c8135892"
+digest = "sha256:1a42891c4c7bd1d3c7898f7728b361e412d15390a1ae1fd24aadadc87be0bdbe"
+
+[[tasks]]
+name = "infronai/m2m-8aa02d42262e7990"
+digest = "sha256:1b80b6b71f37303a3c1cb793ccaea9b41a20e8f073c841c9846833234d9cb55b"
+
+[[tasks]]
+name = "infronai/m2m-8ed06b6e78d7a0fa"
+digest = "sha256:a33c2c7c028a0ddc574ad4b48faedb921c374bf6ddd60c72c80fe1b204f59b2f"
+
+[[tasks]]
+name = "infronai/m2m-a88c35386775bad6"
+digest = "sha256:9a8d24822d067984cc7c03a87ba80200f0759c547addfa88fd3ec58f429e98be"
+
+[[tasks]]
+name = "infronai/m2m-ae3f3fe0586ba437"
+digest = "sha256:f8c2f0fbe4ff606196d1c8a36007eaf2e7dfe9fd5b589042269a9872be694bce"
+
+[[tasks]]
+name = "infronai/m2m-b0e536272928909a"
+digest = "sha256:b346a3fe6bd39d4017b87f28877787457c521282b7e6c71f1164131a997aa37f"
+
+[[tasks]]
+name = "infronai/m2m-b70ddc39a8eedb74"
+digest = "sha256:d5dfa6495a843f3bfe94b2b0a1b70bd51b64a56a6a4afde303be36ef41a43cd1"
+
+[[tasks]]
+name = "infronai/m2m-c0d47ddd83c7b7bb"
+digest = "sha256:62f3deaf3cd12de846edd7db47b5aa521b453f68edcf2630d37daa6cc5704815"
+
+[[tasks]]
+name = "infronai/m2m-c35c00298dfde97e"
+digest = "sha256:12fa5c6a6845308455010d6d854b95dc23903963b32ec96e51dc679720ec6919"
+
+[[tasks]]
+name = "infronai/m2m-cadecb13c3b18e47"
+digest = "sha256:1e5264b7eb9e8cc64e16d2dd0c7ce14176f46fb29e1d544d42bda7cd991a73f0"
+
+[[tasks]]
+name = "infronai/m2m-ebd474c4a0f6de3a"
+digest = "sha256:ad55f59686d865c388d3e90d456d92d93bc05003654a9ed7fde2a5bc55d9955c"
+
+[[tasks]]
+name = "infronai/m2m-fe8fbe7117584ee6"
+digest = "sha256:75c4153d989678333fbf346f3a67f835095bb4d7be400351787e3063dbbc7854"
+
+[[tasks]]
+name = "infronai/m2m-16f0d1536e74ebd0"
+digest = "sha256:8101e834b13eaf51429d1ffced2f0768d04c740d0e9de72090eda6d2b845af64"
+
+[[tasks]]
+name = "infronai/m2m-1c6b69c2270c32c8"
+digest = "sha256:c78041a3bbaff97ffe168dfd0cdd043908c3f671ddf43fceb0fb79b9dd29ba5f"
+
+[[tasks]]
+name = "infronai/m2m-3941e4bebbbd4db6"
+digest = "sha256:25543adfb9ecefa1eda6dd66f59bad071a9d43da4055b57d2b48306b287f0737"
+
+[[tasks]]
+name = "infronai/m2m-3b6c5e2b6a052a24"
+digest = "sha256:80dd6e7abd31dadbd64da4f83b3d69e8971372fa1a61b114e8a2f0b6acf3a98f"
+
+[[tasks]]
+name = "infronai/m2m-7f9b6002f1816b99"
+digest = "sha256:c0d7d22f5d1a52fcdbdfca1303b8f21397eeb3afd8b2a87552202d7ddb754c02"
+
+[[tasks]]
+name = "infronai/m2m-82df0af87b8e04c2"
+digest = "sha256:f45bff7cd5f210e4ffe70f1778a6f2e544c81476e7bd902bd8c7709f79f4c6c6"
+
+[[tasks]]
+name = "infronai/m2m-a3efe7e5451c9165"
+digest = "sha256:eb8a67de5dea9c57417d00c33d023bc1f0c1d7154a05655018ca0c2a878dcfeb"
+
+[[tasks]]
+name = "infronai/m2m-b2829a151d64a599"
+digest = "sha256:81123f8f142d546201f16f2a64e120a3f695c57ef8c9406bf4fa384f9e8b882f"
+
+[[tasks]]
+name = "infronai/m2m-14dbb5aba5703514"
+digest = "sha256:ea32b1fe3a437da66d5efb7e8a81e541031e955b79ac5da1527f399435cbd12a"
+
+[[tasks]]
+name = "infronai/m2m-1a48d10a08b5e53c"
+digest = "sha256:8d90c9118a2d13e98515063e9068381e0d12b6f4dc2edf55ddcb98f01c6b6f1c"
+
+[[tasks]]
+name = "infronai/m2m-22febc5bd9fdb84a"
+digest = "sha256:8bc45e64adbb064568af438d2106e92a9723fb42444f8b107bc355413186c15a"
+
+[[tasks]]
+name = "infronai/m2m-49d6ded946d073f2"
+digest = "sha256:1d81355ce24dd435e258fda5f58162bafc08976f60eb94d262a21eddd623daee"
+
+[[tasks]]
+name = "infronai/m2m-4a483cd606495f8e"
+digest = "sha256:58b836a2641c49a42b20510409075508c9d2c7be7248f660469a29196f64be8c"
+
+[[tasks]]
+name = "infronai/m2m-625cba746ba2edbb"
+digest = "sha256:7cf0bb276e1cbd8b95dae47ab9f99470dedd478e08ca0256032eba49964e5883"
+
+[[tasks]]
+name = "infronai/m2m-78c16b4b842ea0a1"
+digest = "sha256:91c47102af3db98214ed46304c232812a81e46e66bc859ccf0906e5b2251bd6b"
+
+[[tasks]]
+name = "infronai/m2m-c207ada273115964"
+digest = "sha256:9b0421c4d6341e5459a9347dfcad9ce3ba2753efb74b6057d58ebcd9b88f023f"
+
+[[tasks]]
+name = "infronai/m2m-d16f71f0f15a8e7a"
+digest = "sha256:c00bd388ba93172219740fbaf1271e8eaca14ae50a9c72810265e8e4a6ebcd9d"
+
+[[tasks]]
+name = "infronai/m2m-d7a684d2b94d3fe0"
+digest = "sha256:06f99fe4959e270ce7dfb4cbba7142fe82a32a2e6cbb4dc96da575de9d2f6dd5"
+
+[[tasks]]
+name = "infronai/m2m-d949af6a98e8f40b"
+digest = "sha256:b943bc7a0f9ac39aacb78d4dd21fbc3a548d1cd1cd2620076ddd9bc7e862d424"
+
+[[tasks]]
+name = "infronai/m2m-df0a4282eff2e3c9"
+digest = "sha256:fe05e38d0623641d3157ccd12784f0e0272f7ac9e200897f425b3942ca4f283b"
+
+[[tasks]]
+name = "infronai/m2m-03eb4843fd6ae739"
+digest = "sha256:d1dffca77eb0d59fb14b16a939053eb11852f0c39f8021fa460d85dcd7677f34"
+
+[[tasks]]
+name = "infronai/m2m-1c1739d1528f0d12"
+digest = "sha256:c629e556e94568f64321c3600e4ff3925ae81d43a3786078c161d56fd8af1503"
+
+[[tasks]]
+name = "infronai/m2m-1dd50432581f629c"
+digest = "sha256:f7e07fd5979318cb5658a79861f4e1a01e420501f5dcf16246cd0ad42267da1d"
+
+[[tasks]]
+name = "infronai/m2m-2152365643669365"
+digest = "sha256:65af6966871c21116e3802be34b63d0daae73fca6d39b35e45e6099cffa4681e"
+
+[[tasks]]
+name = "infronai/m2m-48e89cb66726ecb3"
+digest = "sha256:b0a95953ea5c8b2e4e1e3706a0f596db76436997227dd9cd5f07d9b191b6ac0a"
+
+[[tasks]]
+name = "infronai/m2m-70731b7863bdd9a3"
+digest = "sha256:ce7788470d3c29708edad13228d728c416ad9774d34b8618f2a4706b0ce3532a"
+
+[[tasks]]
+name = "infronai/m2m-84b957630624489d"
+digest = "sha256:7884a575ffdbe52b14a8a4c23f3d20c175fca2732214f74f3b668f82118cdbf4"
+
+[[tasks]]
+name = "infronai/m2m-8dd7ec14acf5eabd"
+digest = "sha256:338700bd97fbb2fea19962cb8fb680fa0d21ffc41fba92f2880684206a00daa5"
+
+[[tasks]]
+name = "infronai/m2m-93d913fd2828fcb2"
+digest = "sha256:c1ba50d34fb262df04c9d7b88a2337e889bae68df4a33d7de8fbbfefd78c10a9"
+
+[[tasks]]
+name = "infronai/m2m-9b0748a395980d03"
+digest = "sha256:b41da91ea74f964e99028ab1a1b890aaf28511d54b34520ef6ba3f76e93c66cc"
+
+[[tasks]]
+name = "infronai/m2m-ae1888259a16e8c4"
+digest = "sha256:7f8e4ab485e0179ba07b2f7771d782b1f6a3c909a868c84ec61e9121aa25267e"
+
+[[tasks]]
+name = "infronai/m2m-b1183224283f28c3"
+digest = "sha256:42b1707747f6666e676c4415c9ad0e0028dc5b9b515d79d16e8d72c4ee30f816"
+
+[[tasks]]
+name = "infronai/m2m-b590c32bbfb1681b"
+digest = "sha256:996467e8ba106ca002f930d35ec09d7662cc3a26abd3ab0e3d5766f867ef5ef1"
+
+[[tasks]]
+name = "infronai/m2m-c1b1ed94ccc73963"
+digest = "sha256:3cb0ad0f1534f56274407281dd654306f35c72367cd7c1aee42a3cf8ef4c59b8"
+
+[[tasks]]
+name = "infronai/m2m-d53b6476122dbfbd"
+digest = "sha256:323a90cf0ae4b9ae3941c38f6bba9c1ff2bf5f09f2e3df5b7e10fda377e43f76"
+
+[[tasks]]
+name = "infronai/m2m-d786b44089943eef"
+digest = "sha256:bb4458035b48563c6a597e5f4a71f03ff15a732c909d246df7d7fcbe3fa29032"
+
+[[tasks]]
+name = "infronai/m2m-0b398e0075484bef"
+digest = "sha256:f5b6b006ffa21410c9c9718ef0ad8e9e517e6fbdf552ea16dc0e849b1de8594d"
+
+[[tasks]]
+name = "infronai/m2m-114d40cc7e7ef923"
+digest = "sha256:82c2b0bb2dc19d49c23e23814962dd8359ba61b3e748bc3498ee47686658f518"
+
+[[tasks]]
+name = "infronai/m2m-223b0be218ed6a0e"
+digest = "sha256:9c4b3f5663daad35d8833ba66616319244b524b3e56791a026ab2ee861c3f599"
+
+[[tasks]]
+name = "infronai/m2m-493ff59f311fba31"
+digest = "sha256:9e5f85c7fb4e87cbf88a37467de70c74c35c834b696636f45e9d2a383569b41e"
+
+[[tasks]]
+name = "infronai/m2m-6b8f30e826c07af2"
+digest = "sha256:bd6dc1b533fe3a15f044035f1e3f992ececf1f6e33a92fddd038152703c2684f"
+
+[[tasks]]
+name = "infronai/m2m-d9692deaa1c29809"
+digest = "sha256:cc8df8471e35a9b38db3a5c9aa11ff91fa5f5459c6d3ea13a7f4ab19d69dff63"
+
+[[tasks]]
+name = "infronai/m2m-e2482a0de9b7c17e"
+digest = "sha256:bae2c8cb018813b540547224a694d25697ad80d50039af3e8bdac0d42ebb954a"
+
+[[tasks]]
+name = "infronai/m2m-e4fe27bf30a205f5"
+digest = "sha256:2e828df745f40a2e80cfd69b03cb70bd18716986f4f6a85974efd9befd1415bd"
+
+[[tasks]]
+name = "infronai/m2m-098d10f9e847cb8c"
+digest = "sha256:e9b8342dbf65efbba39f13ce1f051321a3d72c804ef20cca670646109affde6b"
+
+[[tasks]]
+name = "infronai/m2m-101d67a0ecf86fdc"
+digest = "sha256:17246e14fae6f4daef8bffe4c19eeae4d52694b9052c8c46196dadacaeb31853"
+
+[[tasks]]
+name = "infronai/m2m-2398a9f4746bb111"
+digest = "sha256:24b09ddfbdd2f53b8a1a1618e57219d706f630e73233f4bb7d80efce2ed4e3dd"
+
+[[tasks]]
+name = "infronai/m2m-2e0f4ad9ced8ce6f"
+digest = "sha256:49a42994e99cfac7c378d08149b07b5fdf865ad1288cc53b8dbf8a8fd51f4702"
+
+[[tasks]]
+name = "infronai/m2m-2f0a5059756d6a1a"
+digest = "sha256:bbb58b03d93a5404dde3c032769dee0fa3b4a5baa505ad77c6023b189c16837d"
+
+[[tasks]]
+name = "infronai/m2m-31a7e2d697ef4538"
+digest = "sha256:6cd58c579b266188a1787810e65e18407560fc1721a71b6250c37d836f65677e"
+
+[[tasks]]
+name = "infronai/m2m-4e5196e1315972b0"
+digest = "sha256:95d67f9b7750c7c885a93e1899e7c3a84f8836abfa418f6edf5fd668967600f9"
+
+[[tasks]]
+name = "infronai/m2m-740812d7d397f697"
+digest = "sha256:a82a62e66b25564533a7eee5ddc3227fdcd6707941e0e533df00a3b249eefbe5"
+
+[[tasks]]
+name = "infronai/m2m-7731ba7ec61e8356"
+digest = "sha256:933d2be3f521047e31b5bd160af4c3a3a2f28a1745f6276c393c2401a5e0813d"
+
+[[tasks]]
+name = "infronai/m2m-7a97485e58bfb569"
+digest = "sha256:5db9202f4d2e2bcf731a4f5241896a2a18b7ef817f21e98c8dc1c208543031f6"
+
+[[tasks]]
+name = "infronai/m2m-95a307d1b173c3d6"
+digest = "sha256:9be6755e93af3a878a54194c6d6bbada64c78d3b1366d59473f044718aced508"
+
+[[tasks]]
+name = "infronai/m2m-abfb24a5be55ab4b"
+digest = "sha256:c9f08b3579e00b8ad8930519a0599885b1ef0d994bfc26772d47c2f538155672"
+
+[[tasks]]
+name = "infronai/m2m-ba009e39f69cb0e4"
+digest = "sha256:7adced29ef4f8bd566c1981a5c956ef6bc92bc285a66e0897b00bf3048ed0d9d"
+
+[[tasks]]
+name = "infronai/m2m-bacecfe447999ea3"
+digest = "sha256:cff960579e50eff9ea3922d467b7926df77cb38aefed829231f3319ffe3786f1"
+
+[[tasks]]
+name = "infronai/m2m-bb630f2e81bcdac0"
+digest = "sha256:59d56ef07d3705e0ef8d0f65e6a9eb20be571a8aa948b062ada66c65237b5a15"
+
+[[tasks]]
+name = "infronai/m2m-c224b36fe1c67fac"
+digest = "sha256:c0ac1a0908383fa4d11f2a2aba23bcf109d685945083f76224cd4f1915827aef"
+
+[[tasks]]
+name = "infronai/m2m-c50381d99c42ad72"
+digest = "sha256:f663e0c7ffbfe611600d479852edd42c6a2af4a01e73805ef1173f119c102966"
+
+[[tasks]]
+name = "infronai/m2m-d5f3131fd1d7157c"
+digest = "sha256:62ff9e65d20dde88d67306ebab5398eb694656d46d1efd70ec2f41fddf2e6a2d"
+
+[[tasks]]
+name = "infronai/m2m-d96aff5ce536ebb5"
+digest = "sha256:1b26ceedf9df076d4627af1a2cf634b613809884d0747ad474fa0c5426170e69"
+
+[[tasks]]
+name = "infronai/m2m-df3239f30de31cdb"
+digest = "sha256:7de3d9e2ea222776e2a1b5ce97c0808b7a7167506baabfe637dfd954588f49b6"
+
+[[tasks]]
+name = "infronai/m2m-ea25bbb1b0446617"
+digest = "sha256:a90be6674c97f8b981524fc569f98451a6a484dd0aec82bec627401f93db3e67"
+
+[[tasks]]
+name = "infronai/m2m-f7e7bae8873441f4"
+digest = "sha256:01841e6bf816c33a40f6079bcba90a3a2772850c299b7bb01903f1af03a8c557"
+
+[[tasks]]
+name = "infronai/m2m-f8ae966497e785f6"
+digest = "sha256:dbf2c352af19fa05b5d40243ae33bd36fc4d4904242a6586c70c8f60b4fc91b0"
+
+[[tasks]]
+name = "infronai/m2m-f8f2bf130771aa2a"
+digest = "sha256:7371e17ebb3a5ea8ee1963c9dcee96d29600cc3aa1b89934369c7b96e3936ac0"
+
+[[tasks]]
+name = "infronai/m2m-071e7661225ba4a9"
+digest = "sha256:87eded205566091a8e22891f022604a0dc80f15a10e78ed64b241ee3e1793aeb"
+
+[[tasks]]
+name = "infronai/m2m-2008aea8f7827a2c"
+digest = "sha256:817a4276c702b0df184e94d9ba386c35bc04fc45b94ceb30e402bcdfa0e69e61"
+
+[[tasks]]
+name = "infronai/m2m-342aa906faf35c50"
+digest = "sha256:1e1d1f455386248071ffe0bfd161761913addb90322a7d8cdb818bcc658dc69b"
+
+[[tasks]]
+name = "infronai/m2m-683ce0674ef02bfe"
+digest = "sha256:5819a6ffde5e7f3a8d1ded356015d5f3a3fda42c8e3778e6b9ab05c65c8e0824"
+
+[[tasks]]
+name = "infronai/m2m-6c5b11678c4bf15d"
+digest = "sha256:7b1d02288ed94455ced32cb5d010e7a91b39e9bf203f2932c60bec3c888e3ea1"
+
+[[tasks]]
+name = "infronai/m2m-8052291deac65fe5"
+digest = "sha256:7ec6c1246e79357c8426ed0e0a51d1dbd5fce22c5a4225418ebcd1f11d532816"
+
+[[tasks]]
+name = "infronai/m2m-93128de0ad870565"
+digest = "sha256:3b6db8e56a3cef816615a046753cef8af2e511f4307d6fe186c3480d8b155f3e"
+
+[[tasks]]
+name = "infronai/m2m-9ea607b18dd0065d"
+digest = "sha256:dccb9619cb209ab6f1b5fb89b4b2ee50f72562d90ba743df3ef30225639625dc"
+
+[[tasks]]
+name = "infronai/m2m-a2bdbf64453bc283"
+digest = "sha256:aeeb82f4ef6e9ab99a3e16f0f7b82432e880ae4a676ebce42348a5c9666b0a56"
+
+[[tasks]]
+name = "infronai/m2m-bbc4e0f47d5312c2"
+digest = "sha256:34511b2bf5175cf4738b202389de694e8de5163dac404ec7fbf0d7f937a76624"
+
+[[tasks]]
+name = "infronai/m2m-ed98eb1ffba0bec2"
+digest = "sha256:0d8be8afefc3f9fdccc4f6572a120edba6301e49d6e8c4e601047eacdb300cc1"
+
+[[tasks]]
+name = "infronai/m2m-fded4c3ca423d43c"
+digest = "sha256:51a093633ad877f0a81aaee71984fbe4a3bd2fecb4a1b1e440c01c88967fe042"
+
+[[tasks]]
+name = "infronai/m2m-0274b29d4b3824fe"
+digest = "sha256:e5e44dd4555f9bb8f4cefac31343d2781abae3fa72c40a03143832219c741add"
+
+[[tasks]]
+name = "infronai/m2m-0e2f4bc8c4088808"
+digest = "sha256:ed22d7bc82df224645e9fe5a5fbd3007ee655aecf3a803f366b37d53720b28e7"
+
+[[tasks]]
+name = "infronai/m2m-114ae4024ebfb849"
+digest = "sha256:6517f54e10df7879a96fdf8aa8b604b710efa0c9b7f549ad1cfd815f5508d0c6"
+
+[[tasks]]
+name = "infronai/m2m-17974714bc451e18"
+digest = "sha256:ec878b6d57c02ff8c0e0cfdb3aacc7ded1154e8a1b650cab3af0dbad4af59684"
+
+[[tasks]]
+name = "infronai/m2m-194ef4ef2986d3ac"
+digest = "sha256:92c1dac44521bab54bae2bae97936a89d9229f916acb348e15644de0499dddb9"
+
+[[tasks]]
+name = "infronai/m2m-23b3243067b0e849"
+digest = "sha256:43fff2f95eb74f509ada6c202222f12283527090562cc44fa96e4cafb4cf8e68"
+
+[[tasks]]
+name = "infronai/m2m-279e3e3232b882ee"
+digest = "sha256:061027d9eb9d07a298f800e68803ff6765e2ae30225045a24d91679c2140d86f"
+
+[[tasks]]
+name = "infronai/m2m-3358ce5a80338c8c"
+digest = "sha256:faae656941666b1714039a29e4d0b233bb9bf70d93927ea5f4e3626b18d8ae34"
+
+[[tasks]]
+name = "infronai/m2m-351ee5655a6525ea"
+digest = "sha256:8e16c388b30ddc056828283b62381530ed607e4607186bc134287c1d726eb305"
+
+[[tasks]]
+name = "infronai/m2m-39ecdeff88dc3e3a"
+digest = "sha256:6ec54be16505b9cb905045f8dbefe878e5421094a96b66f572cc9a456f7bbfb6"
+
+[[tasks]]
+name = "infronai/m2m-409929427c874846"
+digest = "sha256:5c3888927a5b6faa7ddf5b59eb19ff5511afaa37d153ed9dee39827f0370cbec"
+
+[[tasks]]
+name = "infronai/m2m-47acf48aa3e5d4f0"
+digest = "sha256:304efa2f67cae850262718d436bbe120828d304d9b7e3d33a9e9e039057afa44"
+
+[[tasks]]
+name = "infronai/m2m-4a275d82ce04190e"
+digest = "sha256:610f82796524d5c00ef9469bc76d1a60bfecbd98a5b32ac4739c6dcc7496d2d3"
+
+[[tasks]]
+name = "infronai/m2m-4cacf4990ac59945"
+digest = "sha256:6082a270b6ba468836f8193f026519624320a36cb6bb46636b8eee61cca894df"
+
+[[tasks]]
+name = "infronai/m2m-52bd97c5c7387125"
+digest = "sha256:58b850a6036d4b7a9b944f5979637d2037762c5a097efedede67b006a87d2e04"
+
+[[tasks]]
+name = "infronai/m2m-53ea70cb8b617b4a"
+digest = "sha256:167dc2bcd68b0901096ddb7c16196f69f54f5af7028edac6f60c4bbf6897d4f2"
+
+[[tasks]]
+name = "infronai/m2m-54a72e315688798e"
+digest = "sha256:5c0ca0179fecf64b2c3f4a23552fcd6c483519d112c04739104f1ab4515fc64a"
+
+[[tasks]]
+name = "infronai/m2m-7599eba9365f06b0"
+digest = "sha256:e23b519a58c7acf7953babbbd34e9e20e557de3d9ef6f12e357d243bc3170f92"
+
+[[tasks]]
+name = "infronai/m2m-7fc2bab37c729f66"
+digest = "sha256:36f30bef13129ae8e2a3e919beec222eb6c6c757c701ad8e02e65e0d489b5c1d"
+
+[[tasks]]
+name = "infronai/m2m-90881d926e6924b3"
+digest = "sha256:068641c82dbbe6542e6056b8ea8b4001156aaf8b186278b78d8bb29fa7debefc"
+
+[[tasks]]
+name = "infronai/m2m-971e5170132f7546"
+digest = "sha256:e5dcec0d02793146259b6a20bb3dba0be1f1c7cba6071e4727c8de1c0cdd5d88"
+
+[[tasks]]
+name = "infronai/m2m-9c4b44b5933af245"
+digest = "sha256:161932b7a13bcaa6ac9d3b45f0d4f3b0b678575b0cee9d14d6dc7dc8e94495db"
+
+[[tasks]]
+name = "infronai/m2m-a0fa41bd93923bb5"
+digest = "sha256:10c9a147bba8eebb5870bf1cc02622d2e94b98f6257a6a138a4d0357bd460e44"
+
+[[tasks]]
+name = "infronai/m2m-a16bad208118e167"
+digest = "sha256:1a468315179e13a5e9d4a576cf4f9a8e0f5aa623970c1fb28d00db68718b70a5"
+
+[[tasks]]
+name = "infronai/m2m-aeeeddf1a7e955fe"
+digest = "sha256:6a676cf6c7ead59a6a2214471981c4d21a8d08c4c020fcae97fea77b81e4382f"
+
+[[tasks]]
+name = "infronai/m2m-b521da0f73b4aac0"
+digest = "sha256:ec1503c56077032a9e09b3e9e671abcbbe4dcacb3a5be3b3a5e1dd09391b8b2a"
+
+[[tasks]]
+name = "infronai/m2m-b7d5a8f745e7e952"
+digest = "sha256:ea84ec848c77f4117f03863febbb40007d3ddf6c643d6a1a1e67e54651975892"
+
+[[tasks]]
+name = "infronai/m2m-bbff79e98b6b2258"
+digest = "sha256:53dc0b70e3528e9013e8a95421070f776ec03f8c52c39fa2911373ad7d24b9f1"
+
+[[tasks]]
+name = "infronai/m2m-c26705adb6bd0c0c"
+digest = "sha256:4c9e801baadcfc79759a3993b2af0cb6ad888ffac3b56b8811c3395df650b316"
+
+[[tasks]]
+name = "infronai/m2m-c8335f40430c184f"
+digest = "sha256:d02b078a100f60700983cdccab4e53802391c36cfd67409caa30f44bfc75e9b3"
+
+[[tasks]]
+name = "infronai/m2m-d187f17bce4ec4e2"
+digest = "sha256:e756e436152ef155a06d1cc840e9b8bfa51f3cde79ba5523753f51a0707d5eeb"
+
+[[tasks]]
+name = "infronai/m2m-d3535c280395a82e"
+digest = "sha256:41d53d9b167868efb593aa70a58c4db67dc70d63e0a2bf2d79d7f16e60aa3ece"
+
+[[tasks]]
+name = "infronai/m2m-da4c4e114b7ff035"
+digest = "sha256:97647d2585d55796bdef45717618386feea38ec611e6a45cd107387df82318eb"
+
+[[tasks]]
+name = "infronai/m2m-dc551ccea02e4e42"
+digest = "sha256:0a01b0acaa7467449f75c21909d086bb06d1cfd4c238caf3143179377a14147c"
+
+[[tasks]]
+name = "infronai/m2m-ed0e059e8d258c72"
+digest = "sha256:837f703af49693fa1f1cbc7709782bb9a0095ee70ea85a7450e9cfa0e8181f48"
+
+[[tasks]]
+name = "infronai/m2m-fa513d48c52e195c"
+digest = "sha256:9ad87a54af6c5b0c1357d04943f91a1d94ae1d6aa7654cf21876c4468438f1ba"
+
+[[tasks]]
+name = "infronai/m2m-0429cb7f980ffeab"
+digest = "sha256:f33c77ff85f3cbe72858e9ebe5a4d4d6a978068f6b46ab9ba5118501073261c0"
+
+[[tasks]]
+name = "infronai/m2m-05fa9f6377fd8c68"
+digest = "sha256:13da51f847bb8f0ebdb78861fc5e4655436cdf76d54fb85865e5c475e5ac1cad"
+
+[[tasks]]
+name = "infronai/m2m-075e7c905f49e13c"
+digest = "sha256:9c01d5fd9fb95779a8097dd477fa84d8f40329047b7b3e5e8882de9ea13a924c"
+
+[[tasks]]
+name = "infronai/m2m-187c52a88e8615dc"
+digest = "sha256:2bd2e56333674ca81157461464ec3965b03202efaf1064ab9b6e39b618eff308"
+
+[[tasks]]
+name = "infronai/m2m-1acc4721763338c6"
+digest = "sha256:f131d7ce0408e9ee920c4bdf4887fb93858d7a78d055a3022891559fefbc865f"
+
+[[tasks]]
+name = "infronai/m2m-1ca54bd16c6911bf"
+digest = "sha256:e071801ffce639b5d1a68590ac2babcc6eeada9276daf844a8bb0fb918a61512"
+
+[[tasks]]
+name = "infronai/m2m-1cf711ba2c48d559"
+digest = "sha256:e90046f282088cbad0cde428032b5403c4311344625c1a304d685e9d0db18bd4"
+
+[[tasks]]
+name = "infronai/m2m-28bc3e6460b958ab"
+digest = "sha256:dc01b823dff0f709c118ff1e4c303de2b839b20fcd2cafc39f3b669eb1fa8494"
+
+[[tasks]]
+name = "infronai/m2m-2cd52295a3a24283"
+digest = "sha256:cf427aafe64ec09959800f3ecfe385b0b4d1e24d49389698e3df930442b325dc"
+
+[[tasks]]
+name = "infronai/m2m-2ddf3647a2c4f9a0"
+digest = "sha256:2859ed8df9bdbaabd8fe17e0488bc8a910eb42daeadfbf59bacabd69f71ef312"
+
+[[tasks]]
+name = "infronai/m2m-3ffc40032f0d0ee3"
+digest = "sha256:6b3817e25d3d79984aa072d17a8c38d271bfa674da5995799fdf84b57ea2dd92"
+
+[[tasks]]
+name = "infronai/m2m-45cfb00a32921cbf"
+digest = "sha256:14b2c029333ff3907ceaa8b65e1ba368ac3e601139e4ad8149fe56080433e0b8"
+
+[[tasks]]
+name = "infronai/m2m-4766b86214f07159"
+digest = "sha256:e513f4653be35c8fa5dc405c069f74f82f475b5064f02b283b69638185a06e3f"
+
+[[tasks]]
+name = "infronai/m2m-479389ee2f10f5cb"
+digest = "sha256:0cdbfce7a0cde0b30102e17b5d797ed6d2d2cba19d221bb2da8c109f5acc9618"
+
+[[tasks]]
+name = "infronai/m2m-4adcfaae128ce0c0"
+digest = "sha256:fbf6437b8f4fa0022f28e4cb03e2c66a1928ca5abd2181d20159a10cbff0bc8e"
+
+[[tasks]]
+name = "infronai/m2m-591544bad0551ba7"
+digest = "sha256:7c6150110f97c77818cb86f5b6bf38f8ca15adb949016af42f15a8c272780c32"
+
+[[tasks]]
+name = "infronai/m2m-59c3e70704d5d206"
+digest = "sha256:b9eb5986257aec1df647376597078af71e512f7a863207a99847487e60be114b"
+
+[[tasks]]
+name = "infronai/m2m-693a1907898a74fb"
+digest = "sha256:98211068484633d84fd7bdd3a4311ddda201ca8dc23530424fff2517e160bee6"
+
+[[tasks]]
+name = "infronai/m2m-70419221dddf98f9"
+digest = "sha256:317485fd8bc7a32fa9a81695e92091e91fb934eb8b09e67684a3cc542cd88cba"
+
+[[tasks]]
+name = "infronai/m2m-7ec759d3c11f8075"
+digest = "sha256:a728dcbcd7e09ac1d10b61f655a1c73b88dc69195bf2c71c80274e7b5ba1cff1"
+
+[[tasks]]
+name = "infronai/m2m-a2550ffb8c91a76a"
+digest = "sha256:dce2da6770ebe113a337b60e7f4774e765f6eba3f19e747286dd247708e4cec8"
+
+[[tasks]]
+name = "infronai/m2m-a7dcbf7af8b941a5"
+digest = "sha256:a44d20cabf6d6443196cecd7edc134a4245a290c281904a27cbf557d1d50ce3d"
+
+[[tasks]]
+name = "infronai/m2m-a9b9063b72ae6f17"
+digest = "sha256:2ebc9beb225bde2f2e02fad578518954076cac96a64688cddc610ccdad3f1748"
+
+[[tasks]]
+name = "infronai/m2m-b1b0c1fb44b45694"
+digest = "sha256:4c75e5215606007dc1eaecad3bef3da5c3c83ef2c48b925bc920df77a38c7a46"
+
+[[tasks]]
+name = "infronai/m2m-b4a164577d70f567"
+digest = "sha256:7e5165e0f3d639297d3e9bf146f0257d1f62e488f65a3be295fbbb5f593e2bda"
+
+[[tasks]]
+name = "infronai/m2m-c3566c75dc1b6dac"
+digest = "sha256:cc8b990158f50cb3849cf836edd4107acfae72980d900f8bbcbbd0e3c0bbd258"
+
+[[tasks]]
+name = "infronai/m2m-c6cc4f0441f86dae"
+digest = "sha256:7750de883211b6bcf0f4669f0a6d73ad83c4083937052e6a02ab083fcda40fd6"
+
+[[tasks]]
+name = "infronai/m2m-ccd7060e5bf51305"
+digest = "sha256:4f39e9dccee2ea31a4c315e75612e78cd6b51d0fc8e2a4884494931a0aa24da4"
+
+[[tasks]]
+name = "infronai/m2m-d177885bd4d4d66e"
+digest = "sha256:a58183f4dd65d46301568ccf8c96e87938d4ad4f7d18a4f2a2879817e62f621e"
+
+[[tasks]]
+name = "infronai/m2m-d9700f8b9d6245e7"
+digest = "sha256:11982ace886633e195294b1549078d7709bff1065d261258058a3acb25d92900"
+
+[[tasks]]
+name = "infronai/m2m-dd7fd2f35091a138"
+digest = "sha256:34d4255b64412e661b6240e29a225e5d2acb95bff5612d17fef04ff1c92d5381"
+
+[[tasks]]
+name = "infronai/m2m-df7fbad033823fad"
+digest = "sha256:f97a5a813cff7ae7f54866f92c18a1b6be2cef33b76fbb175218bbfac2f63530"
+
+[[tasks]]
+name = "infronai/m2m-eacda50b9c027c49"
+digest = "sha256:c3930a030ec1031092a90fe6a64db0aacb0f43a3b9e4ab61cc09f2144299d634"
+
+[[tasks]]
+name = "infronai/m2m-f0b5e73b5b452744"
+digest = "sha256:9655fce47dd560566aa5119a4d4aefc12855cd0a11441e930b4f093c5ae88cac"
+
+[[tasks]]
+name = "infronai/m2m-f0d7def2f9ff75ea"
+digest = "sha256:48ef63c4775b842a8fd6f26ff537c7ec95ae454d7be3b79875ffd797a01933e4"
+
+[[tasks]]
+name = "infronai/m2m-f390ca134987d453"
+digest = "sha256:fbe8f4b52030694bbd76587e16da9a39ca9db4f3b35b93c0e4912803acbeb3c6"
+
+[[tasks]]
+name = "infronai/m2m-01e227dbff89579c"
+digest = "sha256:e60914cc807af282a2fd23a6abe9843aceb2f898966ce6e2c717421fe82abab2"
+
+[[tasks]]
+name = "infronai/m2m-02bdfba35788527b"
+digest = "sha256:807491109c7862ca1563b2df8599b32771e1c39cb6452741e7dc000dbbbc40e9"
+
+[[tasks]]
+name = "infronai/m2m-02d167a3f0a69308"
+digest = "sha256:e2d9764f6e20ecc2a61689195cf1350136c8141bc65cc2d2561a47d286530f52"
+
+[[tasks]]
+name = "infronai/m2m-02e7c4b7f66dc377"
+digest = "sha256:b5f0f4865f18c423f7dce50351b6a4f8ad8ee830a3e14181d5128cb17a62d3e6"
+
+[[tasks]]
+name = "infronai/m2m-06abb592494943d9"
+digest = "sha256:f6e1fa71929db58d0a7a8c5135a114980641ced2a3328d1e9c1a8756303f0923"
+
+[[tasks]]
+name = "infronai/m2m-0ebc297c7a7892cc"
+digest = "sha256:bd57b010ed586f3736675d4469f97fc97014143c5f752f3fad114c1357975658"
+
+[[tasks]]
+name = "infronai/m2m-17d1a4598f226e01"
+digest = "sha256:08b1ac917881f3da14b2208ab6194797c902712b413f1521246107f2450818bb"
+
+[[tasks]]
+name = "infronai/m2m-17e283e259f11ae8"
+digest = "sha256:bd291a62fbffe8610d63ddd62dc112c17b216681f4834a70d26f78edb4cbb055"
+
+[[tasks]]
+name = "infronai/m2m-1ac4f359bb51655b"
+digest = "sha256:b23da288ed94f11a729e15339c8103baf5cd88dd15e3ae0e307e578e39c7020f"
+
+[[tasks]]
+name = "infronai/m2m-1e2d1082c23b359f"
+digest = "sha256:4d63e687c578b7e584fa52212b09b3570fe8597deb8d15baa12da02919276a24"
+
+[[tasks]]
+name = "infronai/m2m-20ad9f24ff3fc298"
+digest = "sha256:90956912a3963ca17ee53f2c0d3cbedb10cd158b9ff4700b2d5fa7a40f369173"
+
+[[tasks]]
+name = "infronai/m2m-2a2f7bdf3c58f5f8"
+digest = "sha256:bd96ad425c13adf2f0852f7e895921b2bbbb9fd08e9f670fa7d19f6f8188132f"
+
+[[tasks]]
+name = "infronai/m2m-3092d1668e433bd7"
+digest = "sha256:788725691510948f1e466afdabb355c171ad6857e5f22f8efa2be98f489d5ce6"
+
+[[tasks]]
+name = "infronai/m2m-33f662a944994482"
+digest = "sha256:e9a31114d80c4099233f66ddd1d322dca0256838006ff63b856fdd295994ea84"
+
+[[tasks]]
+name = "infronai/m2m-36abb6535f46a6cb"
+digest = "sha256:066ff0cf79e8e700aa0e0255679c36ed9b00bd399c935aad988cb4a461232c07"
+
+[[tasks]]
+name = "infronai/m2m-3a56fa26b2437802"
+digest = "sha256:eda306a1b025677bdd2f4c2efaf87f067dd5a43a6bbb563b0911da01f186179f"
+
+[[tasks]]
+name = "infronai/m2m-3acecaa055c2a69a"
+digest = "sha256:f738da14f790cd740ec8c3461d7b969b79f4f9a432b9512b5ae2b0bdd85272b9"
+
+[[tasks]]
+name = "infronai/m2m-3ff17b8977969db9"
+digest = "sha256:0b089ad737b4ea640576e288dc0ac2de8f629dfe47af2276e23bd8be63347899"
+
+[[tasks]]
+name = "infronai/m2m-40e735b042111db6"
+digest = "sha256:5419b9edb2aed3611b443d7dd9fd11b2841ceb3382bd6f1954a9cd281f5c3eba"
+
+[[tasks]]
+name = "infronai/m2m-44eb098deb7264d8"
+digest = "sha256:c3dfc1950544297dcca4926dc08c049ecb85c2a8d621e131b9783712047a33fc"
+
+[[tasks]]
+name = "infronai/m2m-456e0bf9a9b526e3"
+digest = "sha256:3c36a5cceceb5d01863f88dbf371305bef339f5e3bc7d11e31e9d5a492a0e75c"
+
+[[tasks]]
+name = "infronai/m2m-4a6b807b2b6a880a"
+digest = "sha256:7c9d47f7d2be81a62c5741a64d33d7d0d88c64633e35d3053d4c341b039aeae3"
+
+[[tasks]]
+name = "infronai/m2m-5959f72151bfcc71"
+digest = "sha256:2c7eeced18317061b2d916051f2fc0e2a67fcac0d5f705a73ed8fde6fb209460"
+
+[[tasks]]
+name = "infronai/m2m-6cbeddac604f2ecb"
+digest = "sha256:2f6249c2d14d62f46b6f5a7b851676a0ef914dc8adc5ec83c0772984eb7ac825"
+
+[[tasks]]
+name = "infronai/m2m-74d0105b1aac5c1d"
+digest = "sha256:ffb558b934494eed3d8b3bef3c7e10012df7cc514c5bc0a63e9dec589f5bd499"
+
+[[tasks]]
+name = "infronai/m2m-74fa2ac7aed879fa"
+digest = "sha256:946c9d273de15a46839a19ae55008c369f671665b97984a118a21e5302c5ffee"
+
+[[tasks]]
+name = "infronai/m2m-75d0747d6b1c3d47"
+digest = "sha256:5f10135f95eabab44355b6cfe7d5ae4184d3a77097e200fda6f62af5da12c054"
+
+[[tasks]]
+name = "infronai/m2m-76a7b01530b66eb0"
+digest = "sha256:dcdc632a95b84daf94e655f605ec18c357663902068e975ddb99951fd825987a"
+
+[[tasks]]
+name = "infronai/m2m-7b3a2a9d900f6ba1"
+digest = "sha256:3cb7edc959c468a37063f21ccfec30735b0f8d8d5702e1bffd9297bdb6d3cfe6"
+
+[[tasks]]
+name = "infronai/m2m-7ca86ef6a505c364"
+digest = "sha256:e0983d115cb989716324f07a2234cbcecbbc8ae934222a2da3d446640a2e0225"
+
+[[tasks]]
+name = "infronai/m2m-7e0c69578d0f3323"
+digest = "sha256:d67e5742a976f168bcc5afc0f4a67e1c45bc8d2936cda8e179090fe0db99133d"
+
+[[tasks]]
+name = "infronai/m2m-80c7e018ae4f70a7"
+digest = "sha256:f03f3447405d0bc89aa5fa085f3b1a7cba218154f3b250119d4216eafb5f8dbb"
+
+[[tasks]]
+name = "infronai/m2m-845cae8505dc20a0"
+digest = "sha256:658d0ff287bfeea14fe65653c07506317dcc4d222c316702332798d8c7f41f0a"
+
+[[tasks]]
+name = "infronai/m2m-8553f08218f1d5fb"
+digest = "sha256:3a50e4d2c224e657037389829e8a93ed67b08a2f95455d1c7cf536f4de2fea28"
+
+[[tasks]]
+name = "infronai/m2m-85ded629d9395708"
+digest = "sha256:aa8a7cfbddf612bd10106412a4c0c3ba7d8b4177b0c2f1d01589ce94b29b64f9"
+
+[[tasks]]
+name = "infronai/m2m-8847d0f6cb1e4f57"
+digest = "sha256:591de3d84ded7271e958fa4aff56ec8e2f29f50d502c614189cc83b6d6e2a8f0"
+
+[[tasks]]
+name = "infronai/m2m-9721e7d82caab5fc"
+digest = "sha256:2bdb0928f7941cbd1e80f5b9b5c83e8ef2c50cf5f734ab837bae513f59cb5ffc"
+
+[[tasks]]
+name = "infronai/m2m-b368d19a70b2339a"
+digest = "sha256:27570e565308ff4f59f9f3fd5dd3c6e9cc54ad9a6e7170e175697f3295479207"
+
+[[tasks]]
+name = "infronai/m2m-b3a10d9b4e2c00ba"
+digest = "sha256:1feedd894e18e33556a735af8348e354ad0e740b885b99bbc8794ba5f45d64d1"
+
+[[tasks]]
+name = "infronai/m2m-b3cc3287fa8a6d66"
+digest = "sha256:bea5c3e19015b2f82c189339484685c7ef0f01210416c27dfd924fb7e82d1bec"
+
+[[tasks]]
+name = "infronai/m2m-b4f4a7d02d9f3539"
+digest = "sha256:d1688fbebe512ef8bd0ec9eadcfe31b117a496c0e28f53fbff81e2ca0e54b25a"
+
+[[tasks]]
+name = "infronai/m2m-b6f7d41de16f5ac3"
+digest = "sha256:b26202b074fd7c1e9cc43b05e6561c15ff634faf5c16f5e9e0dd3fe0c54ba887"
+
+[[tasks]]
+name = "infronai/m2m-b73a1b31becb15b3"
+digest = "sha256:fc559b8cb4b6516100177281e558f66a5378f1a3dea44c002588db9bf7e7f7ab"
+
+[[tasks]]
+name = "infronai/m2m-c07b2887002dc60b"
+digest = "sha256:e5cb5e5a32790b44ce871e600bda725f4eb180b023c0f2abd7966f613f3c6d43"
+
+[[tasks]]
+name = "infronai/m2m-c2dd3c43776369b5"
+digest = "sha256:57b6c42f7dec5781b628ab07b49f43024559b63282c908f4a792f0a14530c9b8"
+
+[[tasks]]
+name = "infronai/m2m-d2f4380636604442"
+digest = "sha256:bf4dd57c9d068f6723764f6527fcfd18dc3039653a77e022646ffbd3a7f25f79"
+
+[[tasks]]
+name = "infronai/m2m-d4438708110ee8bf"
+digest = "sha256:c681b7df9dbecc01c98627bd9d053965f7602e1f658acc2ad15389b67d859b2b"
+
+[[tasks]]
+name = "infronai/m2m-d4efe0395e95886a"
+digest = "sha256:53535a3e64ede3202fd82dc2d6d657777723b34c61a8d4973f4f45faf78febd7"
+
+[[tasks]]
+name = "infronai/m2m-d4fa3ce702e8a0b2"
+digest = "sha256:fc0377efc67ce69c01174664d63c3923da0ce7c33ce472ad7ae953e093ae3a29"
+
+[[tasks]]
+name = "infronai/m2m-d636a85f10e06c52"
+digest = "sha256:a4c8ddc40f41eca3b05ec835451242cff8f99ce1b1c34b77620cb10331d47ecc"
+
+[[tasks]]
+name = "infronai/m2m-d9c402be43cc4f05"
+digest = "sha256:83442a487bdecc9a9c07ffc94b61fdb688c76612d5cfc28cbc61d30c7a0caba0"
+
+[[tasks]]
+name = "infronai/m2m-df12015e2514efb5"
+digest = "sha256:287c7689525ea521b278b5243deef9e24a48177cd91a20a0b5d34d16d374f7d4"
+
+[[tasks]]
+name = "infronai/m2m-e5ffc1e0d233b565"
+digest = "sha256:0a1b516a110636ca3d3684813d42ea39200ae86519dac50a06ed8fc4b3c1eff6"
+
+[[tasks]]
+name = "infronai/m2m-e6e734e022c50f63"
+digest = "sha256:2d3b5b58c701f33e4fa5be8371bc94eeec5d7f0615a69450705b2e33b5336768"
+
+[[tasks]]
+name = "infronai/m2m-f582c1238183b77b"
+digest = "sha256:c383ffe9231b3c12477c7dc37161267264bd627d7783fc390c2f4095279e2008"
+
+[[tasks]]
+name = "infronai/m2m-f6cd1575e8610db6"
+digest = "sha256:da7b7d06869c604fd9af5ffbe09c216403d8c843b0ddb97961df64b013b1a741"
+
+[[tasks]]
+name = "infronai/m2m-f893a142e494a6fd"
+digest = "sha256:22d49ec426ec4fdc047bec5e4fcb3f571cc06492919a72b49ee53babf778f9bb"
+
+[[tasks]]
+name = "infronai/m2m-fc00f076f0f1d10b"
+digest = "sha256:30cc5533600d59633af7ab84d35d55ba94d61293671d7651ed385b038d929e41"
+
+[[tasks]]
+name = "infronai/m2m-fc9c97875c0e7cfb"
+digest = "sha256:3e7cd912b0e412e4b078c91ffbe24ab5047c5d6cfef8baedc3a29c78fcf494c7"
+
+[[tasks]]
+name = "infronai/m2m-ff21bee75f980dfe"
+digest = "sha256:6e6f4fc063ed9489d9a18ad7c7dbdd7c1ad30432122a7030f94158ff37a81f5d"
+
+[[tasks]]
+name = "infronai/m2m-04b0cc4a83659428"
+digest = "sha256:9702a5099f8925db5f8b9165aab49baf0ff13c6885bf89f001f808c0ff0a0f0f"
+
+[[tasks]]
+name = "infronai/m2m-06676430c2d6d6b0"
+digest = "sha256:e563413e657fd0157a579e3244c328f62613ee37981e0d6fdb75dd008f75e6a1"
+
+[[tasks]]
+name = "infronai/m2m-0b0f987c36ec985e"
+digest = "sha256:e0bc3a3d99f16c6f539462645c97b8b455f1b2466dac5694fb1d5fceadb9ba98"
+
+[[tasks]]
+name = "infronai/m2m-0d666042438ab2da"
+digest = "sha256:08ca7efe3741b1762496d5c5d0a5f27c3b49b6c67fb333e0ebf63d89735a104e"
+
+[[tasks]]
+name = "infronai/m2m-128f6942c9e70066"
+digest = "sha256:1a3a8267ec277407e4d033d187b1b82e8a6b272a74fc8e964565b8b46708945a"
+
+[[tasks]]
+name = "infronai/m2m-1406ac2604fca10e"
+digest = "sha256:cadccc6b3a0355b9aafcab26f99c5e38aefc91471880a6ffce74382d410f73f6"
+
+[[tasks]]
+name = "infronai/m2m-16524176a9555efa"
+digest = "sha256:7b59f5ed5a745f6bc9393d77fffaf712735d472b5c0466205b1e757f7527884b"
+
+[[tasks]]
+name = "infronai/m2m-192e8ba2b8272236"
+digest = "sha256:649d97c8fe45a81b7cf6972deadd2df871ed04b4718ec50b6d2aef8288781830"
+
+[[tasks]]
+name = "infronai/m2m-1a4295f00d0604f8"
+digest = "sha256:49e4e2b02b9ab8e6a90c731df2977f5a8ce88f942149ff7d11b213acc20aab54"
+
+[[tasks]]
+name = "infronai/m2m-1aeebddddc39f5db"
+digest = "sha256:cc370dbfb38b64fed9f313b2c27e1ef81be85d8c636ca4d5116c2b9d467a7263"
+
+[[tasks]]
+name = "infronai/m2m-1d79c33e3baf4ef1"
+digest = "sha256:c079ae49aaa7c530a5c87852872d663ee309bb53e4db9ec89c88154e94ba18bc"
+
+[[tasks]]
+name = "infronai/m2m-1ecdbb64c9c55384"
+digest = "sha256:bf98fe000abe9a319c6ef8c365b7de72a3f3892a658601fdac1c964d0ce54a46"
+
+[[tasks]]
+name = "infronai/m2m-1f93b1bdc0f42ebd"
+digest = "sha256:4e6a5e9678bbbfb396ad3995fb6a1a0724aeb7aa834b5b7436a7e7d0e71475f0"
+
+[[tasks]]
+name = "infronai/m2m-211294afb479c811"
+digest = "sha256:6f60817fc97035ccdd9f133ec6181d3837c5dbdd529917ddf23b9ab49948de1c"
+
+[[tasks]]
+name = "infronai/m2m-214fd9f6ad01555a"
+digest = "sha256:524b716f1909d743b182585031410c6c31bc66493858e42e6bea14fd2701cd5c"
+
+[[tasks]]
+name = "infronai/m2m-25c7a25beb6aa4cc"
+digest = "sha256:19dc2487ebfeb7072d4807e2c026224c71be49f658d53c85d41382a40433b3cc"
+
+[[tasks]]
+name = "infronai/m2m-26d69f605f950e74"
+digest = "sha256:2e6cd2733ea7bc0daba804a4bb90bcf86765de74e3317efaddaa5d7466bde7e8"
+
+[[tasks]]
+name = "infronai/m2m-2da718d763d19099"
+digest = "sha256:2e328c798cbda15216d017a7c9bdf17014c1f9d92142226877fdb41466700d3d"
+
+[[tasks]]
+name = "infronai/m2m-2f6afc425179f813"
+digest = "sha256:0a93ee40a58be1ea1c91defe9d03af0532cf76576b69e3b16aeefda812e24f32"
+
+[[tasks]]
+name = "infronai/m2m-3ab093cc2b93f3fc"
+digest = "sha256:376ac1c4bd1fedaee80e4c7f9e07da25898c5cf75d431e8bf364468148c40e4b"
+
+[[tasks]]
+name = "infronai/m2m-3b6bbb59d28db1ba"
+digest = "sha256:7154a002b09508da9a86261eded0292352059304d04354ff3fe57a3671775c38"
+
+[[tasks]]
+name = "infronai/m2m-3c5320dcc1d4f562"
+digest = "sha256:58af18006b4bf3d6c25bc8dbc1312025d13c38466afb71c9c3658ba6dbae20bf"
+
+[[tasks]]
+name = "infronai/m2m-3d5b66cb92e48ce4"
+digest = "sha256:29d36a13df141473f49076827301085a1eba1e44078704673ac3c4d23cf875b7"
+
+[[tasks]]
+name = "infronai/m2m-3ea89af200e577cf"
+digest = "sha256:9a08d5d8e04820015623ff13afec63eda054c65666722345139a30d3dff54ac1"
+
+[[tasks]]
+name = "infronai/m2m-3ea9c88c651e7f72"
+digest = "sha256:5e05becde1a79f9bfbe024f384ad88929c04fa6261e052996b03acf5115c621b"
+
+[[tasks]]
+name = "infronai/m2m-3eda41b03f2dce5d"
+digest = "sha256:ee441fc72fa9649a4bd7ef048f15dd02236313cf6adf1a6806c0c0a1b1285cba"
+
+[[tasks]]
+name = "infronai/m2m-4179d58a09836eec"
+digest = "sha256:f0329223dabb3a795e9bb87664c4ca2dea0e6e2972cba84531e1e8037424ffad"
+
+[[tasks]]
+name = "infronai/m2m-41f8d5691bee9a70"
+digest = "sha256:9cf41bf2f260a9a752459c5be45e22abba879a5a74e90a44381547efa1006904"
+
+[[tasks]]
+name = "infronai/m2m-4272d28ccc513096"
+digest = "sha256:505961c82a46578c5e2d98a726faf7a20770386419aacf3b451a3454330ed56d"
+
+[[tasks]]
+name = "infronai/m2m-446d536331150f8b"
+digest = "sha256:abe601be6e7f463f8a64ad59f5306b1ca049540845fad85b44ecd675b3f3a867"
+
+[[tasks]]
+name = "infronai/m2m-44e2634ad74fb301"
+digest = "sha256:8fa2c4919181e818ca25dc8f17648dca8b1a6f66abe1b98cb67bafa885f163e5"
+
+[[tasks]]
+name = "infronai/m2m-45a643bcd03734ff"
+digest = "sha256:23261529a73fdea12709a9997ea7a974ce5311ae5672cdc0d6b5252fae045422"
+
+[[tasks]]
+name = "infronai/m2m-467f68e3e2f3a6b6"
+digest = "sha256:0af2e8fa5e8ccc70437c4603d11248922d935460c3b3b9085e689dd25e34985d"
+
+[[tasks]]
+name = "infronai/m2m-499708fd033d8b3b"
+digest = "sha256:f5110e6302d680ceaebb5a67779740539ad02f1798a17d522e5577f894215306"
+
+[[tasks]]
+name = "infronai/m2m-4f0e2b8f6737f2ec"
+digest = "sha256:f45e9993a3aa1ccd92623ba9d795cf0610fc93213ba5cb8fa74c7626535b849a"
+
+[[tasks]]
+name = "infronai/m2m-4f3cc0a41796c7f2"
+digest = "sha256:42ac295ed9f6cc909f8f915099c9e5e9a2c659bb7e010012577ad5ca913024e8"
+
+[[tasks]]
+name = "infronai/m2m-50a217be3db53c91"
+digest = "sha256:e246ed68116d7c2efe3cc572c8e104071efdb7ad71ad1583215502e697688e2b"
+
+[[tasks]]
+name = "infronai/m2m-5219d53fb4cc687c"
+digest = "sha256:999c4d018d4fb2aab6d89c4b43e53c3b1a16930d13997680e1643fcfa2f6c12a"
+
+[[tasks]]
+name = "infronai/m2m-52c62c863d6272c8"
+digest = "sha256:5d1361271c93114de99f606d3c5606195b038e5fa7c3253c457c1e7d7b63da70"
+
+[[tasks]]
+name = "infronai/m2m-556ac0ac6481c0ad"
+digest = "sha256:5964224266953b917fa04b5881f4bdfda958c9000052912df65c6a2b229a1d8b"
+
+[[tasks]]
+name = "infronai/m2m-568ca6089ef3fe77"
+digest = "sha256:d5e46c0aa88e2222913a6a818ec5968dac2300eabdb73a8399dbfa070ac36f4f"
+
+[[tasks]]
+name = "infronai/m2m-58bef51cb3cb233f"
+digest = "sha256:b6085495f9df9bb9553dbdc900f4b9264dbb03e595211035ec1693106cb18ef5"
+
+[[tasks]]
+name = "infronai/m2m-59bcaca39923fcec"
+digest = "sha256:6c0886f52067a9584ba05064b43a06549f232acaa5a645b6b4e32fe1119f1149"
+
+[[tasks]]
+name = "infronai/m2m-5a2983b1d7f121e8"
+digest = "sha256:93e90fa1404c40785291926f59f257d8df9c2049669a78dbdfb28364d53216f6"
+
+[[tasks]]
+name = "infronai/m2m-5bc204a7d2c4e600"
+digest = "sha256:16ddee200e8196a452db1fe82932e5faef18e2c76325ac9b650ea7c5f830f3f7"
+
+[[tasks]]
+name = "infronai/m2m-5bd6c2c458c586e1"
+digest = "sha256:3af29b36e631eeaa667cd8483e7456369c920f7898a0698843c14291641b53d5"
+
+[[tasks]]
+name = "infronai/m2m-5c6266dfb773b870"
+digest = "sha256:7be7e4a58dca98c6dbeee681b148a4e918379bbc62f47377ecdc916d8d90317e"
+
+[[tasks]]
+name = "infronai/m2m-5c891628ed3125f4"
+digest = "sha256:5bbccc9fed6c3152ea8297ac0c2f9162cdaa9c3e3fd17ccff95168b4d44f1d6d"
+
+[[tasks]]
+name = "infronai/m2m-5f1345bf3230fd84"
+digest = "sha256:231f516d6eaab9378f6f12be1bb26b7f102401c6f03fa2a6580bd77985be0b12"
+
+[[tasks]]
+name = "infronai/m2m-605887baad359a8f"
+digest = "sha256:c5c2bf338e4f8f99c76266b10852c1965ecbdef611a246a6a4146ad264546a9a"
+
+[[tasks]]
+name = "infronai/m2m-621525426bb99369"
+digest = "sha256:1c5f04ae98629d00f81640952af6599991822d1235475618e14872e88471f5d1"
+
+[[tasks]]
+name = "infronai/m2m-62f9a1230357b924"
+digest = "sha256:57e7cbc62e35d80e3ac80f10f1ce0d719c3a2b323b4e334ef99960a5cb242539"
+
+[[tasks]]
+name = "infronai/m2m-654399a0bb02949b"
+digest = "sha256:eba2ad7afbc2f9c4ffe0ab8abc8e41e2ddbad1dadd44f6991093c0c471ac4847"
+
+[[tasks]]
+name = "infronai/m2m-67fb7b544eefae95"
+digest = "sha256:779998df279688d27a8bee0213d290adff950fc5f6eca69bbcf771b1659b436c"
+
+[[tasks]]
+name = "infronai/m2m-682d4a4d9fc32ebf"
+digest = "sha256:82db08ebfbcc60f50f0d25b0394c9f0139105dfc82850b34d40c687aa406259f"
+
+[[tasks]]
+name = "infronai/m2m-6b9f11e6c32f7d49"
+digest = "sha256:58744d5e88350817424fc2a15fc44a663c4185b5ca3bb66cbd070b42c9755179"
+
+[[tasks]]
+name = "infronai/m2m-6c5ef2569f60b4b9"
+digest = "sha256:e483415187a56905ecab5d6d6497b2fd599d94eab7ddb2d9b03202058162a6ad"
+
+[[tasks]]
+name = "infronai/m2m-6c6f6fe17eb729b8"
+digest = "sha256:2617249cc26de44c38c6b097a09531d7c55718a11a54310161b437508f16c1b0"
+
+[[tasks]]
+name = "infronai/m2m-6c8e5a911f7d6b6b"
+digest = "sha256:7bf2a1f8f28daf15134d92c4806e2f66c786089a8c85cf06314bf6e2bd4c6b5f"
+
+[[tasks]]
+name = "infronai/m2m-73ae4f4d526b5364"
+digest = "sha256:af9395918a30cecb4237518effc2a2aef1236561c0d2246a5eb1109d759081c8"
+
+[[tasks]]
+name = "infronai/m2m-73f026b91252f3fb"
+digest = "sha256:521a581f5b9e252c611fe0273f7537526c5e11f5ec8779ba6c72473ce9743b4f"
+
+[[tasks]]
+name = "infronai/m2m-74501033421db963"
+digest = "sha256:08297ca4426ad8dae1516260583b59ce94a351fb64bb545fca587a8ab29e42df"
+
+[[tasks]]
+name = "infronai/m2m-7453c1b9fc7e8a57"
+digest = "sha256:ebf5a8e6510db11d1d1c338c22c9b38efa55d433c7c6fe4be485d0f816bd4428"
+
+[[tasks]]
+name = "infronai/m2m-7661ab96895422b4"
+digest = "sha256:ab9c32bb1f5a2f6d859ae4ac5a292088d63b298ed2da89b19e66d7ade92bcc40"
+
+[[tasks]]
+name = "infronai/m2m-77ec20d62d0b5597"
+digest = "sha256:5bf60e18d3096929351e6aaa8b42eb2bf6c8b8f6869951ddfc8fde8ade799138"
+
+[[tasks]]
+name = "infronai/m2m-798228097ec43ccc"
+digest = "sha256:4732a95f3927ae86992bd9e8c939589a50becc85aafcccaef34bafae2375f9c9"
+
+[[tasks]]
+name = "infronai/m2m-7a052b126adb0c1f"
+digest = "sha256:8f4ab5cb71126934d70138ca31bb8ef1fa31b46530d29b66e00ab8c2d3cb1d2f"
+
+[[tasks]]
+name = "infronai/m2m-7a75cbc54c2a2e83"
+digest = "sha256:81fd24e30ad67046d19c9b5a25810c357e015e5a3d136a294e012c9d7f634b84"
+
+[[tasks]]
+name = "infronai/m2m-7a8d825adfc2ed54"
+digest = "sha256:8332a5399a6e59451f7b790dd81e96559e822898e20649d700b528cde23bc577"
+
+[[tasks]]
+name = "infronai/m2m-7ab520f1e61edaa1"
+digest = "sha256:1e20abef21a7c6282974aa960b572b31e47c2306d8be7c8bb285c3831a27197e"
+
+[[tasks]]
+name = "infronai/m2m-7b269397b2da5f93"
+digest = "sha256:b2913026f58f1f9c493f67f42639773ec4eb77154c5d45ec09dbf90d284a1bf1"
+
+[[tasks]]
+name = "infronai/m2m-7b477e25fda142cb"
+digest = "sha256:e75b940abe40b02b13dab0fc99dfa2bc47e11949302effb6bf628045995e8af2"
+
+[[tasks]]
+name = "infronai/m2m-7d58cd1f0edf9b21"
+digest = "sha256:5d9160fb6155c259c33a6a6d9cbc27ce04982d230633cda9194f8eb88e8d8d2d"
+
+[[tasks]]
+name = "infronai/m2m-7ec61e489816d425"
+digest = "sha256:76329c4b2afddc0e9e10c0e2eab46cf6e89224dfaacf41ed8bf6ade0c4a7ebfe"
+
+[[tasks]]
+name = "infronai/m2m-806a394ad0c489e8"
+digest = "sha256:3fd54ce4604641cd9c77db71c7486df26d784a5c2ca165b3d53cbca7660f036d"
+
+[[tasks]]
+name = "infronai/m2m-8129709cb12ef2cc"
+digest = "sha256:46fbe9c7d635ec6e2ee943c08d4b553d4ff999744dc266eb2759080c908f282d"
+
+[[tasks]]
+name = "infronai/m2m-81796310fd219d6d"
+digest = "sha256:8e0490b7c09f2c69a3505404079d3a233d07e22e8835aabc07b54373c57e2cc9"
+
+[[tasks]]
+name = "infronai/m2m-82c8b3197d3f9747"
+digest = "sha256:d1d96dd6a4609f7afbb34072d28caa0f79168ee454002fef282411bb08007911"
+
+[[tasks]]
+name = "infronai/m2m-86c2dbf14186212e"
+digest = "sha256:b112a96f5e9873455b898ea2ddb047310c5ca0edce817c7c93842c95bd25da00"
+
+[[tasks]]
+name = "infronai/m2m-87544c8b94a50667"
+digest = "sha256:b46a721373882caa8de5a24e060dbb23ecdaefe5fae3a5b2f18e2d24170bad59"
+
+[[tasks]]
+name = "infronai/m2m-8ec49e8ed5033cca"
+digest = "sha256:6083f122fa4054a767e19da7a20a7b17e101a90dab4ccc8e5eb24fac801bc2bc"
+
+[[tasks]]
+name = "infronai/m2m-8fff0f097dcc87e2"
+digest = "sha256:6126cb131b68f54d2cf6f6d8d78d88e9cb1518c92450996fb58f489291cb0416"
+
+[[tasks]]
+name = "infronai/m2m-901620be8e64ac1c"
+digest = "sha256:bca198cd6e1c24d13f7ce988005b0bb603c37ce1ab8e716af11e00ea97dbdfdd"
+
+[[tasks]]
+name = "infronai/m2m-9276bbe17fd6b3f0"
+digest = "sha256:c4c8c7d3a4a212186e62a7d03a078668b9d0d383af5edbbd78a43f798cbd34d7"
+
+[[tasks]]
+name = "infronai/m2m-9489451f28cfdf3f"
+digest = "sha256:53defa9b806e612a7221e452048f24be303cd0980986d9773fa33f4279c563dc"
+
+[[tasks]]
+name = "infronai/m2m-961bd23bf18c2488"
+digest = "sha256:62da678d3c450a35856520c33aaf9d9b50eca47d3442d67d92151c2d261ad657"
+
+[[tasks]]
+name = "infronai/m2m-99c8c18bd30c57fc"
+digest = "sha256:5ea37afe0fa085946e1de1b2c16ea819a6782d75a93899cefa5d0efc82f54c49"
+
+[[tasks]]
+name = "infronai/m2m-9f2f4d6147c3f1c5"
+digest = "sha256:1d2d0fc6cbe8acd0942cf62c44065bbbb28cefc0a29967d9cd30bec8eeae1565"
+
+[[tasks]]
+name = "infronai/m2m-a0636b4400f28c9b"
+digest = "sha256:510a2a445b24ea271aa220e91f0c66086a8a172f6d436fd7bcb40071f57c8d0c"
+
+[[tasks]]
+name = "infronai/m2m-a7b98dbda56051de"
+digest = "sha256:ef29e20ec85ecbba891ebf1350a8172c7553698b23d4e9f01bdfd6ee06d0baa1"
+
+[[tasks]]
+name = "infronai/m2m-aa61243279fd2e0d"
+digest = "sha256:96c6e6c43425a5e9831a446ae273582f8d448078a0e5bb6d566994cd974ea90c"
+
+[[tasks]]
+name = "infronai/m2m-abb1eadbb764ddfb"
+digest = "sha256:2ffc968d7c8d9df67d6c8ab3b73be4949042de8287363536ae08a50b05538f8c"
+
+[[tasks]]
+name = "infronai/m2m-abd17acb1afd59cb"
+digest = "sha256:af9630fafa3fa4fd6d48116290aa16b912364101453b56eeed9e1bb57b585d5c"
+
+[[tasks]]
+name = "infronai/m2m-af607b0b39bab9b3"
+digest = "sha256:0e28d934766146cb1822c8fde3c66630e4998e8d19551d5314bfefc104876cf5"
+
+[[tasks]]
+name = "infronai/m2m-b0b5b74bcdb29b23"
+digest = "sha256:5768f0da3b59089d848d7063059d108b97e519d2c62a9227414f1bd9931c6531"
+
+[[tasks]]
+name = "infronai/m2m-b1c6a1ffbc445e68"
+digest = "sha256:77f90e67d26a5446a3a52c9c6f24eb81012983570fc16b9f1eec8324dbe754b9"
+
+[[tasks]]
+name = "infronai/m2m-b37cb55d27afbb33"
+digest = "sha256:bee954bd135f90bfde7007d93e51b7250e0caff3301c0c13319bf8ac3f55289b"
+
+[[tasks]]
+name = "infronai/m2m-b39531e121ac3583"
+digest = "sha256:0d4bd56fd4a5c1e8811b925bf3e96306121d0e889440161f60c5b2ac175e9c8a"
+
+[[tasks]]
+name = "infronai/m2m-b3d5a5ae984de715"
+digest = "sha256:91e10c5b7c0835613c6da237cdce1b37e7d96655bfc875f2b7a9b569e8228bae"
+
+[[tasks]]
+name = "infronai/m2m-b64efc8117586b51"
+digest = "sha256:aa1358ae053a69f7b3a784542d0b8dac7e8a52904eda02c6de3bbab75911df9e"
+
+[[tasks]]
+name = "infronai/m2m-b6b91d2ce974b3ed"
+digest = "sha256:b8be1fdc06ee9fe1f551a2225c86cdeeb14e06c8d077b83c6c83c0fdfbc287ad"
+
+[[tasks]]
+name = "infronai/m2m-b822b3018a836c66"
+digest = "sha256:8fd13e57ad7c6b21fa749383ffd23381b719bcd81548af8ffa4afe1c05ce3ea8"
+
+[[tasks]]
+name = "infronai/m2m-b91d9239dc549ec6"
+digest = "sha256:03ad8dc316939e4ca098f061678e3da3d8ef253bdee79dbd3848873f3107f48d"
+
+[[tasks]]
+name = "infronai/m2m-bb2ba9f6237d2aee"
+digest = "sha256:862fb83d2558f36882f66d896756f62c1abaaf837151098e73c6fbc20b19e954"
+
+[[tasks]]
+name = "infronai/m2m-bb8026e33b31eb30"
+digest = "sha256:52fb15e3375c0b5afeca3db1ce5a10fabfc25fd07fe200e86262acf899474720"
+
+[[tasks]]
+name = "infronai/m2m-bbaa7024fb781f5e"
+digest = "sha256:a7ff4496380c6ec035d4760c5703eb53827923e33fe7900f7e4a44711f56173b"
+
+[[tasks]]
+name = "infronai/m2m-be3298ed2abd1263"
+digest = "sha256:10b401c848e95924336e2f9b36fad7bde904dbc438c9820135ea8aef9711d570"
+
+[[tasks]]
+name = "infronai/m2m-beab3272f94569cf"
+digest = "sha256:3f37e48f25b79da530e1a5465ba0f0cc0dcd75d3d93d67a846bfdd60c0740a37"
+
+[[tasks]]
+name = "infronai/m2m-bf2f4ece48e333c6"
+digest = "sha256:960d5da778cff0a0ff01bd2a1f7df7d371cbbc309f97dfe09332d5f10928133e"
+
+[[tasks]]
+name = "infronai/m2m-bf5ebeb673eb92b6"
+digest = "sha256:a616e53e78be87ff0febd2605874f11f5e7ea4d4ee35ed72aadf9fc52f46be89"
+
+[[tasks]]
+name = "infronai/m2m-c29174d084ab626c"
+digest = "sha256:b79af0ba60eb5613e1fd7d2c41673f8045d64489ae281eddcab43aadfafaa7f4"
+
+[[tasks]]
+name = "infronai/m2m-c3a62f534b27b0ee"
+digest = "sha256:2fb60e9f43d8c4ad529e716e6d22307ddfd52deecf4d7a384741fa53e663674a"
+
+[[tasks]]
+name = "infronai/m2m-c4e6f4116149e686"
+digest = "sha256:c27b38b18229fb8580338fe9b739a016d55ff2f5f5a12f3ab135cde19db1b4db"
+
+[[tasks]]
+name = "infronai/m2m-c87a769881624b3f"
+digest = "sha256:cc4805056f075d7882f7c32dcec3badb406eb07cb04eca089dd13c8e7bf58dc4"
+
+[[tasks]]
+name = "infronai/m2m-cbb9d1724e06525d"
+digest = "sha256:8e55195ea661e73442427954fa1b12a2943e7767fb953facff1a315a9e531506"
+
+[[tasks]]
+name = "infronai/m2m-ccf8a56a4292354a"
+digest = "sha256:b7012e650ee4de2863226ea03b08896dffbb33172867842fa2dd5bc1c2492ecd"
+
+[[tasks]]
+name = "infronai/m2m-ce41dfc1348bd043"
+digest = "sha256:130366c81a794e698abc4db56ece66c0f172cc90619884e3bf8dfc1514890003"
+
+[[tasks]]
+name = "infronai/m2m-cfc8dc9afbfc0c95"
+digest = "sha256:38bae649a6c4eb494e8170e561efc09aa64d174adcf437b1d23a8859a1aa598c"
+
+[[tasks]]
+name = "infronai/m2m-d04f342c2967e688"
+digest = "sha256:18af4f4ef1a1a1f60310c937cf9a697f77358f4d101ea18c30a80073c1602438"
+
+[[tasks]]
+name = "infronai/m2m-d055765dc562a831"
+digest = "sha256:f743987228a437cebda26160adbd0ce233795ee8310ca3cb1680b4d5f412b687"
+
+[[tasks]]
+name = "infronai/m2m-d181284923dc5d7e"
+digest = "sha256:8e6ec4ae324b67e03cd58e9f5a678a3d4de17025065f0d8c6a665d7436a4b640"
+
+[[tasks]]
+name = "infronai/m2m-d5aa17596d7d29c9"
+digest = "sha256:1bae47debae8a7bca95cb8e2d91e3c3d566984bb66c547c1e39fe6229b377dd3"
+
+[[tasks]]
+name = "infronai/m2m-d72c4fcea7cca6f7"
+digest = "sha256:7b6b92587639135f131eb514cabc1e865f1947d378f87cd4fd756318fb72f38b"
+
+[[tasks]]
+name = "infronai/m2m-db394513d7ce510a"
+digest = "sha256:f0a91fd8584e498ed2fbd1d06139d480c4b56e4d6172a6e377cbec832759eaa6"
+
+[[tasks]]
+name = "infronai/m2m-de1a55fae1ac5e5c"
+digest = "sha256:c60082eed563eac486495c34b4d7de42603928c5764e516292ac80ae67e544ea"
+
+[[tasks]]
+name = "infronai/m2m-de96fe52247c4cc1"
+digest = "sha256:211d4e78b3134ba6d851275cc67423875c7647ce3c64911ce0fa17fcae2b72f7"
+
+[[tasks]]
+name = "infronai/m2m-df1fb479eb3f1602"
+digest = "sha256:5ed9583900988bd663f726ea2e2fa1d6901f51490b0b5aa5364ea3b009fe3c8d"
+
+[[tasks]]
+name = "infronai/m2m-e99eae8c5b13d05f"
+digest = "sha256:092fff855cabd508c8322dd0fb3a353f47436bf01872d0e4fe09a5caa38ccff7"
+
+[[tasks]]
+name = "infronai/m2m-ec81fd72915d068c"
+digest = "sha256:424eddf2ec3ae49fb9ea3a54db401419b0998eb4d9f3fc0e44efb8d9848c7c0c"
+
+[[tasks]]
+name = "infronai/m2m-ecfc13efe0f708cd"
+digest = "sha256:2578d3ca77e3c7ebb7499be3f43f148eac9555a3c18aff0635a45ef40e7511d4"
+
+[[tasks]]
+name = "infronai/m2m-edbfe1bf9d62db5c"
+digest = "sha256:23c9df93d13bc37c8809b4dc0e563f340bd7cc5bb1e68f1d55454c7c82c29d03"
+
+[[tasks]]
+name = "infronai/m2m-ef14e4c6bb02e53a"
+digest = "sha256:70ddd27cea0d37004b69876a1d2a88d02a7cefef40177a0fd7ad12c69f386532"
+
+[[tasks]]
+name = "infronai/m2m-ef5ef93fb20a3227"
+digest = "sha256:8def83a795c124b1d3cb1dff479c33340371999c553671f46ab3e64e10899874"
+
+[[tasks]]
+name = "infronai/m2m-ef7b64de9ca8b596"
+digest = "sha256:0aa3ce63018a702b12acc2e2e9e556f8ff75bf4638559a3b6aebbaad7456104d"
+
+[[tasks]]
+name = "infronai/m2m-f266b496eff6e3bd"
+digest = "sha256:7c06c4b7098a78fd2aa25124ef37f400510b8c088cff1408d06434448ae06820"
+
+[[tasks]]
+name = "infronai/m2m-f4f242487420fa24"
+digest = "sha256:f68695d1ad48010ef8d417fbed8e3e8b7cd262a5f891210a9ac20274fdb546b3"
+
+[[tasks]]
+name = "infronai/m2m-f5c110f0ded7ff60"
+digest = "sha256:42daf2fe3e48dd68c4989c94a4a6d5ce6613a564503469b210df6277ec17ccc3"
+
+[[tasks]]
+name = "infronai/m2m-f64bcd56e0f35aba"
+digest = "sha256:049f00dab74a9e600cc1656b33fc4426e3001c2e6f833efbdcac66c0a2879c6d"
+
+[[tasks]]
+name = "infronai/m2m-f66b82d18611acf0"
+digest = "sha256:8d1305e970250479ff44df5f0ac048cfdb79d29fad3d878c4ff33d8d0ae43856"
+
+[[tasks]]
+name = "infronai/m2m-f963fbd6494dc1bf"
+digest = "sha256:1599e8341a4a0ca23709b9728cd9552d0b66d893a4caa9f169ca7000c182840a"
+
+[[tasks]]
+name = "infronai/m2m-fb729cd2fac692b8"
+digest = "sha256:549546d034a1c41c426cd2662554cbfce70c18fcb4226206a0c7c26a3387a7c2"
+
+[[tasks]]
+name = "infronai/m2m-fc4688c5fb90de7f"
+digest = "sha256:155cf6dbf2bc37a200d36675cdbb549c5178d24574de29e74924614548d4e250"
+
+[[tasks]]
+name = "infronai/m2m-fcab2ce0ca4baec6"
+digest = "sha256:1bae936d0806140cbce8f5bcea2655426f1ddf452e65f8b37a135fa2696e77ce"
+
+[[tasks]]
+name = "infronai/m2m-ffb50c421711386c"
+digest = "sha256:9e7094d4b8b1d429d9447387f96a9e0ec5362db39b3b8f5875318425a2eb8c2d"
+
+[[tasks]]
+name = "infronai/m2m-06cc6a80c8ee2ca8"
+digest = "sha256:d98e7d2bcbb371f6e2ac59a8711c64e2809372262b46333e02a5cde5845bd2b6"
+
+[[tasks]]
+name = "infronai/m2m-0813c50e5ef32c9f"
+digest = "sha256:4f8a6bbd1af4786ed113b689dc7055c547fd73595e1d3044ca24422840475fa3"
+
+[[tasks]]
+name = "infronai/m2m-0e5f5a1ee34b792b"
+digest = "sha256:8109dc9e8a42e1b7bc8b78a247cc54ab3c20bad58e36c44c9474b199fc57aac6"
+
+[[tasks]]
+name = "infronai/m2m-128179969396781d"
+digest = "sha256:f0922d3bac3123f2e227db7873cc422678a47335327b56603cf3f3f8764fd643"
+
+[[tasks]]
+name = "infronai/m2m-17f46c03b3b800c6"
+digest = "sha256:430969a873de08971cf6d1618103466ab32b15778c3b8b47198ca2042e00ded8"
+
+[[tasks]]
+name = "infronai/m2m-24996a0df5dce6f1"
+digest = "sha256:0d383efce323b402b043a348ce98f1bfa8d98ccc2ad88966b4c6ecf07d295dd3"
+
+[[tasks]]
+name = "infronai/m2m-346021773dc881a1"
+digest = "sha256:12682d5340e442eb506e6e5d34e795e0d0c1694cb6618fa892e77ef6b60a0cbb"
+
+[[tasks]]
+name = "infronai/m2m-38aea94aa62b292d"
+digest = "sha256:52146743fc2ccab336c20c6b432370c6c2273385c9464e0c68104fcdd7f79e41"
+
+[[tasks]]
+name = "infronai/m2m-39a258751e26a569"
+digest = "sha256:732910263e95f196bb1d78e5f74c4f9cb3b2fea7f410b10a21ce965487a94249"
+
+[[tasks]]
+name = "infronai/m2m-4468ac877c08eca8"
+digest = "sha256:7e59fe2872a646dfdad3d638415023a8a3059ca79f00e7fb24df22faf17d3f28"
+
+[[tasks]]
+name = "infronai/m2m-46b67fa20b861a12"
+digest = "sha256:c03802d14a71bf5b487cb7f878b909f5a45fa63bf4723d8cad6f82467435a83e"
+
+[[tasks]]
+name = "infronai/m2m-4764fca8d62d1bfe"
+digest = "sha256:c073073bd4882cf30ce05771dcf8c490fd64bd4a8e737de32c93ea98e4f9b61b"
+
+[[tasks]]
+name = "infronai/m2m-4b0d0711149d3202"
+digest = "sha256:c6eb1537e7a2afe7c53284e1a36d0821cdc320548defdbd8e7b7cdcdbce5677c"
+
+[[tasks]]
+name = "infronai/m2m-525c247ef8c8a7e0"
+digest = "sha256:37af2886e3b88fd2f91b69789205654f134247424f8a6a6180a6bebc37503121"
+
+[[tasks]]
+name = "infronai/m2m-5aaa2b39bb42a89d"
+digest = "sha256:05894c64f32fa3855983049c5462c7d909451464455fc3ea9944b07b40c1f66b"
+
+[[tasks]]
+name = "infronai/m2m-5d6627214074fbe0"
+digest = "sha256:156c866a14a9221820ea472a9d7545085a89919d67e6a04c7e8a91476b53c002"
+
+[[tasks]]
+name = "infronai/m2m-5f9698315ba9131c"
+digest = "sha256:ef3067bafa5e3e0b0d75ed2bbd9030934e7e657bcba02dec1461392746ec44ab"
+
+[[tasks]]
+name = "infronai/m2m-6400b0d380c789a9"
+digest = "sha256:6f72b4c3f409e0fda8d66417b05a6df0c4208e79c80aeb4576c03d67bb0944a7"
+
+[[tasks]]
+name = "infronai/m2m-696fc619430f9aba"
+digest = "sha256:1d608502a3ad132fef1c7acd63fac82743b63b8e5ad36a5cab8ca0bebd6b5fd2"
+
+[[tasks]]
+name = "infronai/m2m-73bf41d0736999e6"
+digest = "sha256:9405ada9c892ff0fb43c9f3bcd147279db145caa31fcdda31ecd4c702fd47f81"
+
+[[tasks]]
+name = "infronai/m2m-744ab02cda4c9563"
+digest = "sha256:e1ac980fbb3e6a47c95a5248797554f41a4eccb406d812a99f0009c802cc9c57"
+
+[[tasks]]
+name = "infronai/m2m-749b6991fba08f5f"
+digest = "sha256:6629136013723c1ad79c106b1d40de364543449b1afe1279baccfc5e439d3d48"
+
+[[tasks]]
+name = "infronai/m2m-805fd77c24436b18"
+digest = "sha256:ad879f52205119a6a86383ddaba837d77ad8dc0151881d6ae41e764e1d63e7d8"
+
+[[tasks]]
+name = "infronai/m2m-83a1705c4a29abb1"
+digest = "sha256:607631e196f4a973a3a0fd616fa162798c43ffc686675e50e26e143a6e240db1"
+
+[[tasks]]
+name = "infronai/m2m-84af34b2465b15b0"
+digest = "sha256:0d265531eff71417890eca86228f1e55993a45d76f36476f7ea015cbaffa7a69"
+
+[[tasks]]
+name = "infronai/m2m-86ca59fc538fdade"
+digest = "sha256:8499bd2870a4e55aae897561445e302700513a3352f11cb3281c390204161885"
+
+[[tasks]]
+name = "infronai/m2m-8717439a43b22983"
+digest = "sha256:7cb8dfbfb18bbec58a6ff7b416595c2fd4ff5b86124deaa83e6d79711ce8f1b9"
+
+[[tasks]]
+name = "infronai/m2m-875cdca944cecf71"
+digest = "sha256:42973bd3e364482943591a223abf25de71437feb65d20d394a4f73835116e8f9"
+
+[[tasks]]
+name = "infronai/m2m-885d8f9ffa55a314"
+digest = "sha256:630927946e5139a0afa4acb7a4184bc5138a0b6b01a72ba4557037a411ab2841"
+
+[[tasks]]
+name = "infronai/m2m-886c6edda4560edf"
+digest = "sha256:0bc1b4146bfea7495d9d505f19258e3e8bf523ed0478110440fe3ef4fa26e01d"
+
+[[tasks]]
+name = "infronai/m2m-8b537eca7205e32d"
+digest = "sha256:a44816bc587904e0a5653048e0f85a9659516b0ca79465ec28953398e0ebc096"
+
+[[tasks]]
+name = "infronai/m2m-8e825f304b0712a9"
+digest = "sha256:ab9eb5bb3c98e3e5bb655e99987d32469c91d21c9fb614294b901e3df27f3e16"
+
+[[tasks]]
+name = "infronai/m2m-927b1b63f2a12ec4"
+digest = "sha256:83acdd8fde869b8573f0a1ddb3d007fa28864c85c1d81baed48729846b9403d3"
+
+[[tasks]]
+name = "infronai/m2m-934ba5e520f5266a"
+digest = "sha256:33440ed9a04634452157ec78f16810cfdcc40b852c7d4a57145964451d84ba03"
+
+[[tasks]]
+name = "infronai/m2m-93d593fd47d96235"
+digest = "sha256:4afac7cf7313e62628750c5e350d893ad0ff6029407733de6b9b543c4fb5172b"
+
+[[tasks]]
+name = "infronai/m2m-99a17aa73d93ff9c"
+digest = "sha256:27b0243ccb54fa535140dbe526c8dd469cd36b249aa0bfd3f4492ece54e0e056"
+
+[[tasks]]
+name = "infronai/m2m-9a425dadfba832d8"
+digest = "sha256:536677b1fbc765a9638621ab5c55bc9ed17f8cb8a6c7d867142c5a85aba69b45"
+
+[[tasks]]
+name = "infronai/m2m-af5a3a25dd48fea2"
+digest = "sha256:0826ca5323f5be280bef839371ac72979f3fea1c5370472ccb24c0cd5da19a0b"
+
+[[tasks]]
+name = "infronai/m2m-b1ecfb2c37f37ddc"
+digest = "sha256:eb3c7cde68617f236df00da6140d19e44cbe33a6d7f650806645d8a9618ada17"
+
+[[tasks]]
+name = "infronai/m2m-b30e92c2ba93141e"
+digest = "sha256:9587354d32be8a5ba51d034379c71f67a6723dbee1a0d389bd2a12a760610e3f"
+
+[[tasks]]
+name = "infronai/m2m-b7233534468394b9"
+digest = "sha256:b874b6d2f160d7589565a2bdda1081de0e9b5cd299a3bdb8e785f46e4c11a95e"
+
+[[tasks]]
+name = "infronai/m2m-b82b2d79f0966370"
+digest = "sha256:96a61b894a4ca39f7137fd55f083ec06bec43c42e90c55cf1a10a5d6fafc0748"
+
+[[tasks]]
+name = "infronai/m2m-b89d739b0ba1bc01"
+digest = "sha256:37c6c414846b34a1e67463bcd6df7b1bcab6ae50a2358dfdc2f33f2481c90001"
+
+[[tasks]]
+name = "infronai/m2m-bb0c0e1285d1a293"
+digest = "sha256:7523abf1330ea8602f9f6e5276f9894a13383ee0db0a0c80ee19b3405a099814"
+
+[[tasks]]
+name = "infronai/m2m-bf300b20911fed28"
+digest = "sha256:32bfe3a1dc4b949c3cbda9e63a4cdbfd25ee0b0c5d044729f42acab6ad5427d9"
+
+[[tasks]]
+name = "infronai/m2m-bf42e8bfdef48543"
+digest = "sha256:723f58547ec78ef8c0c8ba7fb328be2d213ba62e27a1f4d7104ab9e67207b084"
+
+[[tasks]]
+name = "infronai/m2m-bf7e9043d01c18cc"
+digest = "sha256:dee9566e1a7064f80cd9e163c83688788ab53aa91eb9beab4fd4da90f5773d2e"
+
+[[tasks]]
+name = "infronai/m2m-bfa70f217a006242"
+digest = "sha256:ab7c935acec5ae21db4d0a7e03bd4248beb4c5e29360db76c22ba611fec8ff34"
+
+[[tasks]]
+name = "infronai/m2m-c0aae263582cccf4"
+digest = "sha256:11122e446de5f72791d9b308b8299b5f8ca2dd52198c7acdedf68971083624df"
+
+[[tasks]]
+name = "infronai/m2m-c0bce9c57f152796"
+digest = "sha256:f5b8150807c98f3b6fad7d38ae4a251310029c372917960b661247c1b845909a"
+
+[[tasks]]
+name = "infronai/m2m-c55bd8b38e7256dd"
+digest = "sha256:de4482156634dfc353a1c7241bf297d5871ae0327cad9ec54a65f766a3124f73"
+
+[[tasks]]
+name = "infronai/m2m-c5cc61b8aafdf268"
+digest = "sha256:2eeac32d9d389670a14ba1c1b028aa5f751a5da2f314afc9f61a6d4618ed491c"
+
+[[tasks]]
+name = "infronai/m2m-c8df7fd7d10a0694"
+digest = "sha256:1e051758b8aaabe71fb80a995f583b40b57da07c7b5c2345b9399fac9c26b28f"
+
+[[tasks]]
+name = "infronai/m2m-cb164c836636e92b"
+digest = "sha256:bc2a0fe2898a4c798f183e3302ce48e5a5aadaadf2abb6c1ca512c6219b84e44"
+
+[[tasks]]
+name = "infronai/m2m-d07ea922c8805c2d"
+digest = "sha256:ce6f56498ccad6b6009cde7757b9f77e0c8a517c4798b88cbbf0bca9aae8d556"
+
+[[tasks]]
+name = "infronai/m2m-d0eb7919e8356442"
+digest = "sha256:c2ea189859b813983d110fc261fddf97d2ab308692ca2fa02939d4ae50d0acc0"
+
+[[tasks]]
+name = "infronai/m2m-d2c39eb39d2240a5"
+digest = "sha256:7d09ccac93708e713f5888d49bff0fb82b4c966800fc50915af8b386a7450508"
+
+[[tasks]]
+name = "infronai/m2m-d44c0a580ba7a9c5"
+digest = "sha256:ce331a3ac7911b169ae58711d2587725f39e9e042a8a778cd82c1304dc2b1635"
+
+[[tasks]]
+name = "infronai/m2m-da5884afcb464871"
+digest = "sha256:7f9d84b9e46bf6a3a7ef72dd97243f4c2fcf636bd4cb83668bf7d3f5aeed30da"
+
+[[tasks]]
+name = "infronai/m2m-e1a6850c78aa88f2"
+digest = "sha256:946800a9e1b587f2b9a861925464272cbe89882049b3e8179b12a48f75bf70b4"
+
+[[tasks]]
+name = "infronai/m2m-e5b6ae9b19d26676"
+digest = "sha256:de92affec25c072e7597e3f79b03c38b9b5a58596293b383dc340ddcb8db6781"
+
+[[tasks]]
+name = "infronai/m2m-e9a50cad4a6d252c"
+digest = "sha256:a30f164a2883d0b26f23d0234abe8daee252a02df143e946b8eaad28d1ab4faa"
+
+[[tasks]]
+name = "infronai/m2m-eac96af098880ba7"
+digest = "sha256:9a827da8a5f0e9822456c778a74866f17ef00bb51944e1dd1e5931c0ce13c41a"
+
+[[tasks]]
+name = "infronai/m2m-ed482f4cf72f4956"
+digest = "sha256:9e8075b90f754549b14c34f7dfec5612ef0df4711b0d674b94dd041acab34d8c"
+
+[[tasks]]
+name = "infronai/m2m-f043d441ad8f5c2d"
+digest = "sha256:93667fdea0db2168ee3bdf7c9dcc8fcb9ae291c47f3e82f61726f5c867509787"
+
+[[tasks]]
+name = "infronai/m2m-f3787c7aa6b4d86a"
+digest = "sha256:03f948a0e255a70cb9ed8723a6176d2ff8388889ced00bc50eca05de2e8e5628"
+
+[[tasks]]
+name = "infronai/m2m-f7927fa0b36d6657"
+digest = "sha256:28104a7ee9a13a86022d73b414a521ba03a982c12b807a0694bba6c51acdb7bd"
+
+[[tasks]]
+name = "infronai/m2m-fb9b41814b8c10f7"
+digest = "sha256:1b9d47576a43f96d08bc5cace3e3567362bae874b5103d0f1562ed26c262d467"
+
+[[tasks]]
+name = "infronai/m2m-fc0879f45b95f6a9"
+digest = "sha256:2fe062b30c0efb208c501dca43a90942eb9841c3130199e9498968ce72fce74b"
+
+[[tasks]]
+name = "infronai/m2m-fd3a1f769147f79d"
+digest = "sha256:116aa107ef88fb0b9e82c17fd9a4e07b9fc83105588aa6daaf76280fb617bf13"
+
+[[tasks]]
+name = "infronai/m2m-fdfafcb8ed8a5be2"
+digest = "sha256:0d883b88a5e2b3058c6bd29dc30885000de1c9584445eace4e6d6cd0ce82d11a"
+
+[[tasks]]
+name = "infronai/m2m-ffaa11cac25b304d"
+digest = "sha256:25c07b2f07e755718a18d722431610f4edba4708c2ef531ad2cb2c397abdcaeb"
+
+[[tasks]]
+name = "infronai/m2m-04ac669f553eba69"
+digest = "sha256:28e0fb5292cf697bf235149d34b7f1cfb74165ebd574ea05969426d1c3b6238f"
+
+[[tasks]]
+name = "infronai/m2m-0ae9dc91ad2d3a4d"
+digest = "sha256:9ab195f0c6500911cb4fc13dda9c557bbc9a3f59dc198ccb63689050962168dd"
+
+[[tasks]]
+name = "infronai/m2m-0b5a31ef0b520a0d"
+digest = "sha256:7fe18f5c8a5ba1e41fabbfa85a55c162605bdc564b1eabc37ab74d71cab3f030"
+
+[[tasks]]
+name = "infronai/m2m-152fd40b1ae2716e"
+digest = "sha256:d170bd83174e61e068cac37752149d13808edade1eb6f01181e87014b99313e4"
+
+[[tasks]]
+name = "infronai/m2m-1feaeba7c088729c"
+digest = "sha256:11c05f079fd29a5bfbe68900d77abc4141766493ee364480a87bf79b8f39b9da"
+
+[[tasks]]
+name = "infronai/m2m-20f693854a7c0925"
+digest = "sha256:a7ec9eba5aa3e99c89c01fe3c16c5f0cda5c5061a0c235c0a5555fd1e7705053"
+
+[[tasks]]
+name = "infronai/m2m-39867d9cbc54de1a"
+digest = "sha256:b9bbb144c5d718350ec82849bbd38cadd01b2af016f5af47df4bcb63403abae0"
+
+[[tasks]]
+name = "infronai/m2m-42079e5971784cfe"
+digest = "sha256:670d39979af91c49be0e8045d26c77b25fa887b0f5eb5085e8e9ef162c7644e3"
+
+[[tasks]]
+name = "infronai/m2m-51f99762662deaec"
+digest = "sha256:e9fc4ffcd277d90ea8dba701f6fc63c012d372319d38c89e148d8f67e603340e"
+
+[[tasks]]
+name = "infronai/m2m-5cb9aa54268992a0"
+digest = "sha256:a5383dd9b28d6bbf3fbee66d508e198740c124d927f3534bbe8c553db8e0d777"
+
+[[tasks]]
+name = "infronai/m2m-5f52acb76b5b55fa"
+digest = "sha256:1cce9f6e989e803e77d92dad2a058ff70f9baee16275237e026e632d6095986e"
+
+[[tasks]]
+name = "infronai/m2m-66b9eece20191c0f"
+digest = "sha256:f669d322cc455ebd52142247c46e41c6a57694e5b766b0f91e04968952c492a8"
+
+[[tasks]]
+name = "infronai/m2m-749c456146a262e4"
+digest = "sha256:55d1ae448b2c6e0045d7a477e5d9906784643cdb8e3b39ed7d2e94f0f505014b"
+
+[[tasks]]
+name = "infronai/m2m-76de6339200dd0ef"
+digest = "sha256:79889ec1abc5c1b595c4b867df4d233f1b331580d39f86e1d4ba6f0bce9ea341"
+
+[[tasks]]
+name = "infronai/m2m-79a02d8bc97472db"
+digest = "sha256:045608575559479c27bce9a1edc5d44f138f6f01f6008f60a522ad14267963bf"
+
+[[tasks]]
+name = "infronai/m2m-91886eb15339770b"
+digest = "sha256:6c4c03080f3075ec8ae75108abb498a98e55b8073cb187b819c52a5c026d8d4d"
+
+[[tasks]]
+name = "infronai/m2m-9b07b68841972864"
+digest = "sha256:cbeb73410224ea87340ad16873003109e2afcaeadd158f71044244b8895690f1"
+
+[[tasks]]
+name = "infronai/m2m-a73d18f29f126a0f"
+digest = "sha256:ad972ac958427ac5c4cd95b00ca65ccd5d09ff353d2a1b129bc7a5d6188ab9cc"
+
+[[tasks]]
+name = "infronai/m2m-bf060aa5c05a68f8"
+digest = "sha256:c60c3ea56dbe4fa9af43fa410855351dc874fb40726e35313047a9e5f6939846"
+
+[[tasks]]
+name = "infronai/m2m-c848abc8dbec1065"
+digest = "sha256:aad6f3b8426ea9c2c4e6cffbb4d558995e4c6cba87cd2be43a3f03ae1b6bea3d"
+
+[[tasks]]
+name = "infronai/m2m-c9714e307ee89dd9"
+digest = "sha256:5de556cfe6168b2f7e23c0360cfa25bbbf3fa4cd475d64401b50902a8e07a862"
+
+[[tasks]]
+name = "infronai/m2m-e1d2e92fa812f962"
+digest = "sha256:f2ce0c5be5c0432145c2ca8b6e98e3f8641886b544fce39740f7326afedebe01"
+
+[[tasks]]
+name = "infronai/m2m-e373bb02ea08f398"
+digest = "sha256:7f04024a79a0e94065431ef4a605235d126386b616d4d3fc0f1e6593b058f7d7"
+
+[[tasks]]
+name = "infronai/m2m-e7181ffaecd6a424"
+digest = "sha256:e315cbb485e9d2ad3d67353452e01c43075c0c032a98f4963d71310c782c0389"
+
+[[tasks]]
+name = "infronai/m2m-1291e13403a30fdb"
+digest = "sha256:a926febf2013be34d21bc993caf23bbacb6125c776840cd8ed1d87e38c4ef4e3"
+
+[[tasks]]
+name = "infronai/m2m-17dfa5bf1caabc2a"
+digest = "sha256:7f185f78186a0be0b900f32f7c18ac57510119a5118b258dc775c15c77b4b731"
+
+[[tasks]]
+name = "infronai/m2m-240c3fd84d4ed83e"
+digest = "sha256:6486488cf730879a87f5dc80c19b630d2aaf397073b2365f5ce0fd32d18ddc26"
+
+[[tasks]]
+name = "infronai/m2m-27b301483bd098e9"
+digest = "sha256:51be3b84fa6024c7c99d5b352d5223f1484eda6f646b1e89c00a9112c027acd8"
+
+[[tasks]]
+name = "infronai/m2m-2abdb30919c504f7"
+digest = "sha256:3484334730745e6208e4b4451eb3071aaebaf09335b82e1b80b31bcd66f0dd06"
+
+[[tasks]]
+name = "infronai/m2m-351e3935e988d0f4"
+digest = "sha256:0575113476544b0a08c2667a2d32753012bcdfca5eac134098f6de7ba69cd624"
+
+[[tasks]]
+name = "infronai/m2m-3b33d0c1379658b6"
+digest = "sha256:a8b6d617496c8d058be39b6f62b985f5e834080c64a6ae5a0fffe44f085e1c3a"
+
+[[tasks]]
+name = "infronai/m2m-3bf3d0f274638223"
+digest = "sha256:c40a1fe169f45ae523dfdccffc0cc889a6b209bfb15c8ce8051e9ffdd2a530da"
+
+[[tasks]]
+name = "infronai/m2m-3cf0e54f698dfb58"
+digest = "sha256:cd1a979af55f20b9a118f18ffbb9c405cc6e4a3835009c672200ac52b7066ff2"
+
+[[tasks]]
+name = "infronai/m2m-4062b82113ff1f04"
+digest = "sha256:4a2f9beec16cc38992925159ea258f3bd651cfd2742cd15736cf2c4ea31487ab"
+
+[[tasks]]
+name = "infronai/m2m-415a27f5950a0bcd"
+digest = "sha256:ac2a725bf296ddda39bf982282d6e4bb8433b80b42e2452dd40d5405bdac2e33"
+
+[[tasks]]
+name = "infronai/m2m-41e719c221e18435"
+digest = "sha256:a57e13a72ebc15bd6ee1a6b48edf2893829fcbc8ffb92a8aa852310aea09ea86"
+
+[[tasks]]
+name = "infronai/m2m-428372aefa6fdbec"
+digest = "sha256:690934f00806268caf1e95dbf60cd6612a6ea4f2ece249b434bb937f7cc55caf"
+
+[[tasks]]
+name = "infronai/m2m-42f6ba9be44ffb58"
+digest = "sha256:4a3925829b85084b865e08674dedc86c4fabd3053971c4b5ece0873dd44c1518"
+
+[[tasks]]
+name = "infronai/m2m-4581d956f8e5b0d1"
+digest = "sha256:ee31f501590836e0076b9cff1300ef4b07e6ecdec237a05037ab2fcbacb2948f"
+
+[[tasks]]
+name = "infronai/m2m-5f878edaef66bdd8"
+digest = "sha256:8b602aa98275f8619bbd39a81143a59f9e1b51f5fec04e437f9b71eac594d0cd"
+
+[[tasks]]
+name = "infronai/m2m-6639b2aff2ec0c56"
+digest = "sha256:c3dfca7602fc3cd69fb4da71056315f96bec91952e11c467934c9e36ad192a61"
+
+[[tasks]]
+name = "infronai/m2m-6b104c2e1a098fba"
+digest = "sha256:5fba312aa9e0cf0f607d65355982b5afa37bdddd3be34e1d6dc7465c022ada73"
+
+[[tasks]]
+name = "infronai/m2m-6bada1f4a0d31f6d"
+digest = "sha256:673e3eba001b3e5afe0b38de2809b6fa55481fc5b9af3acc5e33305fcf3977af"
+
+[[tasks]]
+name = "infronai/m2m-7007927a332b14c6"
+digest = "sha256:9961d19a4e38d9c0567556ff29d28a7aab601ab1882e1b7b9ba62176b0c51357"
+
+[[tasks]]
+name = "infronai/m2m-7665e1d857a58921"
+digest = "sha256:e15d340a1b7e1d9328a0d3e4803c9b2bdccc166db16a132dc897148d00fc405f"
+
+[[tasks]]
+name = "infronai/m2m-7f760bcfea17be3e"
+digest = "sha256:156676cb874fa789c993af47b0252b0ada22d3fe28f0d14a6f3a1f6bf8e3ae94"
+
+[[tasks]]
+name = "infronai/m2m-8c1b8fe373899867"
+digest = "sha256:fd2ae3d97aa3e72c50eb6d0ec282f9fb089f3777c2965b085a8aa1cb99cae863"
+
+[[tasks]]
+name = "infronai/m2m-8e494d7772fb23e4"
+digest = "sha256:578a1fed0e98f4ca2378de1fd9373db1b81f99cc19dbdec21bc41d7034265254"
+
+[[tasks]]
+name = "infronai/m2m-9e436749b0a1d75e"
+digest = "sha256:e8b129515edd4459e417c3ebfdf845394e884ed95bc6d3247b15372b39f8fbc0"
+
+[[tasks]]
+name = "infronai/m2m-a0e154c4acd69df2"
+digest = "sha256:2fe125543adc7f213baf79cebf0b51e38f5bd46bf960845782c79f2a1afb2e1d"
+
+[[tasks]]
+name = "infronai/m2m-a32a78caa1657565"
+digest = "sha256:5a9010898a1a682634025e1ac578fbd7c8c684af6054f85c2ba5c345f54b80be"
+
+[[tasks]]
+name = "infronai/m2m-abf28ccd3bb493a0"
+digest = "sha256:00b23545f61916fa1f6730c21b17b96d84c2a5178124203209bf88fde6428a62"
+
+[[tasks]]
+name = "infronai/m2m-b5a48e631e91068c"
+digest = "sha256:b0137b052b046ea819e0295ed418541cadd0f54f33284bfd9efd260ad4977919"
+
+[[tasks]]
+name = "infronai/m2m-be6f9913ca69fb33"
+digest = "sha256:8e96b6494aa0e7a80220c501d6fb9c1819814bfe6df9e476251a8e89ab00dd32"
+
+[[tasks]]
+name = "infronai/m2m-bfe51281fd56522b"
+digest = "sha256:8d113d5a96aa7f3149f9f8f242bad5cb76067a6909870e2415bcc78e88ce5957"
+
+[[tasks]]
+name = "infronai/m2m-c030e67029552d42"
+digest = "sha256:ed5579bc58f300b285f5c0529654254e094a03893d4e20e115c816beb62a06c0"
+
+[[tasks]]
+name = "infronai/m2m-d5470fbde5156178"
+digest = "sha256:7098666db92eab2c67bf0b0275a41e236e841a486a459ce1e648d125fb271fae"
+
+[[tasks]]
+name = "infronai/m2m-d9382fc103a87ade"
+digest = "sha256:8a6461a25cc109d42bd3a24a5aeae6ec0c455e45a39ac2e7dffb1ac8b963b5aa"
+
+[[tasks]]
+name = "infronai/m2m-e227db3c9a710960"
+digest = "sha256:f0ff6d2483fd73a10cca7772a935c83dd45216852ca89ca8c0b41b40c0307ed3"
+
+[[tasks]]
+name = "infronai/m2m-f16a9f8af4c1f9ab"
+digest = "sha256:f650c1e775fae7ac43ac1f7a892a24ba94bf72af7aa8e3cb2a238ccc1951037d"
+
+[[tasks]]
+name = "infronai/m2m-078d8fe91d83ac7c"
+digest = "sha256:71d38b38246ed2481f36863571e045c598c56aeccb540d25c746dce99a9781ad"
+
+[[tasks]]
+name = "infronai/m2m-0888e8cb54c97fc1"
+digest = "sha256:9d66e663a48be1236a7511df0c7f8c254eac70c940db4286eb69e0a0b001fe34"
+
+[[tasks]]
+name = "infronai/m2m-0adb3785f3b275ef"
+digest = "sha256:f31e0dca5386d6e3a0fce18fd16c7987ead4539973f8f708cb0db0343c1a85f6"
+
+[[tasks]]
+name = "infronai/m2m-0b4cf4b0c761070d"
+digest = "sha256:2739f02fa1ac9bcd1ada12675e570a102440847b5dbcff1dd332bcb902ea0fdf"
+
+[[tasks]]
+name = "infronai/m2m-116a242ff004bf90"
+digest = "sha256:c2ed1ac3887d2c1803f16415f868c5ebf97ef0cab54c3a45d96a0d41e3648c64"
+
+[[tasks]]
+name = "infronai/m2m-124c4626aad32587"
+digest = "sha256:2d45739c8feab1a8b541af48807acdb1d0c58ab780b43984504742be3e460b17"
+
+[[tasks]]
+name = "infronai/m2m-18acbfe651540923"
+digest = "sha256:41dddedbb7af6ef7510f41b0bb841569ab0f66e10966ecb1507a87cddec119c6"
+
+[[tasks]]
+name = "infronai/m2m-2b68781b8beadb0c"
+digest = "sha256:89f36fe91d60f240ae40fff6d8380d73bc7b6519bed0d72138256dc8b004f243"
+
+[[tasks]]
+name = "infronai/m2m-3e3ae1bfe25c58c4"
+digest = "sha256:93df8c6f4f185be7610f09344ea216885bb90a1298b190503d92ed840d0d558d"
+
+[[tasks]]
+name = "infronai/m2m-3ef178a971c02bca"
+digest = "sha256:d0ac956dd1ca5a76391f85bc8799627b6320452120b7bf5805aa083617ee8f0a"
+
+[[tasks]]
+name = "infronai/m2m-42cf01c06d5327d8"
+digest = "sha256:c9900bfb858ce878503434382fb222d3519f728e3fe987a0f0afd21253ec5dd2"
+
+[[tasks]]
+name = "infronai/m2m-4534d18d29fab4a8"
+digest = "sha256:d2c73326494bfa5a84738592d7eef96ab2577ebde4a50b618568b03c7a9d7728"
+
+[[tasks]]
+name = "infronai/m2m-45e8b45b1ce88781"
+digest = "sha256:740bc51f758c9d4f552d598831713fa1b7ad3da976a4554ca0a5b2118cc5cff3"
+
+[[tasks]]
+name = "infronai/m2m-552f406a3432325e"
+digest = "sha256:2aaf44f0d84f75ab8c56cc6c1859014a3db907a6c524ddde547487a59d400f7a"
+
+[[tasks]]
+name = "infronai/m2m-60df76d8757ebf11"
+digest = "sha256:b4d284f5700d62e148b04b5146a91c3e50106b15e473788122167de29e5808ec"
+
+[[tasks]]
+name = "infronai/m2m-642c3aa8202a298a"
+digest = "sha256:d961bbf5d3d7f3e48a9c871b6e0e56197e623844ed5d838c3666a421e7ebf77e"
+
+[[tasks]]
+name = "infronai/m2m-6433165314bf2591"
+digest = "sha256:99ec8921c985b1a28b90d847a66fb045510bf09369962fce7578dc55481796d5"
+
+[[tasks]]
+name = "infronai/m2m-676877923df9cf7b"
+digest = "sha256:840cc6f39b9d4bd93f87cb3b0e35879f9919759c94275a23b6680e9e47b582f5"
+
+[[tasks]]
+name = "infronai/m2m-7b604c776daf303a"
+digest = "sha256:60a007bf80ae660a12584b7677eda30cc6785f5925d6a967aba87030126a7535"
+
+[[tasks]]
+name = "infronai/m2m-7de10785647ee83f"
+digest = "sha256:09fb50c12fca8de08dcde156a99af3b0fc8008ab905a1e23db86082712a3466d"
+
+[[tasks]]
+name = "infronai/m2m-872818e3b850edfd"
+digest = "sha256:d7056f6dad51f801468f11cd487af852dda4e560c3edba47da43ba28485e8c5e"
+
+[[tasks]]
+name = "infronai/m2m-a715dff8baee646c"
+digest = "sha256:b46683d23331c901d6da5df0e26eea2f6cfd8c83c379290549162600c5c9456c"
+
+[[tasks]]
+name = "infronai/m2m-a73bfb4d596d06e3"
+digest = "sha256:31266738363056737f60f4d2da0caf21c32f715d026cedf7ed64930704860af5"
+
+[[tasks]]
+name = "infronai/m2m-aa379fec2ed79746"
+digest = "sha256:2eb3c2120dfb711d1f38bbe8ae656e1cfa189c80bf4eb35755056bc08abcc842"
+
+[[tasks]]
+name = "infronai/m2m-abfddb5cdcec6073"
+digest = "sha256:722649439fc91be5db0f7a5c30144f927f80b848ff3602ec0a730c29e1f2b5cc"
+
+[[tasks]]
+name = "infronai/m2m-b85926c4cb64953d"
+digest = "sha256:7f2f56737d1c28e7142ebd2287bcd0b037693476bd68309d944545a2fa9731d0"
+
+[[tasks]]
+name = "infronai/m2m-ba76e5eb08cad501"
+digest = "sha256:368938ccb5e5ee8c9feaaf5008bd748e48ad9848b93828e237ca738fb27baea2"
+
+[[tasks]]
+name = "infronai/m2m-bbcd8306645760a0"
+digest = "sha256:cbd565cbec797a7dbe2ea56071c0e9945c7695a632e928e67c484c350b9399d2"
+
+[[tasks]]
+name = "infronai/m2m-c31fe203f8dc1063"
+digest = "sha256:31c5283a2dff0f31b702d61bd5a68871b1efc979a4e8feec94485c5c26a371e6"
+
+[[tasks]]
+name = "infronai/m2m-cd1afb46b9e0eb28"
+digest = "sha256:e99a6e5f4de64c26d4d4b31915834d9845bee99e732db6919a5cc0d63e6b256f"
+
+[[tasks]]
+name = "infronai/m2m-ddf7e9bc84a75977"
+digest = "sha256:7f0760bb6af8b63a98fed6f72317722181e46e3cd17dc54680ea4d501f5587c6"
+
+[[tasks]]
+name = "infronai/m2m-e11e5d586894628e"
+digest = "sha256:6a55c39fd996f538e65d2bbe698f8276025ec5964a90f472b183fca9de07a401"
+
+[[tasks]]
+name = "infronai/m2m-03edc07d62184764"
+digest = "sha256:b51005a1ec6729f60c1f7f46f7afdce982b054014f9703b7a36f5086c6a981b8"
+
+[[tasks]]
+name = "infronai/m2m-122e2e8c4fc536b5"
+digest = "sha256:0ef549c10b6a8d6a67825366f6dee8f091191acc428ddbddf487813edf338885"
+
+[[tasks]]
+name = "infronai/m2m-12c7d1f5a64fcf84"
+digest = "sha256:f419e59374e1667fdd78e2c6d2fb77067f9a512d6d7756a6d84defd384f00ac5"
+
+[[tasks]]
+name = "infronai/m2m-201c51e235407259"
+digest = "sha256:51d9b9a9751a76a1509011b7d2115bba4f6e48b19091f3d72789b335ee5fcb89"
+
+[[tasks]]
+name = "infronai/m2m-25bd451f1ef33bbf"
+digest = "sha256:01fb6c2ea7ac5631a50e482239b6845fc87eb6eef09f24c9e5316842fb31396c"
+
+[[tasks]]
+name = "infronai/m2m-27025b4ad6004ca3"
+digest = "sha256:34a650cd47244a28c65e055778a54b6c2b78e7be16e850e63fad46dc815d55f2"
+
+[[tasks]]
+name = "infronai/m2m-270b62fa81634040"
+digest = "sha256:c676d6777a052fcd039f99779d8e9258b017ec836a252d2a1c2d7de7d9732177"
+
+[[tasks]]
+name = "infronai/m2m-2e0949306e8a8873"
+digest = "sha256:4366e258779cc8dd1d4ff87cee7c1c2aa2e9702a386d565003f5048c570f0c8d"
+
+[[tasks]]
+name = "infronai/m2m-3bd8e51d96fda491"
+digest = "sha256:b416dde321c31608ea2e24694cc098cc6f9927299f3a506ff4c81ba796654429"
+
+[[tasks]]
+name = "infronai/m2m-531f65e211505b64"
+digest = "sha256:03baa2fb8cdf1dee442f024adf1b55e7d9605b910ee5b59158aacfb521885ecb"
+
+[[tasks]]
+name = "infronai/m2m-6757a26f0e285cab"
+digest = "sha256:538237573197dfb8f15637dd7f399db9295aa5b08ea79cd0928614244149cf8b"
+
+[[tasks]]
+name = "infronai/m2m-680728cc39328682"
+digest = "sha256:3571c9054a69d5ede6e6f53ca1dd37863d35c932c3f52bc0334f2ff1fc7cd0c2"
+
+[[tasks]]
+name = "infronai/m2m-87dfd1956906c27f"
+digest = "sha256:e2dfba798d1fa5fa182cc1a4ece3c6a432cf5c0f37d7f7badd9a18d51c188aee"
+
+[[tasks]]
+name = "infronai/m2m-8c892095541a4900"
+digest = "sha256:2900f3a347fb18b652b1485ffa58440ac240aa86f199a336ecba5b54b2438a3d"
+
+[[tasks]]
+name = "infronai/m2m-8ec2acc28d4498db"
+digest = "sha256:82e1db862a3a26d91736d4304bbedd3be003f07f89f37d7165f3efb5420c8e9f"
+
+[[tasks]]
+name = "infronai/m2m-967b848e1b53ed81"
+digest = "sha256:08b5bd18a41550be31b35411512d81eb66f25ecd159ef4b80cea07229a401601"
+
+[[tasks]]
+name = "infronai/m2m-99b04403a1c01f58"
+digest = "sha256:38a7a5646acc9bcc05c7ebb0c4f4d9240ab892afdda358be045e507d79c1b4cc"
+
+[[tasks]]
+name = "infronai/m2m-b9fcf687b6550e26"
+digest = "sha256:a0aa2b11ae9cdcf6e80158199c4b8443d2bae767f3838cd6d6cf01479efdcc30"
+
+[[tasks]]
+name = "infronai/m2m-d64ae1fdd0d2f6e2"
+digest = "sha256:1b10355daa3d5e85eb5a2bbe20b4c483eb24eb0719f171d1e6a87fd2aa216e70"
+
+[[tasks]]
+name = "infronai/m2m-d886eb7b59bfa1c1"
+digest = "sha256:607bcf980a7489df412a43fb284f0f37b3d66419c7cb6630817499e4dc53b780"
+
+[[tasks]]
+name = "infronai/m2m-e7c1c11611acd8c0"
+digest = "sha256:dfbf6b896c033fe149a862936bc3ac0fc0f401a58645fa98f477e5152dd3aa0f"
+
+[[tasks]]
+name = "infronai/m2m-e7db19ef11425d91"
+digest = "sha256:e51a79757887207f5b45c4731899028187f6ac98c397eb1410bf5ad4d59d097a"
+
+[[tasks]]
+name = "infronai/m2m-ea831313afbef3fe"
+digest = "sha256:443bde1dbbcb5a21d8bd661da67e16b5d9fdb6f7cd33865b266d72818da2a6ab"
+
+[[tasks]]
+name = "infronai/m2m-ea9e1f24d6968c67"
+digest = "sha256:421abcca44e4965ab1c8f25129ee39bbccf90d2c0d5df30e132d5b2ce5878a74"
+
+[[tasks]]
+name = "infronai/m2m-0640f187f1a423b4"
+digest = "sha256:844cc056ab7be3914b9e120da6fd358e845ba7215258ed907cec4f9ab8b8f528"
+
+[[tasks]]
+name = "infronai/m2m-333760bef715c5b8"
+digest = "sha256:1844f20eda6c2382b49c11606ee7dfc13dec49696bb7fd52945939e53ba99227"
+
+[[tasks]]
+name = "infronai/m2m-35c1b23690e41c19"
+digest = "sha256:453084dabcb5f7311f930a28f0bb1f07042744d9c9c2ad194878bcd720ed0d93"
+
+[[tasks]]
+name = "infronai/m2m-3ff3b34122e457e4"
+digest = "sha256:40c3ee2c06d3bcebfbab44f0aac58c79743eaf74e13722f41c3aa18d1bf0f581"
+
+[[tasks]]
+name = "infronai/m2m-4b7e31cdf51418c1"
+digest = "sha256:29acf87ed0d02d4cab40751163ce4e62d507c28d49c4be86e295899c1bd40637"
+
+[[tasks]]
+name = "infronai/m2m-4e4d6611ab8f7803"
+digest = "sha256:35b5b4e5bb360a26fbb1831902c7d302763f0bbb225ed499ce1a5cb39d34a1ac"
+
+[[tasks]]
+name = "infronai/m2m-4e94f7f5fa661e99"
+digest = "sha256:c698f8c4b45749001128678738d40e2ebad01f39c86f7c488bdd9d772edc9864"
+
+[[tasks]]
+name = "infronai/m2m-64875e12c10eccd1"
+digest = "sha256:39e48ce4623e6791f45e02ae95a128cf2db81d80c9c471a3e89e34073e027746"
+
+[[tasks]]
+name = "infronai/m2m-65f70856072dc811"
+digest = "sha256:3b458926aff35b05cf3401eea42a754697d882c153634d0aef9097ac98827d5b"
+
+[[tasks]]
+name = "infronai/m2m-68fbb5fb6afa05e6"
+digest = "sha256:c8577a96544de259804df0b67bb3a4352c3f1a194a31b30e7502aac4776551a8"
+
+[[tasks]]
+name = "infronai/m2m-692c53058c44a723"
+digest = "sha256:f7b2c1b918150402513730eb41744f85a42aeed8850b81ef66ef63c3e60a37b7"
+
+[[tasks]]
+name = "infronai/m2m-7911007270c1cc37"
+digest = "sha256:69c40bd0eed1af1ed5fdb239742dc43ce189181d8e499c210c8e32bcb9b20015"
+
+[[tasks]]
+name = "infronai/m2m-909d60db70af118b"
+digest = "sha256:4c088b5e7daf19c9cdeea6255b6bf762df09d2a577ecda360dfffbdf29679f64"
+
+[[tasks]]
+name = "infronai/m2m-b262a243ef9c8273"
+digest = "sha256:93d9fef1f52e2043aa41c90fe4474e0ebce4533283d60718ce2fc0d172786867"
+
+[[tasks]]
+name = "infronai/m2m-bbd4490643ef5102"
+digest = "sha256:db5af45dfc93af42206b999eeff3c7aa4aceb493fb6b24812db5773260fa2712"
+
+[[tasks]]
+name = "infronai/m2m-c4f486474ff6b8da"
+digest = "sha256:5122238ce7efa9b21f1f46d00531de9db68ed917af687d3266859ab0ddd0fa1f"
+
+[[tasks]]
+name = "infronai/m2m-cb0f22ec0ff33194"
+digest = "sha256:45609b69bd75c7e04d8c9990814f967bda46fa65ddf4e571a3b9e366f671026f"
+
+[[tasks]]
+name = "infronai/m2m-cc7db6eab8808b99"
+digest = "sha256:a739f3d720297d5f68aa8ef063d3697ddde8f739f6d6f0ec1aba5f6585c7cc86"
+
+[[tasks]]
+name = "infronai/m2m-d00bb5ddb3a1f1f1"
+digest = "sha256:2ff38763198fc5ea3611a21e18b32f90e20761115a011f824f15f058bfe82339"
+
+[[tasks]]
+name = "infronai/m2m-d6dec27589d2684f"
+digest = "sha256:52063f8029fc5987beaba8b6b503fb9f5771ad554a0fccd80551c7d3ae6bcbc2"
+
+[[tasks]]
+name = "infronai/m2m-d7e2db2a721b83e7"
+digest = "sha256:1e196c100eca127259ac8d382f96b888939c91d208810be662f58b21836ba2f5"
+
+[[tasks]]
+name = "infronai/m2m-db9219ec65f1115c"
+digest = "sha256:b9df85cfa3819a2ccd84d648141c7a70b9752440bb7ff616d88777b8a4d562c4"
+
+[[tasks]]
+name = "infronai/m2m-fd36d2417254a736"
+digest = "sha256:570af9f0d45bdef8d254530ec543bc5d22e005c43b1266dfe502ddafb66e7f29"
+
+[[tasks]]
+name = "infronai/m2m-ff9ae69323a10b28"
+digest = "sha256:f692ad9fe2bb960e708944821f08c35cf3b1dae0a4c4d1ee9a5edf290df4c8c4"
+
+[[tasks]]
+name = "infronai/m2m-0e75daff9c2fd5f2"
+digest = "sha256:55754b9d2c3490de4245649335f4c7d0c30fdae7f922e2b2eaaf3dea87d7f71f"
+
+[[tasks]]
+name = "infronai/m2m-1759ad2f25ffe72a"
+digest = "sha256:c6dc40ae1e95edf880efe5ba94adfcf8d6487742f06250fe754b4ed12799f651"
+
+[[tasks]]
+name = "infronai/m2m-1fac977826bf59f5"
+digest = "sha256:aa3def06d8265ed2b2b7108f44f383e6444be3b549a1813e627bb597b9a60908"
+
+[[tasks]]
+name = "infronai/m2m-1fd61fc3d946c907"
+digest = "sha256:4a5e57416867fbadd19e497c6b6d294a72d69d2d4e7058a95a08719ec4ab1e1a"
+
+[[tasks]]
+name = "infronai/m2m-2af25b9e7cb4f506"
+digest = "sha256:a2bddfc0e682b55c58e80bbadc5467faf1999f4faa4e1a60d61849de2c04d765"
+
+[[tasks]]
+name = "infronai/m2m-2c84531cc326acbb"
+digest = "sha256:01d1bd021d5b19eb227171602fcc9d49040a0e1f1da6bf354993bd8af03bb521"
+
+[[tasks]]
+name = "infronai/m2m-2d46e190b273682a"
+digest = "sha256:9f820467d3f024f14e8e9e50ded36556400999333d4d94690191b7144b0e2ba5"
+
+[[tasks]]
+name = "infronai/m2m-3f3334d1895d84bd"
+digest = "sha256:36ad63fe3a4f882ae24c6c8e8ba819d1ce4f8fe06aa5f7e5d35fe6e549564a64"
+
+[[tasks]]
+name = "infronai/m2m-4a7067f1e0bdd581"
+digest = "sha256:f6778c4e1029ca57d35edb557b4d6998174640f645501149881a217ba043246b"
+
+[[tasks]]
+name = "infronai/m2m-4e6857d3cec24de5"
+digest = "sha256:8a76b624811d7176af33759c69c64641e9e8fba72d77711a5c55d4690da3e025"
+
+[[tasks]]
+name = "infronai/m2m-4f02038fc243b57b"
+digest = "sha256:ebee13d72d4ee20db1fbde520a09a6d34b83bba04c482ce129fee2746a83c342"
+
+[[tasks]]
+name = "infronai/m2m-526dc22fcb1657da"
+digest = "sha256:904e0563c1ebf81189a6e8b3b7c72180ff3ccfe4fb3759791b0173eb72d8818e"
+
+[[tasks]]
+name = "infronai/m2m-65b0214cbc19375b"
+digest = "sha256:bc0bc9255991c1e1ac1d3186684576afec4b946b0a2dc953045580230f5b4961"
+
+[[tasks]]
+name = "infronai/m2m-6e1036509e3cda9d"
+digest = "sha256:7e1773c465e94519ace4d257f2e37d410a098ba1acd8e1b3d5a380b118c5bfe0"
+
+[[tasks]]
+name = "infronai/m2m-72217f38b03bad4c"
+digest = "sha256:14f6edb73f8d9e7b6c4f383058ff308c7bb968ac56bb1c42d595bc39b02ee1e8"
+
+[[tasks]]
+name = "infronai/m2m-7c38fd012c786087"
+digest = "sha256:d5a79604163418e045fa2951cd200cec37c7e6d0c3bf1fc07b748f2ebaf25d90"
+
+[[tasks]]
+name = "infronai/m2m-8038cc94cc3848ef"
+digest = "sha256:9315e7839f27c6e6da43f69bb78e649c5a4fced8ded4e29044da0484910f48e8"
+
+[[tasks]]
+name = "infronai/m2m-82438533482d5f52"
+digest = "sha256:7770af262f11e12fdcfdbebcebbefc758764374cb3c0aaf15de23d4e2f1a20d7"
+
+[[tasks]]
+name = "infronai/m2m-8b1bf51bda2cea22"
+digest = "sha256:7c97e447d17989d602b72722dfbd867daec718bc21bba659cec255323a6663ff"
+
+[[tasks]]
+name = "infronai/m2m-9155fb70f913c01d"
+digest = "sha256:4a152f369e5adf50e2b2fb2e79af58f27853b4bd1072db1c92838912669e9004"
+
+[[tasks]]
+name = "infronai/m2m-96b192b82600c531"
+digest = "sha256:bf372ba277363cfc17c30e83644cf24dec1895dee1720586ab2bc262cb4fbbd0"
+
+[[tasks]]
+name = "infronai/m2m-98e0a3a1fd1477be"
+digest = "sha256:456c15831e943d64f5f63ba8e007f958b462c274699d612912d4422726c71851"
+
+[[tasks]]
+name = "infronai/m2m-9a47c772eea06416"
+digest = "sha256:584fe14902c3121510b978ff02859db99a161e3dde7408e45574282b735e3edf"
+
+[[tasks]]
+name = "infronai/m2m-a96b055d57fdf5ea"
+digest = "sha256:50afbcb91315b58568fd3ec2f086b91db49b7aea8531e186f489492e6693fcbf"
+
+[[tasks]]
+name = "infronai/m2m-d6ab21adfc5cf20c"
+digest = "sha256:d1ba79d1567570a709fde76219e302b005d6874da310b732a4f8d57743b49354"
+
+[[tasks]]
+name = "infronai/m2m-d6e56b89e533b83c"
+digest = "sha256:81fcb6fbd461c2b285abe86dbe1d5459b2cc3934a6b7cdfab8e84248c07f28af"
+
+[[tasks]]
+name = "infronai/m2m-d7311bd453cd3042"
+digest = "sha256:03a3a6c543d25badd6146c733f028b0f0313269089aa9500576419b91ad73922"
+
+[[tasks]]
+name = "infronai/m2m-d7d3542b5a761b38"
+digest = "sha256:adfe58f7b382b188056c91157da1c37c103c8cecdb79f7ba149e078dbf343f14"
+
+[[tasks]]
+name = "infronai/m2m-d9d6986175d61757"
+digest = "sha256:4381c5af2c26ff475e7e6245a5cd2c449a2f1acf142886d259e98767597b1960"
+
+[[tasks]]
+name = "infronai/m2m-db3a87fafb6ca918"
+digest = "sha256:1ab2ff481121b496379e9ec1fb5c6dd457fdd3395dbcd64d85f3ec2ed79a4936"
+
+[[tasks]]
+name = "infronai/m2m-dcc6c43cfee743eb"
+digest = "sha256:073d1ed175144a96632c57b88881606ecd5a6d59a9095b92b811fc880d2f8a48"
+
+[[tasks]]
+name = "infronai/m2m-e29de6804b728459"
+digest = "sha256:f4fde51ecd2acb97825f411f5e453bec9c3bdb508b4b0aa750c385b1a7898245"
+
+[[tasks]]
+name = "infronai/m2m-e894b30106eacc69"
+digest = "sha256:3af715054fafeb87cfa575cad943624889b799b62d72888781e005be5b1996ba"
+
+[[tasks]]
+name = "infronai/m2m-f7af657ab8ffaa1f"
+digest = "sha256:5df8a24098447ab636a7a1557a62ecbb37924d889fb4d2e4720050ea0e9922b2"
+
+[[tasks]]
+name = "infronai/m2m-f87b6b2042e39548"
+digest = "sha256:c4ccfecfa3213215771a4e6da89a73b5133dfdea0f05cd6dd4cc7f144dbf2812"
+
+[[tasks]]
+name = "infronai/m2m-fa4ed92e6f3ceb73"
+digest = "sha256:36d9e1afca1340b1727a91bb4b8b8e092d565fe04635e611420b740c7eca580e"
+
+
+[[files]]
+path = "ARPHICPL.TXT"
+digest = "sha256:5590533436c70f10f2f524ee61456238c290175c6662fbe1c700b5f038a6d328"
+
+[[files]]
+path = "LICENSE"
+digest = "sha256:d132b53bcf69d89d77f2d3b1633ec4b58f0a7a0572e01bd7953ac6e3049891ac"
+
+[[files]]
+path = "SOURCES.md"
+digest = "sha256:580d4ab1c4d27e909083a1a243352b15cd6da0be162b8e20ec025d402348056f"
+
+[[files]]
+path = "catalog.csv"
+digest = "sha256:9b07bb95b90650979d7c90131a11f3832b990b27a1e580591ad6eeb22cb644c2"
+
+[[files]]
+path = "concept.png"
+digest = "sha256:cae94aa5cd5e37b66ed97c0a7ad3200230effc1c2d951ea9d9253dc96e4ef053"
+
+[[files]]
+path = "credits.json"
+digest = "sha256:0529a049bf73df54bf9acba5e398b62328ae7fb6add61c503917c9fe9482a823"
+
+[[files]]
+path = "medians.json"
+digest = "sha256:020cb2aa286c42cf0fcb10300ffc329aea992686d0b10457aaf775bbfd849ebc"
+
+[[files]]
+path = "score.py"
+digest = "sha256:3bbea6c534836f3e2baf58177ffd8a26e1ba854dafba544e9524e49c42578eb6"
+

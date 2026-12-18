@@ -1,0 +1,1 @@
+{"text":"吃饭","facts":{"meaning":"吃饭"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"吃":"吃饭","进餐":"吃饭","用餐":"吃饭","吃飯":"吃饭"}}}}

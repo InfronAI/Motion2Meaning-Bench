@@ -1,0 +1,1 @@
+{"text":"火车","facts":{"meaning":"火车"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"火車":"火车"}}}}

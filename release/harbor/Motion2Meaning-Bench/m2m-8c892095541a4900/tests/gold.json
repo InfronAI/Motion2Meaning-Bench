@@ -1,0 +1,1 @@
+{"text":"生病","facts":{"meaning":"生病"},"target":"meaning","rules":{"slots":["meaning"],"aliases":{"meaning":{"病了":"生病","患病":"生病"}}}}
