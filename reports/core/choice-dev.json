@@ -1,0 +1,846 @@
+{
+  "split": "dev",
+  "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+  "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+  "raw_sha256": "da30c17bf1472ede88b4047b0c64fbdad6166993e4e170055b68aadd1e733c81",
+  "requests": 192,
+  "inference_ms": 610611,
+  "words": {
+    "board": {
+      "trials": {
+        "m2m-071e7661225ba4a9": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 14.3125
+        },
+        "m2m-2008aea8f7827a2c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-342aa906faf35c50": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 11.125
+        },
+        "m2m-683ce0674ef02bfe": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.375
+        },
+        "m2m-6c5b11678c4bf15d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.8125
+        },
+        "m2m-8052291deac65fe5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-93128de0ad870565": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-9ea607b18dd0065d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-a2bdbf64453bc283": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-bbc4e0f47d5312c2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.6875
+        },
+        "m2m-ed98eb1ffba0bec2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-fded4c3ca423d43c": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 14.25
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 2,
+          "tied": 0
+        },
+        "sign": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 1,
+          "reversed": 1,
+          "tied": 0
+        },
+        "write": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 4,
+          "strict_clips": 4,
+          "strict_pairs": 2,
+          "first_token_ties": 0,
+          "matched": 2,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "blank": {
+      "trials": {
+        "m2m-071e7661225ba4a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 2.125
+        },
+        "m2m-2008aea8f7827a2c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-342aa906faf35c50": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 1,
+          "correct_margin": 0.5
+        },
+        "m2m-683ce0674ef02bfe": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -2.125
+        },
+        "m2m-6c5b11678c4bf15d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-8052291deac65fe5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-93128de0ad870565": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-9ea607b18dd0065d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-a2bdbf64453bc283": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-bbc4e0f47d5312c2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-ed98eb1ffba0bec2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-fded4c3ca423d43c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 1,
+          "correct_margin": -0.5
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 2
+        },
+        "sign": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 2
+        },
+        "write": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 2,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 2
+        }
+      }
+    },
+    "shuffle": {
+      "trials": {
+        "m2m-2008aea8f7827a2c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-6c5b11678c4bf15d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-8052291deac65fe5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-93128de0ad870565": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-9ea607b18dd0065d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-a2bdbf64453bc283": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-bbc4e0f47d5312c2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.75
+        },
+        "m2m-ed98eb1ffba0bec2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 1,
+          "reversed": 1,
+          "tied": 0
+        },
+        "sign": {
+          "clips": 4,
+          "pairs": 2,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 1,
+          "reversed": 0,
+          "tied": 1
+        }
+      }
+    }
+  },
+  "digits": {
+    "board": {
+      "trials": {
+        "m2m-04027aa8f2a3d0e8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.25
+        },
+        "m2m-0dc535117b2b765e": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 8.1875
+        },
+        "m2m-2f4befcd81f595b1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.875
+        },
+        "m2m-31c5f31edf7495ac": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 3.5625
+        },
+        "m2m-39bfb9330c01d19e": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-3ebccbf844873687": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -2.125
+        },
+        "m2m-47e67717adf62289": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-531159eab1c15e45": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-55266f191cf0f0b8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-6f5b77c626085c6b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-721246b6e6752096": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 5.5
+        },
+        "m2m-766532821163e965": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 2.3125
+        },
+        "m2m-877d28f2c8135892": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 3.0
+        },
+        "m2m-8aa02d42262e7990": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.125
+        },
+        "m2m-8ed06b6e78d7a0fa": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-a88c35386775bad6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-ae3f3fe0586ba437": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-b0e536272928909a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-b70ddc39a8eedb74": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.8125
+        },
+        "m2m-c0d47ddd83c7b7bb": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 6.25
+        },
+        "m2m-c35c00298dfde97e": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-cadecb13c3b18e47": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-ebd474c4a0f6de3a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-fe8fbe7117584ee6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 3,
+          "reversed": 1,
+          "tied": 0
+        },
+        "sign": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 2,
+          "reversed": 2,
+          "tied": 0
+        },
+        "write": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 6,
+          "strict_clips": 5,
+          "strict_pairs": 1,
+          "first_token_ties": 0,
+          "matched": 4,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "blank": {
+      "trials": {
+        "m2m-04027aa8f2a3d0e8": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 2.5
+        },
+        "m2m-0dc535117b2b765e": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 2.25
+        },
+        "m2m-2f4befcd81f595b1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5
+        },
+        "m2m-31c5f31edf7495ac": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -2.875
+        },
+        "m2m-39bfb9330c01d19e": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-3ebccbf844873687": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -2.25
+        },
+        "m2m-47e67717adf62289": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.0
+        },
+        "m2m-531159eab1c15e45": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-55266f191cf0f0b8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.3125
+        },
+        "m2m-6f5b77c626085c6b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-721246b6e6752096": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -2.5
+        },
+        "m2m-766532821163e965": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.3125
+        },
+        "m2m-877d28f2c8135892": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-8aa02d42262e7990": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-8ed06b6e78d7a0fa": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-a88c35386775bad6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.25
+        },
+        "m2m-ae3f3fe0586ba437": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.25
+        },
+        "m2m-b0e536272928909a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.0
+        },
+        "m2m-b70ddc39a8eedb74": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-c0d47ddd83c7b7bb": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 2.875
+        },
+        "m2m-c35c00298dfde97e": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-cadecb13c3b18e47": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-ebd474c4a0f6de3a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-fe8fbe7117584ee6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 4
+        },
+        "sign": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 4
+        },
+        "write": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 6,
+          "strict_clips": 3,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 4
+        }
+      }
+    },
+    "shuffle": {
+      "trials": {
+        "m2m-2f4befcd81f595b1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.75
+        },
+        "m2m-39bfb9330c01d19e": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-47e67717adf62289": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-531159eab1c15e45": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-55266f191cf0f0b8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-6f5b77c626085c6b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-766532821163e965": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.5625
+        },
+        "m2m-8ed06b6e78d7a0fa": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-a88c35386775bad6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-ae3f3fe0586ba437": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-b0e536272928909a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-b70ddc39a8eedb74": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-c35c00298dfde97e": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-cadecb13c3b18e47": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-ebd474c4a0f6de3a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-fe8fbe7117584ee6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 1,
+          "reversed": 1,
+          "tied": 2
+        },
+        "sign": {
+          "clips": 8,
+          "pairs": 4,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 2,
+          "reversed": 2,
+          "tied": 0
+        }
+      }
+    }
+  },
+  "prompts": {
+    "1819929c3ba78593200a2f84630c8ea69ceca26d33d39e066edd6b04e6c04369": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 猫\nB. 鸟\n只回答一个大写字母 A 或 B。",
+    "93f60935f50c761b00b0d347917fb2b04f3e446293a844f1300f6864c9ac759e": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 鸟\nB. 猫\n只回答一个大写字母 A 或 B。",
+    "aa0842a5eebf7b38f79b27b7f874df163a06ca520008b3b8e832dc8213c17ca0": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 满\nB. 软\n只回答一个大写字母 A 或 B。",
+    "ed43d9b2795d046a3840f5718de913d38f7e164ddeb871829e57c33b08e902f2": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 软\nB. 满\n只回答一个大写字母 A 或 B。",
+    "e2d5b2632ffd5e5d3ae8f38c7e6df1d59bd276400c886ffbf10e142d4e8e495a": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 满\nB. 软\n只回答一个大写字母 A 或 B。",
+    "667b375d4c2897c5f1b1c65e10b5324029d2c1a3b95cdd4490360bae247bfbb3": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 软\nB. 满\n只回答一个大写字母 A 或 B。",
+    "6274f681a483701f2b76d872cbda254f3ae8de145b7219be7d49097e623529f5": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 满\nB. 软\n只回答一个大写字母 A 或 B。",
+    "cb7ea9f37cb835f1c54d3157dcc14ca29ff3b27895e47d705eb9823ae6a9af61": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 软\nB. 满\n只回答一个大写字母 A 或 B。",
+    "e731a4b87bbbba7251fd3ac4c815e1e105ca0c13f5c847c13af2a07cd26f4f4a": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 猫\nB. 鸟\n只回答一个大写字母 A 或 B。",
+    "9fef177a834f70ca1ee75eb46c7a7fe8b1d67dcb0d5098318c1a7502ffb80e8d": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 鸟\nB. 猫\n只回答一个大写字母 A 或 B。",
+    "68672794b0e852b6ba5d2c037818ba464a72745fd317da4c04b03471a452ef65": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 猫\nB. 鸟\n只回答一个大写字母 A 或 B。",
+    "ac67c2737c70d767d937aa0232eb7058d944e2cf83a2157ef083b70acc4ec158": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 鸟\nB. 猫\n只回答一个大写字母 A 或 B。",
+    "b4edfa867f9ff36d7b185595d3b4c7b93801e34c79c9ececb0ff3518066b4573": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 一一五\nB. 一五一\n只回答一个大写字母 A 或 B。",
+    "8fdcfbf90e8121d81e2152ff3c846377c423cd4f9da5748cf0bdcc879efe0a6c": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 一五一\nB. 一一五\n只回答一个大写字母 A 或 B。",
+    "51f0261b703ece8569d60318024aab6b632df64145ed333393875585c7327fa9": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 一五\nB. 五一\n只回答一个大写字母 A 或 B。",
+    "a3f932b7a78c98e729eff6804af152a58b792331470ee270abd8a5f85b93698e": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 五一\nB. 一五\n只回答一个大写字母 A 或 B。",
+    "e87ebaa622152a70b1a37284b980a484bda41f80750bfdda43b326def9e7d445": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 一五\nB. 五一\n只回答一个大写字母 A 或 B。",
+    "7066323f38d4ad4973bd1d8a1357185603ca8b944e7321f1cc95ef7cd5809837": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 五一\nB. 一五\n只回答一个大写字母 A 或 B。",
+    "3fc08a42f18fa9ffe608669eb92b55402b61be79885b5961c5f79d3a649b1cb1": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 五一一\nB. 五一五\n只回答一个大写字母 A 或 B。",
+    "343689b4c9fa1a7fac2c4bdd67d779617f69f7a9d3bb67d775a073274e5e6ac4": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 五一五\nB. 五一一\n只回答一个大写字母 A 或 B。",
+    "2f9b4fe684c77baa075c82cec3710b6d4490589a73142e459f0da4858b3dd580": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 五一一\nB. 五一五\n只回答一个大写字母 A 或 B。",
+    "ef024cd74f2f72ee1d8abcc0522075879f9f73f34df51a46c703403ea3896afd": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 五一五\nB. 五一一\n只回答一个大写字母 A 或 B。",
+    "5756ddfab8864c249c04b4d0c9a8636b12e668c17bd67b3c36174117a031ea4c": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 一\nB. 五\n只回答一个大写字母 A 或 B。",
+    "663650affcfce759c5fa97388c270cdeb5d976d978a8c0d1cf5876d8f2634d57": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 五\nB. 一\n只回答一个大写字母 A 或 B。",
+    "6b29e4357240659516d7df9ca1c1c4e8b65b6a38e5ed6f36a63b70dd53dabadc": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 一一五\nB. 一五一\n只回答一个大写字母 A 或 B。",
+    "45a7912e5412b1edea48912498bb5f09b8e0322c1f64c68f5a3bdb4b05bac094": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 一五一\nB. 一一五\n只回答一个大写字母 A 或 B。",
+    "863e7bd3bbd80d90d4c9af202bc1514a7a4026f11a12ad7d9fc1fb99cab6b8fa": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 一\nB. 五\n只回答一个大写字母 A 或 B。",
+    "60361b69460c7e87ce7ede3e65f0d5c189e8a0d454b1f68b4744b5a25082b834": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 五\nB. 一\n只回答一个大写字母 A 或 B。",
+    "c3d722e957297054965ef274648c51271b5c095bfd17c5e37d6ad2612b3964f4": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 一一五\nB. 一五一\n只回答一个大写字母 A 或 B。",
+    "8db6cba444444c944ff8118cbd361fa18e225dbe7bdd015cd5b4d5a66b212131": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 一五一\nB. 一一五\n只回答一个大写字母 A 或 B。",
+    "79c2389f1b6a5039112312ebb6e8e23f2627ee1f3176dbcff1bda10904e53db9": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 一\nB. 五\n只回答一个大写字母 A 或 B。",
+    "edf384fb3b4495f9b1ae8ce3d2cb3a12e80c8b942536f83de55f558d94b67fa3": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 五\nB. 一\n只回答一个大写字母 A 或 B。",
+    "a1e5cc887c1ce486f9eec77870f84f46840041e39de193dcfe48fef334f48fe6": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 五一一\nB. 五一五\n只回答一个大写字母 A 或 B。",
+    "bc270e07054126833279ed88854e61f0369f7a0132145f1ffd215d4b41a4af69": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 五一五\nB. 五一一\n只回答一个大写字母 A 或 B。",
+    "c66fbc1c2f2a6a88f2466069691b645eb346bc0e8bacafe25305eb442a699f8e": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 一五\nB. 五一\n只回答一个大写字母 A 或 B。",
+    "f65d8e9444062dcc05a000ef0bc9e16cc1bfe1dedfbfa0ee1ab12e364963f162": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 五一\nB. 一五\n只回答一个大写字母 A 或 B。"
+  },
+  "tokens": {
+    "prompt_tokens": 123294,
+    "completion_tokens": 384
+  },
+  "token_ids": [
+    32,
+    33
+  ]
+}

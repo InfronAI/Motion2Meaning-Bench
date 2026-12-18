@@ -1,0 +1,2571 @@
+{
+  "model": "qwen",
+  "raw_sha256": "e4b520ef39e5e9b520aed79142b5e44495d6e7350602d52a6ce6bbfd1a80e185",
+  "split": "dev",
+  "requests": 192,
+  "inference_ms": {
+    "board-json": 67774,
+    "board-text": 74567,
+    "blank-json": 73648,
+    "video-json": 200211,
+    "middle-json": 50438,
+    "shuffle-json": 51355
+  },
+  "at_generation_cap": {
+    "board-json": 0,
+    "board-text": 8,
+    "blank-json": 0,
+    "video-json": 0,
+    "middle-json": 0,
+    "shuffle-json": 0
+  },
+  "tokens": {
+    "prompt_tokens": 214570,
+    "completion_tokens": 4315
+  },
+  "prompts": {
+    "559b42eb3ab086c82c5c64e2e24ae10453e78a426b30d01015abf50329b067ab": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n# 见意 · 无声视频理解\n\n根据无墨迹书写的笔杆运动，判断写下的一个简体汉字。笔端橙色表示落笔，灰色表示抬笔。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"雨\",\"facts\":{\"词义\":\"雨\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "fab0fe638d578ffdfbe678d2d4e8d983929bbf498810c27134e0f71bab46b6f1": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n# 见意 · 无声视频理解\n\n根据无墨迹书写的笔杆运动，判断写下的一个简体汉字。笔端橙色表示落笔，灰色表示抬笔。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。只输出词表中的一个字。不要解释，不要标点，不要其他字符。",
+    "703dc2f81b3eedbb9263bbc485407dfd51a86d96434be1055147db34b842c0ba": "# 见意 · 无声视频理解\n\n根据无墨迹书写的笔杆运动，判断写下的一个简体汉字。笔端橙色表示落笔，灰色表示抬笔。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"雨\",\"facts\":{\"词义\":\"雨\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "64982b334cf172008a791e3b5475266373e417dcdf62f1542e77242db13f6ba2": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n# 见意 · 无声视频理解\n\n观察按时间顺序排列的国家通用手语正面抽帧，判断表达的一个词。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"雨\",\"facts\":{\"词义\":\"雨\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "fa79ccc91a29cbad89973c0d00ec864ac58a7fb06d1bb389b767c3d0f7c07020": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n# 见意 · 无声视频理解\n\n观察按时间顺序排列的国家通用手语正面抽帧，判断表达的一个词。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。只输出词表中的一个字。不要解释，不要标点，不要其他字符。",
+    "99333328d2a86ee2a161ed8ff191ff935867e31b23fb4dc77a7aae90081a76a4": "# 见意 · 无声视频理解\n\n观察按时间顺序排列的国家通用手语正面抽帧，判断表达的一个词。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"雨\",\"facts\":{\"词义\":\"雨\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "0cf4fbe7edf9228a481e79620e65cf52da132d48d95d73fe12a35c22c0e7707b": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n# 见意 · 无声视频理解\n\n观察嘴部动作，判断说出的一个普通话单音节词。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"雨\",\"facts\":{\"词义\":\"雨\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "6bf2429677a501576179b61fee4fdf8485c0d8faf3e3b0f8e5ebb6c69d6b97b0": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n# 见意 · 无声视频理解\n\n观察嘴部动作，判断说出的一个普通话单音节词。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。只输出词表中的一个字。不要解释，不要标点，不要其他字符。",
+    "1fcb3014651a90936cd76e2371b4fa1a74e710bee1c31c4cb2e256a0148598e2": "# 见意 · 无声视频理解\n\n观察嘴部动作，判断说出的一个普通话单音节词。从以下固定词表中选一个字作答。举、乱、扔、摸、晕、木、满、热、猫、玩、美、软、银、驴、鸟、鹅。text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"雨\",\"facts\":{\"词义\":\"雨\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "ed2566ad3ecaef44cc3de8fb5b490d848745c124c9476d24731a676ba0e6fc26": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n# 见意 · 无声视频理解\n\n观察合成的无墨迹书写，按从左到右的顺序读出中文数字。笔端橙色表示落笔，灰色表示抬笔。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"三零\",\"facts\":{\"号码\":\"30\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "0a1c20dd432a2d7342e3516fcd6920e804b3c1483e85d208fa9f3b65ae86ab5d": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n# 见意 · 无声视频理解\n\n观察合成的无墨迹书写，按从左到右的顺序读出中文数字。笔端橙色表示落笔，灰色表示抬笔。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。只输出连续中文数字。不要解释，不要标点，不要其他字符。",
+    "0e61e5f34eed842bc4faf4de17058c947d921b71f703d24dd8ae17a3b3229a71": "# 见意 · 无声视频理解\n\n观察合成的无墨迹书写，按从左到右的顺序读出中文数字。笔端橙色表示落笔，灰色表示抬笔。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"三零\",\"facts\":{\"号码\":\"30\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "a6202aaaf504e769691d51efba60e4d4cc90d08c9c385ab54d9326c93ae25b03": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n# 见意 · 无声视频理解\n\n观察台湾手语（TSL）数字词，按表达顺序读出数字。须按手语词义解读。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"三零\",\"facts\":{\"号码\":\"30\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "5827467e44dbf02bf0bcb00862d1986a7e22485482b1799758981d44584c1395": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n# 见意 · 无声视频理解\n\n观察台湾手语（TSL）数字词，按表达顺序读出数字。须按手语词义解读。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。只输出连续中文数字。不要解释，不要标点，不要其他字符。",
+    "2ec182d7c02edca1253eabc420da971e6ca47edf9f2d8094e9c957dd5c133753": "# 见意 · 无声视频理解\n\n观察台湾手语（TSL）数字词，按表达顺序读出数字。须按手语词义解读。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"三零\",\"facts\":{\"号码\":\"30\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "b5f0dc3e2e467c0c6d196208be907ea6c3c865ee00664e4433b4295630ea314f": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n# 见意 · 无声视频理解\n\n观察无声普通话口型，按说出顺序读出数字。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"三零\",\"facts\":{\"号码\":\"30\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。",
+    "da7fb86ca1a4e6d4fa2f09f166a0015e2d51ef825d633bbbbfa6c7038df8aec2": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n# 见意 · 无声视频理解\n\n观察无声普通话口型，按说出顺序读出数字。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。只输出连续中文数字。不要解释，不要标点，不要其他字符。",
+    "1eff978366787abfde590c18e0c91bfc89f1927adf051a75dd0c069ff37d825c": "# 见意 · 无声视频理解\n\n观察无声普通话口型，按说出顺序读出数字。视频中可能只有一位，多位时每个数字独立呈现，可能有重复。text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。\n\n只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。\n\n格式示例（与本题视频无关）\n\n{\"text\":\"三零\",\"facts\":{\"号码\":\"30\"}}\n\n整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。\n\n请只输出一行 JSON，首字符是 {，末字符是 }。所有字段分别填写，省略没有的信息。"
+  },
+  "words": {
+    "board": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 0,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 0,
+          "most_frequent": []
+        },
+        "write": {
+          "n": 4,
+          "valid": 3,
+          "target_hit": 3,
+          "exact": 3,
+          "text_exact": 3,
+          "pairs": 2,
+          "exact_pairs": 1,
+          "distinct_predictions": 3,
+          "most_frequent": [
+            [
+              "猫",
+              1
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 0,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 0,
+          "most_frequent": []
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "valid": 0,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 0,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 4,
+            "valid": 3,
+            "exact": 3,
+            "pairs": 2,
+            "valid_pairs": 1,
+            "exact_pairs": 1
+          },
+          "sign": {
+            "n": 4,
+            "valid": 0,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 0,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 1,
+          "010": 3
+        },
+        "three_way": {
+          "n": 4,
+          "valid": 0,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 2,
+          "exact": 0
+        },
+        "content_pairs": 2,
+        "strata": [
+          {
+            "dimension": "animal",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "quality",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      }
+    },
+    "native": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "write": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "玩",
+              4
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 0,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 0,
+          "most_frequent": []
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "sign": {
+            "n": 4,
+            "valid": 0,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 0,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 4
+        },
+        "three_way": {
+          "n": 4,
+          "valid": 0,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 2,
+          "exact": 0
+        },
+        "content_pairs": 2,
+        "strata": [
+          {
+            "dimension": "animal",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "quality",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      }
+    },
+    "board-json": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "write": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 4,
+          "exact": 4,
+          "text_exact": 4,
+          "pairs": 2,
+          "exact_pairs": 2,
+          "distinct_predictions": 4,
+          "most_frequent": [
+            [
+              "猫",
+              1
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "摸",
+              2
+            ]
+          ]
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 4,
+            "valid": 4,
+            "exact": 4,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 2
+          },
+          "sign": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "010": 4
+        },
+        "three_way": {
+          "n": 4,
+          "valid": 4,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 2,
+          "exact": 0
+        },
+        "content_pairs": 2,
+        "strata": [
+          {
+            "dimension": "animal",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "quality",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "board",
+        "to": "board-json",
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "both_answered": 0,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 4,
+            "both_answered": 3,
+            "changed": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "sign": {
+            "n": 4,
+            "both_answered": 0,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "board-text": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "write": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 4,
+          "exact": 4,
+          "text_exact": 4,
+          "pairs": 2,
+          "exact_pairs": 2,
+          "distinct_predictions": 4,
+          "most_frequent": [
+            [
+              "猫",
+              1
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "摸",
+              4
+            ]
+          ]
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 4,
+            "valid": 4,
+            "exact": 4,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 2
+          },
+          "sign": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "010": 4
+        },
+        "three_way": {
+          "n": 4,
+          "valid": 4,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 2,
+          "exact": 0
+        },
+        "content_pairs": 2,
+        "strata": [
+          {
+            "dimension": "animal",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "quality",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "board-text",
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "blank-json": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "write": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "玩",
+              4
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "扔",
+              4
+            ]
+          ]
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "sign": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 4
+        },
+        "three_way": {
+          "n": 4,
+          "valid": 4,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 2,
+          "exact": 0
+        },
+        "content_pairs": 2,
+        "strata": [
+          {
+            "dimension": "animal",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "quality",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "blank-json",
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 4,
+            "lost": 4,
+            "gained": 0
+          },
+          "sign": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "video-json": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "write": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "玩",
+              4
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "摸",
+              4
+            ]
+          ]
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "sign": {
+            "n": 4,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 2,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 4
+        },
+        "three_way": {
+          "n": 4,
+          "valid": 4,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 2,
+          "exact": 0
+        },
+        "content_pairs": 2,
+        "strata": [
+          {
+            "dimension": "animal",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "quality",
+            "digit_lengths": [],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "native",
+        "to": "video-json",
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 4,
+            "both_answered": 0,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "middle-json": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "摸",
+              4
+            ]
+          ]
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "middle-json",
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "shuffle-json": {
+      "by_mode": {
+        "lip": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "热",
+              4
+            ]
+          ]
+        },
+        "sign": {
+          "n": 4,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 2,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "摸",
+              2
+            ]
+          ]
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "shuffle-json",
+        "by_mode": {
+          "lip": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 4,
+            "both_answered": 4,
+            "changed": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    }
+  },
+  "digits": {
+    "board": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 0,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 0,
+          "most_frequent": [],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        },
+        "write": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 5,
+          "exact": 5,
+          "text_exact": 5,
+          "pairs": 4,
+          "exact_pairs": 1,
+          "distinct_predictions": 6,
+          "most_frequent": [
+            [
+              "15",
+              2
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 4,
+            "right_length": 4,
+            "reference_digits": 16,
+            "edits": 2
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "1234",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 21
+          }
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "valid": 0,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 0,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 8,
+            "valid": 8,
+            "exact": 5,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 1
+          },
+          "sign": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 3,
+          "010": 5
+        },
+        "three_way": {
+          "n": 8,
+          "valid": 0,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 4,
+          "exact": 0
+        },
+        "content_pairs": 4,
+        "strata": [
+          {
+            "dimension": "digit",
+            "digit_lengths": [
+              1,
+              1
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              2,
+              2
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "substitution",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      }
+    },
+    "native": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "0123456789",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 50
+          }
+        },
+        "write": {
+          "n": 8,
+          "valid": 4,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "0123456789",
+              3
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 29
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 3,
+          "most_frequent": [
+            [
+              "0123456789",
+              4
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 47
+          }
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 8,
+            "valid": 4,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 2,
+            "exact_pairs": 0
+          },
+          "sign": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 8
+        },
+        "three_way": {
+          "n": 8,
+          "valid": 4,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 4,
+          "exact": 0
+        },
+        "content_pairs": 4,
+        "strata": [
+          {
+            "dimension": "digit",
+            "digit_lengths": [
+              1,
+              1
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              2,
+              2
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "substitution",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      }
+    },
+    "board-json": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "30",
+              5
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 1,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        },
+        "write": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 4,
+          "exact": 4,
+          "text_exact": 4,
+          "pairs": 4,
+          "exact_pairs": 1,
+          "distinct_predictions": 6,
+          "most_frequent": [
+            [
+              "15",
+              2
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 2,
+            "right_length": 2,
+            "reference_digits": 16,
+            "edits": 4
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "4",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 8,
+            "valid": 8,
+            "exact": 4,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 1
+          },
+          "sign": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 4,
+          "010": 4
+        },
+        "three_way": {
+          "n": 8,
+          "valid": 8,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 4,
+          "exact": 0
+        },
+        "content_pairs": 4,
+        "strata": [
+          {
+            "dimension": "digit",
+            "digit_lengths": [
+              1,
+              1
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              2,
+              2
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "substitution",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "board",
+        "to": "board-json",
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "both_answered": 0,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 5,
+            "lost": 3,
+            "gained": 2
+          },
+          "sign": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 8,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "board-text": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 0,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 0,
+          "most_frequent": [],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16,
+            "relaxed_all_lengths": {
+              "n": 8,
+              "valid": 0,
+              "exact": 0,
+              "pairs": 4,
+              "exact_pairs": 0
+            }
+          }
+        },
+        "write": {
+          "n": 8,
+          "valid": 7,
+          "target_hit": 4,
+          "exact": 4,
+          "text_exact": 4,
+          "pairs": 4,
+          "exact_pairs": 1,
+          "distinct_predictions": 4,
+          "most_frequent": [
+            [
+              "51",
+              3
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 3,
+            "right_length": 3,
+            "reference_digits": 16,
+            "edits": 3,
+            "relaxed_all_lengths": {
+              "n": 8,
+              "valid": 7,
+              "exact": 4,
+              "pairs": 4,
+              "exact_pairs": 1
+            }
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 0,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 0,
+          "most_frequent": [],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16,
+            "relaxed_all_lengths": {
+              "n": 8,
+              "valid": 8,
+              "exact": 0,
+              "pairs": 4,
+              "exact_pairs": 0
+            }
+          }
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "valid": 0,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 0,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 8,
+            "valid": 7,
+            "exact": 4,
+            "pairs": 4,
+            "valid_pairs": 3,
+            "exact_pairs": 1
+          },
+          "sign": {
+            "n": 8,
+            "valid": 0,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 0,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 4,
+          "010": 4
+        },
+        "three_way": {
+          "n": 8,
+          "valid": 0,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 4,
+          "exact": 0
+        },
+        "content_pairs": 4,
+        "strata": [
+          {
+            "dimension": "digit",
+            "digit_lengths": [
+              1,
+              1
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              2,
+              2
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "substitution",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "board-text",
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "both_answered": 0,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 8,
+            "both_answered": 7,
+            "changed": 4,
+            "lost": 2,
+            "gained": 2
+          },
+          "sign": {
+            "n": 8,
+            "both_answered": 0,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "blank-json": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "40",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 2,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        },
+        "write": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "18",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 2,
+            "reference_digits": 16,
+            "edits": 11
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "4",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          },
+          "sign": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 8
+        },
+        "three_way": {
+          "n": 8,
+          "valid": 8,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 4,
+          "exact": 0
+        },
+        "content_pairs": 4,
+        "strata": [
+          {
+            "dimension": "digit",
+            "digit_lengths": [
+              1,
+              1
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              2,
+              2
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "substitution",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "blank-json",
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 8,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 8,
+            "lost": 4,
+            "gained": 0
+          },
+          "sign": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "video-json": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 3,
+          "most_frequent": [
+            [
+              "1234",
+              6
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 21
+          }
+        },
+        "write": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 3,
+          "most_frequent": [
+            [
+              "1988",
+              3
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 1,
+            "reference_digits": 16,
+            "edits": 19
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 4,
+          "most_frequent": [
+            [
+              "138",
+              3
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 1,
+            "reference_digits": 16,
+            "edits": 15
+          }
+        }
+      },
+      "crossed": {
+        "mode_order": [
+          "lip",
+          "write",
+          "sign"
+        ],
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          },
+          "write": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          },
+          "sign": {
+            "n": 8,
+            "valid": 8,
+            "exact": 0,
+            "pairs": 4,
+            "valid_pairs": 4,
+            "exact_pairs": 0
+          }
+        },
+        "hit_patterns": {
+          "000": 8
+        },
+        "three_way": {
+          "n": 8,
+          "valid": 8,
+          "exact": 0,
+          "ceiling": 0
+        },
+        "six_of_six": {
+          "n": 4,
+          "exact": 0
+        },
+        "content_pairs": 4,
+        "strata": [
+          {
+            "dimension": "digit",
+            "digit_lengths": [
+              1,
+              1
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              2,
+              2
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "order",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          },
+          {
+            "dimension": "substitution",
+            "digit_lengths": [
+              3,
+              3
+            ],
+            "takes": [
+              1
+            ],
+            "pairs": 1
+          }
+        ],
+        "permutations_per_mode": 1,
+        "alignment": {
+          "lip": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "write": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          },
+          "sign": {
+            "distribution": {
+              "0": 1
+            },
+            "expected": 0.0,
+            "delta": 0.0,
+            "p_two_sided": null,
+            "status": "no_exchangeable_pairs"
+          }
+        }
+      },
+      "comparison": {
+        "from": "native",
+        "to": "video-json",
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 8,
+            "lost": 0,
+            "gained": 0
+          },
+          "write": {
+            "n": 8,
+            "both_answered": 4,
+            "changed": 4,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 8,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "middle-json": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "30",
+              7
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 2,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 1,
+          "most_frequent": [
+            [
+              "4",
+              8
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "middle-json",
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 4,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    },
+    "shuffle-json": {
+      "by_mode": {
+        "lip": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "1313",
+              5
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 17
+          }
+        },
+        "sign": {
+          "n": 8,
+          "valid": 8,
+          "target_hit": 0,
+          "exact": 0,
+          "text_exact": 0,
+          "pairs": 4,
+          "exact_pairs": 0,
+          "distinct_predictions": 2,
+          "most_frequent": [
+            [
+              "4",
+              7
+            ]
+          ],
+          "multi_digit": {
+            "n": 6,
+            "exact": 0,
+            "right_length": 0,
+            "reference_digits": 16,
+            "edits": 16
+          }
+        }
+      },
+      "comparison": {
+        "from": "board-json",
+        "to": "shuffle-json",
+        "by_mode": {
+          "lip": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 4,
+            "lost": 0,
+            "gained": 0
+          },
+          "sign": {
+            "n": 8,
+            "both_answered": 8,
+            "changed": 1,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4041 @@
+{
+  "schema": 1,
+  "sha256": "31a4636a47eed3169bb6cb0cda9d0cadd1967e38282b3b25ae11ee9f0a319366",
+  "run": {
+    "id": "ridge-csl-temporal-test",
+    "suite": "c2144bb8eebb0988b42d58dcc051ca2e241363931103fc6aa55e7e8e0de1a9bd",
+    "planned": [
+      "m2m-01e227dbff89579c",
+      "m2m-02bdfba35788527b",
+      "m2m-02d167a3f0a69308",
+      "m2m-02e7c4b7f66dc377",
+      "m2m-06abb592494943d9",
+      "m2m-0ebc297c7a7892cc",
+      "m2m-17d1a4598f226e01",
+      "m2m-17e283e259f11ae8",
+      "m2m-1ac4f359bb51655b",
+      "m2m-1e2d1082c23b359f",
+      "m2m-20ad9f24ff3fc298",
+      "m2m-2a2f7bdf3c58f5f8",
+      "m2m-3092d1668e433bd7",
+      "m2m-33f662a944994482",
+      "m2m-36abb6535f46a6cb",
+      "m2m-3a56fa26b2437802",
+      "m2m-3acecaa055c2a69a",
+      "m2m-3ff17b8977969db9",
+      "m2m-40e735b042111db6",
+      "m2m-44eb098deb7264d8",
+      "m2m-456e0bf9a9b526e3",
+      "m2m-4a6b807b2b6a880a",
+      "m2m-5959f72151bfcc71",
+      "m2m-6cbeddac604f2ecb",
+      "m2m-74d0105b1aac5c1d",
+      "m2m-74fa2ac7aed879fa",
+      "m2m-75d0747d6b1c3d47",
+      "m2m-76a7b01530b66eb0",
+      "m2m-7b3a2a9d900f6ba1",
+      "m2m-7ca86ef6a505c364",
+      "m2m-7e0c69578d0f3323",
+      "m2m-80c7e018ae4f70a7",
+      "m2m-845cae8505dc20a0",
+      "m2m-8553f08218f1d5fb",
+      "m2m-85ded629d9395708",
+      "m2m-8847d0f6cb1e4f57",
+      "m2m-9721e7d82caab5fc",
+      "m2m-b368d19a70b2339a",
+      "m2m-b3a10d9b4e2c00ba",
+      "m2m-b3cc3287fa8a6d66",
+      "m2m-b4f4a7d02d9f3539",
+      "m2m-b6f7d41de16f5ac3",
+      "m2m-b73a1b31becb15b3",
+      "m2m-c07b2887002dc60b",
+      "m2m-c2dd3c43776369b5",
+      "m2m-d2f4380636604442",
+      "m2m-d4438708110ee8bf",
+      "m2m-d4efe0395e95886a",
+      "m2m-d4fa3ce702e8a0b2",
+      "m2m-d636a85f10e06c52",
+      "m2m-d9c402be43cc4f05",
+      "m2m-df12015e2514efb5",
+      "m2m-e5ffc1e0d233b565",
+      "m2m-e6e734e022c50f63",
+      "m2m-f582c1238183b77b",
+      "m2m-f6cd1575e8610db6",
+      "m2m-f893a142e494a6fd",
+      "m2m-fc00f076f0f1d10b",
+      "m2m-fc9c97875c0e7cfb",
+      "m2m-ff21bee75f980dfe"
+    ],
+    "started_at": "2026-12-17T01:21:53.664717+08:00",
+    "finished_at": "2026-12-17T01:44:26.937472+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-ridge",
+    "model": "ridge-csl-temporal",
+    "trials": [
+      {
+        "name": "m2m-01e227dbff89579c",
+        "digest": "sha256:2f6af468ffd1ceafadf8489cbb7f4b7c5786651a9232d9a5c80f0097d55e99e9",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:21:54.626406Z",
+        "finished_at": "2026-12-16T17:22:34.015519Z",
+        "seconds": 39.389113,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:21:54.688346Z",
+            "finished_at": "2026-12-16T17:22:00.881067Z",
+            "seconds": 6.192721
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:22:00.881373Z",
+            "finished_at": "2026-12-16T17:22:01.034057Z",
+            "seconds": 0.152684
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:22:01.034524Z",
+            "finished_at": "2026-12-16T17:22:01.306662Z",
+            "seconds": 0.272138
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:22:06.137358Z",
+            "finished_at": "2026-12-16T17:22:34.015353Z",
+            "seconds": 27.877995
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "01e227dbff89579c185d6d019b93d3723c2835d6e3ea5d1f69f2cbec8ff7e830",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.043656
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-02bdfba35788527b",
+        "digest": "sha256:5aa16cd9cfbdc8565248305776288f602ca5e6ed3ca5f6a42abf9bf893c33b3a",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:21:54.685218Z",
+        "finished_at": "2026-12-16T17:22:35.130505Z",
+        "seconds": 40.445287,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:21:54.763844Z",
+            "finished_at": "2026-12-16T17:22:00.887792Z",
+            "seconds": 6.123948
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:22:00.887840Z",
+            "finished_at": "2026-12-16T17:22:01.049346Z",
+            "seconds": 0.161506
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:22:01.049495Z",
+            "finished_at": "2026-12-16T17:22:01.280364Z",
+            "seconds": 0.230869
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:22:06.750774Z",
+            "finished_at": "2026-12-16T17:22:35.130464Z",
+            "seconds": 28.37969
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "02bdfba35788527b55084fd915aff854984837e8872c95ac49ff656fc40eaa24",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.228434
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-02d167a3f0a69308",
+        "digest": "sha256:e33b2550e1464e7e4972d172320ed8264361bba82c1d019e5157360eed30b17c",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:22:34.035302Z",
+        "finished_at": "2026-12-16T17:23:24.856419Z",
+        "seconds": 50.821117,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:22:34.038764Z",
+            "finished_at": "2026-12-16T17:22:41.313911Z",
+            "seconds": 7.275147
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:22:41.313964Z",
+            "finished_at": "2026-12-16T17:22:41.460580Z",
+            "seconds": 0.146616
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:22:41.460719Z",
+            "finished_at": "2026-12-16T17:22:41.729162Z",
+            "seconds": 0.268443
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:22:57.807112Z",
+            "finished_at": "2026-12-16T17:23:24.856011Z",
+            "seconds": 27.048899
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "02d167a3f0a69308e3afd7898bff32c7926317034e8a4ab424e273dc5f8de0b2",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.033809
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"主动\",\"facts\":{\"词义\":\"主动\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-02e7c4b7f66dc377",
+        "digest": "sha256:3a95ae5dd1201ec40fc0e0668434f103af10ad4fb68616e40da32d7cb7f12adf",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:22:35.142685Z",
+        "finished_at": "2026-12-16T17:23:26.237234Z",
+        "seconds": 51.094549,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:22:35.145593Z",
+            "finished_at": "2026-12-16T17:22:41.308452Z",
+            "seconds": 6.162859
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:22:41.308619Z",
+            "finished_at": "2026-12-16T17:22:41.452928Z",
+            "seconds": 0.144309
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:22:41.453384Z",
+            "finished_at": "2026-12-16T17:22:41.723523Z",
+            "seconds": 0.270139
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:22:58.517489Z",
+            "finished_at": "2026-12-16T17:23:26.237135Z",
+            "seconds": 27.719646
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "02e7c4b7f66dc37769da2f6b37befa87be651edefe6711d1706be293b360a3bc",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.053876
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"主动\",\"facts\":{\"词义\":\"主动\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-06abb592494943d9",
+        "digest": "sha256:e34c46ec44002f1e10698514a46e969eac0fd37862613b4a886dd2eb10c37d29",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:23:24.931013Z",
+        "finished_at": "2026-12-16T17:24:10.141982Z",
+        "seconds": 45.210969,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:23:24.937731Z",
+            "finished_at": "2026-12-16T17:23:31.826215Z",
+            "seconds": 6.888484
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:23:31.826385Z",
+            "finished_at": "2026-12-16T17:23:31.967448Z",
+            "seconds": 0.141063
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:23:31.967858Z",
+            "finished_at": "2026-12-16T17:23:32.208669Z",
+            "seconds": 0.240811
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:23:41.176997Z",
+            "finished_at": "2026-12-16T17:24:10.141889Z",
+            "seconds": 28.964892
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "06abb592494943d9f5ee6b5a90e547cf3447c19e0a42435571c9f424539dc5b0",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.14434
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-0ebc297c7a7892cc",
+        "digest": "sha256:d0fc944b3cdf916027d710c08efc9ac8c706a26997adfce47694ecf4bc2b6852",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:23:26.253867Z",
+        "finished_at": "2026-12-16T17:24:09.797365Z",
+        "seconds": 43.543498,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:23:26.256971Z",
+            "finished_at": "2026-12-16T17:23:31.950548Z",
+            "seconds": 5.693577
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:23:31.950604Z",
+            "finished_at": "2026-12-16T17:23:32.100681Z",
+            "seconds": 0.150077
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:23:32.100811Z",
+            "finished_at": "2026-12-16T17:23:32.314141Z",
+            "seconds": 0.21333
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:23:40.556818Z",
+            "finished_at": "2026-12-16T17:24:09.797205Z",
+            "seconds": 29.240387
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "0ebc297c7a7892ccac74993d40dc31aa1eb23326007e49712ab95403adda4d49",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.023572
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"下班\",\"facts\":{\"词义\":\"下班\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-17d1a4598f226e01",
+        "digest": "sha256:0746d073b38617a62f8d5bbfc8fcca64a1bfa07cbd7479cdf57acfd9e3561f95",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:24:09.824961Z",
+        "finished_at": "2026-12-16T17:24:57.979106Z",
+        "seconds": 48.154145,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:24:09.828631Z",
+            "finished_at": "2026-12-16T17:24:19.108772Z",
+            "seconds": 9.280141
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:24:19.108950Z",
+            "finished_at": "2026-12-16T17:24:19.309408Z",
+            "seconds": 0.200458
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:24:19.310445Z",
+            "finished_at": "2026-12-16T17:24:19.697182Z",
+            "seconds": 0.386737
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:24:29.804347Z",
+            "finished_at": "2026-12-16T17:24:57.978977Z",
+            "seconds": 28.17463
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "17d1a4598f226e01ade5696160646cb49e76450ccd92f4b6f4fe253ca22e3d39",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.068577
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-17e283e259f11ae8",
+        "digest": "sha256:902e23d00ba43ba9fa1f41bd972d32ea94c273f51111408739bc4021750eeb21",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:24:10.163481Z",
+        "finished_at": "2026-12-16T17:24:58.830103Z",
+        "seconds": 48.666622,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:24:10.166996Z",
+            "finished_at": "2026-12-16T17:24:19.203974Z",
+            "seconds": 9.036978
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:24:19.204043Z",
+            "finished_at": "2026-12-16T17:24:19.443851Z",
+            "seconds": 0.239808
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:24:19.444052Z",
+            "finished_at": "2026-12-16T17:24:19.756543Z",
+            "seconds": 0.312491
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:24:30.351024Z",
+            "finished_at": "2026-12-16T17:24:58.830060Z",
+            "seconds": 28.479036
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "17e283e259f11ae8103dd8d43ec257e53b28c9eb71993dc995c03c21ee32af35",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.127951
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-1ac4f359bb51655b",
+        "digest": "sha256:b6e1fdd40279f5008f9f78fb7348cb8815144a3dae1fce8911748d5e4b359c23",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:24:58.000189Z",
+        "finished_at": "2026-12-16T17:25:39.568786Z",
+        "seconds": 41.568597,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:24:58.003899Z",
+            "finished_at": "2026-12-16T17:25:04.412334Z",
+            "seconds": 6.408435
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:25:04.412503Z",
+            "finished_at": "2026-12-16T17:25:04.554064Z",
+            "seconds": 0.141561
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:25:04.554413Z",
+            "finished_at": "2026-12-16T17:25:04.812083Z",
+            "seconds": 0.25767
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:25:11.276029Z",
+            "finished_at": "2026-12-16T17:25:39.568643Z",
+            "seconds": 28.292614
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "1ac4f359bb51655b2f13368776fdb8b5d145ba27e6a68142568c890561d22bb6",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.235585
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-1e2d1082c23b359f",
+        "digest": "sha256:a75976272a43db3a9bdfa4b51f9b7566411a2281b8c2c2757ec0ad15b9f36a65",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:24:58.849810Z",
+        "finished_at": "2026-12-16T17:25:40.815767Z",
+        "seconds": 41.965957,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:24:58.853933Z",
+            "finished_at": "2026-12-16T17:25:05.183939Z",
+            "seconds": 6.330006
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:25:05.184009Z",
+            "finished_at": "2026-12-16T17:25:05.385384Z",
+            "seconds": 0.201375
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:25:05.386109Z",
+            "finished_at": "2026-12-16T17:25:06.054116Z",
+            "seconds": 0.668007
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:25:12.887209Z",
+            "finished_at": "2026-12-16T17:25:40.815568Z",
+            "seconds": 27.928359
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "1e2d1082c23b359f8cf28e3556fc66a346187d47eb6979c3e1690e88463c98e8",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.123258
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-20ad9f24ff3fc298",
+        "digest": "sha256:106e222529489ec5a6e65e91d20ee80cdfd095966d3cfeb036532f9c6d95bcb7",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:25:39.600024Z",
+        "finished_at": "2026-12-16T17:26:33.037357Z",
+        "seconds": 53.437333,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:25:39.603540Z",
+            "finished_at": "2026-12-16T17:25:51.180873Z",
+            "seconds": 11.577333
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:25:51.181069Z",
+            "finished_at": "2026-12-16T17:25:51.477260Z",
+            "seconds": 0.296191
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:25:51.477427Z",
+            "finished_at": "2026-12-16T17:25:51.995719Z",
+            "seconds": 0.518292
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:26:03.022921Z",
+            "finished_at": "2026-12-16T17:26:33.037308Z",
+            "seconds": 30.014387
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "20ad9f24ff3fc2988cb4d60f6e9785d76b2440de85eb0ac5749c3ff181189a19",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.046114
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-2a2f7bdf3c58f5f8",
+        "digest": "sha256:3bd3efe43e114c9fc6847a1351723166e177cc0f1388e5757ba820ae0178d537",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:25:40.870615Z",
+        "finished_at": "2026-12-16T17:26:31.881003Z",
+        "seconds": 51.010388,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:25:40.874883Z",
+            "finished_at": "2026-12-16T17:25:50.666795Z",
+            "seconds": 9.791912
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:25:50.666958Z",
+            "finished_at": "2026-12-16T17:25:51.164819Z",
+            "seconds": 0.497861
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:25:51.165278Z",
+            "finished_at": "2026-12-16T17:25:51.906997Z",
+            "seconds": 0.741719
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:26:02.181614Z",
+            "finished_at": "2026-12-16T17:26:31.880552Z",
+            "seconds": 29.698938
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "2a2f7bdf3c58f5f8121ff4c8ac0bb917dc10b364f5ba78ecdf3ee2672389f973",
+          "trace": {},
+          "classifier": {
+            "frames": 109,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.055644
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3092d1668e433bd7",
+        "digest": "sha256:21f4ea36b8a71c156d541b31ab738c429e4bba8a2af695aa3e4830f8a7777725",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:26:31.981701Z",
+        "finished_at": "2026-12-16T17:27:13.523187Z",
+        "seconds": 41.541486,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:26:31.990340Z",
+            "finished_at": "2026-12-16T17:26:38.168257Z",
+            "seconds": 6.177917
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:26:38.168436Z",
+            "finished_at": "2026-12-16T17:26:38.319006Z",
+            "seconds": 0.15057
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:26:38.319433Z",
+            "finished_at": "2026-12-16T17:26:38.962237Z",
+            "seconds": 0.642804
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:26:46.548114Z",
+            "finished_at": "2026-12-16T17:27:13.523007Z",
+            "seconds": 26.974893
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3092d1668e433bd78cad13d34977c85debf0c730323a60d12ea64178d4f514f0",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.363465
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-33f662a944994482",
+        "digest": "sha256:af626f1a29780a0a82cd22a1d65c8e198226c3db033d17e89cecd49f682becf6",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:26:33.055950Z",
+        "finished_at": "2026-12-16T17:27:14.159546Z",
+        "seconds": 41.103596,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:26:33.059643Z",
+            "finished_at": "2026-12-16T17:26:38.831733Z",
+            "seconds": 5.77209
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:26:38.831825Z",
+            "finished_at": "2026-12-16T17:26:39.006039Z",
+            "seconds": 0.174214
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:26:39.006200Z",
+            "finished_at": "2026-12-16T17:26:39.561047Z",
+            "seconds": 0.554847
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:26:47.206504Z",
+            "finished_at": "2026-12-16T17:27:14.159487Z",
+            "seconds": 26.952983
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "33f662a94499448239b61c855eb08e3df1aaf781a415841b594eeff4839b7d85",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.088296
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-36abb6535f46a6cb",
+        "digest": "sha256:0729f6350a6f25485b1e73595ab64f2faec76cbeb0fffa5d96ce955274120f8a",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:27:13.552438Z",
+        "finished_at": "2026-12-16T17:28:00.677961Z",
+        "seconds": 47.125523,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:27:13.557140Z",
+            "finished_at": "2026-12-16T17:27:20.607607Z",
+            "seconds": 7.050467
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:27:20.607695Z",
+            "finished_at": "2026-12-16T17:27:20.759234Z",
+            "seconds": 0.151539
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:27:20.760142Z",
+            "finished_at": "2026-12-16T17:27:21.009416Z",
+            "seconds": 0.249274
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:27:29.655050Z",
+            "finished_at": "2026-12-16T17:28:00.677810Z",
+            "seconds": 31.02276
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "36abb6535f46a6cbbc8c7b2b37db2e33f40016da976b1fa69bc7a72523d899c0",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.423799
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3a56fa26b2437802",
+        "digest": "sha256:3053282a0f6e13365d4ec82524bea0e95df7a7e0991dbf54d137e3f7e9dc9d0b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:27:14.175919Z",
+        "finished_at": "2026-12-16T17:28:01.333026Z",
+        "seconds": 47.157107,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:27:14.178612Z",
+            "finished_at": "2026-12-16T17:27:20.613220Z",
+            "seconds": 6.434608
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:27:20.613283Z",
+            "finished_at": "2026-12-16T17:27:20.771417Z",
+            "seconds": 0.158134
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:27:20.771568Z",
+            "finished_at": "2026-12-16T17:27:21.016266Z",
+            "seconds": 0.244698
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:27:30.399731Z",
+            "finished_at": "2026-12-16T17:28:01.332979Z",
+            "seconds": 30.933248
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3a56fa26b24378020115951fb5a31a83080cbcfdebda7115f535f1e3a3616e8d",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.101202
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3acecaa055c2a69a",
+        "digest": "sha256:feb5a78cf1433d782941141579c6b8b31655328d582647da38a1865e120a578b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:28:00.702796Z",
+        "finished_at": "2026-12-16T17:28:42.650575Z",
+        "seconds": 41.947779,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:28:00.707686Z",
+            "finished_at": "2026-12-16T17:28:11.916199Z",
+            "seconds": 11.208513
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:28:11.916244Z",
+            "finished_at": "2026-12-16T17:28:12.093965Z",
+            "seconds": 0.177721
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:28:12.094171Z",
+            "finished_at": "2026-12-16T17:28:12.365318Z",
+            "seconds": 0.271147
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:28:18.843997Z",
+            "finished_at": "2026-12-16T17:28:42.650536Z",
+            "seconds": 23.806539
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3acecaa055c2a69aff9a812eb79221dea56699d5678c3bf3984a4b2bce76b1e2",
+          "trace": {},
+          "classifier": {
+            "frames": 216,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.327099
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3ff17b8977969db9",
+        "digest": "sha256:58ff56c4cb285c612ab68832a8658fee8f36c905fb17da0ac13eb268c85f92eb",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:28:01.363722Z",
+        "finished_at": "2026-12-16T17:28:41.488539Z",
+        "seconds": 40.124817,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:28:01.367515Z",
+            "finished_at": "2026-12-16T17:28:11.707231Z",
+            "seconds": 10.339716
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:28:11.707409Z",
+            "finished_at": "2026-12-16T17:28:11.885673Z",
+            "seconds": 0.178264
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:28:11.886135Z",
+            "finished_at": "2026-12-16T17:28:12.220157Z",
+            "seconds": 0.334022
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:28:18.000753Z",
+            "finished_at": "2026-12-16T17:28:41.488354Z",
+            "seconds": 23.487601
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3ff17b8977969db95d0caad09eeb85caf89cebfb406d1dc6ed06991e043391c5",
+          "trace": {},
+          "classifier": {
+            "frames": 216,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.198389
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-40e735b042111db6",
+        "digest": "sha256:1e5f29648dc025dd0c807b2ebec099b91db124a9123236ee256ff7273b2d311c",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:28:41.512489Z",
+        "finished_at": "2026-12-16T17:29:24.510705Z",
+        "seconds": 42.998216,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:28:41.516006Z",
+            "finished_at": "2026-12-16T17:28:49.065804Z",
+            "seconds": 7.549798
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:28:49.065852Z",
+            "finished_at": "2026-12-16T17:28:49.220643Z",
+            "seconds": 0.154791
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:28:49.221009Z",
+            "finished_at": "2026-12-16T17:28:49.482862Z",
+            "seconds": 0.261853
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:28:58.348404Z",
+            "finished_at": "2026-12-16T17:29:24.510659Z",
+            "seconds": 26.162255
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "40e735b042111db6d83211b5aedc007c4ce75ba7d8ad6a3cf98aa993e731df4c",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.11574
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-44eb098deb7264d8",
+        "digest": "sha256:456b96a06e14088f8e788bc8243b7bf2be216aacc5cf8a7a2cd3dc38033cae3d",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:28:42.666030Z",
+        "finished_at": "2026-12-16T17:29:23.979502Z",
+        "seconds": 41.313472,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:28:42.668930Z",
+            "finished_at": "2026-12-16T17:28:49.060485Z",
+            "seconds": 6.391555
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:28:49.060654Z",
+            "finished_at": "2026-12-16T17:28:49.227261Z",
+            "seconds": 0.166607
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:28:49.227414Z",
+            "finished_at": "2026-12-16T17:28:49.448727Z",
+            "seconds": 0.221313
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:28:57.772812Z",
+            "finished_at": "2026-12-16T17:29:23.979353Z",
+            "seconds": 26.206541
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "44eb098deb7264d8435eabb74dca6ef4021aa5daf328dc63aa9cdfd6d83fe2ae",
+          "trace": {},
+          "classifier": {
+            "frames": 96,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.143603
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-456e0bf9a9b526e3",
+        "digest": "sha256:9d936960bb5e46b1ec82270f03c42564e02a0a2e92479299d308df7387d6fecd",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:29:24.000869Z",
+        "finished_at": "2026-12-16T17:30:13.057682Z",
+        "seconds": 49.056813,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:29:24.004349Z",
+            "finished_at": "2026-12-16T17:29:31.449597Z",
+            "seconds": 7.445248
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:29:31.449665Z",
+            "finished_at": "2026-12-16T17:29:31.614396Z",
+            "seconds": 0.164731
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:29:31.614589Z",
+            "finished_at": "2026-12-16T17:29:31.973840Z",
+            "seconds": 0.359251
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:29:45.236380Z",
+            "finished_at": "2026-12-16T17:30:13.057557Z",
+            "seconds": 27.821177
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "456e0bf9a9b526e359eee429a1eaaa265a16d20f54347bc68bf708eaf8465670",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.090317
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"中间\",\"facts\":{\"词义\":\"中间\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4a6b807b2b6a880a",
+        "digest": "sha256:f3ea68ca0fb75f99114fef8c2745889440d135ec54ac3f23f954d87c34fec5c8",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:29:24.531010Z",
+        "finished_at": "2026-12-16T17:30:13.775902Z",
+        "seconds": 49.244892,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:29:24.534044Z",
+            "finished_at": "2026-12-16T17:29:31.319792Z",
+            "seconds": 6.785748
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:29:31.319852Z",
+            "finished_at": "2026-12-16T17:29:31.484215Z",
+            "seconds": 0.164363
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:29:31.484393Z",
+            "finished_at": "2026-12-16T17:29:31.782363Z",
+            "seconds": 0.29797
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:29:44.057629Z",
+            "finished_at": "2026-12-16T17:30:13.775862Z",
+            "seconds": 29.718233
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "4a6b807b2b6a880a3db04e591f36b7421b62496402f19b6d9e6413b91e4db9b2",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.059166
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-5959f72151bfcc71",
+        "digest": "sha256:8ed02312959d58176eb7c847c5092f74b8536c3ed3e12ef50a34ec36a9ff2fb4",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:30:13.081800Z",
+        "finished_at": "2026-12-16T17:30:54.500563Z",
+        "seconds": 41.418763,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:30:13.086261Z",
+            "finished_at": "2026-12-16T17:30:22.115977Z",
+            "seconds": 9.029716
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:30:22.116035Z",
+            "finished_at": "2026-12-16T17:30:22.294934Z",
+            "seconds": 0.178899
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:30:22.295101Z",
+            "finished_at": "2026-12-16T17:30:22.531698Z",
+            "seconds": 0.236597
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:30:29.480099Z",
+            "finished_at": "2026-12-16T17:30:54.499593Z",
+            "seconds": 25.019494
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "5959f72151bfcc71a88afe3efc2ae1cec91d71ea6e9984853b27c16d7b256d54",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.078632
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6cbeddac604f2ecb",
+        "digest": "sha256:cc94b855457d09714615c197de8a4642aaacabcb547a9d5f72bd225045c8c61e",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:30:13.792158Z",
+        "finished_at": "2026-12-16T17:30:55.039858Z",
+        "seconds": 41.2477,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:30:13.797847Z",
+            "finished_at": "2026-12-16T17:30:21.984764Z",
+            "seconds": 8.186917
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:30:21.984948Z",
+            "finished_at": "2026-12-16T17:30:22.233864Z",
+            "seconds": 0.248916
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:30:22.234277Z",
+            "finished_at": "2026-12-16T17:30:22.492566Z",
+            "seconds": 0.258289
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:30:29.800173Z",
+            "finished_at": "2026-12-16T17:30:55.039815Z",
+            "seconds": 25.239642
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "6cbeddac604f2ecb23b11fb3d3e538451bfef5ba4748c400992fe78b67743b54",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.014537
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-74d0105b1aac5c1d",
+        "digest": "sha256:aa72622c441bbb093da43d23cb37774f33d2d20b6c7f72523fb26ab76e8daf3b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:30:54.535210Z",
+        "finished_at": "2026-12-16T17:31:35.299806Z",
+        "seconds": 40.764596,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:30:54.538344Z",
+            "finished_at": "2026-12-16T17:31:02.654890Z",
+            "seconds": 8.116546
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:31:02.654965Z",
+            "finished_at": "2026-12-16T17:31:02.801883Z",
+            "seconds": 0.146918
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:31:02.802068Z",
+            "finished_at": "2026-12-16T17:31:03.130132Z",
+            "seconds": 0.328064
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:31:09.739649Z",
+            "finished_at": "2026-12-16T17:31:35.299671Z",
+            "seconds": 25.560022
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "74d0105b1aac5c1d4fdc4a4f1b5e67b4f298e714de6a0ba7fe0b190b3a02df41",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.181614
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-74fa2ac7aed879fa",
+        "digest": "sha256:47d3fb4af903eaea86264a9535e2c9bb1b809962f68d7ce3feb31cba9667dbe8",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:30:55.059585Z",
+        "finished_at": "2026-12-16T17:31:36.346910Z",
+        "seconds": 41.287325,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:30:55.064171Z",
+            "finished_at": "2026-12-16T17:31:02.755655Z",
+            "seconds": 7.691484
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:31:02.755721Z",
+            "finished_at": "2026-12-16T17:31:02.932416Z",
+            "seconds": 0.176695
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:31:02.932568Z",
+            "finished_at": "2026-12-16T17:31:03.244664Z",
+            "seconds": 0.312096
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:31:10.519374Z",
+            "finished_at": "2026-12-16T17:31:36.346875Z",
+            "seconds": 25.827501
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "74fa2ac7aed879fad839c5c5549b543270fde3611c5058ec5c43ba3b8860dca7",
+          "trace": {},
+          "classifier": {
+            "frames": 109,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.393102
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-75d0747d6b1c3d47",
+        "digest": "sha256:a739a3a35069bcbfc33924ee1e3ab078a15982e275c6536fe989767cecd47ae6",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:31:35.321807Z",
+        "finished_at": "2026-12-16T17:32:25.822360Z",
+        "seconds": 50.500553,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:31:35.325772Z",
+            "finished_at": "2026-12-16T17:31:46.752889Z",
+            "seconds": 11.427117
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:31:46.752944Z",
+            "finished_at": "2026-12-16T17:31:46.948011Z",
+            "seconds": 0.195067
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:31:46.948159Z",
+            "finished_at": "2026-12-16T17:31:47.248842Z",
+            "seconds": 0.300683
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:31:57.796683Z",
+            "finished_at": "2026-12-16T17:32:25.821726Z",
+            "seconds": 28.025043
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "75d0747d6b1c3d47c5b5c5b1e42c0a01240ea64f1657af3ca8fed6dd36b9eae4",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.053001
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-76a7b01530b66eb0",
+        "digest": "sha256:783610d1209cf03a73d47d0f3f72a0c8c4b7c23947e1cf8827191e71121f114e",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:31:36.362185Z",
+        "finished_at": "2026-12-16T17:32:26.179753Z",
+        "seconds": 49.817568,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:31:36.365008Z",
+            "finished_at": "2026-12-16T17:31:46.747530Z",
+            "seconds": 10.382522
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:31:46.747759Z",
+            "finished_at": "2026-12-16T17:31:46.938709Z",
+            "seconds": 0.19095
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:31:46.939138Z",
+            "finished_at": "2026-12-16T17:31:47.225249Z",
+            "seconds": 0.286111
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:31:57.730972Z",
+            "finished_at": "2026-12-16T17:32:26.179713Z",
+            "seconds": 28.448741
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "76a7b01530b66eb042f807eafe32bcbc14bd135b5a3a6c75370ce1286aab2d51",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.022107
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7b3a2a9d900f6ba1",
+        "digest": "sha256:b154d672406301bbc0306ab047ad4e508c5b4586e69946089627b101193c7afa",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:32:25.855697Z",
+        "finished_at": "2026-12-16T17:33:09.608403Z",
+        "seconds": 43.752706,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:32:25.859853Z",
+            "finished_at": "2026-12-16T17:32:32.916046Z",
+            "seconds": 7.056193
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:32:32.916102Z",
+            "finished_at": "2026-12-16T17:32:33.050365Z",
+            "seconds": 0.134263
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:32:33.050532Z",
+            "finished_at": "2026-12-16T17:32:33.283636Z",
+            "seconds": 0.233104
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:32:41.473218Z",
+            "finished_at": "2026-12-16T17:33:09.608367Z",
+            "seconds": 28.135149
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "7b3a2a9d900f6ba1d002fa1d6af8328337815a0d29dd9be66cbc2262c78dd9f0",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.001027
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-7ca86ef6a505c364",
+        "digest": "sha256:1019c42eb77cfaaa94a3911738fd9a5fcfe257eb7b68f75cd485190988e25cb4",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:32:26.210604Z",
+        "finished_at": "2026-12-16T17:33:08.129012Z",
+        "seconds": 41.918408,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:32:26.214712Z",
+            "finished_at": "2026-12-16T17:32:33.275037Z",
+            "seconds": 7.060325
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:32:33.275103Z",
+            "finished_at": "2026-12-16T17:32:33.449354Z",
+            "seconds": 0.174251
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:32:33.449567Z",
+            "finished_at": "2026-12-16T17:32:33.748122Z",
+            "seconds": 0.298555
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:32:40.931712Z",
+            "finished_at": "2026-12-16T17:33:08.128859Z",
+            "seconds": 27.197147
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "7ca86ef6a505c364600fcf23d73b31d8ebc10964b2b3fce843405444ec0f2a40",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.246088
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7e0c69578d0f3323",
+        "digest": "sha256:48d5b4841dbcce338d1a26b74bd2c85f1a232eb7d6488d7ad03f008b736ca28b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:33:08.152060Z",
+        "finished_at": "2026-12-16T17:33:53.985567Z",
+        "seconds": 45.833507,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:33:08.155422Z",
+            "finished_at": "2026-12-16T17:33:15.411570Z",
+            "seconds": 7.256148
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:33:15.411630Z",
+            "finished_at": "2026-12-16T17:33:15.553209Z",
+            "seconds": 0.141579
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:33:15.553358Z",
+            "finished_at": "2026-12-16T17:33:15.822325Z",
+            "seconds": 0.268967
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:33:24.564273Z",
+            "finished_at": "2026-12-16T17:33:53.985424Z",
+            "seconds": 29.421151
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "7e0c69578d0f3323f278de4f6df614b005661235f0be2f2f8533061b9e232e66",
+          "trace": {},
+          "classifier": {
+            "frames": 240,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.039727
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-80c7e018ae4f70a7",
+        "digest": "sha256:28f30acdab789d404f144f69f003365f0b735b949483623e4cf3d15bbd6cac55",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:33:09.622807Z",
+        "finished_at": "2026-12-16T17:33:55.380155Z",
+        "seconds": 45.757348,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:33:09.626491Z",
+            "finished_at": "2026-12-16T17:33:15.780429Z",
+            "seconds": 6.153938
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:33:15.780482Z",
+            "finished_at": "2026-12-16T17:33:15.934136Z",
+            "seconds": 0.153654
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:33:15.934591Z",
+            "finished_at": "2026-12-16T17:33:16.201654Z",
+            "seconds": 0.267063
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:33:25.897859Z",
+            "finished_at": "2026-12-16T17:33:55.380114Z",
+            "seconds": 29.482255
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "80c7e018ae4f70a72cb9b4ff13fb4e65923a71eea02b193fecb1400882393276",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.043546
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-845cae8505dc20a0",
+        "digest": "sha256:904547107d10048e755d46abf6e60ecb5f126c0509ef965635fca8a881d6effb",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:33:54.024289Z",
+        "finished_at": "2026-12-16T17:34:32.227896Z",
+        "seconds": 38.203607,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:33:54.031261Z",
+            "finished_at": "2026-12-16T17:34:01.390681Z",
+            "seconds": 7.35942
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:34:01.390858Z",
+            "finished_at": "2026-12-16T17:34:01.524143Z",
+            "seconds": 0.133285
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:34:01.524498Z",
+            "finished_at": "2026-12-16T17:34:01.767857Z",
+            "seconds": 0.243359
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:34:07.566242Z",
+            "finished_at": "2026-12-16T17:34:32.227387Z",
+            "seconds": 24.661145
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "845cae8505dc20a04a7a4b54821f79e7c7160a058e49f92af11687778f2b9d29",
+          "trace": {},
+          "classifier": {
+            "frames": 216,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.168149
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"东方\",\"facts\":{\"词义\":\"东方\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-8553f08218f1d5fb",
+        "digest": "sha256:3908af4386927db3c57a6dbe4b6acab38c4227b6b13ab72468320b69d042fcc9",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:33:55.407350Z",
+        "finished_at": "2026-12-16T17:34:37.183926Z",
+        "seconds": 41.776576,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:33:55.411981Z",
+            "finished_at": "2026-12-16T17:34:02.754345Z",
+            "seconds": 7.342364
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:34:02.754419Z",
+            "finished_at": "2026-12-16T17:34:02.912522Z",
+            "seconds": 0.158103
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:34:02.912709Z",
+            "finished_at": "2026-12-16T17:34:03.135960Z",
+            "seconds": 0.223251
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:34:09.785255Z",
+            "finished_at": "2026-12-16T17:34:37.183732Z",
+            "seconds": 27.398477
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "8553f08218f1d5fbe39b8a922609ed532342f96a24d69f82bd653116d7b8ab4f",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.439901
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-85ded629d9395708",
+        "digest": "sha256:35e4be5d2b6d5cd53c19efe2f4f6f520f029b21281ad03d517bf983202e74336",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:34:32.297973Z",
+        "finished_at": "2026-12-16T17:35:14.639804Z",
+        "seconds": 42.341831,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:34:32.306668Z",
+            "finished_at": "2026-12-16T17:34:42.599068Z",
+            "seconds": 10.2924
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:34:42.599137Z",
+            "finished_at": "2026-12-16T17:34:42.740281Z",
+            "seconds": 0.141144
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:34:42.740426Z",
+            "finished_at": "2026-12-16T17:34:42.966897Z",
+            "seconds": 0.226471
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:34:48.785507Z",
+            "finished_at": "2026-12-16T17:35:14.639761Z",
+            "seconds": 25.854254
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "85ded629d9395708fbab2204868fade2ade1bb5351e6d960de3ca036db3c7dda",
+          "trace": {},
+          "classifier": {
+            "frames": 96,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.196922
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8847d0f6cb1e4f57",
+        "digest": "sha256:6668826ce8b5496de6e2e36f124c1e73c082cffa738ecf90d895653e25c9e256",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:34:37.204277Z",
+        "finished_at": "2026-12-16T17:35:13.958662Z",
+        "seconds": 36.754385,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:34:37.207685Z",
+            "finished_at": "2026-12-16T17:34:43.693387Z",
+            "seconds": 6.485702
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:34:43.693443Z",
+            "finished_at": "2026-12-16T17:34:43.833651Z",
+            "seconds": 0.140208
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:34:43.833806Z",
+            "finished_at": "2026-12-16T17:34:44.062878Z",
+            "seconds": 0.229072
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:34:50.305746Z",
+            "finished_at": "2026-12-16T17:35:13.957842Z",
+            "seconds": 23.652096
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "8847d0f6cb1e4f578c7b59f540f4be53af20a3bc2452cc6a9c1564e3145347ee",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.18595
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9721e7d82caab5fc",
+        "digest": "sha256:1ac30b89dfbd7831847c308d2460ae594e8d2e40a0f20863b2d6e6c93a7e9246",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:35:13.997503Z",
+        "finished_at": "2026-12-16T17:35:56.407507Z",
+        "seconds": 42.410004,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:35:14.001341Z",
+            "finished_at": "2026-12-16T17:35:19.878299Z",
+            "seconds": 5.876958
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:35:19.878513Z",
+            "finished_at": "2026-12-16T17:35:20.018885Z",
+            "seconds": 0.140372
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:35:20.019269Z",
+            "finished_at": "2026-12-16T17:35:20.247475Z",
+            "seconds": 0.228206
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:35:28.060660Z",
+            "finished_at": "2026-12-16T17:35:56.407458Z",
+            "seconds": 28.346798
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "9721e7d82caab5fc7ff0fd95e143806ee74ebb3697ffef69b3e4788a7bb3fe0f",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.197304
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"借\",\"facts\":{\"词义\":\"借\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b368d19a70b2339a",
+        "digest": "sha256:4753dcfc0b1e3b136512e4aa962adec804ff5182817b8da576442acbf273adb6",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:35:14.655720Z",
+        "finished_at": "2026-12-16T17:35:55.286382Z",
+        "seconds": 40.630662,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:35:14.659307Z",
+            "finished_at": "2026-12-16T17:35:21.672301Z",
+            "seconds": 7.012994
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:35:21.672362Z",
+            "finished_at": "2026-12-16T17:35:21.973617Z",
+            "seconds": 0.301255
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:35:21.973920Z",
+            "finished_at": "2026-12-16T17:35:22.269724Z",
+            "seconds": 0.295804
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:35:28.614896Z",
+            "finished_at": "2026-12-16T17:35:55.286253Z",
+            "seconds": 26.671357
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b368d19a70b2339a8ee32d40de73564a501031bbd47342913e33c3546d74e951",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.110206
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b3a10d9b4e2c00ba",
+        "digest": "sha256:113cce7b38ad7d347966e2b4ead2219aceec22ea91c58361a776875c9c02216b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:35:55.306319Z",
+        "finished_at": "2026-12-16T17:36:51.070662Z",
+        "seconds": 55.764343,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:35:55.309743Z",
+            "finished_at": "2026-12-16T17:36:04.509344Z",
+            "seconds": 9.199601
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:36:04.509464Z",
+            "finished_at": "2026-12-16T17:36:04.758832Z",
+            "seconds": 0.249368
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:36:04.759019Z",
+            "finished_at": "2026-12-16T17:36:05.147295Z",
+            "seconds": 0.388276
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:36:16.057703Z",
+            "finished_at": "2026-12-16T17:36:51.070614Z",
+            "seconds": 35.012911
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b3a10d9b4e2c00bacd9d26f083193ec8ec54eae81e7a2dc7c78ccf4c72e0fda8",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.002147
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"主动\",\"facts\":{\"词义\":\"主动\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b3cc3287fa8a6d66",
+        "digest": "sha256:03dbde3d78b70ea14f083e5665f7f8c0e345d452a5a8b1384845471787243f0d",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:35:56.433652Z",
+        "finished_at": "2026-12-16T17:36:50.084499Z",
+        "seconds": 53.650847,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:35:56.438511Z",
+            "finished_at": "2026-12-16T17:36:04.465249Z",
+            "seconds": 8.026738
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:36:04.465433Z",
+            "finished_at": "2026-12-16T17:36:04.712601Z",
+            "seconds": 0.247168
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:36:04.713270Z",
+            "finished_at": "2026-12-16T17:36:05.200584Z",
+            "seconds": 0.487314
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:36:16.843802Z",
+            "finished_at": "2026-12-16T17:36:50.084372Z",
+            "seconds": 33.24057
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b3cc3287fa8a6d66cfb85e8389df2a9b7412d00ca4a993a50f22bdbf2f05bf24",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.517537
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b4f4a7d02d9f3539",
+        "digest": "sha256:54afa9cb1460d9319950676b8444b3bf93092b31833b00535943a4ae072edae4",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:36:50.106503Z",
+        "finished_at": "2026-12-16T17:37:30.996739Z",
+        "seconds": 40.890236,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:36:50.109780Z",
+            "finished_at": "2026-12-16T17:36:56.550863Z",
+            "seconds": 6.441083
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:36:56.551056Z",
+            "finished_at": "2026-12-16T17:36:56.716698Z",
+            "seconds": 0.165642
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:36:56.717226Z",
+            "finished_at": "2026-12-16T17:36:56.995426Z",
+            "seconds": 0.2782
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:37:04.958634Z",
+            "finished_at": "2026-12-16T17:37:30.996582Z",
+            "seconds": 26.037948
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b4f4a7d02d9f3539a5e84d2ca8e92efd4daac36cd92ed836888d5f5d0614a721",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.19778
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b6f7d41de16f5ac3",
+        "digest": "sha256:ebfbbd56da40b78d5365be6222c2d7754a96e9517e82c7921dfadd30c2b478a9",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:36:51.091378Z",
+        "finished_at": "2026-12-16T17:37:31.438024Z",
+        "seconds": 40.346646,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:36:51.097748Z",
+            "finished_at": "2026-12-16T17:36:58.593832Z",
+            "seconds": 7.496084
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:36:58.593885Z",
+            "finished_at": "2026-12-16T17:36:58.761345Z",
+            "seconds": 0.16746
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:36:58.761504Z",
+            "finished_at": "2026-12-16T17:36:59.111473Z",
+            "seconds": 0.349969
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:37:06.162153Z",
+            "finished_at": "2026-12-16T17:37:31.437971Z",
+            "seconds": 25.275818
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b6f7d41de16f5ac37ee71f4468cfb91adf79201b60c7f384c90f9c78f22d0656",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.11975
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"出事\",\"facts\":{\"词义\":\"出事\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b73a1b31becb15b3",
+        "digest": "sha256:c67cfbb510a657fef82287652f35e1507d9becfff370a491647b47590d56c655",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:37:31.017430Z",
+        "finished_at": "2026-12-16T17:38:18.670682Z",
+        "seconds": 47.653252,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:37:31.021080Z",
+            "finished_at": "2026-12-16T17:37:39.374949Z",
+            "seconds": 8.353869
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:37:39.375139Z",
+            "finished_at": "2026-12-16T17:37:39.546492Z",
+            "seconds": 0.171353
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:37:39.546863Z",
+            "finished_at": "2026-12-16T17:37:39.880456Z",
+            "seconds": 0.333593
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:37:51.042377Z",
+            "finished_at": "2026-12-16T17:38:18.670556Z",
+            "seconds": 27.628179
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b73a1b31becb15b3444a450020b4717b857405d82601dd3b5fff8ef11c91faa0",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.259164
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-c07b2887002dc60b",
+        "digest": "sha256:9dbe4d80870b9a226785157895bd4bc2a2a16cd181f7ffbdb179165bd436f55b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:37:31.459891Z",
+        "finished_at": "2026-12-16T17:38:18.674762Z",
+        "seconds": 47.214871,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:37:31.464406Z",
+            "finished_at": "2026-12-16T17:37:39.925159Z",
+            "seconds": 8.460753
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:37:39.925222Z",
+            "finished_at": "2026-12-16T17:37:40.134173Z",
+            "seconds": 0.208951
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:37:40.134838Z",
+            "finished_at": "2026-12-16T17:37:40.384184Z",
+            "seconds": 0.249346
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:37:50.957003Z",
+            "finished_at": "2026-12-16T17:38:18.674752Z",
+            "seconds": 27.717749
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "c07b2887002dc60bbe2269a4c28686582a61f7bbf2eb4bc2cbceb8455c67dec4",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.200038
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-c2dd3c43776369b5",
+        "digest": "sha256:68e3caa074e68212c0717a1490c3543bf5eaaf21f64b6f0623e42dcd4f622eee",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:38:18.696378Z",
+        "finished_at": "2026-12-16T17:39:00.290452Z",
+        "seconds": 41.594074,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:38:18.720735Z",
+            "finished_at": "2026-12-16T17:38:28.503847Z",
+            "seconds": 9.783112
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:38:28.503932Z",
+            "finished_at": "2026-12-16T17:38:28.716867Z",
+            "seconds": 0.212935
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:38:28.717037Z",
+            "finished_at": "2026-12-16T17:38:29.192007Z",
+            "seconds": 0.47497
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:38:35.401689Z",
+            "finished_at": "2026-12-16T17:39:00.290407Z",
+            "seconds": 24.888718
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "c2dd3c43776369b59517febe361d6496eeb47a4e67c46601d67f41b548d99b90",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.260109
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-d2f4380636604442",
+        "digest": "sha256:af203ad9ae688938c0bb3f41b70c2f268d14a8169601cf9219861ff8ef05845b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:38:18.716982Z",
+        "finished_at": "2026-12-16T17:38:59.117920Z",
+        "seconds": 40.400938,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:38:18.794000Z",
+            "finished_at": "2026-12-16T17:38:28.472878Z",
+            "seconds": 9.678878
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:38:28.473049Z",
+            "finished_at": "2026-12-16T17:38:28.688088Z",
+            "seconds": 0.215039
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:38:28.688590Z",
+            "finished_at": "2026-12-16T17:38:29.185595Z",
+            "seconds": 0.497005
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:38:34.859152Z",
+            "finished_at": "2026-12-16T17:38:59.117775Z",
+            "seconds": 24.258623
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d2f438063660444256e91a314f128c66189948df8bf482e8680eb49ebadd517c",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.077349
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d4438708110ee8bf",
+        "digest": "sha256:ad4f569aafc74c602bfe60c54f3a8c28cf0470a17ac3e1ae42386b6ea86cd01f",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:38:59.141783Z",
+        "finished_at": "2026-12-16T17:39:48.102088Z",
+        "seconds": 48.960305,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:38:59.146191Z",
+            "finished_at": "2026-12-16T17:39:10.085747Z",
+            "seconds": 10.939556
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:39:10.085915Z",
+            "finished_at": "2026-12-16T17:39:10.220938Z",
+            "seconds": 0.135023
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:39:10.221347Z",
+            "finished_at": "2026-12-16T17:39:10.444186Z",
+            "seconds": 0.222839
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:39:19.999712Z",
+            "finished_at": "2026-12-16T17:39:48.102044Z",
+            "seconds": 28.102332
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d4438708110ee8bfe5f8ffa4927bbca382cfa051fcc4e7b372c9a33b2c44e494",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.007504
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d4efe0395e95886a",
+        "digest": "sha256:eaf62f2614b6ec589a4d36b3b8d229df4b91bb448b85d98f2e4d992c37930fd0",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:39:00.308612Z",
+        "finished_at": "2026-12-16T17:39:46.927241Z",
+        "seconds": 46.618629,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:39:00.311809Z",
+            "finished_at": "2026-12-16T17:39:10.761418Z",
+            "seconds": 10.449609
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:39:10.761505Z",
+            "finished_at": "2026-12-16T17:39:10.905673Z",
+            "seconds": 0.144168
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:39:10.905841Z",
+            "finished_at": "2026-12-16T17:39:11.127064Z",
+            "seconds": 0.221223
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:39:19.412341Z",
+            "finished_at": "2026-12-16T17:39:46.927096Z",
+            "seconds": 27.514755
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d4efe0395e95886a1e5dad5f4fecb071a852da9c61853304565e0a43f17881ca",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.037083
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"主动\",\"facts\":{\"词义\":\"主动\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d4fa3ce702e8a0b2",
+        "digest": "sha256:0c5852a99fd530b8d191c123a226111e575c33644a45bffe99a54e9c15cb9cc7",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:39:46.950689Z",
+        "finished_at": "2026-12-16T17:40:32.335889Z",
+        "seconds": 45.3852,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:39:46.953839Z",
+            "finished_at": "2026-12-16T17:39:53.302138Z",
+            "seconds": 6.348299
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:39:53.302245Z",
+            "finished_at": "2026-12-16T17:39:53.538039Z",
+            "seconds": 0.235794
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:39:53.538310Z",
+            "finished_at": "2026-12-16T17:39:53.867064Z",
+            "seconds": 0.328754
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:40:05.816796Z",
+            "finished_at": "2026-12-16T17:40:32.335846Z",
+            "seconds": 26.51905
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d4fa3ce702e8a0b2070251be9780459eeeb8ea6c0a475e461aa1bf0ffb9886f8",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.142162
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d636a85f10e06c52",
+        "digest": "sha256:651185f87f70802351f4de5fb16df1f7b2c88808cb6fb873c94eaccf7e4e0fa1",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:39:48.122077Z",
+        "finished_at": "2026-12-16T17:40:31.363369Z",
+        "seconds": 43.241292,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:39:48.125731Z",
+            "finished_at": "2026-12-16T17:39:53.363181Z",
+            "seconds": 5.23745
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:39:53.363261Z",
+            "finished_at": "2026-12-16T17:39:53.610882Z",
+            "seconds": 0.247621
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:39:53.611035Z",
+            "finished_at": "2026-12-16T17:39:53.948781Z",
+            "seconds": 0.337746
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:40:05.371249Z",
+            "finished_at": "2026-12-16T17:40:31.363245Z",
+            "seconds": 25.991996
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d636a85f10e06c52f7f2b6ee03ae3e4cf0e39c16b213e5eead9a68662decdd94",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.00695
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"东方\",\"facts\":{\"词义\":\"东方\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d9c402be43cc4f05",
+        "digest": "sha256:91531daccc3a1ea74413bc2cf27770264a41dfdddc44818837fe4058d6b7103b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:40:31.389509Z",
+        "finished_at": "2026-12-16T17:41:19.089312Z",
+        "seconds": 47.699803,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:40:31.393651Z",
+            "finished_at": "2026-12-16T17:40:39.970558Z",
+            "seconds": 8.576907
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:40:39.970629Z",
+            "finished_at": "2026-12-16T17:40:40.167297Z",
+            "seconds": 0.196668
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:40:40.167485Z",
+            "finished_at": "2026-12-16T17:40:40.566839Z",
+            "seconds": 0.399354
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:40:48.909955Z",
+            "finished_at": "2026-12-16T17:41:19.089271Z",
+            "seconds": 30.179316
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d9c402be43cc4f05d48606b7d1ba45e253fd51ab835bf061b2103dd2957a489f",
+          "trace": {},
+          "classifier": {
+            "frames": 144,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.121578
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-df12015e2514efb5",
+        "digest": "sha256:0d1aaf3c713e5e63c9f43dc7bdd56342ad14e1072cb12b4c11e1af58cb7c817a",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:40:32.351171Z",
+        "finished_at": "2026-12-16T17:41:18.745620Z",
+        "seconds": 46.394449,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:40:32.354377Z",
+            "finished_at": "2026-12-16T17:40:39.748695Z",
+            "seconds": 7.394318
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:40:39.748943Z",
+            "finished_at": "2026-12-16T17:40:39.978860Z",
+            "seconds": 0.229917
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:40:39.979438Z",
+            "finished_at": "2026-12-16T17:40:40.349905Z",
+            "seconds": 0.370467
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:40:48.250152Z",
+            "finished_at": "2026-12-16T17:41:18.745464Z",
+            "seconds": 30.495312
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "df12015e2514efb5c3981bc8a66d29c6fce3de0202cb74354853e7a94816a13f",
+          "trace": {},
+          "classifier": {
+            "frames": 240,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.105517
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"东方\",\"facts\":{\"词义\":\"东方\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-e5ffc1e0d233b565",
+        "digest": "sha256:6df834737989d4875e9a02ce20d79ac9c3048991570ff4253021b57072313e3f",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:41:18.770302Z",
+        "finished_at": "2026-12-16T17:41:59.524581Z",
+        "seconds": 40.754279,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:41:18.774313Z",
+            "finished_at": "2026-12-16T17:41:24.286329Z",
+            "seconds": 5.512016
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:41:24.286440Z",
+            "finished_at": "2026-12-16T17:41:24.434201Z",
+            "seconds": 0.147761
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:41:24.434440Z",
+            "finished_at": "2026-12-16T17:41:24.724133Z",
+            "seconds": 0.289693
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:41:30.169748Z",
+            "finished_at": "2026-12-16T17:41:59.523581Z",
+            "seconds": 29.353833
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "e5ffc1e0d233b5658a1ea514dfe2c8f0f42579786d80c1e0d1e34157dd055805",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.075206
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"东方\",\"facts\":{\"词义\":\"东方\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-e6e734e022c50f63",
+        "digest": "sha256:f6111887fd0d03e1f1806e68a85d4c26701ba120dd7eaf15328e8df1c6ab4f95",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:41:19.110341Z",
+        "finished_at": "2026-12-16T17:42:00.358027Z",
+        "seconds": 41.247686,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:41:19.115431Z",
+            "finished_at": "2026-12-16T17:41:24.711247Z",
+            "seconds": 5.595816
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:41:24.711309Z",
+            "finished_at": "2026-12-16T17:41:24.895116Z",
+            "seconds": 0.183807
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:41:24.895292Z",
+            "finished_at": "2026-12-16T17:41:25.326745Z",
+            "seconds": 0.431453
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:41:31.338832Z",
+            "finished_at": "2026-12-16T17:42:00.357968Z",
+            "seconds": 29.019136
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "e6e734e022c50f63724069739f9ab0397ffe1ce8edc5a61f8d281b1fa28e4cff",
+          "trace": {},
+          "classifier": {
+            "frames": 264,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.039533
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"东方\",\"facts\":{\"词义\":\"东方\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f582c1238183b77b",
+        "digest": "sha256:d8030f2c800343c9d377e12d3055cf369e8afbbb589e9816194f2e9044a74638",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:41:59.560514Z",
+        "finished_at": "2026-12-16T17:42:49.948663Z",
+        "seconds": 50.388149,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:41:59.566784Z",
+            "finished_at": "2026-12-16T17:42:07.233342Z",
+            "seconds": 7.666558
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:42:07.233582Z",
+            "finished_at": "2026-12-16T17:42:07.397357Z",
+            "seconds": 0.163775
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:42:07.397809Z",
+            "finished_at": "2026-12-16T17:42:07.802000Z",
+            "seconds": 0.404191
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:42:17.843009Z",
+            "finished_at": "2026-12-16T17:42:49.948647Z",
+            "seconds": 32.105638
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "f582c1238183b77bb39603244a30eb1114a8e2faaebf2eecb34ea1ab6b5b1c3a",
+          "trace": {},
+          "classifier": {
+            "frames": 120,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.178509
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"主动\",\"facts\":{\"词义\":\"主动\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f6cd1575e8610db6",
+        "digest": "sha256:e13eba3d7b3022420be7938abdd2c7b1b1a2226ada5461a8234cbfa68e26eb83",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:42:00.378630Z",
+        "finished_at": "2026-12-16T17:42:49.940659Z",
+        "seconds": 49.562029,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:42:00.387606Z",
+            "finished_at": "2026-12-16T17:42:07.814766Z",
+            "seconds": 7.42716
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:42:07.814833Z",
+            "finished_at": "2026-12-16T17:42:08.141113Z",
+            "seconds": 0.32628
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:42:08.141457Z",
+            "finished_at": "2026-12-16T17:42:08.576517Z",
+            "seconds": 0.43506
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:42:18.569189Z",
+            "finished_at": "2026-12-16T17:42:49.940464Z",
+            "seconds": 31.371275
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "f6cd1575e8610db653326fc57ba29692b23f58a8ae80d30594173ea3ae06e2f8",
+          "trace": {},
+          "classifier": {
+            "frames": 168,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.036379
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f893a142e494a6fd",
+        "digest": "sha256:cff6e41e02cba1fe2d2716602b2bc2e190d1d24d0acaf1b0cd49468da7bb65c1",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:42:49.977717Z",
+        "finished_at": "2026-12-16T17:43:36.538651Z",
+        "seconds": 46.560934,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:42:50.007175Z",
+            "finished_at": "2026-12-16T17:42:57.813973Z",
+            "seconds": 7.806798
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:42:57.814031Z",
+            "finished_at": "2026-12-16T17:42:58.018361Z",
+            "seconds": 0.20433
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:42:58.018818Z",
+            "finished_at": "2026-12-16T17:42:58.423505Z",
+            "seconds": 0.404687
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:43:09.500479Z",
+            "finished_at": "2026-12-16T17:43:36.538512Z",
+            "seconds": 27.038033
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "f893a142e494a6fdb06d5698c9a750774f29164fea029d750a51115e2147ed47",
+          "trace": {},
+          "classifier": {
+            "frames": 240,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.135455
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"东方\",\"facts\":{\"词义\":\"东方\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-fc00f076f0f1d10b",
+        "digest": "sha256:2b6509b8412787abd4e2ced785e658a563f26b243e505cd5b2c9c44333e78121",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:42:50.003506Z",
+        "finished_at": "2026-12-16T17:43:37.642260Z",
+        "seconds": 47.638754,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:42:50.122833Z",
+            "finished_at": "2026-12-16T17:42:57.806265Z",
+            "seconds": 7.683432
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:42:57.806581Z",
+            "finished_at": "2026-12-16T17:42:58.028296Z",
+            "seconds": 0.221715
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:42:58.028452Z",
+            "finished_at": "2026-12-16T17:42:58.400805Z",
+            "seconds": 0.372353
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:43:10.091095Z",
+            "finished_at": "2026-12-16T17:43:37.642213Z",
+            "seconds": 27.551118
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "fc00f076f0f1d10b8e392f26501506a2ffe2f6fa5cf0f46aa137cca114e941fd",
+          "trace": {},
+          "classifier": {
+            "frames": 192,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.163794
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-fc9c97875c0e7cfb",
+        "digest": "sha256:f35a6df8843342e20278208428b590f2049debb59995bcd35810498551f72b48",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:43:36.562525Z",
+        "finished_at": "2026-12-16T17:44:26.905365Z",
+        "seconds": 50.34284,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:43:36.566896Z",
+            "finished_at": "2026-12-16T17:43:44.603018Z",
+            "seconds": 8.036122
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:43:44.603161Z",
+            "finished_at": "2026-12-16T17:43:44.761150Z",
+            "seconds": 0.157989
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:43:44.761530Z",
+            "finished_at": "2026-12-16T17:43:45.043104Z",
+            "seconds": 0.281574
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:43:53.861790Z",
+            "finished_at": "2026-12-16T17:44:26.905356Z",
+            "seconds": 33.043566
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "fc9c97875c0e7cfbbfc4c88b2f5583addde303f71c4f110247b53122bf747e02",
+          "trace": {},
+          "classifier": {
+            "frames": 96,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.35723
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"公元\",\"facts\":{\"词义\":\"公元\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-ff21bee75f980dfe",
+        "digest": "sha256:ee47abd73706c5bea25b2d5ac494b01e0e8fb5b2cfc96c20c41c0f8dcdca929f",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-csl-temporal",
+        "started_at": "2026-12-16T17:43:37.659453Z",
+        "finished_at": "2026-12-16T17:44:26.901287Z",
+        "seconds": 49.241834,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:43:37.662732Z",
+            "finished_at": "2026-12-16T17:43:44.828814Z",
+            "seconds": 7.166082
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:43:44.828874Z",
+            "finished_at": "2026-12-16T17:43:45.014493Z",
+            "seconds": 0.185619
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:43:45.014665Z",
+            "finished_at": "2026-12-16T17:43:45.379397Z",
+            "seconds": 0.364732
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:43:54.717089Z",
+            "finished_at": "2026-12-16T17:44:26.901148Z",
+            "seconds": 32.184059
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "ff21bee75f980dfe92604deb765996c60c7383ad067d1821bc3f8296e441382f",
+          "trace": {},
+          "classifier": {
+            "frames": 216,
+            "training_clips": 20,
+            "classes": 10,
+            "features": 2520,
+            "bins": 4,
+            "margin": 0.019792
+          },
+          "inference": {
+            "revision": "1c36f90a97b1b748d35d428768f450074dbbfff70b92fc243f2017727ee8bbca",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"停止\",\"facts\":{\"词义\":\"停止\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

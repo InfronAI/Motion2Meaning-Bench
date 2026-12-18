@@ -1,0 +1,262 @@
+{
+  "plan_sha256": "e7e20255dcfbc8c82c7e38531d309a210f07932f4bc4ade4aa574bb0cc806e05",
+  "scores_sha256": "741578309515b89a69c6df85369691342067475c2f6e974514cc967e994ffdde",
+  "removed": [
+    "我",
+    "耳"
+  ],
+  "primary": {
+    "original": {
+      "single": {
+        "observed": 66,
+        "mean": 70.2,
+        "excess": -4.2,
+        "permutations": 3628800,
+        "below": 1598400,
+        "equal": 122400,
+        "above": 1908000,
+        "quantiles": {
+          "5": 18,
+          "50": 72,
+          "95": 132
+        },
+        "n": 1800,
+        "without_leaders": {
+          "observed": 30,
+          "mean": 33.75,
+          "excess": -3.75,
+          "n": 1440
+        }
+      },
+      "pair": {
+        "observed": 12,
+        "mean": 12,
+        "excess": 0,
+        "n": 8100
+      }
+    },
+    "balanced": {
+      "single": {
+        "observed": 142.05,
+        "mean": 118.105,
+        "excess": 23.945,
+        "permutations": 3628800,
+        "below": 2955984,
+        "equal": 2280,
+        "above": 670536,
+        "quantiles": {
+          "5": 76,
+          "50": 117.55,
+          "95": 161.2
+        },
+        "n": 1800,
+        "change_from_original": {
+          "observed": 76.05,
+          "mean": 47.905,
+          "excess": 28.145,
+          "permutations": 3628800,
+          "below": 3129408,
+          "equal": 2016,
+          "above": 497376,
+          "quantiles": {
+            "5": 6.15,
+            "50": 47.95,
+            "95": 87.8
+          }
+        },
+        "without_leaders": {
+          "observed": 55.8,
+          "mean": 56.25,
+          "excess": -0.45,
+          "n": 1440
+        }
+      },
+      "pair": {
+        "observed": 47.55,
+        "mean": 35.444444,
+        "excess": 12.105556,
+        "n": 8100,
+        "change_from_original": {
+          "observed": 35.55,
+          "mean": 23.444444,
+          "excess": 12.105556
+        }
+      }
+    },
+    "combined": {
+      "single": {
+        "observed": 222,
+        "mean": 172.8,
+        "excess": 49.2,
+        "permutations": 3628800,
+        "below": 3187584,
+        "equal": 103680,
+        "above": 337536,
+        "quantiles": {
+          "5": 108,
+          "50": 174,
+          "95": 234
+        },
+        "n": 1800,
+        "change_from_original": {
+          "observed": 156,
+          "mean": 102.6,
+          "excess": 53.4,
+          "permutations": 3628800,
+          "below": 3321864,
+          "equal": 85992,
+          "above": 220944,
+          "quantiles": {
+            "5": 42,
+            "50": 102,
+            "95": 162
+          }
+        },
+        "without_leaders": {
+          "observed": 78,
+          "mean": 75,
+          "excess": 3,
+          "n": 1440
+        }
+      },
+      "pair": {
+        "observed": 120,
+        "mean": 92.4,
+        "excess": 27.6,
+        "n": 8100,
+        "change_from_original": {
+          "observed": 108,
+          "mean": 80.4,
+          "excess": 27.6
+        }
+      }
+    }
+  },
+  "drop_word": {
+    "original": {
+      "single": {
+        "observed": 120,
+        "mean": 106.666667,
+        "excess": 13.333333,
+        "permutations": 362880,
+        "below": 216000,
+        "equal": 51840,
+        "above": 95040,
+        "quantiles": {
+          "5": 60,
+          "50": 108,
+          "95": 156
+        },
+        "n": 1944,
+        "without_leaders": {
+          "observed": 36,
+          "mean": 46.285714,
+          "excess": -10.285714,
+          "n": 1512
+        }
+      },
+      "pair": {
+        "observed": 12,
+        "mean": 22.166667,
+        "excess": -10.166667,
+        "n": 7776
+      }
+    },
+    "balanced": {
+      "single": {
+        "observed": 177.615,
+        "mean": 134.59,
+        "excess": 43.025,
+        "permutations": 362880,
+        "below": 338631,
+        "equal": 33,
+        "above": 24216,
+        "quantiles": {
+          "5": 90.315,
+          "50": 134.01,
+          "95": 181.35
+        },
+        "n": 1944,
+        "change_from_original": {
+          "observed": 57.615,
+          "mean": 27.923333,
+          "excess": 29.691667,
+          "permutations": 362880,
+          "below": 327552,
+          "equal": 36,
+          "above": 35292,
+          "quantiles": {
+            "5": -11.13,
+            "50": 28.56,
+            "95": 64.44
+          }
+        },
+        "without_leaders": {
+          "observed": 52.575,
+          "mean": 51.162857,
+          "excess": 1.412143,
+          "n": 1512
+        }
+      },
+      "pair": {
+        "observed": 53.745,
+        "mean": 32.743333,
+        "excess": 21.001667,
+        "n": 7776,
+        "change_from_original": {
+          "observed": 41.745,
+          "mean": 10.576667,
+          "excess": 31.168333
+        }
+      }
+    },
+    "combined": {
+      "single": {
+        "observed": 228,
+        "mean": 180,
+        "excess": 48,
+        "permutations": 362880,
+        "below": 303408,
+        "equal": 10176,
+        "above": 49296,
+        "quantiles": {
+          "5": 108,
+          "50": 180,
+          "95": 252
+        },
+        "n": 1944,
+        "change_from_original": {
+          "observed": 108,
+          "mean": 73.333333,
+          "excess": 34.666667,
+          "permutations": 362880,
+          "below": 290384,
+          "equal": 15328,
+          "above": 57168,
+          "quantiles": {
+            "5": 18,
+            "50": 72,
+            "95": 132
+          }
+        },
+        "without_leaders": {
+          "observed": 84,
+          "mean": 72,
+          "excess": 12,
+          "n": 1512
+        }
+      },
+      "pair": {
+        "observed": 84,
+        "mean": 58.333333,
+        "excess": 25.666667,
+        "n": 7776,
+        "change_from_original": {
+          "observed": 72,
+          "mean": 36.166667,
+          "excess": 35.833333
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "sha256": "c3176c112a0aeaa54aeda96d5d0ce0aa6b1159cae66730b141a52e852526266e",
+  "run": {
+    "id": "qwen3vl-native-dev",
+    "suite": "ba62279a96aeead74d3e9601b5ea9fcf6f91c0bd45d3d0a7a40ede55a46273b7",
+    "planned": [
+      "m2m-035be8bc56e31570",
+      "m2m-146705d9502c43df",
+      "m2m-3422d47c54a19202",
+      "m2m-53df37b408b17b4f",
+      "m2m-90149357ebe934aa",
+      "m2m-9681a8ecae0e0396",
+      "m2m-a2afb2a03b934c1a",
+      "m2m-a6a1c34e0ee184d9",
+      "m2m-bb9bc3ab0e42c702",
+      "m2m-f34ac53637e9b6a9",
+      "m2m-f8cf86a9a9804679",
+      "m2m-fe3012acf5467c9e"
+    ],
+    "started_at": "2026-12-16T17:48:35.945582+08:00",
+    "finished_at": "2026-12-16T17:52:27.496933+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-native",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-035be8bc56e31570",
+        "digest": "sha256:0a42822f57565ecdceccfd31443c71d490a3a4aca3b0d98d5775fa359ae39e9e",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:48:36.521750Z",
+        "finished_at": "2026-12-16T09:49:11.960787Z",
+        "seconds": 35.439037,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:48:36.596258Z",
+            "finished_at": "2026-12-16T09:48:42.564758Z",
+            "seconds": 5.9685
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:48:42.565064Z",
+            "finished_at": "2026-12-16T09:48:42.565596Z",
+            "seconds": 0.000532
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:48:42.565983Z",
+            "finished_at": "2026-12-16T09:48:50.459521Z",
+            "seconds": 7.893538
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:48:54.197945Z",
+            "finished_at": "2026-12-16T09:49:11.960688Z",
+            "seconds": 17.762743
+          }
+        },
+        "input_tokens": 3214,
+        "output_tokens": 88,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "035be8bc56e31570ab40fe9662d051fb1ba280986e44982a775d4aeee0a2d60f",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2640,
+            "sampled_frames": 24,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上移动，从左上角向右下角移动，形成一条斜线。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 3,
+          "edits": 4,
+          "characters": 4,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-146705d9502c43df",
+        "digest": "sha256:565c266ce13723d81018d62c86ae768ec095971212261c6c4d025c24ddc4b94a",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:48:36.593780Z",
+        "finished_at": "2026-12-16T09:49:22.678892Z",
+        "seconds": 46.085112,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:48:36.691446Z",
+            "finished_at": "2026-12-16T09:48:42.581682Z",
+            "seconds": 5.890236
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:48:42.581729Z",
+            "finished_at": "2026-12-16T09:48:42.581773Z",
+            "seconds": 4.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:48:42.581865Z",
+            "finished_at": "2026-12-16T09:48:58.846296Z",
+            "seconds": 16.264431
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:49:01.623086Z",
+            "finished_at": "2026-12-16T09:49:22.672311Z",
+            "seconds": 21.049225
+          }
+        },
+        "input_tokens": 3442,
+        "output_tokens": 88,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "146705d9502c43df9bc6d87011fc8e21dd0a9897edb91f7fd4482da8742caa40",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2860,
+            "sampled_frames": 26,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上移动，从左上角向右下角移动，形成一条斜线。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 3,
+          "edits": 5,
+          "characters": 5,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3422d47c54a19202",
+        "digest": "sha256:531f654881b8717e465d49c27d07347b5a6edafcbf7b9180d0cd64f75bf04bf6",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:49:11.981361Z",
+        "finished_at": "2026-12-16T09:49:49.799304Z",
+        "seconds": 37.817943,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:49:11.985781Z",
+            "finished_at": "2026-12-16T09:49:17.396401Z",
+            "seconds": 5.41062
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:49:17.397414Z",
+            "finished_at": "2026-12-16T09:49:17.397559Z",
+            "seconds": 0.000145
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:49:17.397882Z",
+            "finished_at": "2026-12-16T09:49:27.152355Z",
+            "seconds": 9.754473
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:49:31.099021Z",
+            "finished_at": "2026-12-16T09:49:49.799264Z",
+            "seconds": 18.700243
+          }
+        },
+        "input_tokens": 2756,
+        "output_tokens": 88,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "3422d47c54a19202af99438866fc99dfe5da74f8ed8de2222a8d05b878cacc65",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2200,
+            "sampled_frames": 20,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右移动，形成一条斜线。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 3,
+          "edits": 5,
+          "characters": 5,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-53df37b408b17b4f",
+        "digest": "sha256:27e1a127d39cd8bc7e958f8b29e57e3e41cd21f1a676044d9c1f6bc66cb64fba",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:49:22.819505Z",
+        "finished_at": "2026-12-16T09:50:04.124878Z",
+        "seconds": 41.305373,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:49:22.832471Z",
+            "finished_at": "2026-12-16T09:49:32.599334Z",
+            "seconds": 9.766863
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:49:32.599418Z",
+            "finished_at": "2026-12-16T09:49:32.599512Z",
+            "seconds": 9.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:49:32.599688Z",
+            "finished_at": "2026-12-16T09:49:44.143893Z",
+            "seconds": 11.544205
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:49:46.995133Z",
+            "finished_at": "2026-12-16T09:50:04.124845Z",
+            "seconds": 17.129712
+          }
+        },
+        "input_tokens": 4131,
+        "output_tokens": 92,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "53df37b408b17b4f78fef23ce518ec7f989bc26e7734b24825dd2f0056a5bc6d",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右上角移动，最后停在右上角。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-90149357ebe934aa",
+        "digest": "sha256:28238e77b78e725f22eb2e49a6cb95f412d42599650de6c65ab322bc625fffdb",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:49:49.817053Z",
+        "finished_at": "2026-12-16T09:50:25.904356Z",
+        "seconds": 36.087303,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:49:49.821227Z",
+            "finished_at": "2026-12-16T09:49:54.228994Z",
+            "seconds": 4.407767
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:49:54.229055Z",
+            "finished_at": "2026-12-16T09:49:54.229101Z",
+            "seconds": 4.6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:49:54.229186Z",
+            "finished_at": "2026-12-16T09:50:03.973982Z",
+            "seconds": 9.744796
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:50:07.006589Z",
+            "finished_at": "2026-12-16T09:50:25.904304Z",
+            "seconds": 18.897715
+          }
+        },
+        "input_tokens": 3672,
+        "output_tokens": 92,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "90149357ebe934aa28b5e3c1da8cf012edc09fbb3b31ad1ebca667880e1d9275",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3080,
+            "sampled_frames": 28,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右上角移动，最后停在右上角。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9681a8ecae0e0396",
+        "digest": "sha256:ff97a202df9b5abec3671da8a5f74888337916f4f56809a33e3b5490389e2e04",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:50:04.145444Z",
+        "finished_at": "2026-12-16T09:50:40.990456Z",
+        "seconds": 36.845012,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:50:04.148435Z",
+            "finished_at": "2026-12-16T09:50:09.230292Z",
+            "seconds": 5.081857
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:50:09.230363Z",
+            "finished_at": "2026-12-16T09:50:09.230420Z",
+            "seconds": 5.7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:50:09.230532Z",
+            "finished_at": "2026-12-16T09:50:19.412698Z",
+            "seconds": 10.182166
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:50:23.162918Z",
+            "finished_at": "2026-12-16T09:50:40.990342Z",
+            "seconds": 17.827424
+          }
+        },
+        "input_tokens": 3671,
+        "output_tokens": 76,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "9681a8ecae0e03966b40345e2e7167e2c96195ed6cfb378e383b059b5ac84d61",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3080,
+            "sampled_frames": 28,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"一支笔在白纸上从左上角向右下角移动，笔尖在纸上划过，留下淡淡的痕迹。\",\"facts\":{\"事项\":\"移动\",\"对象\":\"笔\",\"数量\":\"1\",\"单位\":\"支\",\"星期\":\"0\",\"时间\":\"00:00\",\"地点\":\"白纸\",\"方向\":\"左上角到右下角\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 8,
+          "expected": 3,
+          "edits": 30,
+          "characters": 5,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a2afb2a03b934c1a",
+        "digest": "sha256:7c7c8f50b2b26dcf45dfaf53b8f59d138d4f559c5cf8a817d667550008ae1dc6",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:50:26.017515Z",
+        "finished_at": "2026-12-16T09:51:02.839181Z",
+        "seconds": 36.821666,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:50:26.022222Z",
+            "finished_at": "2026-12-16T09:50:30.805568Z",
+            "seconds": 4.783346
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:50:30.805628Z",
+            "finished_at": "2026-12-16T09:50:30.805683Z",
+            "seconds": 5.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:50:30.805773Z",
+            "finished_at": "2026-12-16T09:50:41.672899Z",
+            "seconds": 10.867126
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:50:45.000990Z",
+            "finished_at": "2026-12-16T09:51:02.839115Z",
+            "seconds": 17.838125
+          }
+        },
+        "input_tokens": 4131,
+        "output_tokens": 90,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "a2afb2a03b934c1ad98cc32d9869d68b9ebabc69f07d81872fee5ff79fb2f593",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右移动，最终停在右上角。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a6a1c34e0ee184d9",
+        "digest": "sha256:b2c62a864c24643d562a4fed12f908ded28a35e5f73f0e510c3eb2d0d8fa88b4",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:50:41.012372Z",
+        "finished_at": "2026-12-16T09:51:14.805253Z",
+        "seconds": 33.792881,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:50:41.015682Z",
+            "finished_at": "2026-12-16T09:50:45.888372Z",
+            "seconds": 4.87269
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:50:45.888440Z",
+            "finished_at": "2026-12-16T09:50:45.888502Z",
+            "seconds": 6.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:50:45.888602Z",
+            "finished_at": "2026-12-16T09:50:53.577212Z",
+            "seconds": 7.68861
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:50:56.578532Z",
+            "finished_at": "2026-12-16T09:51:14.805141Z",
+            "seconds": 18.226609
+          }
+        },
+        "input_tokens": 2756,
+        "output_tokens": 88,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "a6a1c34e0ee184d9fcf5d153aa916fc0dd9e60f91bfdfa9589cd9b34ee9edc09",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2200,
+            "sampled_frames": 20,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右移动，形成一条斜线。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 3,
+          "edits": 5,
+          "characters": 5,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bb9bc3ab0e42c702",
+        "digest": "sha256:c1953e7f88557241be62f8daf9224f5392d28c033c3e04e3a48366dfb4fd1aa5",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:51:02.854414Z",
+        "finished_at": "2026-12-16T09:51:37.005335Z",
+        "seconds": 34.150921,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:51:02.857356Z",
+            "finished_at": "2026-12-16T09:51:07.258411Z",
+            "seconds": 4.401055
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:51:07.258463Z",
+            "finished_at": "2026-12-16T09:51:07.258512Z",
+            "seconds": 4.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:51:07.258597Z",
+            "finished_at": "2026-12-16T09:51:16.488581Z",
+            "seconds": 9.229984
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:51:19.758872Z",
+            "finished_at": "2026-12-16T09:51:37.005277Z",
+            "seconds": 17.246405
+          }
+        },
+        "input_tokens": 3443,
+        "output_tokens": 89,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "bb9bc3ab0e42c702a20e6653389d095372de839c20849605861c531ac414f8d3",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2860,
+            "sampled_frames": 26,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右移动，最终停留在右上角。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f34ac53637e9b6a9",
+        "digest": "sha256:112aedd64794c9afaae363c1e4448de87f545f2106cf1d2a762915695e2e86ad",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:51:14.831918Z",
+        "finished_at": "2026-12-16T09:51:50.642989Z",
+        "seconds": 35.811071,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:51:14.835214Z",
+            "finished_at": "2026-12-16T09:51:20.212041Z",
+            "seconds": 5.376827
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:51:20.212094Z",
+            "finished_at": "2026-12-16T09:51:20.212143Z",
+            "seconds": 4.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:51:20.212232Z",
+            "finished_at": "2026-12-16T09:51:30.177749Z",
+            "seconds": 9.965517
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:51:33.172125Z",
+            "finished_at": "2026-12-16T09:51:50.642864Z",
+            "seconds": 17.470739
+          }
+        },
+        "input_tokens": 4135,
+        "output_tokens": 89,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "f34ac53637e9b6a96853454ccf9cd84940180a27cc6bd92e31bb18fe4d8d2b94",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在白纸上从左上角开始移动，逐渐向右移动，最终停留在右下角。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"白纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 16,
+          "characters": 16,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f8cf86a9a9804679",
+        "digest": "sha256:b0202d2f1bf95d745bbd900181a4901e33a9e5628560fc74062f052bef4ef8c4",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:51:37.023550Z",
+        "finished_at": "2026-12-16T09:52:14.322714Z",
+        "seconds": 37.299164,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:51:37.026878Z",
+            "finished_at": "2026-12-16T09:51:41.916685Z",
+            "seconds": 4.889807
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:51:41.916773Z",
+            "finished_at": "2026-12-16T09:51:41.916855Z",
+            "seconds": 8.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:51:41.917014Z",
+            "finished_at": "2026-12-16T09:51:53.158855Z",
+            "seconds": 11.241841
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:51:56.868843Z",
+            "finished_at": "2026-12-16T09:52:14.322621Z",
+            "seconds": 17.453778
+          }
+        },
+        "input_tokens": 4135,
+        "output_tokens": 89,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "f8cf86a9a98046797b5ccd52b9ce39744e48de464a36892394792c4ceaec221e",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\n  \"text\": \"笔在纸上移动，从左上角开始，逐渐向右移动，最终停在右下角。\",\n  \"facts\": {\n    \"事项\": \"移动\",\n    \"对象\": \"笔\",\n    \"数量\": \"1\",\n    \"单位\": \"支\",\n    \"时间、原时间\": \"00:00\",\n    \"地点、方向\": \"纸\"\n  }\n}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 16,
+          "characters": 16,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-fe3012acf5467c9e",
+        "digest": "sha256:0b32ae5b51259b1ae565eed1c50ef3fbd4e71a64f350817d3398dbc4b3a1eb6a",
+        "agent": "m2m-native",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T09:51:50.670510Z",
+        "finished_at": "2026-12-16T09:52:27.487501Z",
+        "seconds": 36.816991,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T09:51:50.673680Z",
+            "finished_at": "2026-12-16T09:51:55.732352Z",
+            "seconds": 5.058672
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T09:51:55.732415Z",
+            "finished_at": "2026-12-16T09:51:55.732470Z",
+            "seconds": 5.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T09:51:55.732562Z",
+            "finished_at": "2026-12-16T09:52:01.603596Z",
+            "seconds": 5.871034
+          },
+          "verifier": {
+            "started_at": "2026-12-16T09:52:08.766190Z",
+            "finished_at": "2026-12-16T09:52:27.487384Z",
+            "seconds": 18.721194
+          }
+        },
+        "input_tokens": 2527,
+        "output_tokens": 65,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "62bc7efa3b7d9b526fd57d4eec31471e5dfaa38199bbf16d64f4c6deea7beb1d",
+          "media_sha256": "fe3012acf5467c9edc7505658fe7e0edbc1d7ec6c956e2a95cacef41c5afbc43",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"一支蓝色的笔在白纸上从左上角开始，缓慢地移动到右下角，形成一条斜线。\",\"facts\":{\"事项\":\"移动\",\"对象\":\"笔\",\"数量\":\"1\",\"单位\":\"支\",\"地点\":\"白纸\",\"方向\":\"从左上角到右下角\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 0,
+          "predicted": 6,
+          "expected": 2,
+          "edits": 30,
+          "characters": 3,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

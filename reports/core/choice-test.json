@@ -1,0 +1,2070 @@
+{
+  "split": "test",
+  "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+  "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+  "raw_sha256": "9a98a736ec4bc12c52dbf1d14e66248f261192f13a7cf0198c78e3bcc679c461",
+  "requests": 576,
+  "inference_ms": 1416989,
+  "words": {
+    "board": {
+      "trials": {
+        "m2m-0e75daff9c2fd5f2": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 14.5625
+        },
+        "m2m-1759ad2f25ffe72a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-1fac977826bf59f5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-1fd61fc3d946c907": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-2af25b9e7cb4f506": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.625
+        },
+        "m2m-2c84531cc326acbb": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 13.4375
+        },
+        "m2m-2d46e190b273682a": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.4375
+        },
+        "m2m-3f3334d1895d84bd": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-4a7067f1e0bdd581": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 14.25
+        },
+        "m2m-4e6857d3cec24de5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-4f02038fc243b57b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-526dc22fcb1657da": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-65b0214cbc19375b": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.8125
+        },
+        "m2m-6e1036509e3cda9d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-72217f38b03bad4c": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.8125
+        },
+        "m2m-7c38fd012c786087": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 15.375
+        },
+        "m2m-8038cc94cc3848ef": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-82438533482d5f52": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.9375
+        },
+        "m2m-8b1bf51bda2cea22": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.75
+        },
+        "m2m-9155fb70f913c01d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-96b192b82600c531": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-98e0a3a1fd1477be": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-9a47c772eea06416": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.0
+        },
+        "m2m-a96b055d57fdf5ea": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 9.75
+        },
+        "m2m-d6ab21adfc5cf20c": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.5625
+        },
+        "m2m-d6e56b89e533b83c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.6875
+        },
+        "m2m-d7311bd453cd3042": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5625
+        },
+        "m2m-d7d3542b5a761b38": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 11.3125
+        },
+        "m2m-d9d6986175d61757": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-db3a87fafb6ca918": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.8125
+        },
+        "m2m-dcc6c43cfee743eb": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-e29de6804b728459": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 14.8125
+        },
+        "m2m-e894b30106eacc69": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 15.1875
+        },
+        "m2m-f7af657ab8ffaa1f": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-f87b6b2042e39548": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-fa4ed92e6f3ceb73": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 4,
+          "reversed": 2,
+          "tied": 0
+        },
+        "sign": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 2,
+          "reversed": 4,
+          "tied": 0
+        },
+        "write": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 12,
+          "strict_clips": 12,
+          "strict_pairs": 6,
+          "first_token_ties": 0,
+          "matched": 6,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "blank": {
+      "trials": {
+        "m2m-0e75daff9c2fd5f2": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -1.8125
+        },
+        "m2m-1759ad2f25ffe72a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-1fac977826bf59f5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-1fd61fc3d946c907": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-2af25b9e7cb4f506": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.9375
+        },
+        "m2m-2c84531cc326acbb": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -2.1875
+        },
+        "m2m-2d46e190b273682a": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -1.875
+        },
+        "m2m-3f3334d1895d84bd": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.875
+        },
+        "m2m-4a7067f1e0bdd581": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-4e6857d3cec24de5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.8125
+        },
+        "m2m-4f02038fc243b57b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-526dc22fcb1657da": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-65b0214cbc19375b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.6875
+        },
+        "m2m-6e1036509e3cda9d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-72217f38b03bad4c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.6875
+        },
+        "m2m-7c38fd012c786087": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-8038cc94cc3848ef": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5625
+        },
+        "m2m-82438533482d5f52": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-8b1bf51bda2cea22": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.8125
+        },
+        "m2m-9155fb70f913c01d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-96b192b82600c531": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-98e0a3a1fd1477be": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-9a47c772eea06416": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.6875
+        },
+        "m2m-a96b055d57fdf5ea": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-d6ab21adfc5cf20c": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 1.8125
+        },
+        "m2m-d6e56b89e533b83c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.9375
+        },
+        "m2m-d7311bd453cd3042": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5625
+        },
+        "m2m-d7d3542b5a761b38": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-d9d6986175d61757": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-db3a87fafb6ca918": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.6875
+        },
+        "m2m-dcc6c43cfee743eb": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-e29de6804b728459": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 1.875
+        },
+        "m2m-e894b30106eacc69": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 2.1875
+        },
+        "m2m-f7af657ab8ffaa1f": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.875
+        },
+        "m2m-f87b6b2042e39548": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-fa4ed92e6f3ceb73": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 6
+        },
+        "sign": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 6
+        },
+        "write": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 4,
+          "strict_clips": 2,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 6
+        }
+      }
+    },
+    "shuffle": {
+      "trials": {
+        "m2m-1759ad2f25ffe72a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-1fac977826bf59f5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-1fd61fc3d946c907": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-2af25b9e7cb4f506": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.625
+        },
+        "m2m-3f3334d1895d84bd": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-4e6857d3cec24de5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-4f02038fc243b57b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-526dc22fcb1657da": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-6e1036509e3cda9d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-8038cc94cc3848ef": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5625
+        },
+        "m2m-82438533482d5f52": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.875
+        },
+        "m2m-8b1bf51bda2cea22": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.6875
+        },
+        "m2m-9155fb70f913c01d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-96b192b82600c531": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-98e0a3a1fd1477be": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-9a47c772eea06416": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.0625
+        },
+        "m2m-d6e56b89e533b83c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.875
+        },
+        "m2m-d7311bd453cd3042": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5625
+        },
+        "m2m-d9d6986175d61757": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-db3a87fafb6ca918": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.0
+        },
+        "m2m-dcc6c43cfee743eb": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-f7af657ab8ffaa1f": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-f87b6b2042e39548": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-fa4ed92e6f3ceb73": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 4,
+          "reversed": 2,
+          "tied": 0
+        },
+        "sign": {
+          "clips": 12,
+          "pairs": 6,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 2,
+          "reversed": 3,
+          "tied": 1
+        }
+      }
+    }
+  },
+  "digits": {
+    "board": {
+      "trials": {
+        "m2m-06cc6a80c8ee2ca8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-0813c50e5ef32c9f": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 7.125
+        },
+        "m2m-0e5f5a1ee34b792b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-128179969396781d": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 5.5625
+        },
+        "m2m-17f46c03b3b800c6": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 6.5625
+        },
+        "m2m-24996a0df5dce6f1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-346021773dc881a1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-38aea94aa62b292d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.9375
+        },
+        "m2m-39a258751e26a569": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-4468ac877c08eca8": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 9.5
+        },
+        "m2m-46b67fa20b861a12": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.8125
+        },
+        "m2m-4764fca8d62d1bfe": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-4b0d0711149d3202": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-525c247ef8c8a7e0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-5aaa2b39bb42a89d": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 3.9375
+        },
+        "m2m-5d6627214074fbe0": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 6.8125
+        },
+        "m2m-5f9698315ba9131c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-6400b0d380c789a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-696fc619430f9aba": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 1,
+          "correct_margin": -1.5
+        },
+        "m2m-73bf41d0736999e6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-744ab02cda4c9563": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-749b6991fba08f5f": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.75
+        },
+        "m2m-805fd77c24436b18": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-83a1705c4a29abb1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-84af34b2465b15b0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.5625
+        },
+        "m2m-86ca59fc538fdade": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-8717439a43b22983": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.875
+        },
+        "m2m-875cdca944cecf71": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-885d8f9ffa55a314": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 11.6875
+        },
+        "m2m-886c6edda4560edf": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 5.125
+        },
+        "m2m-8b537eca7205e32d": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 4.3125
+        },
+        "m2m-8e825f304b0712a9": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 11.125
+        },
+        "m2m-927b1b63f2a12ec4": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-934ba5e520f5266a": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 9.6875
+        },
+        "m2m-93d593fd47d96235": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-99a17aa73d93ff9c": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 8.4375
+        },
+        "m2m-9a425dadfba832d8": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 8.4375
+        },
+        "m2m-af5a3a25dd48fea2": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 9.8125
+        },
+        "m2m-b1ecfb2c37f37ddc": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-b30e92c2ba93141e": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 8.25
+        },
+        "m2m-b7233534468394b9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.75
+        },
+        "m2m-b82b2d79f0966370": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-b89d739b0ba1bc01": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 6.6875
+        },
+        "m2m-bb0c0e1285d1a293": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-bf300b20911fed28": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.125
+        },
+        "m2m-bf42e8bfdef48543": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-bf7e9043d01c18cc": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-bfa70f217a006242": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.0
+        },
+        "m2m-c0aae263582cccf4": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5
+        },
+        "m2m-c0bce9c57f152796": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-c55bd8b38e7256dd": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-c5cc61b8aafdf268": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 12.625
+        },
+        "m2m-c8df7fd7d10a0694": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-cb164c836636e92b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-d07ea922c8805c2d": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 7.875
+        },
+        "m2m-d0eb7919e8356442": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-d2c39eb39d2240a5": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 7.9375
+        },
+        "m2m-d44c0a580ba7a9c5": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 7.0
+        },
+        "m2m-da5884afcb464871": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.0
+        },
+        "m2m-e1a6850c78aa88f2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-e5b6ae9b19d26676": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 6.1875
+        },
+        "m2m-e9a50cad4a6d252c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-eac96af098880ba7": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-ed482f4cf72f4956": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 9.75
+        },
+        "m2m-f043d441ad8f5c2d": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 9.4375
+        },
+        "m2m-f3787c7aa6b4d86a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 1,
+          "correct_margin": 5.125
+        },
+        "m2m-f7927fa0b36d6657": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-fb9b41814b8c10f7": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.4375
+        },
+        "m2m-fc0879f45b95f6a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-fd3a1f769147f79d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-fdfafcb8ed8a5be2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-ffaa11cac25b304d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 3,
+          "reversed": 5,
+          "tied": 4
+        },
+        "sign": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 1,
+          "matched": 5,
+          "reversed": 5,
+          "tied": 2
+        },
+        "write": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 23,
+          "strict_clips": 23,
+          "strict_pairs": 11,
+          "first_token_ties": 1,
+          "matched": 12,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "blank": {
+      "trials": {
+        "m2m-06cc6a80c8ee2ca8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.625
+        },
+        "m2m-0813c50e5ef32c9f": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 2.25
+        },
+        "m2m-0e5f5a1ee34b792b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-128179969396781d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-17f46c03b3b800c6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.75
+        },
+        "m2m-24996a0df5dce6f1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-346021773dc881a1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -2.75
+        },
+        "m2m-38aea94aa62b292d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.25
+        },
+        "m2m-39a258751e26a569": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-4468ac877c08eca8": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 1.25
+        },
+        "m2m-46b67fa20b861a12": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-4764fca8d62d1bfe": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-4b0d0711149d3202": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-525c247ef8c8a7e0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-5aaa2b39bb42a89d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-5d6627214074fbe0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-5f9698315ba9131c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-6400b0d380c789a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-696fc619430f9aba": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-73bf41d0736999e6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-744ab02cda4c9563": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-749b6991fba08f5f": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.9375
+        },
+        "m2m-805fd77c24436b18": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-83a1705c4a29abb1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-84af34b2465b15b0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-86ca59fc538fdade": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-8717439a43b22983": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.1875
+        },
+        "m2m-875cdca944cecf71": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-885d8f9ffa55a314": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5
+        },
+        "m2m-886c6edda4560edf": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -4.5
+        },
+        "m2m-8b537eca7205e32d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5
+        },
+        "m2m-8e825f304b0712a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-927b1b63f2a12ec4": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-934ba5e520f5266a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-93d593fd47d96235": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-99a17aa73d93ff9c": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-9a425dadfba832d8": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 4.5
+        },
+        "m2m-af5a3a25dd48fea2": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -1.25
+        },
+        "m2m-b1ecfb2c37f37ddc": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-b30e92c2ba93141e": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -2.375
+        },
+        "m2m-b7233534468394b9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.9375
+        },
+        "m2m-b82b2d79f0966370": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-b89d739b0ba1bc01": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-bb0c0e1285d1a293": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-bf300b20911fed28": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.9375
+        },
+        "m2m-bf42e8bfdef48543": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-bf7e9043d01c18cc": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-bfa70f217a006242": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.25
+        },
+        "m2m-c0aae263582cccf4": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.4375
+        },
+        "m2m-c0bce9c57f152796": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-c55bd8b38e7256dd": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-c5cc61b8aafdf268": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-c8df7fd7d10a0694": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-cb164c836636e92b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-d07ea922c8805c2d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-d0eb7919e8356442": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-d2c39eb39d2240a5": {
+          "strict": 1,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": 2.375
+        },
+        "m2m-d44c0a580ba7a9c5": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.5
+        },
+        "m2m-da5884afcb464871": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.1875
+        },
+        "m2m-e1a6850c78aa88f2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-e5b6ae9b19d26676": {
+          "strict": 0,
+          "stable": 1,
+          "first_token_ties": 0,
+          "correct_margin": -2.25
+        },
+        "m2m-e9a50cad4a6d252c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-eac96af098880ba7": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-ed482f4cf72f4956": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-f043d441ad8f5c2d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.75
+        },
+        "m2m-f3787c7aa6b4d86a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 2.75
+        },
+        "m2m-f7927fa0b36d6657": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 2.125
+        },
+        "m2m-fb9b41814b8c10f7": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-fc0879f45b95f6a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-fd3a1f769147f79d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-fdfafcb8ed8a5be2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -2.125
+        },
+        "m2m-ffaa11cac25b304d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.9375
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 12
+        },
+        "sign": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 12
+        },
+        "write": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 10,
+          "strict_clips": 5,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 0,
+          "reversed": 0,
+          "tied": 12
+        }
+      }
+    },
+    "shuffle": {
+      "trials": {
+        "m2m-06cc6a80c8ee2ca8": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.125
+        },
+        "m2m-0e5f5a1ee34b792b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-24996a0df5dce6f1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-346021773dc881a1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.75
+        },
+        "m2m-38aea94aa62b292d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.0625
+        },
+        "m2m-39a258751e26a569": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-46b67fa20b861a12": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-4764fca8d62d1bfe": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-4b0d0711149d3202": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-525c247ef8c8a7e0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-5f9698315ba9131c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-6400b0d380c789a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-73bf41d0736999e6": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        },
+        "m2m-744ab02cda4c9563": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-749b6991fba08f5f": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.625
+        },
+        "m2m-805fd77c24436b18": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.375
+        },
+        "m2m-83a1705c4a29abb1": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-84af34b2465b15b0": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.625
+        },
+        "m2m-86ca59fc538fdade": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.3125
+        },
+        "m2m-8717439a43b22983": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.9375
+        },
+        "m2m-875cdca944cecf71": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-927b1b63f2a12ec4": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.3125
+        },
+        "m2m-93d593fd47d96235": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-b1ecfb2c37f37ddc": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-b7233534468394b9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.75
+        },
+        "m2m-b82b2d79f0966370": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.1875
+        },
+        "m2m-bb0c0e1285d1a293": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.125
+        },
+        "m2m-bf300b20911fed28": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 1.1875
+        },
+        "m2m-bf42e8bfdef48543": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-bf7e9043d01c18cc": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-bfa70f217a006242": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -1.125
+        },
+        "m2m-c0aae263582cccf4": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.4375
+        },
+        "m2m-c0bce9c57f152796": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-c55bd8b38e7256dd": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0
+        },
+        "m2m-c8df7fd7d10a0694": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-cb164c836636e92b": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.25
+        },
+        "m2m-d0eb7919e8356442": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-da5884afcb464871": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.8125
+        },
+        "m2m-e1a6850c78aa88f2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.375
+        },
+        "m2m-e9a50cad4a6d252c": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-eac96af098880ba7": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.0625
+        },
+        "m2m-f3787c7aa6b4d86a": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 4.375
+        },
+        "m2m-f7927fa0b36d6657": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.4375
+        },
+        "m2m-fb9b41814b8c10f7": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.9375
+        },
+        "m2m-fc0879f45b95f6a9": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.1875
+        },
+        "m2m-fd3a1f769147f79d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": 0.5
+        },
+        "m2m-fdfafcb8ed8a5be2": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.25
+        },
+        "m2m-ffaa11cac25b304d": {
+          "strict": 0,
+          "stable": 0,
+          "first_token_ties": 0,
+          "correct_margin": -0.0625
+        }
+      },
+      "by_mode": {
+        "lip": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 6,
+          "reversed": 6,
+          "tied": 0
+        },
+        "sign": {
+          "clips": 24,
+          "pairs": 12,
+          "stable": 0,
+          "strict_clips": 0,
+          "strict_pairs": 0,
+          "first_token_ties": 0,
+          "matched": 9,
+          "reversed": 3,
+          "tied": 0
+        }
+      }
+    }
+  },
+  "prompts": {
+    "4985cbc78e1c8e01e3600df6954a080320147a1ba3a6342f79ce00d804cbd954": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 晕\nB. 热\n只回答一个大写字母 A 或 B。",
+    "bfe0e33ae95c85df2f270080f3709d288686950180aac6ee51f57efcb2a60930": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 热\nB. 晕\n只回答一个大写字母 A 或 B。",
+    "2cbe91b95d4e0d3798b8a629e9f05efcf954276567b6f590f5f9e69f31c090ae": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 摸\nB. 玩\n只回答一个大写字母 A 或 B。",
+    "849037dbc4b1b2d65ea09ba58895f6c8d9787ee7e70cdbbe86f1d0923eccfae4": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 玩\nB. 摸\n只回答一个大写字母 A 或 B。",
+    "f08f061dbd558213b413f7ee0162dc3b9c09cfdb0fc1e525ca373baae6e00d34": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 举\nB. 扔\n只回答一个大写字母 A 或 B。",
+    "0e9ca8befc6a1ac036056fd3c7f4f5d42a203a31d5c617bbb7f897f7794257a3": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 扔\nB. 举\n只回答一个大写字母 A 或 B。",
+    "ff14b6741b44dfc456e8ba63d9d5a225bc024087dc6affe6ddedba6210508939": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 晕\nB. 热\n只回答一个大写字母 A 或 B。",
+    "6b5781e06ed11dda51efcbb983378aad8d33c7c7c8e89860980bbf70a924b004": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 热\nB. 晕\n只回答一个大写字母 A 或 B。",
+    "6607ffa6fd07da7f8cc09904fd5707ef6871d9f5776d740a419f0315f4c325b7": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 木\nB. 银\n只回答一个大写字母 A 或 B。",
+    "99d549bbe5d4552ceab9e572a23a22ad8003c0f4a26cf1d9c36c6b9164cbc4b3": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 银\nB. 木\n只回答一个大写字母 A 或 B。",
+    "50ad35f922669d6ffa92d5494a5226b4902e83bca048cbc55ee306a8273f0013": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 摸\nB. 玩\n只回答一个大写字母 A 或 B。",
+    "b42ea738ebdb026f63a014ea7244b2613955ce93aaa31b87ee75c64637830ea4": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 玩\nB. 摸\n只回答一个大写字母 A 或 B。",
+    "75b583facf8bfe803c3574829d5b6b00f620435dd859eccfb55c33172c257b3e": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 乱\nB. 美\n只回答一个大写字母 A 或 B。",
+    "cc5a9a3f88d7bdf52ee118d81c6ec05056ee62d018e4e21103a9901790638ee9": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 美\nB. 乱\n只回答一个大写字母 A 或 B。",
+    "f3b1e25c468c0e89d3725f41a0334e8e1c589a87f8036f26b7402e8c055ab63d": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 乱\nB. 美\n只回答一个大写字母 A 或 B。",
+    "3d2ad366e1872f08a994e41a89af42bc0a0a4d45105ab21623202976efbf86fa": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 美\nB. 乱\n只回答一个大写字母 A 或 B。",
+    "5cf75d0fe3f46ba07e39465b772483e63b51e726fed89217c433ed24b87c8fa7": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 驴\nB. 鹅\n只回答一个大写字母 A 或 B。",
+    "a16e33d8a5295dc3f861d241689680f6aad2e02e396100ffde3f0652addc8011": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 鹅\nB. 驴\n只回答一个大写字母 A 或 B。",
+    "43444dc142d6bfae7712791763b011602926bd7a0f40b10bd8a82f3d00483f18": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 晕\nB. 热\n只回答一个大写字母 A 或 B。",
+    "0590584545bb7b293a86df5075bddeeb36dec00359c9ca8b1029d1a2911565d0": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 热\nB. 晕\n只回答一个大写字母 A 或 B。",
+    "8e419036c9af07f9076a6a277108b7f74c71a804e169dfeacb24f5359773354f": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 举\nB. 扔\n只回答一个大写字母 A 或 B。",
+    "157a573e5861b2cee2330facb8cd72c754e5ecbc024dfe6278774aa9d6567101": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 扔\nB. 举\n只回答一个大写字母 A 或 B。",
+    "c812450fac9f12306eeb90b97bf4c45fae9fd8805dcb1526b8c5b48686a639ec": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 乱\nB. 美\n只回答一个大写字母 A 或 B。",
+    "915478309301210cf61347dd4d310fdfc128198c416caae33438fb3b836047fc": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 美\nB. 乱\n只回答一个大写字母 A 或 B。",
+    "8aba02a9321f29ea678cb14d93616b6ba82eeed1197ae02e2ee3daa9166c63a4": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 木\nB. 银\n只回答一个大写字母 A 或 B。",
+    "282be7fbe5cd0b6f38ecfab7584afc16901410b937e6fdf931fdefcbb01e133f": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 银\nB. 木\n只回答一个大写字母 A 或 B。",
+    "a03860adf48a4750d4f550c0edd02890ae957e8adedb8db8d3f0684a14e3d1ac": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 举\nB. 扔\n只回答一个大写字母 A 或 B。",
+    "747464f3d574688b93afc18a3945a28831ed48a49cd74243acc6309e752dc8c3": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 扔\nB. 举\n只回答一个大写字母 A 或 B。",
+    "606b453702ef9d66fee1e7f5ba842b535417eb8b6ef8752f093e3b81d825b60a": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 木\nB. 银\n只回答一个大写字母 A 或 B。",
+    "4a458492a905ed15f6ab53ab238fb1db35d4fdbae0d3ce81032f908421c27de8": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 银\nB. 木\n只回答一个大写字母 A 或 B。",
+    "15e9490bb842afaffcc31c7e5bb51465bef897ea3ddcc7b3b28a7e03ebef9f2c": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 驴\nB. 鹅\n只回答一个大写字母 A 或 B。",
+    "1c222862a0ec177f39b385e0cdcf5e9d80acb6ccb12a646ae912eba5c8f6dfe8": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 鹅\nB. 驴\n只回答一个大写字母 A 或 B。",
+    "6bfa114ecd154330b5dc9826783c3b2689e36f582da45748427cdd062e9ee0b8": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 摸\nB. 玩\n只回答一个大写字母 A 或 B。",
+    "02ba560544461da440def07ac9c4c8ee12262abba01e3c7df53c97eb02275e0f": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请按中国国家通用手语翻译，结合相对位置、运动方向和手形。\n\n请选择与图片对应的内容。\nA. 玩\nB. 摸\n只回答一个大写字母 A 或 B。",
+    "eb6909cedafd8c7810ccb37e9fb0983246d1b6898beb0c7c4d173d1b7c4a571b": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 驴\nB. 鹅\n只回答一个大写字母 A 或 B。",
+    "63b6ff006db6fe67909b998b97fdf2dfcfbf76ab7d2ab3c72e1363b900e19acc": "图片是从视频复原的书写轨迹。请在词表中找出对应的简体汉字。\n\n请选择与图片对应的内容。\nA. 鹅\nB. 驴\n只回答一个大写字母 A 或 B。",
+    "89905d86f53674d4982ec6a6aab44f34b3dbffee643ef70d75de4c4875050e64": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 九\nB. 六\n只回答一个大写字母 A 或 B。",
+    "ebb499632c083eff6426098ff791ea3f3668414e8d56f89eb05b87fe06d585cf": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 六\nB. 九\n只回答一个大写字母 A 或 B。",
+    "887f369f7498d783ef6a90c3f256ce06eaaddb43390a5478e349256e0c09f80a": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 九二六\nB. 六九二\n只回答一个大写字母 A 或 B。",
+    "f7a1f2880d47bd732d94b16ad8a603cb8386dde35d8a404d2fd0e70c6f366850": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 六九二\nB. 九二六\n只回答一个大写字母 A 或 B。",
+    "3dd208030dd02c04e73b36f87cc33ada586896dca660fce1fbfce3fe0bf5726e": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 六四\nB. 四六\n只回答一个大写字母 A 或 B。",
+    "1ffc4cbee2a07dcf0ea1330fcf3706d08f58e4e80152c1947d2c34b868747a19": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 四六\nB. 六四\n只回答一个大写字母 A 或 B。",
+    "de3871a89efe71825783457a7adbe3079ebfd4bb025293903e3a004fdce85342": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 二八四\nB. 二四八\n只回答一个大写字母 A 或 B。",
+    "400be4a6d4a088b8d100862154d907f39cf9553bc1088d5d2a753ca5e70712c6": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 二四八\nB. 二八四\n只回答一个大写字母 A 或 B。",
+    "6b6f398ab970174210aa90620b54ff437263540c646b62103bc39cc2587e6762": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 六七九\nB. 六二九\n只回答一个大写字母 A 或 B。",
+    "177c89cfaf7cb7c9e5e25bc83b4dea0966a7bd637f9ecd1cc8e10ee2958bd972": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 六二九\nB. 六七九\n只回答一个大写字母 A 或 B。",
+    "a0af4c5faefe056e09a8f4c65cc5b2f7097bc22534b0c3284507c271efbe01e5": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 六七九\nB. 六二九\n只回答一个大写字母 A 或 B。",
+    "aaee5773f7e2fb64b9849096fb39c20faf8232c937dff7ae3973ace15d648b30": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 六二九\nB. 六七九\n只回答一个大写字母 A 或 B。",
+    "350c0a775cd7f91124360048be8b6c2966b081034f41b57c47b236b62eacd835": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 七\nB. 四\n只回答一个大写字母 A 或 B。",
+    "de98cb994f2255a2f2c0777cd72976a530be40c8530a16a4e3125b8a3e7bc029": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 四\nB. 七\n只回答一个大写字母 A 或 B。",
+    "49b890438152283ce827d6486080198a8cae0ca312d521dd1e7798a6256bd74f": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 九二六\nB. 六九二\n只回答一个大写字母 A 或 B。",
+    "da58cdad4c083e541afc03119d72d8d468c62b47a27c73872c68e4d928b80ba1": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 六九二\nB. 九二六\n只回答一个大写字母 A 或 B。",
+    "13614fc18bd5daf705111c5778510e9b34d4c1f7fb67a6fa1de10769d2315430": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 七八二\nB. 七八四\n只回答一个大写字母 A 或 B。",
+    "ebfe50d17de969faa3581fd1b429142f77a3bd9c0b6f172b9784a003f9260369": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 七八四\nB. 七八二\n只回答一个大写字母 A 或 B。",
+    "745a21f1fc9d054ddac4a03215a2b60c95000ff985c0c535358a9e1176ae32f0": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 九八\nB. 八九\n只回答一个大写字母 A 或 B。",
+    "a5b9f7182ccb8155764a67e2a2338630caf47ae56c3a64d520dfe061b5ade3fc": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 八九\nB. 九八\n只回答一个大写字母 A 或 B。",
+    "d2f2208cef152718c58487a4fd28c76ac4c7e0df80a667a16cee519e71b4052b": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 七八二\nB. 七八四\n只回答一个大写字母 A 或 B。",
+    "f45623fbdae966cf38b94bf89bb005250a09f5c9a9fd2a125e0b8af1d1523d36": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 七八四\nB. 七八二\n只回答一个大写字母 A 或 B。",
+    "201c5d957b2385de2d6571e0abb90590ef5619293a929590d670d23eb537c261": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 六七九\nB. 六二九\n只回答一个大写字母 A 或 B。",
+    "03479d9efb130c16152be132b336c4c9dd65aac47875b611483764f8a1f95418": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 六二九\nB. 六七九\n只回答一个大写字母 A 或 B。",
+    "ea4cd4f9505820eb669e00ee3b0653868b76578af49e1df000d1af70a04fcc34": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 七二\nB. 二七\n只回答一个大写字母 A 或 B。",
+    "db56e39e12b9cb302eabbebc4ab1000f264204aa36c4511176587f34025dbcc5": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 二七\nB. 七二\n只回答一个大写字母 A 或 B。",
+    "ef1e55dd55c2a7e3aaa5185dfb2bb777915cfd2a023b7073fb4ebb74e31efb5d": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 九六七\nB. 六九七\n只回答一个大写字母 A 或 B。",
+    "5f5592954c7cbb679a7acae9a9e54efa950c1985f52cccab829b92eab5ba6839": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 六九七\nB. 九六七\n只回答一个大写字母 A 或 B。",
+    "3a5959abf6ba3263f6a6130ba65b128a541313e4e475c209ae579117d09f7371": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 二\nB. 八\n只回答一个大写字母 A 或 B。",
+    "bfebf4cb9c8a79e6ea3fa1f6c93043aa000c28bc86f340c3edd3df872440f0d4": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 八\nB. 二\n只回答一个大写字母 A 或 B。",
+    "73676437cc1ef8c27cc2cb6d8e1d82d7273cb8fd425082b07fe3065b61fcc4b6": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 七八二\nB. 七八四\n只回答一个大写字母 A 或 B。",
+    "688e35bcddacce25b2774cdc0787c0578d58cd66139387403852bb4ebfb17903": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 七八四\nB. 七八二\n只回答一个大写字母 A 或 B。",
+    "96cb976074374ff6d8396c52e270b83551809b03f610bb896daa4dff9673304c": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 四二八\nB. 四六八\n只回答一个大写字母 A 或 B。",
+    "2c3f5f3792ff4433164fc5f9ca13fa0211b2648badea746f9db7f318931045eb": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 四六八\nB. 四二八\n只回答一个大写字母 A 或 B。",
+    "fed6413610b920af97ed39f8414679f8fe5c346bbd352463e9792afaefeed615": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 二八四\nB. 二四八\n只回答一个大写字母 A 或 B。",
+    "0ed30c97f30edf28a7f5f5adf08109057abb804b7380901c810834cea4e68168": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 二四八\nB. 二八四\n只回答一个大写字母 A 或 B。",
+    "4981aced13e1a653daf724c74c76907e640d8b247a8aaa03cfb0a928bdc70550": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 七二\nB. 二七\n只回答一个大写字母 A 或 B。",
+    "b2e04184e7484246a45375de62586286b47ac02d8c8d32b9cbcc5aa5fa2f3e85": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 二七\nB. 七二\n只回答一个大写字母 A 或 B。",
+    "ccbd39da55389dda951ea0f7051943b1d5291cbd564c5964c714a2eebd38cc47": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 七二\nB. 二七\n只回答一个大写字母 A 或 B。",
+    "eb0a5808f0767cb0d768ee13bfe7500bf1569bd4cf9fc1c633b20d10d27cc7d9": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 二七\nB. 七二\n只回答一个大写字母 A 或 B。",
+    "b1721850095cd12bd9f2d644390a99b7a1cf30e4874788cf4150c81c92dd3c9c": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 九八\nB. 八九\n只回答一个大写字母 A 或 B。",
+    "7a2d9f43c6ac88a551948eeb6f9cda96e3e263eb017c60020f1c419bec0f7fbc": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 八九\nB. 九八\n只回答一个大写字母 A 或 B。",
+    "2ede061a6f7805cafd96c14706e6694a6831423bbed30b42dd7cb8c9836d4e34": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 二\nB. 八\n只回答一个大写字母 A 或 B。",
+    "e182cf05609dff85ae7d7d676f2fd1ae2a75caf28e5f1dd2d673f6df4c4bfce5": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 八\nB. 二\n只回答一个大写字母 A 或 B。",
+    "38112af9584cba174b353864193634fdd24f80891005503646abe63ca401e24a": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 九\nB. 六\n只回答一个大写字母 A 或 B。",
+    "67f5c56c600457733e4ca3c33de22e4aa7459519c6067edd5abcfdedd4d68353": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 六\nB. 九\n只回答一个大写字母 A 或 B。",
+    "45d4830b6b7ad3508a872776ef1d3be3307d6c6248132f94348ef6981302782b": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 六四\nB. 四六\n只回答一个大写字母 A 或 B。",
+    "a08a883af2d109d15d69df37619ec68be40350f1b4d504b7b7208206bff79332": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 四六\nB. 六四\n只回答一个大写字母 A 或 B。",
+    "ce478fa1c00aa1add5ab98d5e8bf2e2ba5be9682bd28ea73cc9040c17ed7b5db": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 九八\nB. 八九\n只回答一个大写字母 A 或 B。",
+    "9902dc45054ab4257535c58e8cbe798dfbeea86b92b77a3f2d42df900d1205ab": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 八九\nB. 九八\n只回答一个大写字母 A 或 B。",
+    "9567a4c272f7597642a1b094fc7b22b71c9817bd9c282a687f2cf76b3caf5c6a": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 九二六\nB. 六九二\n只回答一个大写字母 A 或 B。",
+    "79f1a6ce3c51d64dfd10c4620acaa9932cc15267c34fb51f4c99eee0535f293a": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 六九二\nB. 九二六\n只回答一个大写字母 A 或 B。",
+    "e57b53462ce22d4d3adcec0232a27795ad9b2c8de5aeb8fc9fbb4fbcf1b793fa": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 七\nB. 四\n只回答一个大写字母 A 或 B。",
+    "89282b8c9cdc27295d8419653f332fd8aead587ce614ece14d24145b88a9eae6": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 四\nB. 七\n只回答一个大写字母 A 或 B。",
+    "60aff109a0a943040efed86befad5a4347b5d0f77bb4929c068a14d1bfa988f4": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 六四\nB. 四六\n只回答一个大写字母 A 或 B。",
+    "9c102ed8fffbf8d5e65f78d577e80d6da91c6fe191fe5ef8e9f27f301ca56488": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 四六\nB. 六四\n只回答一个大写字母 A 或 B。",
+    "8cd2e6bee89b46a67ba2009172deaa0bd183d10dc9295e268a1de8234ad43b45": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 二八四\nB. 二四八\n只回答一个大写字母 A 或 B。",
+    "e490553e81d606edd3499d04e3699872149a5ac1c846f09f65a78910766d6853": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 二四八\nB. 二八四\n只回答一个大写字母 A 或 B。",
+    "dd887dc5b944af812726e9b299156b1063a5f82ad8f3cc18c597dfe4b9ac2734": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 四二八\nB. 四六八\n只回答一个大写字母 A 或 B。",
+    "bccc1451bad1929fa7562a113a0d1fb77c9da67e5e50d757bcd2f03dd6a2d6c5": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 四六八\nB. 四二八\n只回答一个大写字母 A 或 B。",
+    "09e7ddbe3cbbe5bb79cb78268c3effee3dff444bf189e4fb29411acae1112f8e": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 二\nB. 八\n只回答一个大写字母 A 或 B。",
+    "d724ec593376fc3a73a3a9b294304972b71abf26bb45e9158887a65db8d60799": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 八\nB. 二\n只回答一个大写字母 A 或 B。",
+    "27e6e625cc6e671fecb6c3de85f3385120fb383f12595b1407c1c29cb98a52c6": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 九六七\nB. 六九七\n只回答一个大写字母 A 或 B。",
+    "4ac0fc379c27a5c5b3cea5b1ff5be23980a8feef862e951a27002b98b45e8895": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。按台湾手语词义翻译。数字手语需要同时看手形和朝向。\n\n请选择与图片对应的内容。\nA. 六九七\nB. 九六七\n只回答一个大写字母 A 或 B。",
+    "ad4eafeaaae66670b3bafb0e4eb529cee390f86f43ec4b4143b00a49d51ad0f4": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 九\nB. 六\n只回答一个大写字母 A 或 B。",
+    "71a52ff8a19b60adf7b59adcccc06e506f09fff1e113c909a5d6f64dfab019d1": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 六\nB. 九\n只回答一个大写字母 A 或 B。",
+    "f9eb3f27197f0f3890bb618ac2bd90ef3170dee9d985e5d70c80c953c3b33845": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 四二八\nB. 四六八\n只回答一个大写字母 A 或 B。",
+    "fc8506810d09d1d61bd503c1fd7fd7134993b2ceb8f6ca1bc04b09df368a04dd": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 四六八\nB. 四二八\n只回答一个大写字母 A 或 B。",
+    "37cde6cc5c4415c7ecb8b6fc6f97bcfb8cddf9e0a924aa637e68a9b1b6550d70": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 九六七\nB. 六九七\n只回答一个大写字母 A 或 B。",
+    "0fcdb7246e1f93963f9a77f0b4f8ef22364cd7dd0de0aee32668513015e028f5": "图片是从视频复原的书写轨迹。请读出图中的中文数字。\n\n请选择与图片对应的内容。\nA. 六九七\nB. 九六七\n只回答一个大写字母 A 或 B。",
+    "1ea29030c7f5ecc8d718b9d6506fad97e81da379320f172ac99b52d2e6fb3eea": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 七\nB. 四\n只回答一个大写字母 A 或 B。",
+    "084899351390eb01a7ff6f203ea540bc743aa330ae2ecefba3aaec11deddfe88": "图片中 4 行 4 列是同一段无声视频的 16 个等间隔时刻。按每行从左到右、再从上到下的顺序观察。所有格子合起来只有一个答案。请作读唇判断，写出说话人说的话。不要写嘴唇怎样张合。\n\n请选择与图片对应的内容。\nA. 四\nB. 七\n只回答一个大写字母 A 或 B。"
+  },
+  "tokens": {
+    "prompt_tokens": 371754,
+    "completion_tokens": 1152
+  },
+  "token_ids": [
+    32,
+    33
+  ]
+}

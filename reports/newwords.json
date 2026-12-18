@@ -1,0 +1,5391 @@
+{
+  "scores_sha256": "741578309515b89a69c6df85369691342067475c2f6e974514cc967e994ffdde",
+  "videos": 358,
+  "runs": {
+    "models": 506,
+    "scored": 9520
+  },
+  "primary": {
+    "videos": 340,
+    "people": {
+      "lip": [
+        "Flrm",
+        "Fpxj",
+        "Mlt",
+        "Mpc",
+        "Mwq"
+      ],
+      "write": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "sign": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ]
+    },
+    "words": [
+      "也",
+      "嫩",
+      "我",
+      "撸",
+      "李",
+      "柳",
+      "耳",
+      "肉",
+      "门",
+      "饿"
+    ],
+    "lip": {
+      "original": {
+        "actors": 5,
+        "n": 50,
+        "assignments_per_actor": 1,
+        "original": 17,
+        "changed": 22,
+        "both": 9,
+        "original_only": 8,
+        "changed_only": 13,
+        "neither": 20,
+        "same_prediction": 16,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 4,
+            "changed": 7,
+            "both": 3
+          },
+          "Fpxj": {
+            "original": 3,
+            "changed": 7,
+            "both": 2
+          },
+          "Mlt": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "Mpc": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "Mwq": {
+            "original": 2,
+            "changed": 2,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0,
+            "changed": 1,
+            "both": 0
+          },
+          "嫩": {
+            "original": 1,
+            "changed": 2,
+            "both": 0
+          },
+          "我": {
+            "original": 4,
+            "changed": 4,
+            "both": 3
+          },
+          "撸": {
+            "original": 2,
+            "changed": 3,
+            "both": 1
+          },
+          "李": {
+            "original": 2,
+            "changed": 3,
+            "both": 1
+          },
+          "柳": {
+            "original": 0,
+            "changed": 1,
+            "both": 0
+          },
+          "耳": {
+            "original": 3,
+            "changed": 2,
+            "both": 1
+          },
+          "肉": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "门": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "饿": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          }
+        }
+      },
+      "balanced": {
+        "actors": 5,
+        "n": 50,
+        "assignments_per_actor": 6,
+        "original": 18.333333,
+        "changed": 23.666667,
+        "both": 13.166667,
+        "original_only": 5.166667,
+        "changed_only": 10.5,
+        "neither": 21.166667,
+        "same_prediction": 22.333333,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 5,
+            "changed": 7.5,
+            "both": 4.833333
+          },
+          "Fpxj": {
+            "original": 4,
+            "changed": 6.5,
+            "both": 3.833333
+          },
+          "Mlt": {
+            "original": 3.666667,
+            "changed": 4,
+            "both": 2.5
+          },
+          "Mpc": {
+            "original": 3.333333,
+            "changed": 3.166667,
+            "both": 1.5
+          },
+          "Mwq": {
+            "original": 2.333333,
+            "changed": 2.5,
+            "both": 0.5
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0.666667,
+            "changed": 1.333333,
+            "both": 0.333333
+          },
+          "嫩": {
+            "original": 1,
+            "changed": 1.333333,
+            "both": 0
+          },
+          "我": {
+            "original": 3.666667,
+            "changed": 3,
+            "both": 2.5
+          },
+          "撸": {
+            "original": 1.5,
+            "changed": 2.833333,
+            "both": 1.333333
+          },
+          "李": {
+            "original": 2.5,
+            "changed": 3.5,
+            "both": 2.166667
+          },
+          "柳": {
+            "original": 1,
+            "changed": 0.833333,
+            "both": 0.333333
+          },
+          "耳": {
+            "original": 2.333333,
+            "changed": 4.333333,
+            "both": 2.333333
+          },
+          "肉": {
+            "original": 1.166667,
+            "changed": 1.666667,
+            "both": 0.833333
+          },
+          "门": {
+            "original": 3.333333,
+            "changed": 3,
+            "both": 2.5
+          },
+          "饿": {
+            "original": 1.166667,
+            "changed": 1.833333,
+            "both": 0.833333
+          }
+        },
+        "change_from_original": {
+          "retained": 7,
+          "gained": 6.166667,
+          "lost": 2,
+          "neither": 34.833333,
+          "delta_pp": 8.333333,
+          "drop_one_actor_pp": [
+            5.833333,
+            11.666667
+          ],
+          "drop_one_word_pp": [
+            6.296296,
+            10.37037
+          ]
+        }
+      },
+      "duplicate": {
+        "actors": 5,
+        "n": 50,
+        "assignments_per_actor": 1,
+        "original": 18,
+        "changed": 22,
+        "both": 10,
+        "original_only": 8,
+        "changed_only": 12,
+        "neither": 20,
+        "same_prediction": 15,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 4,
+            "changed": 7,
+            "both": 3
+          },
+          "Fpxj": {
+            "original": 3,
+            "changed": 7,
+            "both": 2
+          },
+          "Mlt": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "Mpc": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "Mwq": {
+            "original": 2,
+            "changed": 2,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0,
+            "changed": 1,
+            "both": 0
+          },
+          "嫩": {
+            "original": 1,
+            "changed": 2,
+            "both": 0
+          },
+          "我": {
+            "original": 4,
+            "changed": 4,
+            "both": 3
+          },
+          "撸": {
+            "original": 2,
+            "changed": 3,
+            "both": 1
+          },
+          "李": {
+            "original": 2,
+            "changed": 3,
+            "both": 1
+          },
+          "柳": {
+            "original": 0,
+            "changed": 1,
+            "both": 0
+          },
+          "耳": {
+            "original": 4,
+            "changed": 2,
+            "both": 2
+          },
+          "肉": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "门": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "饿": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          }
+        },
+        "change_from_original": {
+          "retained": 9,
+          "gained": 1,
+          "lost": 0,
+          "neither": 40,
+          "delta_pp": 2,
+          "drop_one_actor_pp": [
+            0,
+            2.5
+          ],
+          "drop_one_word_pp": [
+            0,
+            2.222222
+          ]
+        }
+      },
+      "combined": {
+        "actors": 5,
+        "n": 50,
+        "assignments_per_actor": 1,
+        "original": 21,
+        "changed": 24,
+        "both": 16,
+        "original_only": 5,
+        "changed_only": 8,
+        "neither": 21,
+        "same_prediction": 25,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 7,
+            "changed": 8,
+            "both": 7
+          },
+          "Fpxj": {
+            "original": 5,
+            "changed": 7,
+            "both": 5
+          },
+          "Mlt": {
+            "original": 4,
+            "changed": 3,
+            "both": 2
+          },
+          "Mpc": {
+            "original": 4,
+            "changed": 4,
+            "both": 2
+          },
+          "Mwq": {
+            "original": 1,
+            "changed": 2,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 2,
+            "both": 1
+          },
+          "嫩": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "我": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "撸": {
+            "original": 2,
+            "changed": 3,
+            "both": 2
+          },
+          "李": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "柳": {
+            "original": 0,
+            "changed": 1,
+            "both": 0
+          },
+          "耳": {
+            "original": 3,
+            "changed": 4,
+            "both": 3
+          },
+          "肉": {
+            "original": 3,
+            "changed": 2,
+            "both": 2
+          },
+          "门": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "饿": {
+            "original": 1,
+            "changed": 2,
+            "both": 1
+          }
+        },
+        "change_from_original": {
+          "retained": 8,
+          "gained": 8,
+          "lost": 1,
+          "neither": 33,
+          "delta_pp": 14,
+          "drop_one_actor_pp": [
+            7.5,
+            17.5
+          ],
+          "drop_one_word_pp": [
+            11.111111,
+            17.777778
+          ]
+        },
+        "change_from_duplicate": {
+          "retained": 9,
+          "gained": 7,
+          "lost": 1,
+          "neither": 33,
+          "delta_pp": 12,
+          "drop_one_actor_pp": [
+            5,
+            17.5
+          ],
+          "drop_one_word_pp": [
+            8.888889,
+            15.555556
+          ]
+        }
+      },
+      "changed": {
+        "actors": 5,
+        "n": 50,
+        "assignments_per_actor": 1,
+        "original": 15,
+        "changed": 20,
+        "both": 10,
+        "original_only": 5,
+        "changed_only": 10,
+        "neither": 25,
+        "same_prediction": 23,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 4,
+            "changed": 7,
+            "both": 4
+          },
+          "Fpxj": {
+            "original": 3,
+            "changed": 4,
+            "both": 2
+          },
+          "Mlt": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "Mpc": {
+            "original": 2,
+            "changed": 5,
+            "both": 2
+          },
+          "Mwq": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 0,
+            "both": 0
+          },
+          "嫩": {
+            "original": 1,
+            "changed": 2,
+            "both": 0
+          },
+          "我": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          },
+          "撸": {
+            "original": 2,
+            "changed": 2,
+            "both": 1
+          },
+          "李": {
+            "original": 2,
+            "changed": 3,
+            "both": 2
+          },
+          "柳": {
+            "original": 2,
+            "changed": 0,
+            "both": 0
+          },
+          "耳": {
+            "original": 1,
+            "changed": 4,
+            "both": 1
+          },
+          "肉": {
+            "original": 1,
+            "changed": 1,
+            "both": 1
+          },
+          "门": {
+            "original": 1,
+            "changed": 3,
+            "both": 1
+          },
+          "饿": {
+            "original": 1,
+            "changed": 2,
+            "both": 1
+          }
+        },
+        "change_from_original": {
+          "retained": 4,
+          "gained": 6,
+          "lost": 5,
+          "neither": 35,
+          "delta_pp": 2,
+          "drop_one_actor_pp": [
+            0,
+            2.5
+          ],
+          "drop_one_word_pp": [
+            0,
+            6.666667
+          ]
+        }
+      }
+    },
+    "write": {
+      "arc": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 1,
+        "original": 60,
+        "changed": 60,
+        "both": 60,
+        "original_only": 0,
+        "changed_only": 0,
+        "neither": 0,
+        "same_prediction": 60,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "P1": {
+            "original": 10,
+            "changed": 10,
+            "both": 10
+          },
+          "P2": {
+            "original": 10,
+            "changed": 10,
+            "both": 10
+          },
+          "P3": {
+            "original": 10,
+            "changed": 10,
+            "both": 10
+          },
+          "P4": {
+            "original": 10,
+            "changed": 10,
+            "both": 10
+          },
+          "P5": {
+            "original": 10,
+            "changed": 10,
+            "both": 10
+          },
+          "P6": {
+            "original": 10,
+            "changed": 10,
+            "both": 10
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "嫩": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "我": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "撸": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "李": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "柳": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "耳": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "肉": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "门": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "饿": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          }
+        }
+      },
+      "count": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 1,
+        "original": 24,
+        "changed": 24,
+        "both": 24,
+        "original_only": 0,
+        "changed_only": 0,
+        "neither": 36,
+        "same_prediction": 24,
+        "ties": 72,
+        "missing": 0,
+        "by_actor": {
+          "P1": {
+            "original": 4,
+            "changed": 4,
+            "both": 4
+          },
+          "P2": {
+            "original": 4,
+            "changed": 4,
+            "both": 4
+          },
+          "P3": {
+            "original": 4,
+            "changed": 4,
+            "both": 4
+          },
+          "P4": {
+            "original": 4,
+            "changed": 4,
+            "both": 4
+          },
+          "P5": {
+            "original": 4,
+            "changed": 4,
+            "both": 4
+          },
+          "P6": {
+            "original": 4,
+            "changed": 4,
+            "both": 4
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "嫩": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "我": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "撸": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "李": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "柳": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "耳": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "肉": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "门": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "饿": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          }
+        },
+        "change_from_arc": {
+          "retained": 24,
+          "gained": 0,
+          "lost": 36,
+          "neither": 0,
+          "delta_pp": -60,
+          "drop_one_actor_pp": [
+            -60,
+            -60
+          ],
+          "drop_one_word_pp": [
+            -66.666667,
+            -55.555556
+          ]
+        }
+      }
+    },
+    "sign": {
+      "original": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 1,
+        "original": 43,
+        "changed": 15,
+        "both": 13,
+        "original_only": 30,
+        "changed_only": 2,
+        "neither": 15,
+        "same_prediction": 19,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 7,
+            "changed": 0,
+            "both": 0
+          },
+          "06": {
+            "original": 8,
+            "changed": 1,
+            "both": 1
+          },
+          "07": {
+            "original": 7,
+            "changed": 4,
+            "both": 4
+          },
+          "08": {
+            "original": 7,
+            "changed": 3,
+            "both": 3
+          },
+          "09": {
+            "original": 8,
+            "changed": 4,
+            "both": 4
+          },
+          "10": {
+            "original": 6,
+            "changed": 3,
+            "both": 1
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 0,
+            "both": 0
+          },
+          "嫩": {
+            "original": 5,
+            "changed": 0,
+            "both": 0
+          },
+          "我": {
+            "original": 6,
+            "changed": 1,
+            "both": 1
+          },
+          "撸": {
+            "original": 5,
+            "changed": 4,
+            "both": 3
+          },
+          "李": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "柳": {
+            "original": 2,
+            "changed": 0,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 3,
+            "both": 3
+          },
+          "肉": {
+            "original": 2,
+            "changed": 0,
+            "both": 0
+          },
+          "门": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          },
+          "饿": {
+            "original": 6,
+            "changed": 4,
+            "both": 4
+          }
+        }
+      },
+      "balanced": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 20,
+        "original": 34.2,
+        "changed": 24.75,
+        "both": 14.95,
+        "original_only": 19.25,
+        "changed_only": 9.8,
+        "neither": 16,
+        "same_prediction": 18.4,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 5.7,
+            "changed": 4.35,
+            "both": 2.55
+          },
+          "06": {
+            "original": 5.25,
+            "changed": 3.9,
+            "both": 2.05
+          },
+          "07": {
+            "original": 6,
+            "changed": 3.85,
+            "both": 2.75
+          },
+          "08": {
+            "original": 6,
+            "changed": 3.15,
+            "both": 2
+          },
+          "09": {
+            "original": 6.55,
+            "changed": 4.65,
+            "both": 3.55
+          },
+          "10": {
+            "original": 4.7,
+            "changed": 4.85,
+            "both": 2.05
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1.7,
+            "changed": 2.4,
+            "both": 0.35
+          },
+          "嫩": {
+            "original": 2.8,
+            "changed": 1.2,
+            "both": 0.6
+          },
+          "我": {
+            "original": 5.1,
+            "changed": 3.8,
+            "both": 2.95
+          },
+          "撸": {
+            "original": 4.95,
+            "changed": 2.75,
+            "both": 2
+          },
+          "李": {
+            "original": 4.95,
+            "changed": 1.25,
+            "both": 0.6
+          },
+          "柳": {
+            "original": 0.9,
+            "changed": 1.25,
+            "both": 0.15
+          },
+          "耳": {
+            "original": 4.65,
+            "changed": 3.6,
+            "both": 3
+          },
+          "肉": {
+            "original": 1.4,
+            "changed": 2.4,
+            "both": 0.6
+          },
+          "门": {
+            "original": 3.4,
+            "changed": 0.5,
+            "both": 0.45
+          },
+          "饿": {
+            "original": 4.35,
+            "changed": 5.6,
+            "both": 4.25
+          }
+        },
+        "change_from_original": {
+          "retained": 6.8,
+          "gained": 8.15,
+          "lost": 6.2,
+          "neither": 38.85,
+          "delta_pp": 3.25,
+          "drop_one_actor_pp": [
+            -1.2,
+            6.4
+          ],
+          "drop_one_word_pp": [
+            0,
+            6.203704
+          ]
+        }
+      },
+      "duplicate": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 1,
+        "original": 44,
+        "changed": 13,
+        "both": 12,
+        "original_only": 32,
+        "changed_only": 1,
+        "neither": 15,
+        "same_prediction": 17,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 7,
+            "changed": 0,
+            "both": 0
+          },
+          "06": {
+            "original": 8,
+            "changed": 1,
+            "both": 1
+          },
+          "07": {
+            "original": 7,
+            "changed": 4,
+            "both": 4
+          },
+          "08": {
+            "original": 8,
+            "changed": 3,
+            "both": 3
+          },
+          "09": {
+            "original": 8,
+            "changed": 3,
+            "both": 3
+          },
+          "10": {
+            "original": 6,
+            "changed": 2,
+            "both": 1
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 0,
+            "both": 0
+          },
+          "嫩": {
+            "original": 5,
+            "changed": 0,
+            "both": 0
+          },
+          "我": {
+            "original": 5,
+            "changed": 1,
+            "both": 1
+          },
+          "撸": {
+            "original": 5,
+            "changed": 4,
+            "both": 3
+          },
+          "李": {
+            "original": 5,
+            "changed": 1,
+            "both": 1
+          },
+          "柳": {
+            "original": 3,
+            "changed": 0,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 3,
+            "both": 3
+          },
+          "肉": {
+            "original": 3,
+            "changed": 0,
+            "both": 0
+          },
+          "门": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          },
+          "饿": {
+            "original": 6,
+            "changed": 4,
+            "both": 4
+          }
+        },
+        "change_from_original": {
+          "retained": 12,
+          "gained": 0,
+          "lost": 1,
+          "neither": 47,
+          "delta_pp": -1.666667,
+          "drop_one_actor_pp": [
+            -2,
+            0
+          ],
+          "drop_one_word_pp": [
+            -1.851852,
+            0
+          ]
+        }
+      },
+      "combined": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 1,
+        "original": 37,
+        "changed": 29,
+        "both": 18,
+        "original_only": 19,
+        "changed_only": 11,
+        "neither": 12,
+        "same_prediction": 22,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 7,
+            "changed": 5,
+            "both": 3
+          },
+          "06": {
+            "original": 6,
+            "changed": 5,
+            "both": 4
+          },
+          "07": {
+            "original": 7,
+            "changed": 4,
+            "both": 3
+          },
+          "08": {
+            "original": 6,
+            "changed": 2,
+            "both": 1
+          },
+          "09": {
+            "original": 6,
+            "changed": 6,
+            "both": 4
+          },
+          "10": {
+            "original": 5,
+            "changed": 7,
+            "both": 3
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0,
+            "changed": 3,
+            "both": 0
+          },
+          "嫩": {
+            "original": 3,
+            "changed": 2,
+            "both": 1
+          },
+          "我": {
+            "original": 5,
+            "changed": 5,
+            "both": 4
+          },
+          "撸": {
+            "original": 5,
+            "changed": 4,
+            "both": 3
+          },
+          "李": {
+            "original": 5,
+            "changed": 1,
+            "both": 0
+          },
+          "柳": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 4,
+            "both": 4
+          },
+          "肉": {
+            "original": 2,
+            "changed": 3,
+            "both": 1
+          },
+          "门": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          },
+          "饿": {
+            "original": 5,
+            "changed": 6,
+            "both": 5
+          }
+        },
+        "change_from_original": {
+          "retained": 8,
+          "gained": 10,
+          "lost": 5,
+          "neither": 37,
+          "delta_pp": 8.333333,
+          "drop_one_actor_pp": [
+            4,
+            14
+          ],
+          "drop_one_word_pp": [
+            3.703704,
+            12.962963
+          ]
+        },
+        "change_from_duplicate": {
+          "retained": 8,
+          "gained": 10,
+          "lost": 4,
+          "neither": 38,
+          "delta_pp": 10,
+          "drop_one_actor_pp": [
+            6,
+            16
+          ],
+          "drop_one_word_pp": [
+            5.555556,
+            12.962963
+          ]
+        }
+      },
+      "changed": {
+        "actors": 6,
+        "n": 60,
+        "assignments_per_actor": 1,
+        "original": 9,
+        "changed": 30,
+        "both": 4,
+        "original_only": 5,
+        "changed_only": 26,
+        "neither": 25,
+        "same_prediction": 9,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 1,
+            "changed": 6,
+            "both": 0
+          },
+          "06": {
+            "original": 3,
+            "changed": 5,
+            "both": 1
+          },
+          "07": {
+            "original": 2,
+            "changed": 5,
+            "both": 2
+          },
+          "08": {
+            "original": 1,
+            "changed": 3,
+            "both": 0
+          },
+          "09": {
+            "original": 1,
+            "changed": 5,
+            "both": 0
+          },
+          "10": {
+            "original": 1,
+            "changed": 6,
+            "both": 1
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "嫩": {
+            "original": 0,
+            "changed": 3,
+            "both": 0
+          },
+          "我": {
+            "original": 0,
+            "changed": 5,
+            "both": 0
+          },
+          "撸": {
+            "original": 1,
+            "changed": 4,
+            "both": 1
+          },
+          "李": {
+            "original": 4,
+            "changed": 0,
+            "both": 0
+          },
+          "柳": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "耳": {
+            "original": 1,
+            "changed": 5,
+            "both": 1
+          },
+          "肉": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "门": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "饿": {
+            "original": 0,
+            "changed": 4,
+            "both": 0
+          }
+        },
+        "change_from_original": {
+          "retained": 0,
+          "gained": 4,
+          "lost": 13,
+          "neither": 43,
+          "delta_pp": -15,
+          "drop_one_actor_pp": [
+            -18,
+            -10
+          ],
+          "drop_one_word_pp": [
+            -20.37037,
+            -9.259259
+          ]
+        }
+      }
+    },
+    "joint": {
+      "original": {
+        "combinations": 180,
+        "single": {
+          "n": 1800,
+          "original": 564,
+          "changed": 210,
+          "both": 66,
+          "by_content": {
+            "也": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "我": {
+              "original": 144,
+              "changed": 24,
+              "both": 18
+            },
+            "撸": {
+              "original": 60,
+              "changed": 72,
+              "both": 18
+            },
+            "李": {
+              "original": 60,
+              "changed": 54,
+              "both": 12
+            },
+            "柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳": {
+              "original": 90,
+              "changed": 36,
+              "both": 18
+            },
+            "肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "门": {
+              "original": 144,
+              "changed": 0,
+              "both": 0
+            },
+            "饿": {
+              "original": 36,
+              "changed": 24,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 8100,
+          "original": 708,
+          "changed": 102,
+          "both": 12,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也撸": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我撸": {
+              "original": 60,
+              "changed": 18,
+              "both": 6
+            },
+            "我李": {
+              "original": 60,
+              "changed": 12,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我耳": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "我肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我门": {
+              "original": 144,
+              "changed": 0,
+              "both": 0
+            },
+            "我饿": {
+              "original": 36,
+              "changed": 0,
+              "both": 0
+            },
+            "撸李": {
+              "original": 30,
+              "changed": 36,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "撸饿": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 24,
+              "changed": 6,
+              "both": 6
+            },
+            "李肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "李饿": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "耳饿": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "肉门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "肉饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "门饿": {
+              "original": 36,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "balanced": {
+        "combinations": 180,
+        "single": {
+          "n": 1800,
+          "original": 433.35,
+          "changed": 364.65,
+          "both": 142.05,
+          "by_content": {
+            "也": {
+              "original": 6.8,
+              "changed": 19.2,
+              "both": 0.7
+            },
+            "嫩": {
+              "original": 16.8,
+              "changed": 9.6,
+              "both": 0
+            },
+            "我": {
+              "original": 112.2,
+              "changed": 68.4,
+              "both": 44.25
+            },
+            "撸": {
+              "original": 44.55,
+              "changed": 46.75,
+              "both": 16
+            },
+            "李": {
+              "original": 74.25,
+              "changed": 26.25,
+              "both": 7.8
+            },
+            "柳": {
+              "original": 5.4,
+              "changed": 6.25,
+              "both": 0.3
+            },
+            "耳": {
+              "original": 65.1,
+              "changed": 93.6,
+              "both": 42
+            },
+            "肉": {
+              "original": 9.8,
+              "changed": 24,
+              "both": 3
+            },
+            "门": {
+              "original": 68,
+              "changed": 9,
+              "both": 6.75
+            },
+            "饿": {
+              "original": 30.45,
+              "changed": 61.6,
+              "both": 21.25
+            }
+          }
+        },
+        "pair": {
+          "n": 8100,
+          "original": 435.75,
+          "changed": 317.35,
+          "both": 47.55,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 1.2,
+              "both": 0
+            },
+            "也我": {
+              "original": 5,
+              "changed": 8.1,
+              "both": 0.5
+            },
+            "也撸": {
+              "original": 1.3,
+              "changed": 4,
+              "both": 0
+            },
+            "也李": {
+              "original": 3.9,
+              "changed": 4.2,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 2.3,
+              "changed": 8.4,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0.8,
+              "changed": 4.2,
+              "both": 0
+            },
+            "也门": {
+              "original": 2,
+              "changed": 1,
+              "both": 0
+            },
+            "也饿": {
+              "original": 2,
+              "changed": 8.4,
+              "both": 0.5
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 6.6,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 2.8,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0.6,
+              "changed": 0.3,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 6.75,
+              "changed": 2.4,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 3.25,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 1.45,
+              "changed": 0.8,
+              "both": 0
+            },
+            "嫩饿": {
+              "original": 2.1,
+              "changed": 3.6,
+              "both": 0
+            },
+            "我撸": {
+              "original": 33.2,
+              "changed": 16.25,
+              "both": 4.5
+            },
+            "我李": {
+              "original": 58.8,
+              "changed": 10.4,
+              "both": 3.15
+            },
+            "我柳": {
+              "original": 1.7,
+              "changed": 2.1,
+              "both": 0.15
+            },
+            "我耳": {
+              "original": 40,
+              "changed": 36.75,
+              "both": 9.1
+            },
+            "我肉": {
+              "original": 7.8,
+              "changed": 15.2,
+              "both": 1.6
+            },
+            "我门": {
+              "original": 52.2,
+              "changed": 4.8,
+              "both": 3.25
+            },
+            "我饿": {
+              "original": 23.7,
+              "changed": 18.25,
+              "both": 9.2
+            },
+            "撸李": {
+              "original": 18.8,
+              "changed": 9.1,
+              "both": 0.6
+            },
+            "撸柳": {
+              "original": 1.5,
+              "changed": 4.25,
+              "both": 0.2
+            },
+            "撸耳": {
+              "original": 10.8,
+              "changed": 19.5,
+              "both": 1.7
+            },
+            "撸肉": {
+              "original": 2.6,
+              "changed": 6.75,
+              "both": 0.5
+            },
+            "撸门": {
+              "original": 23.85,
+              "changed": 3.5,
+              "both": 2
+            },
+            "撸饿": {
+              "original": 14.8,
+              "changed": 15,
+              "both": 5
+            },
+            "李柳": {
+              "original": 0.8,
+              "changed": 2.75,
+              "both": 0
+            },
+            "李耳": {
+              "original": 18.25,
+              "changed": 11.9,
+              "both": 0.6
+            },
+            "李肉": {
+              "original": 5.2,
+              "changed": 2.5,
+              "both": 0
+            },
+            "李门": {
+              "original": 30.8,
+              "changed": 1.4,
+              "both": 0.6
+            },
+            "李饿": {
+              "original": 15,
+              "changed": 12.65,
+              "both": 1.65
+            },
+            "柳耳": {
+              "original": 1.4,
+              "changed": 3.2,
+              "both": 0.05
+            },
+            "柳肉": {
+              "original": 0.2,
+              "changed": 0.6,
+              "both": 0
+            },
+            "柳门": {
+              "original": 1.5,
+              "changed": 0.25,
+              "both": 0
+            },
+            "柳饿": {
+              "original": 0.7,
+              "changed": 2.2,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 3,
+              "changed": 10.15,
+              "both": 0.3
+            },
+            "耳门": {
+              "original": 22.4,
+              "changed": 4.2,
+              "both": 0.9
+            },
+            "耳饿": {
+              "original": 0,
+              "changed": 28.8,
+              "both": 0
+            },
+            "肉门": {
+              "original": 4.25,
+              "changed": 0.9,
+              "both": 0.25
+            },
+            "肉饿": {
+              "original": 1.1,
+              "changed": 11.75,
+              "both": 0
+            },
+            "门饿": {
+              "original": 13.2,
+              "changed": 3,
+              "both": 1.25
+            }
+          }
+        }
+      },
+      "duplicate": {
+        "combinations": 180,
+        "single": {
+          "n": 1800,
+          "original": 570,
+          "changed": 174,
+          "both": 78,
+          "by_content": {
+            "也": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "我": {
+              "original": 120,
+              "changed": 24,
+              "both": 18
+            },
+            "撸": {
+              "original": 60,
+              "changed": 72,
+              "both": 18
+            },
+            "李": {
+              "original": 60,
+              "changed": 18,
+              "both": 6
+            },
+            "柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳": {
+              "original": 120,
+              "changed": 36,
+              "both": 36
+            },
+            "肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "门": {
+              "original": 144,
+              "changed": 0,
+              "both": 0
+            },
+            "饿": {
+              "original": 36,
+              "changed": 24,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 8100,
+          "original": 720,
+          "changed": 60,
+          "both": 6,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也撸": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我撸": {
+              "original": 48,
+              "changed": 18,
+              "both": 6
+            },
+            "我李": {
+              "original": 48,
+              "changed": 12,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我耳": {
+              "original": 72,
+              "changed": 0,
+              "both": 0
+            },
+            "我肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我门": {
+              "original": 120,
+              "changed": 0,
+              "both": 0
+            },
+            "我饿": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "撸李": {
+              "original": 30,
+              "changed": 12,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "撸饿": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 48,
+              "changed": 0,
+              "both": 0
+            },
+            "李肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "李饿": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳门": {
+              "original": 90,
+              "changed": 0,
+              "both": 0
+            },
+            "耳饿": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "肉门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "肉饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "门饿": {
+              "original": 36,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "combined": {
+        "combinations": 180,
+        "single": {
+          "n": 1800,
+          "original": 552,
+          "changed": 438,
+          "both": 222,
+          "by_content": {
+            "也": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "嫩": {
+              "original": 18,
+              "changed": 12,
+              "both": 0
+            },
+            "我": {
+              "original": 120,
+              "changed": 90,
+              "both": 72
+            },
+            "撸": {
+              "original": 60,
+              "changed": 72,
+              "both": 36
+            },
+            "李": {
+              "original": 90,
+              "changed": 18,
+              "both": 0
+            },
+            "柳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "耳": {
+              "original": 90,
+              "changed": 96,
+              "both": 72
+            },
+            "肉": {
+              "original": 36,
+              "changed": 36,
+              "both": 12
+            },
+            "门": {
+              "original": 108,
+              "changed": 0,
+              "both": 0
+            },
+            "饿": {
+              "original": 30,
+              "changed": 72,
+              "both": 30
+            }
+          }
+        },
+        "pair": {
+          "n": 8100,
+          "original": 780,
+          "changed": 498,
+          "both": 120,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也我": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "也撸": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也李": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也饿": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩饿": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "我撸": {
+              "original": 48,
+              "changed": 36,
+              "both": 12
+            },
+            "我李": {
+              "original": 72,
+              "changed": 12,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "我耳": {
+              "original": 72,
+              "changed": 48,
+              "both": 36
+            },
+            "我肉": {
+              "original": 18,
+              "changed": 36,
+              "both": 0
+            },
+            "我门": {
+              "original": 90,
+              "changed": 0,
+              "both": 0
+            },
+            "我饿": {
+              "original": 24,
+              "changed": 30,
+              "both": 24
+            },
+            "撸李": {
+              "original": 30,
+              "changed": 12,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 24,
+              "changed": 36,
+              "both": 12
+            },
+            "撸肉": {
+              "original": 24,
+              "changed": 24,
+              "both": 12
+            },
+            "撸门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "撸饿": {
+              "original": 24,
+              "changed": 24,
+              "both": 12
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "李耳": {
+              "original": 48,
+              "changed": 12,
+              "both": 0
+            },
+            "李肉": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "李饿": {
+              "original": 24,
+              "changed": 12,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 12,
+              "changed": 18,
+              "both": 6
+            },
+            "耳门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "耳饿": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "肉门": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "肉饿": {
+              "original": 12,
+              "changed": 18,
+              "both": 6
+            },
+            "门饿": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "changed": {
+        "combinations": 180,
+        "single": {
+          "n": 1800,
+          "original": 84,
+          "changed": 390,
+          "both": 12,
+          "by_content": {
+            "也": {
+              "original": 18,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "我": {
+              "original": 0,
+              "changed": 90,
+              "both": 0
+            },
+            "撸": {
+              "original": 12,
+              "changed": 48,
+              "both": 6
+            },
+            "李": {
+              "original": 48,
+              "changed": 0,
+              "both": 0
+            },
+            "柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳": {
+              "original": 6,
+              "changed": 120,
+              "both": 6
+            },
+            "肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "门": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "饿": {
+              "original": 0,
+              "changed": 48,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 8100,
+          "original": 12,
+          "changed": 354,
+          "both": 0,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也撸": {
+              "original": 6,
+              "changed": 0,
+              "both": 0
+            },
+            "也李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 6,
+              "changed": 0,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩饿": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "我撸": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "我李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我耳": {
+              "original": 0,
+              "changed": 48,
+              "both": 0
+            },
+            "我肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "我门": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "我饿": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "撸李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸门": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "撸饿": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳饿": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳门": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "耳饿": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "肉门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "肉饿": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "门饿": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "drop_word": {
+    "videos": 324,
+    "people": {
+      "lip": [
+        "Flrm",
+        "Fpxj",
+        "Fwml",
+        "Mlt",
+        "Mpc",
+        "Mwq"
+      ],
+      "write": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "sign": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ]
+    },
+    "words": [
+      "也",
+      "嫩",
+      "我",
+      "撸",
+      "李",
+      "柳",
+      "耳",
+      "肉",
+      "门"
+    ],
+    "lip": {
+      "original": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 21,
+        "changed": 27,
+        "both": 16,
+        "original_only": 5,
+        "changed_only": 11,
+        "neither": 22,
+        "same_prediction": 22,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 5,
+            "changed": 5,
+            "both": 4
+          },
+          "Fpxj": {
+            "original": 4,
+            "changed": 7,
+            "both": 4
+          },
+          "Fwml": {
+            "original": 5,
+            "changed": 3,
+            "both": 3
+          },
+          "Mlt": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "Mpc": {
+            "original": 3,
+            "changed": 5,
+            "both": 2
+          },
+          "Mwq": {
+            "original": 0,
+            "changed": 4,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 3,
+            "both": 1
+          },
+          "嫩": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "我": {
+            "original": 5,
+            "changed": 5,
+            "both": 4
+          },
+          "撸": {
+            "original": 2,
+            "changed": 4,
+            "both": 2
+          },
+          "李": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "柳": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 3,
+            "both": 3
+          },
+          "肉": {
+            "original": 2,
+            "changed": 3,
+            "both": 2
+          },
+          "门": {
+            "original": 5,
+            "changed": 4,
+            "both": 4
+          }
+        }
+      },
+      "balanced": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 20,
+        "original": 22.15,
+        "changed": 26.45,
+        "both": 15.65,
+        "original_only": 6.5,
+        "changed_only": 10.8,
+        "neither": 21.05,
+        "same_prediction": 23.4,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 5.1,
+            "changed": 6.35,
+            "both": 4.4
+          },
+          "Fpxj": {
+            "original": 3.8,
+            "changed": 6.35,
+            "both": 3.5
+          },
+          "Fwml": {
+            "original": 4.45,
+            "changed": 3.35,
+            "both": 2.3
+          },
+          "Mlt": {
+            "original": 3.9,
+            "changed": 3.8,
+            "both": 2.5
+          },
+          "Mpc": {
+            "original": 3.2,
+            "changed": 3.7,
+            "both": 2.35
+          },
+          "Mwq": {
+            "original": 1.7,
+            "changed": 2.9,
+            "both": 0.6
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0.75,
+            "changed": 2.1,
+            "both": 0.35
+          },
+          "嫩": {
+            "original": 0.7,
+            "changed": 1.4,
+            "both": 0.1
+          },
+          "我": {
+            "original": 4.8,
+            "changed": 4.65,
+            "both": 3.95
+          },
+          "撸": {
+            "original": 2.45,
+            "changed": 3.5,
+            "both": 2.05
+          },
+          "李": {
+            "original": 2.35,
+            "changed": 2.75,
+            "both": 1.65
+          },
+          "柳": {
+            "original": 0.95,
+            "changed": 1,
+            "both": 0.15
+          },
+          "耳": {
+            "original": 3.6,
+            "changed": 4.45,
+            "both": 2.3
+          },
+          "肉": {
+            "original": 2.35,
+            "changed": 2.6,
+            "both": 1.75
+          },
+          "门": {
+            "original": 4.2,
+            "changed": 4,
+            "both": 3.35
+          }
+        },
+        "change_from_original": {
+          "retained": 11.6,
+          "gained": 4.05,
+          "lost": 4.4,
+          "neither": 33.95,
+          "delta_pp": -0.648148,
+          "drop_one_actor_pp": [
+            -2.111111,
+            0.777778
+          ],
+          "drop_one_word_pp": [
+            -4.166667,
+            0.729167
+          ]
+        }
+      },
+      "duplicate": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 22,
+        "changed": 28,
+        "both": 16,
+        "original_only": 6,
+        "changed_only": 12,
+        "neither": 20,
+        "same_prediction": 22,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 5,
+            "changed": 6,
+            "both": 4
+          },
+          "Fpxj": {
+            "original": 4,
+            "changed": 7,
+            "both": 4
+          },
+          "Fwml": {
+            "original": 5,
+            "changed": 3,
+            "both": 3
+          },
+          "Mlt": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "Mpc": {
+            "original": 3,
+            "changed": 5,
+            "both": 2
+          },
+          "Mwq": {
+            "original": 1,
+            "changed": 4,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 3,
+            "both": 1
+          },
+          "嫩": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "我": {
+            "original": 5,
+            "changed": 5,
+            "both": 4
+          },
+          "撸": {
+            "original": 2,
+            "changed": 4,
+            "both": 2
+          },
+          "李": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "柳": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "耳": {
+            "original": 6,
+            "changed": 3,
+            "both": 3
+          },
+          "肉": {
+            "original": 2,
+            "changed": 4,
+            "both": 2
+          },
+          "门": {
+            "original": 5,
+            "changed": 4,
+            "both": 4
+          }
+        },
+        "change_from_original": {
+          "retained": 16,
+          "gained": 0,
+          "lost": 0,
+          "neither": 38,
+          "delta_pp": 0,
+          "drop_one_actor_pp": [
+            0,
+            0
+          ],
+          "drop_one_word_pp": [
+            0,
+            0
+          ]
+        }
+      },
+      "combined": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 26,
+        "changed": 27,
+        "both": 18,
+        "original_only": 8,
+        "changed_only": 9,
+        "neither": 19,
+        "same_prediction": 28,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 6,
+            "changed": 7,
+            "both": 5
+          },
+          "Fpxj": {
+            "original": 4,
+            "changed": 6,
+            "both": 4
+          },
+          "Fwml": {
+            "original": 6,
+            "changed": 3,
+            "both": 3
+          },
+          "Mlt": {
+            "original": 5,
+            "changed": 3,
+            "both": 3
+          },
+          "Mpc": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "Mwq": {
+            "original": 1,
+            "changed": 5,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 2,
+            "both": 1
+          },
+          "嫩": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "我": {
+            "original": 5,
+            "changed": 5,
+            "both": 4
+          },
+          "撸": {
+            "original": 3,
+            "changed": 4,
+            "both": 3
+          },
+          "李": {
+            "original": 3,
+            "changed": 2,
+            "both": 1
+          },
+          "柳": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "耳": {
+            "original": 4,
+            "changed": 4,
+            "both": 2
+          },
+          "肉": {
+            "original": 4,
+            "changed": 3,
+            "both": 3
+          },
+          "门": {
+            "original": 5,
+            "changed": 4,
+            "both": 4
+          }
+        },
+        "change_from_original": {
+          "retained": 15,
+          "gained": 3,
+          "lost": 1,
+          "neither": 35,
+          "delta_pp": 3.703704,
+          "drop_one_actor_pp": [
+            2.222222,
+            4.444444
+          ],
+          "drop_one_word_pp": [
+            2.083333,
+            6.25
+          ]
+        },
+        "change_from_duplicate": {
+          "retained": 15,
+          "gained": 3,
+          "lost": 1,
+          "neither": 35,
+          "delta_pp": 3.703704,
+          "drop_one_actor_pp": [
+            2.222222,
+            4.444444
+          ],
+          "drop_one_word_pp": [
+            2.083333,
+            6.25
+          ]
+        }
+      },
+      "changed": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 22,
+        "changed": 29,
+        "both": 14,
+        "original_only": 8,
+        "changed_only": 15,
+        "neither": 17,
+        "same_prediction": 21,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "Flrm": {
+            "original": 4,
+            "changed": 7,
+            "both": 4
+          },
+          "Fpxj": {
+            "original": 3,
+            "changed": 8,
+            "both": 3
+          },
+          "Fwml": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "Mlt": {
+            "original": 6,
+            "changed": 4,
+            "both": 2
+          },
+          "Mpc": {
+            "original": 3,
+            "changed": 4,
+            "both": 3
+          },
+          "Mwq": {
+            "original": 1,
+            "changed": 3,
+            "both": 0
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 1,
+            "changed": 4,
+            "both": 0
+          },
+          "嫩": {
+            "original": 2,
+            "changed": 2,
+            "both": 1
+          },
+          "我": {
+            "original": 4,
+            "changed": 4,
+            "both": 3
+          },
+          "撸": {
+            "original": 2,
+            "changed": 5,
+            "both": 2
+          },
+          "李": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "柳": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "耳": {
+            "original": 2,
+            "changed": 4,
+            "both": 1
+          },
+          "肉": {
+            "original": 4,
+            "changed": 2,
+            "both": 2
+          },
+          "门": {
+            "original": 3,
+            "changed": 4,
+            "both": 3
+          }
+        },
+        "change_from_original": {
+          "retained": 9,
+          "gained": 5,
+          "lost": 7,
+          "neither": 33,
+          "delta_pp": -3.703704,
+          "drop_one_actor_pp": [
+            -6.666667,
+            -2.222222
+          ],
+          "drop_one_word_pp": [
+            -8.333333,
+            0
+          ]
+        }
+      }
+    },
+    "write": {
+      "arc": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 54,
+        "changed": 54,
+        "both": 54,
+        "original_only": 0,
+        "changed_only": 0,
+        "neither": 0,
+        "same_prediction": 54,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "P1": {
+            "original": 9,
+            "changed": 9,
+            "both": 9
+          },
+          "P2": {
+            "original": 9,
+            "changed": 9,
+            "both": 9
+          },
+          "P3": {
+            "original": 9,
+            "changed": 9,
+            "both": 9
+          },
+          "P4": {
+            "original": 9,
+            "changed": 9,
+            "both": 9
+          },
+          "P5": {
+            "original": 9,
+            "changed": 9,
+            "both": 9
+          },
+          "P6": {
+            "original": 9,
+            "changed": 9,
+            "both": 9
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "嫩": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "我": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "撸": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "李": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "柳": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "耳": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "肉": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "门": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          }
+        }
+      },
+      "count": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 18,
+        "changed": 18,
+        "both": 18,
+        "original_only": 0,
+        "changed_only": 0,
+        "neither": 36,
+        "same_prediction": 18,
+        "ties": 72,
+        "missing": 0,
+        "by_actor": {
+          "P1": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          },
+          "P2": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          },
+          "P3": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          },
+          "P4": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          },
+          "P5": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          },
+          "P6": {
+            "original": 3,
+            "changed": 3,
+            "both": 3
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "嫩": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "我": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "撸": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "李": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "柳": {
+            "original": 6,
+            "changed": 6,
+            "both": 6
+          },
+          "耳": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "肉": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          },
+          "门": {
+            "original": 0,
+            "changed": 0,
+            "both": 0
+          }
+        },
+        "change_from_arc": {
+          "retained": 18,
+          "gained": 0,
+          "lost": 36,
+          "neither": 0,
+          "delta_pp": -66.666667,
+          "drop_one_actor_pp": [
+            -66.666667,
+            -66.666667
+          ],
+          "drop_one_word_pp": [
+            -75,
+            -62.5
+          ]
+        }
+      }
+    },
+    "sign": {
+      "original": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 39,
+        "changed": 13,
+        "both": 10,
+        "original_only": 29,
+        "changed_only": 3,
+        "neither": 12,
+        "same_prediction": 14,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 7,
+            "changed": 1,
+            "both": 1
+          },
+          "06": {
+            "original": 7,
+            "changed": 0,
+            "both": 0
+          },
+          "07": {
+            "original": 6,
+            "changed": 3,
+            "both": 3
+          },
+          "08": {
+            "original": 6,
+            "changed": 2,
+            "both": 1
+          },
+          "09": {
+            "original": 7,
+            "changed": 3,
+            "both": 3
+          },
+          "10": {
+            "original": 6,
+            "changed": 4,
+            "both": 2
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "嫩": {
+            "original": 5,
+            "changed": 0,
+            "both": 0
+          },
+          "我": {
+            "original": 6,
+            "changed": 2,
+            "both": 2
+          },
+          "撸": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "李": {
+            "original": 5,
+            "changed": 3,
+            "both": 2
+          },
+          "柳": {
+            "original": 2,
+            "changed": 0,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 2,
+            "both": 2
+          },
+          "肉": {
+            "original": 2,
+            "changed": 0,
+            "both": 0
+          },
+          "门": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          }
+        }
+      },
+      "balanced": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 20,
+        "original": 30.6,
+        "changed": 20.95,
+        "both": 12.9,
+        "original_only": 17.7,
+        "changed_only": 8.05,
+        "neither": 15.35,
+        "same_prediction": 16.25,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 5.1,
+            "changed": 3.8,
+            "both": 2.1
+          },
+          "06": {
+            "original": 4.7,
+            "changed": 3.75,
+            "both": 2.35
+          },
+          "07": {
+            "original": 5.2,
+            "changed": 3.15,
+            "both": 2.2
+          },
+          "08": {
+            "original": 5.25,
+            "changed": 2.25,
+            "both": 1.4
+          },
+          "09": {
+            "original": 6.2,
+            "changed": 3.85,
+            "both": 3.05
+          },
+          "10": {
+            "original": 4.15,
+            "changed": 4.15,
+            "both": 1.8
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 2.7,
+            "changed": 3.35,
+            "both": 1.6
+          },
+          "嫩": {
+            "original": 2.85,
+            "changed": 1.05,
+            "both": 0.6
+          },
+          "我": {
+            "original": 4.9,
+            "changed": 4.45,
+            "both": 3.5
+          },
+          "撸": {
+            "original": 4.75,
+            "changed": 2.9,
+            "both": 1.9
+          },
+          "李": {
+            "original": 4.9,
+            "changed": 1.55,
+            "both": 0.9
+          },
+          "柳": {
+            "original": 1.05,
+            "changed": 1.1,
+            "both": 0.15
+          },
+          "耳": {
+            "original": 4.55,
+            "changed": 3.7,
+            "both": 3.05
+          },
+          "肉": {
+            "original": 1.5,
+            "changed": 2.35,
+            "both": 0.8
+          },
+          "门": {
+            "original": 3.4,
+            "changed": 0.5,
+            "both": 0.4
+          }
+        },
+        "change_from_original": {
+          "retained": 4.65,
+          "gained": 8.25,
+          "lost": 5.35,
+          "neither": 35.75,
+          "delta_pp": 5.37037,
+          "drop_one_actor_pp": [
+            1.222222,
+            8.222222
+          ],
+          "drop_one_word_pp": [
+            2.916667,
+            8.333333
+          ]
+        }
+      },
+      "duplicate": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 39,
+        "changed": 12,
+        "both": 10,
+        "original_only": 29,
+        "changed_only": 2,
+        "neither": 13,
+        "same_prediction": 13,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 7,
+            "changed": 1,
+            "both": 1
+          },
+          "06": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          },
+          "07": {
+            "original": 6,
+            "changed": 3,
+            "both": 3
+          },
+          "08": {
+            "original": 7,
+            "changed": 3,
+            "both": 2
+          },
+          "09": {
+            "original": 7,
+            "changed": 2,
+            "both": 2
+          },
+          "10": {
+            "original": 6,
+            "changed": 3,
+            "both": 2
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 3,
+            "changed": 3,
+            "both": 2
+          },
+          "嫩": {
+            "original": 5,
+            "changed": 0,
+            "both": 0
+          },
+          "我": {
+            "original": 5,
+            "changed": 2,
+            "both": 2
+          },
+          "撸": {
+            "original": 4,
+            "changed": 4,
+            "both": 3
+          },
+          "李": {
+            "original": 5,
+            "changed": 1,
+            "both": 1
+          },
+          "柳": {
+            "original": 3,
+            "changed": 0,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 2,
+            "both": 2
+          },
+          "肉": {
+            "original": 3,
+            "changed": 0,
+            "both": 0
+          },
+          "门": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          }
+        },
+        "change_from_original": {
+          "retained": 9,
+          "gained": 1,
+          "lost": 1,
+          "neither": 43,
+          "delta_pp": 0,
+          "drop_one_actor_pp": [
+            -2.222222,
+            2.222222
+          ],
+          "drop_one_word_pp": [
+            -2.083333,
+            2.083333
+          ]
+        }
+      },
+      "combined": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 35,
+        "changed": 24,
+        "both": 15,
+        "original_only": 20,
+        "changed_only": 9,
+        "neither": 10,
+        "same_prediction": 19,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 6,
+            "changed": 4,
+            "both": 2
+          },
+          "06": {
+            "original": 6,
+            "changed": 5,
+            "both": 4
+          },
+          "07": {
+            "original": 6,
+            "changed": 3,
+            "both": 2
+          },
+          "08": {
+            "original": 6,
+            "changed": 1,
+            "both": 1
+          },
+          "09": {
+            "original": 6,
+            "changed": 5,
+            "both": 3
+          },
+          "10": {
+            "original": 5,
+            "changed": 6,
+            "both": 3
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 3,
+            "changed": 4,
+            "both": 2
+          },
+          "嫩": {
+            "original": 3,
+            "changed": 2,
+            "both": 1
+          },
+          "我": {
+            "original": 5,
+            "changed": 5,
+            "both": 4
+          },
+          "撸": {
+            "original": 5,
+            "changed": 4,
+            "both": 3
+          },
+          "李": {
+            "original": 5,
+            "changed": 1,
+            "both": 0
+          },
+          "柳": {
+            "original": 1,
+            "changed": 1,
+            "both": 0
+          },
+          "耳": {
+            "original": 5,
+            "changed": 4,
+            "both": 4
+          },
+          "肉": {
+            "original": 2,
+            "changed": 3,
+            "both": 1
+          },
+          "门": {
+            "original": 6,
+            "changed": 0,
+            "both": 0
+          }
+        },
+        "change_from_original": {
+          "retained": 5,
+          "gained": 10,
+          "lost": 5,
+          "neither": 34,
+          "delta_pp": 9.259259,
+          "drop_one_actor_pp": [
+            2.222222,
+            13.333333
+          ],
+          "drop_one_word_pp": [
+            6.25,
+            14.583333
+          ]
+        },
+        "change_from_duplicate": {
+          "retained": 6,
+          "gained": 9,
+          "lost": 4,
+          "neither": 35,
+          "delta_pp": 9.259259,
+          "drop_one_actor_pp": [
+            2.222222,
+            13.333333
+          ],
+          "drop_one_word_pp": [
+            6.25,
+            12.5
+          ]
+        }
+      },
+      "changed": {
+        "actors": 6,
+        "n": 54,
+        "assignments_per_actor": 1,
+        "original": 9,
+        "changed": 30,
+        "both": 6,
+        "original_only": 3,
+        "changed_only": 24,
+        "neither": 21,
+        "same_prediction": 10,
+        "ties": 0,
+        "missing": 0,
+        "by_actor": {
+          "05": {
+            "original": 1,
+            "changed": 6,
+            "both": 0
+          },
+          "06": {
+            "original": 3,
+            "changed": 6,
+            "both": 3
+          },
+          "07": {
+            "original": 2,
+            "changed": 4,
+            "both": 2
+          },
+          "08": {
+            "original": 1,
+            "changed": 4,
+            "both": 0
+          },
+          "09": {
+            "original": 1,
+            "changed": 4,
+            "both": 0
+          },
+          "10": {
+            "original": 1,
+            "changed": 6,
+            "both": 1
+          }
+        },
+        "by_word": {
+          "也": {
+            "original": 3,
+            "changed": 4,
+            "both": 3
+          },
+          "嫩": {
+            "original": 0,
+            "changed": 3,
+            "both": 0
+          },
+          "我": {
+            "original": 0,
+            "changed": 5,
+            "both": 0
+          },
+          "撸": {
+            "original": 1,
+            "changed": 5,
+            "both": 1
+          },
+          "李": {
+            "original": 4,
+            "changed": 1,
+            "both": 1
+          },
+          "柳": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "耳": {
+            "original": 1,
+            "changed": 5,
+            "both": 1
+          },
+          "肉": {
+            "original": 0,
+            "changed": 2,
+            "both": 0
+          },
+          "门": {
+            "original": 0,
+            "changed": 3,
+            "both": 0
+          }
+        },
+        "change_from_original": {
+          "retained": 1,
+          "gained": 5,
+          "lost": 9,
+          "neither": 39,
+          "delta_pp": -7.407407,
+          "drop_one_actor_pp": [
+            -15.555556,
+            -2.222222
+          ],
+          "drop_one_word_pp": [
+            -10.416667,
+            -4.166667
+          ]
+        }
+      }
+    },
+    "joint": {
+      "original": {
+        "combinations": 216,
+        "single": {
+          "n": 1944,
+          "original": 642,
+          "changed": 240,
+          "both": 120,
+          "by_content": {
+            "也": {
+              "original": 18,
+              "changed": 54,
+              "both": 12
+            },
+            "嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我": {
+              "original": 180,
+              "changed": 60,
+              "both": 48
+            },
+            "撸": {
+              "original": 60,
+              "changed": 72,
+              "both": 24
+            },
+            "李": {
+              "original": 30,
+              "changed": 18,
+              "both": 0
+            },
+            "柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳": {
+              "original": 150,
+              "changed": 36,
+              "both": 36
+            },
+            "肉": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "门": {
+              "original": 180,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 7776,
+          "original": 870,
+          "changed": 102,
+          "both": 12,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也我": {
+              "original": 18,
+              "changed": 18,
+              "both": 6
+            },
+            "也撸": {
+              "original": 12,
+              "changed": 12,
+              "both": 0
+            },
+            "也李": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 18,
+              "changed": 6,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也门": {
+              "original": 18,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我撸": {
+              "original": 60,
+              "changed": 36,
+              "both": 6
+            },
+            "我李": {
+              "original": 30,
+              "changed": 12,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我耳": {
+              "original": 150,
+              "changed": 0,
+              "both": 0
+            },
+            "我肉": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "我门": {
+              "original": 180,
+              "changed": 0,
+              "both": 0
+            },
+            "撸李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 48,
+              "changed": 6,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 12,
+              "changed": 0,
+              "both": 0
+            },
+            "撸门": {
+              "original": 60,
+              "changed": 0,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 24,
+              "changed": 6,
+              "both": 0
+            },
+            "李肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 12,
+              "changed": 0,
+              "both": 0
+            },
+            "耳门": {
+              "original": 150,
+              "changed": 0,
+              "both": 0
+            },
+            "肉门": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "balanced": {
+        "combinations": 216,
+        "single": {
+          "n": 1944,
+          "original": 515.25,
+          "changed": 415.71,
+          "both": 177.615,
+          "by_content": {
+            "也": {
+              "original": 12.15,
+              "changed": 42.21,
+              "both": 3.36
+            },
+            "嫩": {
+              "original": 11.97,
+              "changed": 8.82,
+              "both": 0.36
+            },
+            "我": {
+              "original": 141.12,
+              "changed": 124.155,
+              "both": 82.95
+            },
+            "撸": {
+              "original": 69.825,
+              "changed": 60.9,
+              "both": 23.37
+            },
+            "李": {
+              "original": 69.09,
+              "changed": 25.575,
+              "both": 8.91
+            },
+            "柳": {
+              "original": 5.985,
+              "changed": 6.6,
+              "both": 0.135
+            },
+            "耳": {
+              "original": 98.28,
+              "changed": 98.79,
+              "both": 42.09
+            },
+            "肉": {
+              "original": 21.15,
+              "changed": 36.66,
+              "both": 8.4
+            },
+            "门": {
+              "original": 85.68,
+              "changed": 12,
+              "both": 8.04
+            }
+          }
+        },
+        "pair": {
+          "n": 7776,
+          "original": 527.535,
+          "changed": 317.955,
+          "both": 53.745,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 1.08,
+              "both": 0
+            },
+            "也我": {
+              "original": 9,
+              "changed": 24.96,
+              "both": 1.89
+            },
+            "也撸": {
+              "original": 4.56,
+              "changed": 11.745,
+              "both": 0.375
+            },
+            "也李": {
+              "original": 2.925,
+              "changed": 4.86,
+              "both": 0.09
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0.99,
+              "both": 0
+            },
+            "也耳": {
+              "original": 9,
+              "changed": 15.21,
+              "both": 0.765
+            },
+            "也肉": {
+              "original": 1.485,
+              "changed": 9.72,
+              "both": 0.24
+            },
+            "也门": {
+              "original": 3.36,
+              "changed": 2.61,
+              "both": 0.075
+            },
+            "嫩我": {
+              "original": 1.5,
+              "changed": 8.505,
+              "both": 0.36
+            },
+            "嫩撸": {
+              "original": 3.33,
+              "changed": 1.785,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 1.17,
+              "changed": 0.96,
+              "both": 0.06
+            },
+            "嫩柳": {
+              "original": 0.3,
+              "changed": 0.27,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 2.115,
+              "changed": 4.485,
+              "both": 0.075
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 3.24,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 1.8,
+              "changed": 0.345,
+              "both": 0
+            },
+            "我撸": {
+              "original": 49.14,
+              "changed": 25.5,
+              "both": 6.885
+            },
+            "我李": {
+              "original": 53.46,
+              "changed": 16.215,
+              "both": 6.72
+            },
+            "我柳": {
+              "original": 3.24,
+              "changed": 3.06,
+              "both": 0.09
+            },
+            "我耳": {
+              "original": 72,
+              "changed": 63.18,
+              "both": 16.65
+            },
+            "我肉": {
+              "original": 17.94,
+              "changed": 25.155,
+              "both": 3.795
+            },
+            "我门": {
+              "original": 64.68,
+              "changed": 6.615,
+              "both": 4.41
+            },
+            "撸李": {
+              "original": 18.135,
+              "changed": 6.435,
+              "both": 0.525
+            },
+            "撸柳": {
+              "original": 1.2,
+              "changed": 3.315,
+              "both": 0.045
+            },
+            "撸耳": {
+              "original": 33.66,
+              "changed": 24.975,
+              "both": 3.78
+            },
+            "撸肉": {
+              "original": 10.14,
+              "changed": 12.3,
+              "both": 2.1
+            },
+            "撸门": {
+              "original": 33,
+              "changed": 4.2,
+              "both": 1.485
+            },
+            "李柳": {
+              "original": 1.785,
+              "changed": 0.81,
+              "both": 0
+            },
+            "李耳": {
+              "original": 34.08,
+              "changed": 11.475,
+              "both": 1.47
+            },
+            "李肉": {
+              "original": 5.04,
+              "changed": 1.725,
+              "both": 0.135
+            },
+            "李门": {
+              "original": 26.04,
+              "changed": 1.35,
+              "both": 0.495
+            },
+            "柳耳": {
+              "original": 2.295,
+              "changed": 2.73,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0.135,
+              "changed": 1.02,
+              "both": 0
+            },
+            "柳门": {
+              "original": 2.16,
+              "changed": 0.285,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 7.65,
+              "changed": 13.02,
+              "both": 0.6
+            },
+            "耳门": {
+              "original": 40.5,
+              "changed": 3.825,
+              "both": 0.63
+            },
+            "肉门": {
+              "original": 10.71,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "duplicate": {
+        "combinations": 216,
+        "single": {
+          "n": 1944,
+          "original": 642,
+          "changed": 252,
+          "both": 132,
+          "by_content": {
+            "也": {
+              "original": 18,
+              "changed": 54,
+              "both": 12
+            },
+            "嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我": {
+              "original": 150,
+              "changed": 60,
+              "both": 48
+            },
+            "撸": {
+              "original": 48,
+              "changed": 96,
+              "both": 36
+            },
+            "李": {
+              "original": 30,
+              "changed": 6,
+              "both": 0
+            },
+            "柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳": {
+              "original": 180,
+              "changed": 36,
+              "both": 36
+            },
+            "肉": {
+              "original": 36,
+              "changed": 0,
+              "both": 0
+            },
+            "门": {
+              "original": 180,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 7776,
+          "original": 792,
+          "changed": 102,
+          "both": 12,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也我": {
+              "original": 18,
+              "changed": 18,
+              "both": 6
+            },
+            "也撸": {
+              "original": 12,
+              "changed": 24,
+              "both": 0
+            },
+            "也李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也耳": {
+              "original": 18,
+              "changed": 6,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "也门": {
+              "original": 18,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我撸": {
+              "original": 48,
+              "changed": 36,
+              "both": 6
+            },
+            "我李": {
+              "original": 24,
+              "changed": 6,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我耳": {
+              "original": 120,
+              "changed": 0,
+              "both": 0
+            },
+            "我肉": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "我门": {
+              "original": 150,
+              "changed": 0,
+              "both": 0
+            },
+            "撸李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 36,
+              "changed": 12,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 12,
+              "changed": 0,
+              "both": 0
+            },
+            "撸门": {
+              "original": 48,
+              "changed": 0,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "李肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 30,
+              "changed": 0,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "耳门": {
+              "original": 150,
+              "changed": 0,
+              "both": 0
+            },
+            "肉门": {
+              "original": 36,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "combined": {
+        "combinations": 216,
+        "single": {
+          "n": 1944,
+          "original": 714,
+          "changed": 480,
+          "both": 228,
+          "by_content": {
+            "也": {
+              "original": 18,
+              "changed": 48,
+              "both": 12
+            },
+            "嫩": {
+              "original": 18,
+              "changed": 12,
+              "both": 0
+            },
+            "我": {
+              "original": 150,
+              "changed": 150,
+              "both": 96
+            },
+            "撸": {
+              "original": 90,
+              "changed": 96,
+              "both": 54
+            },
+            "李": {
+              "original": 90,
+              "changed": 12,
+              "both": 0
+            },
+            "柳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "耳": {
+              "original": 120,
+              "changed": 96,
+              "both": 48
+            },
+            "肉": {
+              "original": 48,
+              "changed": 54,
+              "both": 18
+            },
+            "门": {
+              "original": 180,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 7776,
+          "original": 1056,
+          "changed": 480,
+          "both": 84,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也我": {
+              "original": 12,
+              "changed": 48,
+              "both": 6
+            },
+            "也撸": {
+              "original": 12,
+              "changed": 24,
+              "both": 6
+            },
+            "也李": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也耳": {
+              "original": 18,
+              "changed": 18,
+              "both": 0
+            },
+            "也肉": {
+              "original": 6,
+              "changed": 12,
+              "both": 6
+            },
+            "也门": {
+              "original": 18,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我撸": {
+              "original": 72,
+              "changed": 54,
+              "both": 12
+            },
+            "我李": {
+              "original": 72,
+              "changed": 12,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "我耳": {
+              "original": 96,
+              "changed": 96,
+              "both": 36
+            },
+            "我肉": {
+              "original": 24,
+              "changed": 36,
+              "both": 0
+            },
+            "我门": {
+              "original": 150,
+              "changed": 0,
+              "both": 0
+            },
+            "撸李": {
+              "original": 30,
+              "changed": 6,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 48,
+              "changed": 36,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 36,
+              "changed": 36,
+              "both": 18
+            },
+            "撸门": {
+              "original": 90,
+              "changed": 0,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 72,
+              "changed": 6,
+              "both": 0
+            },
+            "李肉": {
+              "original": 24,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 90,
+              "changed": 0,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 18,
+              "changed": 18,
+              "both": 0
+            },
+            "耳门": {
+              "original": 120,
+              "changed": 0,
+              "both": 0
+            },
+            "肉门": {
+              "original": 48,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      },
+      "changed": {
+        "combinations": 216,
+        "single": {
+          "n": 1944,
+          "original": 114,
+          "changed": 648,
+          "both": 30,
+          "by_content": {
+            "也": {
+              "original": 18,
+              "changed": 96,
+              "both": 0
+            },
+            "嫩": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "我": {
+              "original": 0,
+              "changed": 120,
+              "both": 0
+            },
+            "撸": {
+              "original": 12,
+              "changed": 150,
+              "both": 12
+            },
+            "李": {
+              "original": 72,
+              "changed": 18,
+              "both": 12
+            },
+            "柳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "耳": {
+              "original": 12,
+              "changed": 120,
+              "both": 6
+            },
+            "肉": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "门": {
+              "original": 0,
+              "changed": 72,
+              "both": 0
+            }
+          }
+        },
+        "pair": {
+          "n": 7776,
+          "original": 12,
+          "changed": 828,
+          "both": 0,
+          "by_content": {
+            "也嫩": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "也我": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "也撸": {
+              "original": 0,
+              "changed": 96,
+              "both": 0
+            },
+            "也李": {
+              "original": 6,
+              "changed": 12,
+              "both": 0
+            },
+            "也柳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "也耳": {
+              "original": 6,
+              "changed": 48,
+              "both": 0
+            },
+            "也肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "也门": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "嫩我": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "嫩撸": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "嫩李": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "嫩柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "嫩耳": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "嫩肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "嫩门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "我撸": {
+              "original": 0,
+              "changed": 72,
+              "both": 0
+            },
+            "我李": {
+              "original": 0,
+              "changed": 18,
+              "both": 0
+            },
+            "我柳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "我耳": {
+              "original": 0,
+              "changed": 72,
+              "both": 0
+            },
+            "我肉": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "我门": {
+              "original": 0,
+              "changed": 36,
+              "both": 0
+            },
+            "撸李": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "撸柳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "撸耳": {
+              "original": 0,
+              "changed": 72,
+              "both": 0
+            },
+            "撸肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "撸门": {
+              "original": 0,
+              "changed": 72,
+              "both": 0
+            },
+            "李柳": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李耳": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "李肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "李门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳耳": {
+              "original": 0,
+              "changed": 6,
+              "both": 0
+            },
+            "柳肉": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            },
+            "柳门": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "耳肉": {
+              "original": 0,
+              "changed": 12,
+              "both": 0
+            },
+            "耳门": {
+              "original": 0,
+              "changed": 24,
+              "both": 0
+            },
+            "肉门": {
+              "original": 0,
+              "changed": 0,
+              "both": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

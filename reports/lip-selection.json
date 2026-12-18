@@ -1,0 +1,601 @@
+{
+  "n": 64,
+  "primary": "full",
+  "selected": "trim-compact-mean-4-similarity",
+  "scores": {
+    "raw-temporal": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 0,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 4,
+          "options": 9
+        }
+      },
+      "full": 8,
+      "options": 40
+    },
+    "raw-pooled": {
+      "by_actor": {
+        "Fhy": {
+          "full": 1,
+          "options": 12
+        },
+        "Mdyf": {
+          "full": 0,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 0,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 1,
+          "options": 8
+        }
+      },
+      "full": 2,
+      "options": 40
+    },
+    "raw-luminance-start-0-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 1,
+          "options": 8
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 6
+        },
+        "Fdx": {
+          "full": 1,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 9
+        }
+      },
+      "full": 5,
+      "options": 33
+    },
+    "raw-luminance-start-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 1,
+          "options": 6
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 9
+        },
+        "Mccy": {
+          "full": 1,
+          "options": 9
+        }
+      },
+      "full": 7,
+      "options": 33
+    },
+    "raw-luminance-mean-0-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 7
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 1,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 9
+        }
+      },
+      "full": 7,
+      "options": 34
+    },
+    "raw-luminance-mean-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 4,
+          "options": 9
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 2,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 9
+        }
+      },
+      "full": 11,
+      "options": 37
+    },
+    "trim-temporal": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 9
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 12
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 10
+        }
+      },
+      "full": 9,
+      "options": 41
+    },
+    "trim-pooled": {
+      "by_actor": {
+        "Fhy": {
+          "full": 1,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 0,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 8
+        }
+      },
+      "full": 5,
+      "options": 40
+    },
+    "trim-luminance-start-0-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 1,
+          "options": 8
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 6
+        },
+        "Fdx": {
+          "full": 2,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 8
+        }
+      },
+      "full": 7,
+      "options": 33
+    },
+    "trim-luminance-start-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 0,
+          "options": 6
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 2,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 8
+        }
+      },
+      "full": 5,
+      "options": 33
+    },
+    "trim-luminance-mean-0-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 3,
+          "options": 9
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 2,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 8
+        }
+      },
+      "full": 11,
+      "options": 37
+    },
+    "trim-luminance-mean-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 3,
+          "options": 9
+        },
+        "Mdyf": {
+          "full": 4,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 7
+        }
+      },
+      "full": 13,
+      "options": 35
+    },
+    "trim-luminance-mean-4-nearest": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 7
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 1,
+          "options": 10
+        }
+      },
+      "full": 7,
+      "options": 38
+    },
+    "trim-luminance-mean-4-best2": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 9
+        }
+      },
+      "full": 9,
+      "options": 39
+    },
+    "trim-luminance-mean-4-similarity": {
+      "by_actor": {
+        "Fhy": {
+          "full": 3,
+          "options": 9
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 4,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 1,
+          "options": 11
+        }
+      },
+      "full": 9,
+      "options": 39
+    },
+    "trim-chroma-mean-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 1,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 1,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 10
+        }
+      },
+      "full": 8,
+      "options": 42
+    },
+    "trim-chroma-mean-4-nearest": {
+      "by_actor": {
+        "Fhy": {
+          "full": 5,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 11
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 13
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 11
+        }
+      },
+      "full": 13,
+      "options": 46
+    },
+    "trim-chroma-mean-4-best2": {
+      "by_actor": {
+        "Fhy": {
+          "full": 3,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 11
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 11
+        }
+      },
+      "full": 11,
+      "options": 45
+    },
+    "trim-chroma-mean-4-similarity": {
+      "by_actor": {
+        "Fhy": {
+          "full": 6,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 10
+        },
+        "Fdx": {
+          "full": 2,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 8
+        }
+      },
+      "full": 12,
+      "options": 41
+    },
+    "trim-both-mean-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 11
+        }
+      },
+      "full": 9,
+      "options": 41
+    },
+    "trim-both-mean-4-nearest": {
+      "by_actor": {
+        "Fhy": {
+          "full": 4,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 2,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 11
+        }
+      },
+      "full": 11,
+      "options": 39
+    },
+    "trim-both-mean-4-best2": {
+      "by_actor": {
+        "Fhy": {
+          "full": 3,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 10
+        }
+      },
+      "full": 11,
+      "options": 42
+    },
+    "trim-both-mean-4-similarity": {
+      "by_actor": {
+        "Fhy": {
+          "full": 4,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 11
+        },
+        "Fdx": {
+          "full": 4,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 10
+        }
+      },
+      "full": 13,
+      "options": 43
+    },
+    "trim-compact-mean-4-mean": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 2,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 13
+        }
+      },
+      "full": 10,
+      "options": 43
+    },
+    "trim-compact-mean-4-nearest": {
+      "by_actor": {
+        "Fhy": {
+          "full": 4,
+          "options": 10
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 10
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 10
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 13
+        }
+      },
+      "full": 13,
+      "options": 43
+    },
+    "trim-compact-mean-4-best2": {
+      "by_actor": {
+        "Fhy": {
+          "full": 2,
+          "options": 12
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 9
+        },
+        "Fdx": {
+          "full": 3,
+          "options": 12
+        },
+        "Mccy": {
+          "full": 3,
+          "options": 12
+        }
+      },
+      "full": 11,
+      "options": 45
+    },
+    "trim-compact-mean-4-similarity": {
+      "by_actor": {
+        "Fhy": {
+          "full": 4,
+          "options": 11
+        },
+        "Mdyf": {
+          "full": 3,
+          "options": 8
+        },
+        "Fdx": {
+          "full": 6,
+          "options": 11
+        },
+        "Mccy": {
+          "full": 2,
+          "options": 10
+        }
+      },
+      "full": 15,
+      "options": 40
+    }
+  }
+}

@@ -1,0 +1,4754 @@
+{
+  "scores_sha256": "8b8153974c67d8de6ea73b52ab2e3707f3e3ffcbd44f777c166f1e072ba91244",
+  "videos": 120,
+  "fits": 482,
+  "scored": 27744,
+  "primary": {
+    "lip": {
+      "people": [
+        "Fdx",
+        "Fhy",
+        "Mccy",
+        "Mdyf"
+      ],
+      "axis": [
+        "也",
+        "嫩",
+        "我",
+        "撸",
+        "李",
+        "柳",
+        "耳",
+        "肉",
+        "门",
+        "饿"
+      ],
+      "omissions": [
+        "Flrm",
+        "Fpxj",
+        "Mlt",
+        "Mpc",
+        "Mwq"
+      ],
+      "shared": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "耳",
+          "饿"
+        ],
+        "methods": {
+          "original": {
+            "original": 5.2,
+            "changed": 7.2,
+            "both": 1.4,
+            "original_only": 3.8,
+            "changed_only": 5.8,
+            "neither": 9,
+            "same_prediction": 4.4,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.4,
+            "gained": 0,
+            "lost": 0,
+            "n": 20,
+            "fits": 5,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 5,
+              "worse": 0
+            },
+            "prior": {
+              "n": 25,
+              "both": 2
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 5,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 5.9,
+            "changed": 5.766667,
+            "both": 2.7,
+            "original_only": 3.2,
+            "changed_only": 3.066667,
+            "neither": 11.033333,
+            "same_prediction": 6.9,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.5,
+            "gained": 2.2,
+            "lost": 0.9,
+            "n": 20,
+            "fits": 30,
+            "delta_pp": 6.5,
+            "fit_range_pp": [
+              -10,
+              25
+            ],
+            "fit_signs": {
+              "better": 21,
+              "same": 3,
+              "worse": 6
+            },
+            "prior": {
+              "n": 25,
+              "both": 4.833333
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.6,
+                "n": 5,
+                "delta_pp": 8
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.7,
+                "n": 5,
+                "delta_pp": 2
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.633333,
+                "n": 5,
+                "delta_pp": 12.666667
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.766667,
+                "n": 5,
+                "delta_pp": 3.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.266667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.466667,
+                "n": 4,
+                "delta_pp": -3.333333
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 36.666667
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0.033333,
+                "n": 4,
+                "delta_pp": 0.833333
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0.266667,
+                "n": 4,
+                "delta_pp": 6.666667
+              }
+            }
+          },
+          "duplicate": {
+            "original": 5.4,
+            "changed": 7.4,
+            "both": 1.4,
+            "original_only": 4,
+            "changed_only": 6,
+            "neither": 8.6,
+            "same_prediction": 5.2,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.2,
+            "gained": 0.2,
+            "lost": 0.2,
+            "n": 20,
+            "fits": 5,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              -5,
+              5
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 3,
+              "worse": 1
+            },
+            "prior": {
+              "n": 25,
+              "both": 3
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.4,
+                "n": 5,
+                "delta_pp": 4
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.4,
+                "n": 5,
+                "delta_pp": -4
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": -5
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 5
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 8.4,
+            "changed": 7.2,
+            "both": 3.6,
+            "original_only": 4.8,
+            "changed_only": 3.6,
+            "neither": 8,
+            "same_prediction": 6.2,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.6,
+            "gained": 3,
+            "lost": 0.8,
+            "n": 20,
+            "fits": 5,
+            "delta_pp": 11,
+            "fit_range_pp": [
+              5,
+              25
+            ],
+            "fit_signs": {
+              "better": 5,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 25,
+              "both": 7
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.6,
+                "n": 5,
+                "delta_pp": 8
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 8
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 20
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 8
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -15
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 10
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 2.6,
+                "n": 4,
+                "delta_pp": 60
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "changed": {
+            "original": 6.4,
+            "changed": 5.6,
+            "both": 3.6,
+            "original_only": 2.8,
+            "changed_only": 2,
+            "neither": 11.6,
+            "same_prediction": 7,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.4,
+            "gained": 3.2,
+            "lost": 1,
+            "n": 20,
+            "fits": 5,
+            "delta_pp": 11,
+            "fit_range_pp": [
+              0,
+              25
+            ],
+            "fit_signs": {
+              "better": 4,
+              "same": 1,
+              "worse": 0
+            },
+            "prior": {
+              "n": 25,
+              "both": 3
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 16
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.8,
+                "n": 5,
+                "delta_pp": 4
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.8,
+                "n": 5,
+                "delta_pp": 16
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 8
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -15
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 2.6,
+                "n": 4,
+                "delta_pp": 60
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": 10
+              }
+            }
+          }
+        }
+      },
+      "all": {
+        "words": [
+          "也",
+          "嫩",
+          "我",
+          "撸",
+          "耳",
+          "饿"
+        ],
+        "methods": {
+          "original": {
+            "original": 6,
+            "changed": 8.6,
+            "both": 1.4,
+            "original_only": 4.6,
+            "changed_only": 7.2,
+            "neither": 10.8,
+            "same_prediction": 4.4,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.4,
+            "gained": 0,
+            "lost": 0,
+            "n": 24,
+            "fits": 5,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 5,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 5
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 6,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 6,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 6,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 6,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 6.633333,
+            "changed": 7.133333,
+            "both": 2.866667,
+            "original_only": 3.766667,
+            "changed_only": 4.266667,
+            "neither": 13.1,
+            "same_prediction": 7.4,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.5,
+            "gained": 2.366667,
+            "lost": 0.9,
+            "n": 24,
+            "fits": 30,
+            "delta_pp": 6.111111,
+            "fit_range_pp": [
+              -8.333333,
+              20.833333
+            ],
+            "fit_signs": {
+              "better": 21,
+              "same": 3,
+              "worse": 6
+            },
+            "prior": {
+              "n": 30,
+              "both": 7.333333
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.6,
+                "n": 6,
+                "delta_pp": 6.666667
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.833333,
+                "n": 6,
+                "delta_pp": 3.888889
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.633333,
+                "n": 6,
+                "delta_pp": 10.555556
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.8,
+                "n": 6,
+                "delta_pp": 3.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.266667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.466667,
+                "n": 4,
+                "delta_pp": -3.333333
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 36.666667
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0.033333,
+                "n": 4,
+                "delta_pp": 0.833333
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0.266667,
+                "n": 4,
+                "delta_pp": 6.666667
+              }
+            }
+          },
+          "duplicate": {
+            "original": 6.4,
+            "changed": 8.8,
+            "both": 1.4,
+            "original_only": 5,
+            "changed_only": 7.4,
+            "neither": 10.2,
+            "same_prediction": 5.2,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.2,
+            "gained": 0.2,
+            "lost": 0.2,
+            "n": 24,
+            "fits": 5,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              -4.166667,
+              4.166667
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 3,
+              "worse": 1
+            },
+            "prior": {
+              "n": 30,
+              "both": 6
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.4,
+                "n": 6,
+                "delta_pp": 3.333333
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 6,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 6,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.4,
+                "n": 6,
+                "delta_pp": -3.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": -5
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 5
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 8.8,
+            "changed": 8.8,
+            "both": 3.6,
+            "original_only": 5.2,
+            "changed_only": 5.2,
+            "neither": 10,
+            "same_prediction": 6.4,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.6,
+            "gained": 3,
+            "lost": 0.8,
+            "n": 24,
+            "fits": 5,
+            "delta_pp": 9.166667,
+            "fit_range_pp": [
+              4.166667,
+              20.833333
+            ],
+            "fit_signs": {
+              "better": 5,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 10
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.6,
+                "n": 6,
+                "delta_pp": 6.666667
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 6,
+                "delta_pp": 6.666667
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 6,
+                "delta_pp": 16.666667
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 6,
+                "delta_pp": 6.666667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -15
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 10
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 2.6,
+                "n": 4,
+                "delta_pp": 60
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "changed": {
+            "original": 6.6,
+            "changed": 6.8,
+            "both": 3.6,
+            "original_only": 3,
+            "changed_only": 3.2,
+            "neither": 14.2,
+            "same_prediction": 7.2,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.4,
+            "gained": 3.2,
+            "lost": 1,
+            "n": 24,
+            "fits": 5,
+            "delta_pp": 9.166667,
+            "fit_range_pp": [
+              0,
+              20.833333
+            ],
+            "fit_signs": {
+              "better": 4,
+              "same": 1,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 6
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 1,
+                "n": 6,
+                "delta_pp": 13.333333
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.8,
+                "n": 6,
+                "delta_pp": 3.333333
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.8,
+                "n": 6,
+                "delta_pp": 13.333333
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 6,
+                "delta_pp": 6.666667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -15
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 2.6,
+                "n": 4,
+                "delta_pp": 60
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 0,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": 10
+              }
+            }
+          }
+        }
+      },
+      "without_e": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "耳"
+        ],
+        "methods": {
+          "original": {
+            "original": 5,
+            "changed": 7.2,
+            "both": 1.4,
+            "original_only": 3.6,
+            "changed_only": 5.8,
+            "neither": 5.2,
+            "same_prediction": 3.4,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.4,
+            "gained": 0,
+            "lost": 0,
+            "n": 16,
+            "fits": 5,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 5,
+              "worse": 0
+            },
+            "prior": {
+              "n": 20,
+              "both": 2
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 5.3,
+            "changed": 5.5,
+            "both": 2.433333,
+            "original_only": 2.866667,
+            "changed_only": 3.066667,
+            "neither": 7.633333,
+            "same_prediction": 5.9,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.5,
+            "gained": 1.933333,
+            "lost": 0.9,
+            "n": 16,
+            "fits": 30,
+            "delta_pp": 6.458333,
+            "fit_range_pp": [
+              -12.5,
+              25
+            ],
+            "fit_signs": {
+              "better": 21,
+              "same": 2,
+              "worse": 7
+            },
+            "prior": {
+              "n": 20,
+              "both": 4
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 3.333333
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.7,
+                "n": 4,
+                "delta_pp": 2.5
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.633333,
+                "n": 4,
+                "delta_pp": 15.833333
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.766667,
+                "n": 4,
+                "delta_pp": 4.166667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.266667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.466667,
+                "n": 4,
+                "delta_pp": -3.333333
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 36.666667
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0.033333,
+                "n": 4,
+                "delta_pp": 0.833333
+              }
+            }
+          },
+          "duplicate": {
+            "original": 5.2,
+            "changed": 7.4,
+            "both": 1.4,
+            "original_only": 3.8,
+            "changed_only": 6,
+            "neither": 4.8,
+            "same_prediction": 3.8,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.2,
+            "gained": 0.2,
+            "lost": 0.2,
+            "n": 16,
+            "fits": 5,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              -6.25,
+              6.25
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 3,
+              "worse": 1
+            },
+            "prior": {
+              "n": 20,
+              "both": 3
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": 5
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": -5
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0.4,
+                "n": 4,
+                "delta_pp": -5
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0.2,
+                "n": 4,
+                "delta_pp": 5
+              }
+            }
+          },
+          "combined": {
+            "original": 7.4,
+            "changed": 7.2,
+            "both": 3.6,
+            "original_only": 3.8,
+            "changed_only": 3.6,
+            "neither": 5,
+            "same_prediction": 5.8,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.6,
+            "gained": 3,
+            "lost": 0.8,
+            "n": 16,
+            "fits": 5,
+            "delta_pp": 13.75,
+            "fit_range_pp": [
+              6.25,
+              31.25
+            ],
+            "fit_signs": {
+              "better": 5,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 20,
+              "both": 6
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 10
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 10
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 10
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -15
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 10
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 2.6,
+                "n": 4,
+                "delta_pp": 60
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "changed": {
+            "original": 5.4,
+            "changed": 5.2,
+            "both": 3.2,
+            "original_only": 2.2,
+            "changed_only": 2,
+            "neither": 8.6,
+            "same_prediction": 6.2,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.4,
+            "gained": 2.8,
+            "lost": 1,
+            "n": 16,
+            "fits": 5,
+            "delta_pp": 11.25,
+            "fit_range_pp": [
+              0,
+              31.25
+            ],
+            "fit_signs": {
+              "better": 4,
+              "same": 1,
+              "worse": 0
+            },
+            "prior": {
+              "n": 20,
+              "both": 2
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.2,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 10
+              },
+              "Fhy": {
+                "baseline": 0.6,
+                "both": 0.8,
+                "n": 4,
+                "delta_pp": 5
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.8,
+                "n": 4,
+                "delta_pp": 20
+              },
+              "Mdyf": {
+                "baseline": 0.6,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 10
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.6,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -15
+              },
+              "嫩": {
+                "baseline": 0.6,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.2,
+                "both": 2.6,
+                "n": 4,
+                "delta_pp": 60
+              },
+              "耳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "sign": {
+      "people": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "axis": [
+        "也",
+        "嫩",
+        "我",
+        "撸",
+        "李",
+        "柳",
+        "耳",
+        "肉",
+        "门",
+        "饿"
+      ],
+      "omissions": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "shared": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "耳",
+          "饿"
+        ],
+        "methods": {
+          "original": {
+            "original": 15.166667,
+            "changed": 5.833333,
+            "both": 5.5,
+            "original_only": 9.666667,
+            "changed_only": 0.333333,
+            "neither": 4.5,
+            "same_prediction": 5.833333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 5.5,
+            "gained": 0,
+            "lost": 0,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 10
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.5,
+                "both": 1.5,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.666667,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 1.333333,
+                "n": 5,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 2.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 14.783333,
+            "changed": 9.966667,
+            "both": 7.958333,
+            "original_only": 6.825,
+            "changed_only": 2.008333,
+            "neither": 3.208333,
+            "same_prediction": 9.15,
+            "ties": 0,
+            "missing": 0,
+            "kept": 2.983333,
+            "gained": 4.975,
+            "lost": 2.516667,
+            "n": 20,
+            "fits": 120,
+            "delta_pp": 12.291667,
+            "fit_range_pp": [
+              -10,
+              35
+            ],
+            "fit_signs": {
+              "better": 105,
+              "same": 9,
+              "worse": 6
+            },
+            "prior": {
+              "n": 30,
+              "both": 10.2
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.5,
+                "both": 2.966667,
+                "n": 5,
+                "delta_pp": 29.333333
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.725,
+                "n": 5,
+                "delta_pp": 1.166667
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.975,
+                "n": 5,
+                "delta_pp": -0.5
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 2.291667,
+                "n": 5,
+                "delta_pp": 19.166667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 1.525,
+                "n": 4,
+                "delta_pp": 38.125
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0.608333,
+                "n": 4,
+                "delta_pp": 15.208333
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.8,
+                "n": 4,
+                "delta_pp": -34.166667
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.65,
+                "n": 4,
+                "delta_pp": 24.583333
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 3.375,
+                "n": 4,
+                "delta_pp": 17.708333
+              }
+            }
+          },
+          "duplicate": {
+            "original": 15,
+            "changed": 5.5,
+            "both": 4.833333,
+            "original_only": 10.166667,
+            "changed_only": 0.666667,
+            "neither": 4.333333,
+            "same_prediction": 5.166667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 4.666667,
+            "gained": 0.166667,
+            "lost": 0.833333,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": -3.333333,
+            "fit_range_pp": [
+              -10,
+              5
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 1,
+              "worse": 4
+            },
+            "prior": {
+              "n": 30,
+              "both": 10
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.5,
+                "both": 1.5,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.5,
+                "n": 5,
+                "delta_pp": -3.333333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.666667,
+                "n": 5,
+                "delta_pp": -6.666667
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 1.166667,
+                "n": 5,
+                "delta_pp": -3.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 1.5,
+                "n": 4,
+                "delta_pp": -16.666667
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 16.166667,
+            "changed": 11.833333,
+            "both": 11.166667,
+            "original_only": 5,
+            "changed_only": 0.666667,
+            "neither": 3.166667,
+            "same_prediction": 13.5,
+            "ties": 0,
+            "missing": 0,
+            "kept": 3.333333,
+            "gained": 7.833333,
+            "lost": 2.166667,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": 28.333333,
+            "fit_range_pp": [
+              20,
+              35
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 13
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.5,
+                "both": 3.666667,
+                "n": 5,
+                "delta_pp": 43.333333
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.666667,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 2.333333,
+                "n": 5,
+                "delta_pp": 26.666667
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 3.5,
+                "n": 5,
+                "delta_pp": 43.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 3.333333,
+                "n": 4,
+                "delta_pp": 83.333333
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -33.333333
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 2,
+                "n": 4,
+                "delta_pp": 33.333333
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 4,
+                "n": 4,
+                "delta_pp": 33.333333
+              }
+            }
+          },
+          "changed": {
+            "original": 5.166667,
+            "changed": 12.333333,
+            "both": 3.833333,
+            "original_only": 1.333333,
+            "changed_only": 8.5,
+            "neither": 6.333333,
+            "same_prediction": 4.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.166667,
+            "gained": 3.666667,
+            "lost": 5.333333,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": -8.333333,
+            "fit_range_pp": [
+              -15,
+              5
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 1,
+              "worse": 4
+            },
+            "prior": {
+              "n": 30,
+              "both": 4
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.5,
+                "both": 1.5,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1,
+                "n": 5,
+                "delta_pp": -13.333333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.166667,
+                "n": 5,
+                "delta_pp": 3.333333
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 0.166667,
+                "n": 5,
+                "delta_pp": -23.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 1.833333,
+                "n": 4,
+                "delta_pp": 45.833333
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -50
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.833333,
+                "n": 4,
+                "delta_pp": 29.166667
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -66.666667
+              }
+            }
+          }
+        }
+      },
+      "all": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "李",
+          "柳",
+          "耳",
+          "肉",
+          "门",
+          "饿"
+        ],
+        "methods": {
+          "original": {
+            "original": 28.5,
+            "changed": 7.166667,
+            "both": 6.666667,
+            "original_only": 21.833333,
+            "changed_only": 0.5,
+            "neither": 7,
+            "same_prediction": 7.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 6.666667,
+            "gained": 0,
+            "lost": 0,
+            "n": 36,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 54,
+              "both": 12
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.5,
+                "both": 2.5,
+                "n": 9,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.666667,
+                "n": 9,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1,
+                "n": 9,
+                "delta_pp": 0
+              },
+              "04": {
+                "baseline": 1.5,
+                "both": 1.5,
+                "n": 9,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 2.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 24.966667,
+            "changed": 13.2,
+            "both": 9.908333,
+            "original_only": 15.058333,
+            "changed_only": 3.291667,
+            "neither": 7.741667,
+            "same_prediction": 11.833333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 3.65,
+            "gained": 6.258333,
+            "lost": 3.016667,
+            "n": 36,
+            "fits": 120,
+            "delta_pp": 9.00463,
+            "fit_range_pp": [
+              -8.333333,
+              25
+            ],
+            "fit_signs": {
+              "better": 111,
+              "same": 5,
+              "worse": 4
+            },
+            "prior": {
+              "n": 54,
+              "both": 12
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.5,
+                "both": 4.108333,
+                "n": 9,
+                "delta_pp": 17.87037
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 2.116667,
+                "n": 9,
+                "delta_pp": 5
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.033333,
+                "n": 9,
+                "delta_pp": 0.37037
+              },
+              "04": {
+                "baseline": 1.5,
+                "both": 2.65,
+                "n": 9,
+                "delta_pp": 12.777778
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 1.525,
+                "n": 4,
+                "delta_pp": 38.125
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0.608333,
+                "n": 4,
+                "delta_pp": 15.208333
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.8,
+                "n": 4,
+                "delta_pp": -34.166667
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 0.783333,
+                "n": 4,
+                "delta_pp": -9.583333
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0.558333,
+                "n": 4,
+                "delta_pp": 13.958333
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.65,
+                "n": 4,
+                "delta_pp": 24.583333
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0.516667,
+                "n": 4,
+                "delta_pp": 12.916667
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0.091667,
+                "n": 4,
+                "delta_pp": 2.291667
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 3.375,
+                "n": 4,
+                "delta_pp": 17.708333
+              }
+            }
+          },
+          "duplicate": {
+            "original": 28.666667,
+            "changed": 7.833333,
+            "both": 6.333333,
+            "original_only": 22.333333,
+            "changed_only": 1.5,
+            "neither": 5.833333,
+            "same_prediction": 6.666667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 5.666667,
+            "gained": 0.666667,
+            "lost": 1,
+            "n": 36,
+            "fits": 6,
+            "delta_pp": -0.925926,
+            "fit_range_pp": [
+              -2.777778,
+              2.777778
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 2,
+              "worse": 3
+            },
+            "prior": {
+              "n": 54,
+              "both": 11
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.5,
+                "both": 2.5,
+                "n": 9,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.5,
+                "n": 9,
+                "delta_pp": -1.851852
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.666667,
+                "n": 9,
+                "delta_pp": -3.703704
+              },
+              "04": {
+                "baseline": 1.5,
+                "both": 1.666667,
+                "n": 9,
+                "delta_pp": 1.851852
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 1.5,
+                "n": 4,
+                "delta_pp": -16.666667
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -4.166667
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 28.333333,
+            "changed": 15.333333,
+            "both": 13.666667,
+            "original_only": 14.666667,
+            "changed_only": 1.666667,
+            "neither": 6,
+            "same_prediction": 16.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 4.166667,
+            "gained": 9.5,
+            "lost": 2.5,
+            "n": 36,
+            "fits": 6,
+            "delta_pp": 19.444444,
+            "fit_range_pp": [
+              8.333333,
+              25
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 54,
+              "both": 14
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.5,
+                "both": 5.666667,
+                "n": 9,
+                "delta_pp": 35.185185
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1.666667,
+                "n": 9,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 2.333333,
+                "n": 9,
+                "delta_pp": 14.814815
+              },
+              "04": {
+                "baseline": 1.5,
+                "both": 4,
+                "n": 9,
+                "delta_pp": 27.777778
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 3.333333,
+                "n": 4,
+                "delta_pp": 83.333333
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -33.333333
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 2,
+                "n": 4,
+                "delta_pp": 33.333333
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 4,
+                "n": 4,
+                "delta_pp": 33.333333
+              }
+            }
+          },
+          "changed": {
+            "original": 8.333333,
+            "changed": 15.166667,
+            "both": 3.833333,
+            "original_only": 4.5,
+            "changed_only": 11.333333,
+            "neither": 16.333333,
+            "same_prediction": 5,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.166667,
+            "gained": 3.666667,
+            "lost": 6.5,
+            "n": 36,
+            "fits": 6,
+            "delta_pp": -7.87037,
+            "fit_range_pp": [
+              -13.888889,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 1,
+              "worse": 5
+            },
+            "prior": {
+              "n": 54,
+              "both": 4
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.5,
+                "both": 1.5,
+                "n": 9,
+                "delta_pp": -11.111111
+              },
+              "02": {
+                "baseline": 1.666667,
+                "both": 1,
+                "n": 9,
+                "delta_pp": -7.407407
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.166667,
+                "n": 9,
+                "delta_pp": 1.851852
+              },
+              "04": {
+                "baseline": 1.5,
+                "both": 0.166667,
+                "n": 9,
+                "delta_pp": -14.814815
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 1.833333,
+                "n": 4,
+                "delta_pp": 45.833333
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -50
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -29.166667
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.833333,
+                "n": 4,
+                "delta_pp": 29.166667
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "饿": {
+                "baseline": 2.666667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -66.666667
+              }
+            }
+          }
+        }
+      },
+      "without_e": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "耳"
+        ],
+        "methods": {
+          "original": {
+            "original": 11.166667,
+            "changed": 3.166667,
+            "both": 2.833333,
+            "original_only": 8.333333,
+            "changed_only": 0.333333,
+            "neither": 4.5,
+            "same_prediction": 3.166667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 2.833333,
+            "gained": 0,
+            "lost": 0,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 6
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "04": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 2.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 11.283333,
+            "changed": 6.108333,
+            "both": 4.583333,
+            "original_only": 6.7,
+            "changed_only": 1.525,
+            "neither": 3.191667,
+            "same_prediction": 5.775,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.475,
+            "gained": 4.108333,
+            "lost": 2.358333,
+            "n": 16,
+            "fits": 120,
+            "delta_pp": 10.9375,
+            "fit_range_pp": [
+              -18.75,
+              37.5
+            ],
+            "fit_signs": {
+              "better": 90,
+              "same": 16,
+              "worse": 14
+            },
+            "prior": {
+              "n": 24,
+              "both": 5.95
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 0.5,
+                "both": 2.066667,
+                "n": 4,
+                "delta_pp": 39.166667
+              },
+              "02": {
+                "baseline": 0.666667,
+                "both": 0.741667,
+                "n": 4,
+                "delta_pp": 1.875
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.383333,
+                "n": 4,
+                "delta_pp": -15.416667
+              },
+              "04": {
+                "baseline": 0.666667,
+                "both": 1.391667,
+                "n": 4,
+                "delta_pp": 18.125
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 1.525,
+                "n": 4,
+                "delta_pp": 38.125
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0.608333,
+                "n": 4,
+                "delta_pp": 15.208333
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.8,
+                "n": 4,
+                "delta_pp": -34.166667
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.65,
+                "n": 4,
+                "delta_pp": 24.583333
+              }
+            }
+          },
+          "duplicate": {
+            "original": 11,
+            "changed": 2.833333,
+            "both": 2.166667,
+            "original_only": 8.833333,
+            "changed_only": 0.666667,
+            "neither": 4.333333,
+            "same_prediction": 2.5,
+            "ties": 0,
+            "missing": 0,
+            "kept": 2.166667,
+            "gained": 0,
+            "lost": 0.666667,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": -4.166667,
+            "fit_range_pp": [
+              -12.5,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 3,
+              "worse": 3
+            },
+            "prior": {
+              "n": 24,
+              "both": 6
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 0.666667,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": -4.166667
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": -12.5
+              },
+              "04": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 1.5,
+                "n": 4,
+                "delta_pp": -16.666667
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 12.166667,
+            "changed": 7.833333,
+            "both": 7.166667,
+            "original_only": 5,
+            "changed_only": 0.666667,
+            "neither": 3.166667,
+            "same_prediction": 9.5,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.666667,
+            "gained": 6.5,
+            "lost": 2.166667,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 27.083333,
+            "fit_range_pp": [
+              18.75,
+              37.5
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 8
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 0.5,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 54.166667
+              },
+              "02": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.333333,
+                "n": 4,
+                "delta_pp": 8.333333
+              },
+              "04": {
+                "baseline": 0.666667,
+                "both": 2.5,
+                "n": 4,
+                "delta_pp": 45.833333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 3.333333,
+                "n": 4,
+                "delta_pp": 83.333333
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -33.333333
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 2,
+                "n": 4,
+                "delta_pp": 33.333333
+              }
+            }
+          },
+          "changed": {
+            "original": 5.166667,
+            "changed": 8.333333,
+            "both": 3.833333,
+            "original_only": 1.333333,
+            "changed_only": 4.5,
+            "neither": 6.333333,
+            "same_prediction": 4.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.166667,
+            "gained": 3.666667,
+            "lost": 2.666667,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 6.25,
+            "fit_range_pp": [
+              -6.25,
+              18.75
+            ],
+            "fit_signs": {
+              "better": 3,
+              "same": 2,
+              "worse": 1
+            },
+            "prior": {
+              "n": 24,
+              "both": 4
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 0.5,
+                "both": 1.5,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "02": {
+                "baseline": 0.666667,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 8.333333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "04": {
+                "baseline": 0.666667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -12.5
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0,
+                "both": 1.833333,
+                "n": 4,
+                "delta_pp": 45.833333
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -50
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.833333,
+                "n": 4,
+                "delta_pp": 29.166667
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "drop_word": {
+    "lip": {
+      "people": [
+        "Fdx",
+        "Fhy",
+        "Mccy",
+        "Mdyf"
+      ],
+      "axis": [
+        "也",
+        "嫩",
+        "我",
+        "撸",
+        "李",
+        "柳",
+        "耳",
+        "肉",
+        "门"
+      ],
+      "omissions": [
+        "Flrm",
+        "Fpxj",
+        "Fwml",
+        "Mlt",
+        "Mpc",
+        "Mwq"
+      ],
+      "shared": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "耳"
+        ],
+        "methods": {
+          "original": {
+            "original": 4.5,
+            "changed": 7.666667,
+            "both": 1,
+            "original_only": 3.5,
+            "changed_only": 6.666667,
+            "neither": 4.833333,
+            "same_prediction": 4.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1,
+            "gained": 0,
+            "lost": 0,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 6
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 5.175,
+            "changed": 6.466667,
+            "both": 2.6,
+            "original_only": 2.575,
+            "changed_only": 3.866667,
+            "neither": 6.958333,
+            "same_prediction": 5.908333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.308333,
+            "gained": 2.291667,
+            "lost": 0.691667,
+            "n": 16,
+            "fits": 120,
+            "delta_pp": 10,
+            "fit_range_pp": [
+              -12.5,
+              37.5
+            ],
+            "fit_signs": {
+              "better": 85,
+              "same": 18,
+              "worse": 17
+            },
+            "prior": {
+              "n": 24,
+              "both": 4.8
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.391667,
+                "n": 4,
+                "delta_pp": 1.458333
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 0.758333,
+                "n": 4,
+                "delta_pp": 6.458333
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 16.666667
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.783333,
+                "n": 4,
+                "delta_pp": 15.416667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.308333,
+                "n": 4,
+                "delta_pp": -4.791667
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.433333,
+                "n": 4,
+                "delta_pp": 6.666667
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 1.841667,
+                "n": 4,
+                "delta_pp": 41.875
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0.016667,
+                "n": 4,
+                "delta_pp": -3.75
+              }
+            }
+          },
+          "duplicate": {
+            "original": 4.5,
+            "changed": 8,
+            "both": 1.166667,
+            "original_only": 3.333333,
+            "changed_only": 6.833333,
+            "neither": 4.666667,
+            "same_prediction": 4.166667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1,
+            "gained": 0.166667,
+            "lost": 0,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 1.041667,
+            "fit_range_pp": [
+              0,
+              6.25
+            ],
+            "fit_signs": {
+              "better": 1,
+              "same": 5,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 6
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 6.833333,
+            "changed": 7.833333,
+            "both": 3.166667,
+            "original_only": 3.666667,
+            "changed_only": 4.666667,
+            "neither": 4.5,
+            "same_prediction": 5.833333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.5,
+            "gained": 2.666667,
+            "lost": 0.5,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 13.541667,
+            "fit_range_pp": [
+              6.25,
+              18.75
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 6
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": 16.666667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 2.333333,
+                "n": 4,
+                "delta_pp": 54.166667
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -4.166667
+              }
+            }
+          },
+          "changed": {
+            "original": 5.333333,
+            "changed": 5.5,
+            "both": 3.666667,
+            "original_only": 1.666667,
+            "changed_only": 1.833333,
+            "neither": 8.833333,
+            "same_prediction": 7,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.166667,
+            "gained": 3.5,
+            "lost": 0.833333,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 16.666667,
+            "fit_range_pp": [
+              0,
+              25
+            ],
+            "fit_signs": {
+              "better": 5,
+              "same": 1,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 4
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 25
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 3.166667,
+                "n": 4,
+                "delta_pp": 75
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -4.166667
+              }
+            }
+          }
+        }
+      },
+      "all": {
+        "words": [
+          "也",
+          "嫩",
+          "我",
+          "撸",
+          "耳"
+        ],
+        "methods": {
+          "original": {
+            "original": 6,
+            "changed": 9.666667,
+            "both": 1,
+            "original_only": 5,
+            "changed_only": 8.666667,
+            "neither": 5.333333,
+            "same_prediction": 4.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1,
+            "gained": 0,
+            "lost": 0,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 10
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.333333,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 5,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 6.425,
+            "changed": 8.55,
+            "both": 3.033333,
+            "original_only": 3.391667,
+            "changed_only": 5.516667,
+            "neither": 8.058333,
+            "same_prediction": 6.525,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.308333,
+            "gained": 2.725,
+            "lost": 0.691667,
+            "n": 20,
+            "fits": 120,
+            "delta_pp": 10.166667,
+            "fit_range_pp": [
+              -10,
+              30
+            ],
+            "fit_signs": {
+              "better": 96,
+              "same": 14,
+              "worse": 10
+            },
+            "prior": {
+              "n": 30,
+              "both": 8.75
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.391667,
+                "n": 5,
+                "delta_pp": 1.166667
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 1.1,
+                "n": 5,
+                "delta_pp": 12
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0.666667,
+                "n": 5,
+                "delta_pp": 13.333333
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.875,
+                "n": 5,
+                "delta_pp": 14.166667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.308333,
+                "n": 4,
+                "delta_pp": -4.791667
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.433333,
+                "n": 4,
+                "delta_pp": 6.666667
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0.433333,
+                "n": 4,
+                "delta_pp": 10.833333
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 1.841667,
+                "n": 4,
+                "delta_pp": 41.875
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0.016667,
+                "n": 4,
+                "delta_pp": -3.75
+              }
+            }
+          },
+          "duplicate": {
+            "original": 6,
+            "changed": 10.166667,
+            "both": 1.333333,
+            "original_only": 4.666667,
+            "changed_only": 8.833333,
+            "neither": 5.166667,
+            "same_prediction": 4.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1,
+            "gained": 0.333333,
+            "lost": 0,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": 1.666667,
+            "fit_range_pp": [
+              0,
+              5
+            ],
+            "fit_signs": {
+              "better": 2,
+              "same": 4,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 10
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.333333,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 0.666667,
+                "n": 5,
+                "delta_pp": 3.333333
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 0,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 0.333333,
+                "n": 5,
+                "delta_pp": 3.333333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 8.166667,
+            "changed": 10.5,
+            "both": 3.5,
+            "original_only": 4.666667,
+            "changed_only": 7,
+            "neither": 4.833333,
+            "same_prediction": 6.166667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.5,
+            "gained": 3,
+            "lost": 0.5,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": 12.5,
+            "fit_range_pp": [
+              5,
+              20
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 10
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.333333,
+                "n": 5,
+                "delta_pp": 0
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 1.166667,
+                "n": 5,
+                "delta_pp": 13.333333
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 20
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 16.666667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 8.333333
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 2.333333,
+                "n": 4,
+                "delta_pp": 54.166667
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -4.166667
+              }
+            }
+          },
+          "changed": {
+            "original": 6.166667,
+            "changed": 8,
+            "both": 4,
+            "original_only": 2.166667,
+            "changed_only": 4,
+            "neither": 9.833333,
+            "same_prediction": 7.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 0.166667,
+            "gained": 3.833333,
+            "lost": 0.833333,
+            "n": 20,
+            "fits": 6,
+            "delta_pp": 15,
+            "fit_range_pp": [
+              0,
+              25
+            ],
+            "fit_signs": {
+              "better": 5,
+              "same": 1,
+              "worse": 0
+            },
+            "prior": {
+              "n": 30,
+              "both": 7
+            },
+            "by_actor": {
+              "Fdx": {
+                "baseline": 0.333333,
+                "both": 0.5,
+                "n": 5,
+                "delta_pp": 3.333333
+              },
+              "Fhy": {
+                "baseline": 0.5,
+                "both": 1.333333,
+                "n": 5,
+                "delta_pp": 16.666667
+              },
+              "Mccy": {
+                "baseline": 0,
+                "both": 1,
+                "n": 5,
+                "delta_pp": 20
+              },
+              "Mdyf": {
+                "baseline": 0.166667,
+                "both": 1.166667,
+                "n": 5,
+                "delta_pp": 20
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 0.5,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "嫩": {
+                "baseline": 0.166667,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "我": {
+                "baseline": 0,
+                "both": 0.333333,
+                "n": 4,
+                "delta_pp": 8.333333
+              },
+              "撸": {
+                "baseline": 0.166667,
+                "both": 3.166667,
+                "n": 4,
+                "delta_pp": 75
+              },
+              "耳": {
+                "baseline": 0.166667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -4.166667
+              }
+            }
+          }
+        }
+      }
+    },
+    "sign": {
+      "people": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "axis": [
+        "也",
+        "嫩",
+        "我",
+        "撸",
+        "李",
+        "柳",
+        "耳",
+        "肉",
+        "门"
+      ],
+      "omissions": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "shared": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "耳"
+        ],
+        "methods": {
+          "original": {
+            "original": 12,
+            "changed": 5,
+            "both": 4.666667,
+            "original_only": 7.333333,
+            "changed_only": 0.333333,
+            "neither": 3.666667,
+            "same_prediction": 4.666667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 4.666667,
+            "gained": 0,
+            "lost": 0,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 6
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1.333333,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "04": {
+                "baseline": 1.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 1.333333,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 11.95,
+            "changed": 6.783333,
+            "both": 5.516667,
+            "original_only": 6.433333,
+            "changed_only": 1.266667,
+            "neither": 2.783333,
+            "same_prediction": 6.525,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1.65,
+            "gained": 3.866667,
+            "lost": 3.016667,
+            "n": 16,
+            "fits": 120,
+            "delta_pp": 5.3125,
+            "fit_range_pp": [
+              -18.75,
+              37.5
+            ],
+            "fit_signs": {
+              "better": 66,
+              "same": 17,
+              "worse": 37
+            },
+            "prior": {
+              "n": 24,
+              "both": 7.15
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.166667,
+                "both": 2.216667,
+                "n": 4,
+                "delta_pp": 26.25
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1.158333,
+                "n": 4,
+                "delta_pp": -4.375
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.625,
+                "n": 4,
+                "delta_pp": -9.375
+              },
+              "04": {
+                "baseline": 1.166667,
+                "both": 1.516667,
+                "n": 4,
+                "delta_pp": 8.75
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 2.25,
+                "n": 4,
+                "delta_pp": 22.916667
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 15
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 0.875,
+                "n": 4,
+                "delta_pp": -44.791667
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.791667,
+                "n": 4,
+                "delta_pp": 28.125
+              }
+            }
+          },
+          "duplicate": {
+            "original": 11.5,
+            "changed": 4.166667,
+            "both": 3.666667,
+            "original_only": 7.833333,
+            "changed_only": 0.5,
+            "neither": 4,
+            "same_prediction": 3.666667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 3.5,
+            "gained": 0.166667,
+            "lost": 1.166667,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": -6.25,
+            "fit_range_pp": [
+              -25,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 3,
+              "worse": 3
+            },
+            "prior": {
+              "n": 24,
+              "both": 7
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.166667,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -4.166667
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.5,
+                "n": 4,
+                "delta_pp": -12.5
+              },
+              "04": {
+                "baseline": 1.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -12.5
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 2.166667,
+                "n": 4,
+                "delta_pp": -12.5
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 12.833333,
+            "changed": 7.833333,
+            "both": 7.666667,
+            "original_only": 5.166667,
+            "changed_only": 0.166667,
+            "neither": 3,
+            "same_prediction": 10,
+            "ties": 0,
+            "missing": 0,
+            "kept": 2,
+            "gained": 5.666667,
+            "lost": 2.666667,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": 18.75,
+            "fit_range_pp": [
+              12.5,
+              25
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 24,
+              "both": 10
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.166667,
+                "both": 2.833333,
+                "n": 4,
+                "delta_pp": 41.666667
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.5,
+                "n": 4,
+                "delta_pp": 12.5
+              },
+              "04": {
+                "baseline": 1.166667,
+                "both": 2.333333,
+                "n": 4,
+                "delta_pp": 29.166667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 4,
+                "n": 4,
+                "delta_pp": 66.666667
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -41.666667
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 25
+              }
+            }
+          },
+          "changed": {
+            "original": 5.5,
+            "changed": 8.166667,
+            "both": 3.833333,
+            "original_only": 1.666667,
+            "changed_only": 4.333333,
+            "neither": 6.166667,
+            "same_prediction": 4.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1,
+            "gained": 2.833333,
+            "lost": 3.666667,
+            "n": 16,
+            "fits": 6,
+            "delta_pp": -5.208333,
+            "fit_range_pp": [
+              -18.75,
+              18.75
+            ],
+            "fit_signs": {
+              "better": 2,
+              "same": 0,
+              "worse": 4
+            },
+            "prior": {
+              "n": 24,
+              "both": 5
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 1.166667,
+                "both": 1.333333,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.333333,
+                "n": 4,
+                "delta_pp": 8.333333
+              },
+              "04": {
+                "baseline": 1.166667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -25
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 2,
+                "n": 4,
+                "delta_pp": 16.666667
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -62.5
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 25
+              }
+            }
+          }
+        }
+      },
+      "all": {
+        "words": [
+          "也",
+          "嫩",
+          "撸",
+          "李",
+          "柳",
+          "耳",
+          "肉",
+          "门"
+        ],
+        "methods": {
+          "original": {
+            "original": 25.333333,
+            "changed": 6.333333,
+            "both": 5.833333,
+            "original_only": 19.5,
+            "changed_only": 0.5,
+            "neither": 6.166667,
+            "same_prediction": 6.166667,
+            "ties": 0,
+            "missing": 0,
+            "kept": 5.833333,
+            "gained": 0,
+            "lost": 0,
+            "n": 32,
+            "fits": 6,
+            "delta_pp": 0,
+            "fit_range_pp": [
+              0,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 6,
+              "worse": 0
+            },
+            "prior": {
+              "n": 48,
+              "both": 8
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.166667,
+                "both": 2.166667,
+                "n": 8,
+                "delta_pp": 0
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1.333333,
+                "n": 8,
+                "delta_pp": 0
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1,
+                "n": 8,
+                "delta_pp": 0
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 1.333333,
+                "n": 8,
+                "delta_pp": 0
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 1.333333,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 2.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "balanced": {
+            "original": 22.108333,
+            "changed": 10.125,
+            "both": 7.516667,
+            "original_only": 14.591667,
+            "changed_only": 2.608333,
+            "neither": 7.283333,
+            "same_prediction": 9.25,
+            "ties": 0,
+            "missing": 0,
+            "kept": 2.316667,
+            "gained": 5.2,
+            "lost": 3.516667,
+            "n": 32,
+            "fits": 120,
+            "delta_pp": 5.260417,
+            "fit_range_pp": [
+              -12.5,
+              21.875
+            ],
+            "fit_signs": {
+              "better": 79,
+              "same": 18,
+              "worse": 23
+            },
+            "prior": {
+              "n": 48,
+              "both": 9.4
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.166667,
+                "both": 3.341667,
+                "n": 8,
+                "delta_pp": 14.6875
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1.525,
+                "n": 8,
+                "delta_pp": 2.395833
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.733333,
+                "n": 8,
+                "delta_pp": -3.333333
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 1.916667,
+                "n": 8,
+                "delta_pp": 7.291667
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 2.25,
+                "n": 4,
+                "delta_pp": 22.916667
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0.6,
+                "n": 4,
+                "delta_pp": 15
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 0.875,
+                "n": 4,
+                "delta_pp": -44.791667
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 0.85,
+                "n": 4,
+                "delta_pp": -7.916667
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0.483333,
+                "n": 4,
+                "delta_pp": 12.083333
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.791667,
+                "n": 4,
+                "delta_pp": 28.125
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0.575,
+                "n": 4,
+                "delta_pp": 14.375
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0.091667,
+                "n": 4,
+                "delta_pp": 2.291667
+              }
+            }
+          },
+          "duplicate": {
+            "original": 25.166667,
+            "changed": 6.166667,
+            "both": 5,
+            "original_only": 20.166667,
+            "changed_only": 1.166667,
+            "neither": 5.666667,
+            "same_prediction": 5,
+            "ties": 0,
+            "missing": 0,
+            "kept": 4.666667,
+            "gained": 0.333333,
+            "lost": 1.166667,
+            "n": 32,
+            "fits": 6,
+            "delta_pp": -2.604167,
+            "fit_range_pp": [
+              -9.375,
+              0
+            ],
+            "fit_signs": {
+              "better": 0,
+              "same": 3,
+              "worse": 3
+            },
+            "prior": {
+              "n": 48,
+              "both": 8
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.166667,
+                "both": 2,
+                "n": 8,
+                "delta_pp": -2.083333
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1,
+                "n": 8,
+                "delta_pp": -4.166667
+              },
+              "03": {
+                "baseline": 1,
+                "both": 0.5,
+                "n": 8,
+                "delta_pp": -6.25
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 1.5,
+                "n": 8,
+                "delta_pp": 2.083333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -12.5
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 2.166667,
+                "n": 4,
+                "delta_pp": -12.5
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 1.166667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 4.166667
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          },
+          "combined": {
+            "original": 25,
+            "changed": 11.5,
+            "both": 10.333333,
+            "original_only": 14.666667,
+            "changed_only": 1.166667,
+            "neither": 5.833333,
+            "same_prediction": 12.833333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 2.833333,
+            "gained": 7.5,
+            "lost": 3,
+            "n": 32,
+            "fits": 6,
+            "delta_pp": 14.0625,
+            "fit_range_pp": [
+              6.25,
+              18.75
+            ],
+            "fit_signs": {
+              "better": 6,
+              "same": 0,
+              "worse": 0
+            },
+            "prior": {
+              "n": 48,
+              "both": 11
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.166667,
+                "both": 4.833333,
+                "n": 8,
+                "delta_pp": 33.333333
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1.166667,
+                "n": 8,
+                "delta_pp": -2.083333
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.5,
+                "n": 8,
+                "delta_pp": 6.25
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 2.833333,
+                "n": 8,
+                "delta_pp": 18.75
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 4,
+                "n": 4,
+                "delta_pp": 66.666667
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 1,
+                "n": 4,
+                "delta_pp": -41.666667
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 0.833333,
+                "n": 4,
+                "delta_pp": -8.333333
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 1,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0.666667,
+                "n": 4,
+                "delta_pp": 16.666667
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": 4.166667
+              }
+            }
+          },
+          "changed": {
+            "original": 8.833333,
+            "changed": 11.166667,
+            "both": 3.833333,
+            "original_only": 5,
+            "changed_only": 7.333333,
+            "neither": 15.833333,
+            "same_prediction": 5.333333,
+            "ties": 0,
+            "missing": 0,
+            "kept": 1,
+            "gained": 2.833333,
+            "lost": 4.833333,
+            "n": 32,
+            "fits": 6,
+            "delta_pp": -6.25,
+            "fit_range_pp": [
+              -12.5,
+              6.25
+            ],
+            "fit_signs": {
+              "better": 2,
+              "same": 0,
+              "worse": 4
+            },
+            "prior": {
+              "n": 48,
+              "both": 6
+            },
+            "by_actor": {
+              "01": {
+                "baseline": 2.166667,
+                "both": 1.333333,
+                "n": 8,
+                "delta_pp": -10.416667
+              },
+              "02": {
+                "baseline": 1.333333,
+                "both": 1,
+                "n": 8,
+                "delta_pp": -4.166667
+              },
+              "03": {
+                "baseline": 1,
+                "both": 1.333333,
+                "n": 8,
+                "delta_pp": 4.166667
+              },
+              "04": {
+                "baseline": 1.333333,
+                "both": 0.166667,
+                "n": 8,
+                "delta_pp": -14.583333
+              }
+            },
+            "by_word": {
+              "也": {
+                "baseline": 1.333333,
+                "both": 2,
+                "n": 4,
+                "delta_pp": 16.666667
+              },
+              "嫩": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "撸": {
+                "baseline": 2.666667,
+                "both": 0.166667,
+                "n": 4,
+                "delta_pp": -62.5
+              },
+              "李": {
+                "baseline": 1.166667,
+                "both": 0,
+                "n": 4,
+                "delta_pp": -29.166667
+              },
+              "柳": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "耳": {
+                "baseline": 0.666667,
+                "both": 1.666667,
+                "n": 4,
+                "delta_pp": 25
+              },
+              "肉": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              },
+              "门": {
+                "baseline": 0,
+                "both": 0,
+                "n": 4,
+                "delta_pp": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "all_positive": true
+}

@@ -1,0 +1,125 @@
+{
+  "profile": "mandarin-v1",
+  "split": "dev",
+  "pairs": 8,
+  "pairs_with_different_lengths": 8,
+  "frames": 1172,
+  "source_clips": 16,
+  "stimuli": {
+    "recording": 16
+  },
+  "clips": {
+    "m2m-03eb4843fd6ae739": {
+      "frames": 87,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "03eb4843fd6ae7399d139f77f3f588f7695b4a568cc8756ce81735d90f9a8611"
+    },
+    "m2m-1c1739d1528f0d12": {
+      "frames": 76,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "1c1739d1528f0d1230242a2ae912850fcd92328477904c7876351840d98dddce"
+    },
+    "m2m-1dd50432581f629c": {
+      "frames": 76,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "1dd50432581f629cb4e567ab5da49ab43a1ad7d7cb0d9c762e907f5e094fb6ba"
+    },
+    "m2m-2152365643669365": {
+      "frames": 83,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "21523656436693658c29af6b0f467c389e3ff8d31fa69063b22395e55d1809a7"
+    },
+    "m2m-48e89cb66726ecb3": {
+      "frames": 67,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "48e89cb66726ecb3dae306dc19b7f30ffae6f35e5191a4b98191151518c60144"
+    },
+    "m2m-70731b7863bdd9a3": {
+      "frames": 81,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "70731b7863bdd9a35220c20a56b836158d1defd39c1c2b276caa03057b748b07"
+    },
+    "m2m-84b957630624489d": {
+      "frames": 72,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "84b957630624489d5bc5ce10dab722d9e37ef643e2f02a6cfdd8d8dfd5866b37"
+    },
+    "m2m-8dd7ec14acf5eabd": {
+      "frames": 77,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "8dd7ec14acf5eabd78d59120882013169206f96b5b6bd3eccf71429258c0cd32"
+    },
+    "m2m-93d913fd2828fcb2": {
+      "frames": 71,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "93d913fd2828fcb2336313b8900223d0d8261491452d03dd1dd80b7838fc6f4d"
+    },
+    "m2m-9b0748a395980d03": {
+      "frames": 64,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "9b0748a395980d03e57bee875fc2642db24ef581c577c027ef3aa16b8e6abebf"
+    },
+    "m2m-ae1888259a16e8c4": {
+      "frames": 77,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "ae1888259a16e8c427d0ce316c429ee4e75b26ca625ca99414ad1aebb31c00bb"
+    },
+    "m2m-b1183224283f28c3": {
+      "frames": 70,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "b1183224283f28c3c1c154b70c8c9a77f5285d3c55ccf8084db3301e5ea8fd1a"
+    },
+    "m2m-b590c32bbfb1681b": {
+      "frames": 65,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "b590c32bbfb1681bbb4b241d8163aad15c913621df23d3aa4475336af79e4b21"
+    },
+    "m2m-c1b1ed94ccc73963": {
+      "frames": 66,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "c1b1ed94ccc7396374b80e6af04a3af747eccfd7ce3b11c75399da9bc80666ab"
+    },
+    "m2m-d53b6476122dbfbd": {
+      "frames": 67,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "d53b6476122dbfbdaad4758dabf16576b8bf5ad0df7d418fdf05ada265e19f68"
+    },
+    "m2m-d786b44089943eef": {
+      "frames": 73,
+      "fps": 30.0,
+      "width": 480,
+      "height": 320,
+      "sha256": "d786b44089943eefc22adb6310d4131d5be061592955470d4f6bb34a4991b48e"
+    }
+  }
+}

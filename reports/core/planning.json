@@ -1,0 +1,68 @@
+{
+  "status": "prospective_assumptions_only",
+  "unit": "one binary outcome per independent content pair and model",
+  "test": "two-sided exact McNemar",
+  "alpha": 0.05,
+  "scenarios": [
+    {
+      "discordant_probability": 0.2,
+      "right_win_share_among_discordant": 0.75,
+      "absolute_delta": 0.1,
+      "power": {
+        "6": 1.1e-05,
+        "12": 0.003277,
+        "18": 0.021651,
+        "24": 0.05644,
+        "48": 0.227758,
+        "96": 0.524861,
+        "168": 0.800562
+      },
+      "first_multiple_of_four_at_80_percent": 168
+    },
+    {
+      "discordant_probability": 0.4,
+      "right_win_share_among_discordant": 0.75,
+      "absolute_delta": 0.2,
+      "power": {
+        "6": 0.00073,
+        "12": 0.053572,
+        "18": 0.144449,
+        "24": 0.228771,
+        "48": 0.527601,
+        "96": 0.862108,
+        "84": 0.802994
+      },
+      "first_multiple_of_four_at_80_percent": 84
+    },
+    {
+      "discordant_probability": 0.4,
+      "right_win_share_among_discordant": 0.625,
+      "absolute_delta": 0.1,
+      "power": {
+        "6": 0.000256,
+        "12": 0.017241,
+        "18": 0.042681,
+        "24": 0.06309,
+        "48": 0.137913,
+        "96": 0.285253,
+        "332": 0.805122
+      },
+      "first_multiple_of_four_at_80_percent": 332
+    },
+    {
+      "discordant_probability": 0.4,
+      "right_win_share_among_discordant": 0.875,
+      "absolute_delta": 0.3,
+      "power": {
+        "6": 0.001838,
+        "12": 0.143664,
+        "18": 0.384156,
+        "24": 0.575797,
+        "48": 0.928037,
+        "96": 0.998947,
+        "36": 0.813079
+      },
+      "first_multiple_of_four_at_80_percent": 36
+    }
+  ]
+}

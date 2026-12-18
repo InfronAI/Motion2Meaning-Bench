@@ -1,0 +1,143 @@
+{
+  "plan_sha256": "0659a0a823692ace0172673deb6c2f671972f9b70cb9c28428c63ad36437c914",
+  "main_sha256": "741578309515b89a69c6df85369691342067475c2f6e974514cc967e994ffdde",
+  "extra_sha256": "d2caf37fea228cae7d174f3e91606ce8ced0df86a719974b5e2773a2997deba8",
+  "steps": {
+    "full": {
+      "n": 50,
+      "original": 9,
+      "balanced": 13.166667,
+      "delta_pp": 8.333333
+    },
+    "score_nine": {
+      "n": 45,
+      "original": 9,
+      "balanced": 12.333333,
+      "delta_pp": 7.407407
+    },
+    "mask_one": {
+      "n": 45,
+      "original": 10,
+      "balanced": 13.5,
+      "delta_pp": 7.777778
+    },
+    "fit_nine": {
+      "n": 45,
+      "original": 12,
+      "balanced": 13.833333,
+      "delta_pp": 4.074074
+    },
+    "swap_one": {
+      "n": 45,
+      "original": 12.5,
+      "balanced": 12.25,
+      "delta_pp": -0.555556
+    },
+    "add_training": {
+      "n": 45,
+      "original": 13,
+      "balanced": 13.35,
+      "delta_pp": 0.777778
+    },
+    "add_test": {
+      "n": 54,
+      "original": 16,
+      "balanced": 15.65,
+      "delta_pp": -0.648148
+    }
+  },
+  "drop_training_word": {
+    "也": {
+      "n": 45,
+      "original": 9,
+      "balanced": 12.5,
+      "delta_pp": 7.777778
+    },
+    "嫩": {
+      "n": 45,
+      "original": 11,
+      "balanced": 14.166667,
+      "delta_pp": 7.037037
+    },
+    "我": {
+      "n": 45,
+      "original": 8,
+      "balanced": 10.833333,
+      "delta_pp": 6.296296
+    },
+    "撸": {
+      "n": 45,
+      "original": 10,
+      "balanced": 12.833333,
+      "delta_pp": 6.296296
+    },
+    "李": {
+      "n": 45,
+      "original": 7,
+      "balanced": 11.833333,
+      "delta_pp": 10.740741
+    },
+    "柳": {
+      "n": 45,
+      "original": 9,
+      "balanced": 15,
+      "delta_pp": 13.333333
+    },
+    "耳": {
+      "n": 45,
+      "original": 8,
+      "balanced": 11.833333,
+      "delta_pp": 8.518519
+    },
+    "肉": {
+      "n": 45,
+      "original": 9,
+      "balanced": 12.666667,
+      "delta_pp": 8.148148
+    },
+    "门": {
+      "n": 45,
+      "original": 7,
+      "balanced": 10.5,
+      "delta_pp": 7.777778
+    },
+    "饿": {
+      "n": 45,
+      "original": 12,
+      "balanced": 13.833333,
+      "delta_pp": 4.074074
+    }
+  },
+  "replace_training_person": {
+    "Flrm": {
+      "n": 36,
+      "original": 8,
+      "balanced": 6.166667,
+      "delta_pp": -5.092593
+    },
+    "Fpxj": {
+      "n": 36,
+      "original": 9,
+      "balanced": 7.5,
+      "delta_pp": -4.166667
+    },
+    "Mlt": {
+      "n": 36,
+      "original": 11,
+      "balanced": 11.833333,
+      "delta_pp": 2.314815
+    },
+    "Mpc": {
+      "n": 36,
+      "original": 9,
+      "balanced": 10,
+      "delta_pp": 2.777778
+    },
+    "Mwq": {
+      "n": 36,
+      "original": 13,
+      "balanced": 13.5,
+      "delta_pp": 1.388889
+    }
+  }
+}

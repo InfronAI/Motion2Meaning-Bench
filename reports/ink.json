@@ -1,0 +1,3896 @@
+{
+  "status": "post_hoc",
+  "protocol_sha256": "958d8cc079372ca0f29fee22e5fc9a3f1a4ea7a7654b2f004a26302db5d16dba",
+  "decoder_sha256": "3c7ab02ffec1cdbb0014d1716d3392bddd3a749b9346269ee4c63a5c7cbdae56",
+  "measurements_sha256": "e311ad240d13e506459e40badb24ab821f40e58328a19144430b17263d8cae21",
+  "words": {
+    "uniform": {
+      "summary": {
+        "frame": {
+          "exact": 32,
+          "n": 32,
+          "exact_pairs": 16,
+          "pairs": 16,
+          "edits": 0,
+          "chars": 32
+        },
+        "count": {
+          "exact": 4,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 28,
+          "chars": 32
+        },
+        "arc": {
+          "exact": 32,
+          "n": 32,
+          "exact_pairs": 16,
+          "pairs": 16,
+          "edits": 0,
+          "chars": 32
+        },
+        "reverse": {
+          "exact": 12,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 20,
+          "chars": 32
+        }
+      },
+      "trials": [
+        {
+          "text": "举",
+          "actor": "P5",
+          "pair": "w04",
+          "side": "B",
+          "sha256": "f08ea9391a4ce1003f3f43eb2c845a526425bf6723548b47bf86cd547e10cc09",
+          "predictions": {
+            "frame": "举",
+            "count": null,
+            "arc": "举",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "乱",
+          "actor": "P5",
+          "pair": "w08",
+          "side": "B",
+          "sha256": "a982b8b9dc92fc0b62e37383c5c2454b20bb5a941fd75b3e5a2aff1926fe95ed",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "乱",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "扔",
+          "actor": "P5",
+          "pair": "w04",
+          "side": "A",
+          "sha256": "951bbf091fb487422bc0c491b4f4c07a94aea829a8ba9f3e7ff6cba5b74dec81",
+          "predictions": {
+            "frame": "扔",
+            "count": null,
+            "arc": "扔",
+            "reverse": "鸟"
+          }
+        },
+        {
+          "text": "摸",
+          "actor": "P5",
+          "pair": "w05",
+          "side": "A",
+          "sha256": "134b54bacc2f402bb78fe8565740ff78c7560e1b7c53771b675091d90135035a",
+          "predictions": {
+            "frame": "摸",
+            "count": null,
+            "arc": "摸",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "晕",
+          "actor": "P5",
+          "pair": "w06",
+          "side": "B",
+          "sha256": "2e42bc9ca23b5d290a50f3281e1f895599bc5b98fe9e944b0221a062e41dc160",
+          "predictions": {
+            "frame": "晕",
+            "count": null,
+            "arc": "晕",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "木",
+          "actor": "P5",
+          "pair": "w07",
+          "side": "A",
+          "sha256": "df0162d7ad33d90a55c6c793d44e16c7ad0c46d7d2981f1436fec21d0e98a65c",
+          "predictions": {
+            "frame": "木",
+            "count": "木",
+            "arc": "木",
+            "reverse": "木"
+          }
+        },
+        {
+          "text": "满",
+          "actor": "P5",
+          "pair": "w02",
+          "side": "A",
+          "sha256": "325413610e0b370b580fd1bf37dc0f6b16719521f8311db635fe21650a573b78",
+          "predictions": {
+            "frame": "满",
+            "count": null,
+            "arc": "满",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "热",
+          "actor": "P5",
+          "pair": "w06",
+          "side": "A",
+          "sha256": "eeec3b46bb8f5106df0cb6739157957ea2f4c12f26513b6d64ac86140a3e7d1f",
+          "predictions": {
+            "frame": "热",
+            "count": null,
+            "arc": "热",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "猫",
+          "actor": "P5",
+          "pair": "w01",
+          "side": "A",
+          "sha256": "1fb2f11d4da49755be5a55292335140e3452b4abd7675a9cfdafb55e87c2e5e7",
+          "predictions": {
+            "frame": "猫",
+            "count": null,
+            "arc": "猫",
+            "reverse": "银"
+          }
+        },
+        {
+          "text": "玩",
+          "actor": "P5",
+          "pair": "w05",
+          "side": "B",
+          "sha256": "3bdb6734673b205881829198418ff26b7defb47df37f5748e212eadcb91a8cd8",
+          "predictions": {
+            "frame": "玩",
+            "count": null,
+            "arc": "玩",
+            "reverse": "软"
+          }
+        },
+        {
+          "text": "美",
+          "actor": "P5",
+          "pair": "w08",
+          "side": "A",
+          "sha256": "642f142181f9f488af72910b70da219eb6f26bc2a09b540d70c635c785725eab",
+          "predictions": {
+            "frame": "美",
+            "count": null,
+            "arc": "美",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "软",
+          "actor": "P5",
+          "pair": "w02",
+          "side": "B",
+          "sha256": "d6a2126ca57a8f8306e21501c651fdec9f26f5aaceb4af9c635de036a2ff8558",
+          "predictions": {
+            "frame": "软",
+            "count": null,
+            "arc": "软",
+            "reverse": "玩"
+          }
+        },
+        {
+          "text": "银",
+          "actor": "P5",
+          "pair": "w07",
+          "side": "B",
+          "sha256": "988283572eb565ef1eb50500a55eb847bb40a4a6c173a401fe90e43b1c78bf76",
+          "predictions": {
+            "frame": "银",
+            "count": null,
+            "arc": "银",
+            "reverse": "猫"
+          }
+        },
+        {
+          "text": "驴",
+          "actor": "P5",
+          "pair": "w03",
+          "side": "B",
+          "sha256": "0d734d9393d992136e7bd3a87dc0e23b0e1038655317850d03203a5a1cc5f11c",
+          "predictions": {
+            "frame": "驴",
+            "count": null,
+            "arc": "驴",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "鸟",
+          "actor": "P5",
+          "pair": "w01",
+          "side": "B",
+          "sha256": "ccea382b200e7f31887cac4710f0ece55cd7e9b0feae2907d84fa80b08dfcf08",
+          "predictions": {
+            "frame": "鸟",
+            "count": null,
+            "arc": "鸟",
+            "reverse": "扔"
+          }
+        },
+        {
+          "text": "鹅",
+          "actor": "P5",
+          "pair": "w03",
+          "side": "A",
+          "sha256": "7a3e1e204cc77b3a2a33e8a351931af4d1fcdd9006d58b932c5f8d61d270628f",
+          "predictions": {
+            "frame": "鹅",
+            "count": "鹅",
+            "arc": "鹅",
+            "reverse": "鹅"
+          }
+        },
+        {
+          "text": "举",
+          "actor": "P6",
+          "pair": "w04",
+          "side": "B",
+          "sha256": "a2fc75806a9c03354bac511085a260ae7b1cd21e00c9444ad5b0b29984b21e51",
+          "predictions": {
+            "frame": "举",
+            "count": null,
+            "arc": "举",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "乱",
+          "actor": "P6",
+          "pair": "w08",
+          "side": "B",
+          "sha256": "2d35d9c8f469c74377ccabddf85ba1ca8edbb143da2f7315c38313992e105277",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "乱",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "扔",
+          "actor": "P6",
+          "pair": "w04",
+          "side": "A",
+          "sha256": "fcb4de62c2c911c281563889de3dda36259b61ad19e489707b41ee66ff099533",
+          "predictions": {
+            "frame": "扔",
+            "count": null,
+            "arc": "扔",
+            "reverse": "鸟"
+          }
+        },
+        {
+          "text": "摸",
+          "actor": "P6",
+          "pair": "w05",
+          "side": "A",
+          "sha256": "796a6ef0ff97a0b50e8700ca928ba74b68d5f4ca6672dda0ab16dd0d8f648a06",
+          "predictions": {
+            "frame": "摸",
+            "count": null,
+            "arc": "摸",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "晕",
+          "actor": "P6",
+          "pair": "w06",
+          "side": "B",
+          "sha256": "54ee4b09a8e810cf03170f62a58ba83f1e0215baffcdb11ae27d8efdea50bc5c",
+          "predictions": {
+            "frame": "晕",
+            "count": null,
+            "arc": "晕",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "木",
+          "actor": "P6",
+          "pair": "w07",
+          "side": "A",
+          "sha256": "e8f23a863d67c54b9454b2b25575aa95dc18d3ad5284bcc64ac7850db416be6a",
+          "predictions": {
+            "frame": "木",
+            "count": "木",
+            "arc": "木",
+            "reverse": "木"
+          }
+        },
+        {
+          "text": "满",
+          "actor": "P6",
+          "pair": "w02",
+          "side": "A",
+          "sha256": "e65b08fa4096d653c43db0c7066de43264ae254a4b595d1843cdb15b974c18d7",
+          "predictions": {
+            "frame": "满",
+            "count": null,
+            "arc": "满",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "热",
+          "actor": "P6",
+          "pair": "w06",
+          "side": "A",
+          "sha256": "bda63914d32e1de3576fa7099aa76e681bb4f550f8e56e6b7918eec02c6d0043",
+          "predictions": {
+            "frame": "热",
+            "count": null,
+            "arc": "热",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "猫",
+          "actor": "P6",
+          "pair": "w01",
+          "side": "A",
+          "sha256": "1550587f628de9ca199d694e90f08c5a5e0007dcac50221431f9072a6873e349",
+          "predictions": {
+            "frame": "猫",
+            "count": null,
+            "arc": "猫",
+            "reverse": "银"
+          }
+        },
+        {
+          "text": "玩",
+          "actor": "P6",
+          "pair": "w05",
+          "side": "B",
+          "sha256": "20ac2bb92757acb704148bb2516452c14834af9a59a1bc1d636984aee8f025d1",
+          "predictions": {
+            "frame": "玩",
+            "count": null,
+            "arc": "玩",
+            "reverse": "软"
+          }
+        },
+        {
+          "text": "美",
+          "actor": "P6",
+          "pair": "w08",
+          "side": "A",
+          "sha256": "13cf00d11896290bc9790174661ae06127251d75751e1d71f00353f74cf81797",
+          "predictions": {
+            "frame": "美",
+            "count": null,
+            "arc": "美",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "软",
+          "actor": "P6",
+          "pair": "w02",
+          "side": "B",
+          "sha256": "3bacd36d4c7ed5f983f72ab3ae6d167cc7c9700434f0cd91bf7cdf29fbc75751",
+          "predictions": {
+            "frame": "软",
+            "count": null,
+            "arc": "软",
+            "reverse": "玩"
+          }
+        },
+        {
+          "text": "银",
+          "actor": "P6",
+          "pair": "w07",
+          "side": "B",
+          "sha256": "87a06c08765f6a57bff7cfa76ee5ca2776523e38f61a9178a3f9ad00a40e18e3",
+          "predictions": {
+            "frame": "银",
+            "count": null,
+            "arc": "银",
+            "reverse": "猫"
+          }
+        },
+        {
+          "text": "驴",
+          "actor": "P6",
+          "pair": "w03",
+          "side": "B",
+          "sha256": "f2f66601ba3cd85420a8920662680bdb3d203184b08e1a95b98498c176192903",
+          "predictions": {
+            "frame": "驴",
+            "count": null,
+            "arc": "驴",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "鸟",
+          "actor": "P6",
+          "pair": "w01",
+          "side": "B",
+          "sha256": "0a3545bff455d10ad331b0248ef5237303f37262d965e7cc9b8ac1ce6884939c",
+          "predictions": {
+            "frame": "鸟",
+            "count": null,
+            "arc": "鸟",
+            "reverse": "扔"
+          }
+        },
+        {
+          "text": "鹅",
+          "actor": "P6",
+          "pair": "w03",
+          "side": "A",
+          "sha256": "2864ff9733e506bbe9bb67aa2465def413cbf5a4eda78afada957c85fd1358f6",
+          "predictions": {
+            "frame": "鹅",
+            "count": "鹅",
+            "arc": "鹅",
+            "reverse": "鹅"
+          }
+        }
+      ]
+    },
+    "retimed": {
+      "summary": {
+        "frame": {
+          "exact": 3,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 29,
+          "chars": 32
+        },
+        "count": {
+          "exact": 4,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 28,
+          "chars": 32
+        },
+        "arc": {
+          "exact": 32,
+          "n": 32,
+          "exact_pairs": 16,
+          "pairs": 16,
+          "edits": 0,
+          "chars": 32
+        },
+        "reverse": {
+          "exact": 12,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 20,
+          "chars": 32
+        }
+      },
+      "trials": [
+        {
+          "text": "举",
+          "actor": "P5",
+          "pair": "w04",
+          "side": "B",
+          "sha256": "ffec574146460c574dd6a46116a9be1390d1cb5b52c90b8c30f71edb2889ecf5",
+          "predictions": {
+            "frame": "摸",
+            "count": null,
+            "arc": "举",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "乱",
+          "actor": "P5",
+          "pair": "w08",
+          "side": "B",
+          "sha256": "2fd709130a81f45e513da97be9e4b83306cf5bea4c5cea3643e8c539aae0dea1",
+          "predictions": {
+            "frame": "晕",
+            "count": null,
+            "arc": "乱",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "扔",
+          "actor": "P5",
+          "pair": "w04",
+          "side": "A",
+          "sha256": "70a4aa4e8832d3fd483efe92dbe186d67b371e1eda2017e60f4b9a0d3bb8f45a",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "扔",
+            "reverse": "鸟"
+          }
+        },
+        {
+          "text": "摸",
+          "actor": "P5",
+          "pair": "w05",
+          "side": "A",
+          "sha256": "3ddcc00376a754dc68a421ff0890865e2bd83fab672aa02544ef2f202edf1672",
+          "predictions": {
+            "frame": "猫",
+            "count": null,
+            "arc": "摸",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "晕",
+          "actor": "P5",
+          "pair": "w06",
+          "side": "B",
+          "sha256": "f1b9d9212d412694f2c792d31feb9651240448c1a15217d8ac27e8df26996e7b",
+          "predictions": {
+            "frame": "鸟",
+            "count": null,
+            "arc": "晕",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "木",
+          "actor": "P5",
+          "pair": "w07",
+          "side": "A",
+          "sha256": "7d38f3fa3c5f3127afb49db11396a19e19cf1ff6a72185676f6b1cb4cb9986a4",
+          "predictions": {
+            "frame": "银",
+            "count": "木",
+            "arc": "木",
+            "reverse": "木"
+          }
+        },
+        {
+          "text": "满",
+          "actor": "P5",
+          "pair": "w02",
+          "side": "A",
+          "sha256": "03ed85101c3fc7a4476fbf23d9cde91e938512483f448fc9a8fff1151cfe29c0",
+          "predictions": {
+            "frame": "猫",
+            "count": null,
+            "arc": "满",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "热",
+          "actor": "P5",
+          "pair": "w06",
+          "side": "A",
+          "sha256": "06b9296674f5e0345ff30dac3601a7a778ebb34661ac04da559f1a85fd44cf07",
+          "predictions": {
+            "frame": "鸟",
+            "count": null,
+            "arc": "热",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "猫",
+          "actor": "P5",
+          "pair": "w01",
+          "side": "A",
+          "sha256": "436d991a902950e2c13a76fc85a163961884103a23605ea6c94c5824afca5cb3",
+          "predictions": {
+            "frame": "扔",
+            "count": null,
+            "arc": "猫",
+            "reverse": "银"
+          }
+        },
+        {
+          "text": "玩",
+          "actor": "P5",
+          "pair": "w05",
+          "side": "B",
+          "sha256": "bcdd2eaa77eef9c2583134d7da43ea1dc155fdb77d5e103fea22ce487b3093e0",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "玩",
+            "reverse": "软"
+          }
+        },
+        {
+          "text": "美",
+          "actor": "P5",
+          "pair": "w08",
+          "side": "A",
+          "sha256": "0e30e0847a20dd0d74308f0f99751284edb5f221b0eeb3ef55b75479c2d09933",
+          "predictions": {
+            "frame": "晕",
+            "count": null,
+            "arc": "美",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "软",
+          "actor": "P5",
+          "pair": "w02",
+          "side": "B",
+          "sha256": "4682fdddee3007d64f80e0a01ebb9462707b2cfe6122c8b7198935f4f2aca199",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "软",
+            "reverse": "玩"
+          }
+        },
+        {
+          "text": "银",
+          "actor": "P5",
+          "pair": "w07",
+          "side": "B",
+          "sha256": "2cb95f20d611905ee4bdddbf0571c884601ff6bbe6ce7f5680a9a183f9dee89a",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "银",
+            "reverse": "猫"
+          }
+        },
+        {
+          "text": "驴",
+          "actor": "P5",
+          "pair": "w03",
+          "side": "B",
+          "sha256": "44a7a3b98756ca5d259da48e5f561feefaa8a9be7e037b7a1396387ef7919958",
+          "predictions": {
+            "frame": "乱",
+            "count": null,
+            "arc": "驴",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "鸟",
+          "actor": "P5",
+          "pair": "w01",
+          "side": "B",
+          "sha256": "0ceead485276c53695d860e8293029adb215c96de90f405fca2e2c46e8836386",
+          "predictions": {
+            "frame": "鹅",
+            "count": null,
+            "arc": "鸟",
+            "reverse": "扔"
+          }
+        },
+        {
+          "text": "鹅",
+          "actor": "P5",
+          "pair": "w03",
+          "side": "A",
+          "sha256": "04be20903d43c5b3fd90c82d475e12f70fb8738a028c1b33ee3e2c7e90a6bede",
+          "predictions": {
+            "frame": "鹅",
+            "count": "鹅",
+            "arc": "鹅",
+            "reverse": "鹅"
+          }
+        },
+        {
+          "text": "举",
+          "actor": "P6",
+          "pair": "w04",
+          "side": "B",
+          "sha256": "aec382644d57e8a22df28c760b8d9047461170f48515df949f6ce06164d85aff",
+          "predictions": {
+            "frame": "鸟",
+            "count": null,
+            "arc": "举",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "乱",
+          "actor": "P6",
+          "pair": "w08",
+          "side": "B",
+          "sha256": "5af10602a2dc1d81476e49b66507824ebea1e6e317b253b73b491ce5807b99bf",
+          "predictions": {
+            "frame": "银",
+            "count": null,
+            "arc": "乱",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "扔",
+          "actor": "P6",
+          "pair": "w04",
+          "side": "A",
+          "sha256": "2dac026c5e89b84a74d4ac03d037c9224ceb4149f5d08d51bba0bc8a8a373a70",
+          "predictions": {
+            "frame": "满",
+            "count": null,
+            "arc": "扔",
+            "reverse": "鸟"
+          }
+        },
+        {
+          "text": "摸",
+          "actor": "P6",
+          "pair": "w05",
+          "side": "A",
+          "sha256": "c8cd73beeccf61b08b8584f090dcbae1e4237831ce5e027162ee8664cdefecc0",
+          "predictions": {
+            "frame": "摸",
+            "count": null,
+            "arc": "摸",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "晕",
+          "actor": "P6",
+          "pair": "w06",
+          "side": "B",
+          "sha256": "e5588eae3bdd413c9c00bfa909b917ad25044b82aaa627c5db3050ba894571a0",
+          "predictions": {
+            "frame": "鸟",
+            "count": null,
+            "arc": "晕",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "木",
+          "actor": "P6",
+          "pair": "w07",
+          "side": "A",
+          "sha256": "bfb1efcb4f8dc8048d75ddcb304fc4e099dd7bb9609d2e14ccbc3653a7b74fbd",
+          "predictions": {
+            "frame": "扔",
+            "count": "木",
+            "arc": "木",
+            "reverse": "木"
+          }
+        },
+        {
+          "text": "满",
+          "actor": "P6",
+          "pair": "w02",
+          "side": "A",
+          "sha256": "5960d045b4ef255ad78f8c00ef476d853e8e5231e38f197d6b3d8fefe9e57d83",
+          "predictions": {
+            "frame": "举",
+            "count": null,
+            "arc": "满",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "热",
+          "actor": "P6",
+          "pair": "w06",
+          "side": "A",
+          "sha256": "311c4be8f9ac48de27cdf5966ea380b7d706c8776f1bd08c6b47e592bafb704b",
+          "predictions": {
+            "frame": "木",
+            "count": null,
+            "arc": "热",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "猫",
+          "actor": "P6",
+          "pair": "w01",
+          "side": "A",
+          "sha256": "ade95fc1344f95136a4a9aff3995e1ed49f9c5bb9b10b96685a02f4e8504de6a",
+          "predictions": {
+            "frame": "摸",
+            "count": null,
+            "arc": "猫",
+            "reverse": "银"
+          }
+        },
+        {
+          "text": "玩",
+          "actor": "P6",
+          "pair": "w05",
+          "side": "B",
+          "sha256": "a100c932afc59e281dcb86cd72004eee79f49ed0acbcd886af6124f0a4d46d49",
+          "predictions": {
+            "frame": "鹅",
+            "count": null,
+            "arc": "玩",
+            "reverse": "软"
+          }
+        },
+        {
+          "text": "美",
+          "actor": "P6",
+          "pair": "w08",
+          "side": "A",
+          "sha256": "235ea44add06603c9a8ea0131229e165c33b0821dbaf223ac03d7d728f540e9e",
+          "predictions": {
+            "frame": "木",
+            "count": null,
+            "arc": "美",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "软",
+          "actor": "P6",
+          "pair": "w02",
+          "side": "B",
+          "sha256": "22c5cf94128cf0bc65b875ebe8ea55fa52be0e90028a2ec7d0a3f4f86ba53a1c",
+          "predictions": {
+            "frame": "木",
+            "count": null,
+            "arc": "软",
+            "reverse": "玩"
+          }
+        },
+        {
+          "text": "银",
+          "actor": "P6",
+          "pair": "w07",
+          "side": "B",
+          "sha256": "d1796f2a70f2d8c10c28ec2c54259672b252282685b805598912b718e6bd2cf1",
+          "predictions": {
+            "frame": "猫",
+            "count": null,
+            "arc": "银",
+            "reverse": "猫"
+          }
+        },
+        {
+          "text": "驴",
+          "actor": "P6",
+          "pair": "w03",
+          "side": "B",
+          "sha256": "10d6dffe955df5f9c9e2b374bc55c365b9415de678a815b6a566f2652adacc25",
+          "predictions": {
+            "frame": "热",
+            "count": null,
+            "arc": "驴",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "鸟",
+          "actor": "P6",
+          "pair": "w01",
+          "side": "B",
+          "sha256": "2fdd2b6fba764c83eb55b61ca4e90bc79d7ee3119550926c56f921226fd1bc80",
+          "predictions": {
+            "frame": "木",
+            "count": null,
+            "arc": "鸟",
+            "reverse": "扔"
+          }
+        },
+        {
+          "text": "鹅",
+          "actor": "P6",
+          "pair": "w03",
+          "side": "A",
+          "sha256": "5048cabc12e4e27f1b2402443e2c4ce1e33e80bb02daa42bf01cffa9a27aa35c",
+          "predictions": {
+            "frame": "鹅",
+            "count": "鹅",
+            "arc": "鹅",
+            "reverse": "鹅"
+          }
+        }
+      ]
+    },
+    "both": {
+      "summary": {
+        "frame": {
+          "exact": 3,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 29,
+          "chars": 32
+        },
+        "count": {
+          "exact": 4,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 28,
+          "chars": 32
+        },
+        "arc": {
+          "exact": 32,
+          "n": 32,
+          "exact_pairs": 16,
+          "pairs": 16,
+          "edits": 0,
+          "chars": 32
+        },
+        "reverse": {
+          "exact": 12,
+          "n": 32,
+          "exact_pairs": 0,
+          "pairs": 16,
+          "edits": 20,
+          "chars": 32
+        }
+      },
+      "trials": [
+        {
+          "text": "举",
+          "actor": "P5",
+          "pair": "w04",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "举",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "乱",
+          "actor": "P5",
+          "pair": "w08",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "乱",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "扔",
+          "actor": "P5",
+          "pair": "w04",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "扔",
+            "reverse": "鸟"
+          }
+        },
+        {
+          "text": "摸",
+          "actor": "P5",
+          "pair": "w05",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "摸",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "晕",
+          "actor": "P5",
+          "pair": "w06",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "晕",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "木",
+          "actor": "P5",
+          "pair": "w07",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": "木",
+            "arc": "木",
+            "reverse": "木"
+          }
+        },
+        {
+          "text": "满",
+          "actor": "P5",
+          "pair": "w02",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "满",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "热",
+          "actor": "P5",
+          "pair": "w06",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "热",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "猫",
+          "actor": "P5",
+          "pair": "w01",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "猫",
+            "reverse": "银"
+          }
+        },
+        {
+          "text": "玩",
+          "actor": "P5",
+          "pair": "w05",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "玩",
+            "reverse": "软"
+          }
+        },
+        {
+          "text": "美",
+          "actor": "P5",
+          "pair": "w08",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "美",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "软",
+          "actor": "P5",
+          "pair": "w02",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "软",
+            "reverse": "玩"
+          }
+        },
+        {
+          "text": "银",
+          "actor": "P5",
+          "pair": "w07",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "银",
+            "reverse": "猫"
+          }
+        },
+        {
+          "text": "驴",
+          "actor": "P5",
+          "pair": "w03",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "驴",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "鸟",
+          "actor": "P5",
+          "pair": "w01",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "鸟",
+            "reverse": "扔"
+          }
+        },
+        {
+          "text": "鹅",
+          "actor": "P5",
+          "pair": "w03",
+          "side": "A",
+          "predictions": {
+            "frame": "鹅",
+            "count": "鹅",
+            "arc": "鹅",
+            "reverse": "鹅"
+          }
+        },
+        {
+          "text": "举",
+          "actor": "P6",
+          "pair": "w04",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "举",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "乱",
+          "actor": "P6",
+          "pair": "w08",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "乱",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "扔",
+          "actor": "P6",
+          "pair": "w04",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "扔",
+            "reverse": "鸟"
+          }
+        },
+        {
+          "text": "摸",
+          "actor": "P6",
+          "pair": "w05",
+          "side": "A",
+          "predictions": {
+            "frame": "摸",
+            "count": null,
+            "arc": "摸",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "晕",
+          "actor": "P6",
+          "pair": "w06",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "晕",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "木",
+          "actor": "P6",
+          "pair": "w07",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": "木",
+            "arc": "木",
+            "reverse": "木"
+          }
+        },
+        {
+          "text": "满",
+          "actor": "P6",
+          "pair": "w02",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "满",
+            "reverse": "摸"
+          }
+        },
+        {
+          "text": "热",
+          "actor": "P6",
+          "pair": "w06",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "热",
+            "reverse": "热"
+          }
+        },
+        {
+          "text": "猫",
+          "actor": "P6",
+          "pair": "w01",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "猫",
+            "reverse": "银"
+          }
+        },
+        {
+          "text": "玩",
+          "actor": "P6",
+          "pair": "w05",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "玩",
+            "reverse": "软"
+          }
+        },
+        {
+          "text": "美",
+          "actor": "P6",
+          "pair": "w08",
+          "side": "A",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "美",
+            "reverse": "举"
+          }
+        },
+        {
+          "text": "软",
+          "actor": "P6",
+          "pair": "w02",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "软",
+            "reverse": "玩"
+          }
+        },
+        {
+          "text": "银",
+          "actor": "P6",
+          "pair": "w07",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "银",
+            "reverse": "猫"
+          }
+        },
+        {
+          "text": "驴",
+          "actor": "P6",
+          "pair": "w03",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "驴",
+            "reverse": "乱"
+          }
+        },
+        {
+          "text": "鸟",
+          "actor": "P6",
+          "pair": "w01",
+          "side": "B",
+          "predictions": {
+            "frame": null,
+            "count": null,
+            "arc": "鸟",
+            "reverse": "扔"
+          }
+        },
+        {
+          "text": "鹅",
+          "actor": "P6",
+          "pair": "w03",
+          "side": "A",
+          "predictions": {
+            "frame": "鹅",
+            "count": "鹅",
+            "arc": "鹅",
+            "reverse": "鹅"
+          }
+        }
+      ]
+    }
+  },
+  "messages": {
+    "standard": {
+      "dev": {
+        "summary": {
+          "arc": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 12,
+            "exact_pairs": 0,
+            "pairs": 6,
+            "edits": 453,
+            "chars": 83
+          },
+          "bridge": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          }
+        },
+        "trials": [
+          {
+            "sha256": "f8cf86a9a98046797b5ccd52b9ce39744e48de464a36892394792c4ceaec221e",
+            "pair": "c01",
+            "side": "A",
+            "text": "把周三下午三点的会议改到下午五点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午五点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "f34ac53637e9b6a96853454ccf9cd84940180a27cc6bd92e31bb18fe4d8d2b94",
+            "pair": "c01",
+            "side": "B",
+            "text": "把周三下午三点的会议改到下午六点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午六点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午六点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "146705d9502c43df9bc6d87011fc8e21dd0a9897edb91f7fd4482da8742caa40",
+            "pair": "d01",
+            "side": "A",
+            "text": "在东门见面",
+            "predictions": {
+              "arc": "在东门见面",
+              "shuffle": "八一八一一一一一一一一七十一一一一一一一一一一",
+              "bridge": "在东门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9681a8ecae0e03966b40345e2e7167e2c96195ed6cfb378e383b059b5ac84d61",
+            "pair": "d01",
+            "side": "B",
+            "text": "在西门见面",
+            "predictions": {
+              "arc": "在西门见面",
+              "shuffle": "一一一一一一一一一一一一一一一一十一一一一一一一一一一",
+              "bridge": "在西门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "fe3012acf5467c9edc7505658fe7e0edbc1d7ec6c956e2a95cacef41c5afbc43",
+            "pair": "n01",
+            "side": "A",
+            "text": "请开灯",
+            "predictions": {
+              "arc": "请开灯",
+              "shuffle": "一一一一一一二一一一一一一一一一一一一",
+              "bridge": "请开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "035be8bc56e31570ab40fe9662d051fb1ba280986e44982a775d4aeee0a2d60f",
+            "pair": "n01",
+            "side": "B",
+            "text": "请别开灯",
+            "predictions": {
+              "arc": "请别开灯",
+              "shuffle": "一一一二一一一一一一一一八一一一一一一一一一一一一",
+              "bridge": "请别开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "53df37b408b17b4f78fef23ce518ec7f989bc26e7734b24825dd2f0056a5bc6d",
+            "pair": "p01",
+            "side": "A",
+            "text": "去图书馆集合",
+            "predictions": {
+              "arc": "去图书馆集合",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一一一一一一一一一一一一十一一一一一一一",
+              "bridge": "去图书馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a2afb2a03b934c1ad98cc32d9869d68b9ebabc69f07d81872fee5ff79fb2f593",
+            "pair": "p01",
+            "side": "B",
+            "text": "去体育馆集合",
+            "predictions": {
+              "arc": "去体育馆集合",
+              "shuffle": "二一一一九一一一一一一一一一一一一一一八一一八一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "去体育馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3422d47c54a19202af99438866fc99dfe5da74f8ed8de2222a8d05b878cacc65",
+            "pair": "q01",
+            "side": "A",
+            "text": "打印十二份",
+            "predictions": {
+              "arc": "打印十二份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印十二份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a6a1c34e0ee184d9fcf5d153aa916fc0dd9e60f91bfdfa9589cd9b34ee9edc09",
+            "pair": "q01",
+            "side": "B",
+            "text": "打印二十份",
+            "predictions": {
+              "arc": "打印二十份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印二十份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "bb9bc3ab0e42c702a20e6653389d095372de839c20849605861c531ac414f8d3",
+            "pair": "t01",
+            "side": "A",
+            "text": "下午三点开会",
+            "predictions": {
+              "arc": "下午三点开会",
+              "shuffle": "一一一十一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "下午三点开会"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "90149357ebe934aa28b5e3c1da8cf012edc09fbb3b31ad1ebca667880e1d9275",
+            "pair": "t01",
+            "side": "B",
+            "text": "下午四点开会",
+            "predictions": {
+              "arc": "下午四点开会",
+              "shuffle": "一一一十一八一一一一一一一二一一一一一一一一一一一一一一",
+              "bridge": "下午四点开会"
+            },
+            "bridged": []
+          }
+        ]
+      },
+      "test": {
+        "summary": {
+          "arc": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 36,
+            "exact_pairs": 0,
+            "pairs": 18,
+            "edits": 1599,
+            "chars": 264
+          },
+          "bridge": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          }
+        },
+        "trials": [
+          {
+            "sha256": "194ef4ef2986d3ac783019a5d24d466381ea038cd8a37c4d7625c3464cd3f43f",
+            "pair": "c02",
+            "side": "A",
+            "text": "上课时间从下午两点改到下午三点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午三点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午三点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "90881d926e6924b318aa5ae26ff10d07ab9feb2a68a42ce51e1d6f0b95240689",
+            "pair": "c02",
+            "side": "B",
+            "text": "上课时间从下午两点改到下午五点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午五点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "dc551ccea02e4e425053dd50a31011a1ac3873a5c75b7d6b2df397f718908986",
+            "pair": "c03",
+            "side": "A",
+            "text": "出发时间从上午十点改到上午八点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午八点",
+              "shuffle": "一一一一一一八一一一一一一一八一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午八点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "7599eba9365f06b0da04ceee88cc21bfbdd269a5d268b3343efc4030e587b401",
+            "pair": "c03",
+            "side": "B",
+            "text": "出发时间从上午十点改到上午九点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午九点",
+              "shuffle": "一一一一一一八一一一一一一一八一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "c8335f40430c184f29c8329fbbb50a3d380d43be09d9f3f1e3721e103260dbe3",
+            "pair": "c04",
+            "side": "A",
+            "text": "把周二晚上八点的演出改到晚上七点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上七点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上七点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "409929427c874846b3f4876337ac8d2321da747a2d4b3f6b221aa24f28bc62d9",
+            "pair": "c04",
+            "side": "B",
+            "text": "把周二晚上八点的演出改到晚上九点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上九点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "47acf48aa3e5d4f0c6f749de7278f4b55017a3f2282d121d3fbc728d9ed84f83",
+            "pair": "d02",
+            "side": "A",
+            "text": "到路口向左转",
+            "predictions": {
+              "arc": "到路口向左转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向左转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "971e5170132f7546345c0ff0c59a62ba8f770a6902e8bb68a1632d0e99f37ef3",
+            "pair": "d02",
+            "side": "B",
+            "text": "到路口向右转",
+            "predictions": {
+              "arc": "到路口向右转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向右转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0e2f4bc8c408880892f2d56cd544bb4ab1e6b3c8255b97d06b7dfb9697c9d7b4",
+            "pair": "d03",
+            "side": "A",
+            "text": "把箱子往上搬",
+            "predictions": {
+              "arc": "把箱子往上搬",
+              "shuffle": "一一一一门一一一八十二十一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往上搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "351ee5655a6525eab23012d423814ba1c201bf10fc5e2bcf605408672b40609d",
+            "pair": "d03",
+            "side": "B",
+            "text": "把箱子往下搬",
+            "predictions": {
+              "arc": "把箱子往下搬",
+              "shuffle": "一一一一门一一一八十二一一一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往下搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "aeeeddf1a7e955fe1cc18ebfff7a40bdab3cba2c0f0962b04d417c1d3b3a76b9",
+            "pair": "d04",
+            "side": "A",
+            "text": "沿河向南走",
+            "predictions": {
+              "arc": "沿河向南走",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一八一十一一一一一一一一一一一一一",
+              "bridge": "沿河向南走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "4a275d82ce04190eebb7937149d5bc3d5ce4d7529f5324e647e815e5b1d502cc",
+            "pair": "d04",
+            "side": "B",
+            "text": "沿河向北走",
+            "predictions": {
+              "arc": "沿河向北走",
+              "shuffle": "一一一一一一一九一一一一一一一一一十一一一九一一一一一一一一一",
+              "bridge": "沿河向北走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "c26705adb6bd0c0c340df78be46eab503e7c8d74495dd32ea4cf9a583600a1e7",
+            "pair": "n02",
+            "side": "A",
+            "text": "请不要关窗",
+            "predictions": {
+              "arc": "请不要关窗",
+              "shuffle": "一一一一一一一一一一一二一一八一一一一一十一一一一一一二一一一一一一一一一",
+              "bridge": "请不要关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b521da0f73b4aac014a52877f83c39d3cf6717298bcc8f8172665e9342d20771",
+            "pair": "n02",
+            "side": "B",
+            "text": "请关窗",
+            "predictions": {
+              "arc": "请关窗",
+              "shuffle": "一一一二一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "请关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "23b3243067b0e849a4519751246456186cad51b39834b781858fc0a7b21b72ea",
+            "pair": "n03",
+            "side": "A",
+            "text": "现在出发",
+            "predictions": {
+              "arc": "现在出发",
+              "shuffle": "一一一一一一九一一十十一九一一一一一一一",
+              "bridge": "现在出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "da4c4e114b7ff035f8a94eb6bd8c836733fa18e85e97f8c417b9eb7c91557530",
+            "pair": "n03",
+            "side": "B",
+            "text": "现在别出发",
+            "predictions": {
+              "arc": "现在别出发",
+              "shuffle": "一一一十一一一一一一十一一一一一一一一一一一一一一一一一一",
+              "bridge": "现在别出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "fa513d48c52e195c14c427a225dcc582e0a349a00943fbcb03d629615c4a7770",
+            "pair": "n04",
+            "side": "A",
+            "text": "请别带伞",
+            "predictions": {
+              "arc": "请别带伞",
+              "shuffle": "一一一一一一一一十一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "请别带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3358ce5a80338c8c9c37c779eb0ecc8513b558bd6d79afa75acb2922c26412cc",
+            "pair": "n04",
+            "side": "B",
+            "text": "请带伞",
+            "predictions": {
+              "arc": "请带伞",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一",
+              "bridge": "请带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "ed0e059e8d258c7276bf2fc2f731170ab6fbc6abf6361303f95e7e2e4e774ab0",
+            "pair": "p02",
+            "side": "A",
+            "text": "在车站等我",
+            "predictions": {
+              "arc": "在车站等我",
+              "shuffle": "一一一一一一九一一一一一一八一一一一十一八一一一一一二一一一一一一一",
+              "bridge": "在车站等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "d3535c280395a82ebfad16f2a08d144da76f0b3b46362f3aef85e46f12df2f24",
+            "pair": "p02",
+            "side": "B",
+            "text": "在机场等我",
+            "predictions": {
+              "arc": "在机场等我",
+              "shuffle": "一一一一一一九一一一一一一一一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "在机场等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "54a72e315688798e36d5b4dbb50a6a165cae4bf2da18752f4b17414893bdfd24",
+            "pair": "p03",
+            "side": "A",
+            "text": "把包送到前台",
+            "predictions": {
+              "arc": "把包送到前台",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到前台"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9c4b44b5933af2453f2f5104a1cd7df1ba9bbf7b26426fc954df19ba72108fb4",
+            "pair": "p03",
+            "side": "B",
+            "text": "把包送到门卫室",
+            "predictions": {
+              "arc": "把包送到门卫室",
+              "shuffle": "一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到门卫室"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "bbff79e98b6b22587c935c45caa40146ee19b49574dbd2ec62f1623aac06bc7d",
+            "pair": "p04",
+            "side": "A",
+            "text": "周六去公园拍照",
+            "predictions": {
+              "arc": "周六去公园拍照",
+              "shuffle": "门一一二一一一一一一一一一一一一一一一一一一九一一一八一一一一一一一一九一一一一一一一",
+              "bridge": "周六去公园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a0fa41bd93923bb509021a12a466d079aff5cbea2a5c934984e5ed1749104422",
+            "pair": "p04",
+            "side": "B",
+            "text": "周六去校园拍照",
+            "predictions": {
+              "arc": "周六去校园拍照",
+              "shuffle": "一一一一门一一一一一一一一一一一一一一一一一一一一一一九一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周六去校园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b7d5a8f745e7e952538fd07afe262f80adb46d8e1f6ded86fbf62fdee898f4d1",
+            "pair": "q02",
+            "side": "A",
+            "text": "预订三张车票",
+            "predictions": {
+              "arc": "预订三张车票",
+              "shuffle": "一一一一一一一一一一一一一一八一一一一八一一一一一一一一一一一一一一一一一",
+              "bridge": "预订三张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "114ae4024ebfb849a0b220614fe46fb3b7fd0ed6c6d25c162bdce1353dea260f",
+            "pair": "q02",
+            "side": "B",
+            "text": "预订四张车票",
+            "predictions": {
+              "arc": "预订四张车票",
+              "shuffle": "一一一一一一一一一一一一一一一二一一一一一八一一一一一一九九一一一一一一一",
+              "bridge": "预订四张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "d187f17bce4ec4e28fb51ba3382010b77f176c5d485be874f79cd00ab629d99b",
+            "pair": "q03",
+            "side": "A",
+            "text": "买十五瓶水",
+            "predictions": {
+              "arc": "买十五瓶水",
+              "shuffle": "一一一一一一一一一一一一九八一一一一一一一一一一",
+              "bridge": "买十五瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "52bd97c5c738712568ed06cc340406469d11c982bf30f98bd2b3d3a9ed578ba6",
+            "pair": "q03",
+            "side": "B",
+            "text": "买五十瓶水",
+            "predictions": {
+              "arc": "买五十瓶水",
+              "shuffle": "一一一一一一一一一一一一八八一一一一一一一一一一",
+              "bridge": "买五十瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a16bad208118e16709145c750d039bcaaeab552db45200c002955ed19f165427",
+            "pair": "q04",
+            "side": "A",
+            "text": "借两本书",
+            "predictions": {
+              "arc": "借两本书",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一",
+              "bridge": "借两本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "279e3e3232b882eed65ac856ea46aed087f660fd7a747cab5271b76bef98d47d",
+            "pair": "q04",
+            "side": "B",
+            "text": "借六本书",
+            "predictions": {
+              "arc": "借六本书",
+              "shuffle": "一十一九一一一八一一一一一一一一一一一一",
+              "bridge": "借六本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "39ecdeff88dc3e3a0acdd49f0aa7927909735b2a61f85504b83df28b981b8d1d",
+            "pair": "t02",
+            "side": "A",
+            "text": "早上八点出发",
+            "predictions": {
+              "arc": "早上八点出发",
+              "shuffle": "一一一一一一一一一一一十一一一一一一一一一一一一一一一一一",
+              "bridge": "早上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "7fc2bab37c729f66fb7bafdaffcdb9c11a5c1034fd714408223b82d3e14554f5",
+            "pair": "t02",
+            "side": "B",
+            "text": "晚上八点出发",
+            "predictions": {
+              "arc": "晚上八点出发",
+              "shuffle": "一一一一一一一二一八一一二十一一一一一一一一一一一一一一一一一",
+              "bridge": "晚上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "53ea70cb8b617b4a58739de44cbede6ff99756a418f0d681936586ca6ee40079",
+            "pair": "t03",
+            "side": "A",
+            "text": "周五上午九点一刻上课",
+            "predictions": {
+              "arc": "周五上午九点一刻上课",
+              "shuffle": "一一一一一二一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点一刻上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0274b29d4b3824fe553213c3ec7a43c022ee9f1fe0f651d6afa146973560a39b",
+            "pair": "t03",
+            "side": "B",
+            "text": "周五上午九点半上课",
+            "predictions": {
+              "arc": "周五上午九点半上课",
+              "shuffle": "一一一一一二一一一一一十一一九一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点半上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "4cacf4990ac59945ce47ad1c745aab88a2a4c7ae95ae147e3c412662223c3f75",
+            "pair": "t04",
+            "side": "A",
+            "text": "周日上午七点接站",
+            "predictions": {
+              "arc": "周日上午七点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午七点接站"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "17974714bc451e18312a7d7951b35c69e09d9d9890949cc4801939b4ebf1f1c5",
+            "pair": "t04",
+            "side": "B",
+            "text": "周日上午十点接站",
+            "predictions": {
+              "arc": "周日上午十点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午十点接站"
+            },
+            "bridged": []
+          }
+        ]
+      }
+    },
+    "matched-v1": {
+      "dev": {
+        "summary": {
+          "arc": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 12,
+            "exact_pairs": 0,
+            "pairs": 6,
+            "edits": 452,
+            "chars": 83
+          },
+          "bridge": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          }
+        },
+        "trials": [
+          {
+            "sha256": "9910b773e26afcdd7d0dbd4107df425d8b1404d09db0171c5271b1c5d67911f0",
+            "pair": "c01",
+            "side": "A",
+            "text": "把周三下午三点的会议改到下午五点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午五点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9fc439bb2e1a532cf4815c2e9754e12d6d9d54ec9b7037c7c0ed663ff90607ca",
+            "pair": "c01",
+            "side": "B",
+            "text": "把周三下午三点的会议改到下午六点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午六点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午六点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e54e96fbac41b6341d437a1a8c34b4b24a92235f8375a9515e6af09b6f083576",
+            "pair": "d01",
+            "side": "A",
+            "text": "在东门见面",
+            "predictions": {
+              "arc": "在东门见面",
+              "shuffle": "八一八一一一一一一一一七十一一一一一一一一一一",
+              "bridge": "在东门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "690d630a9a67cb976c7762a0ca103cd9b79d7a275599cf4bfb167c14826dcd44",
+            "pair": "d01",
+            "side": "B",
+            "text": "在西门见面",
+            "predictions": {
+              "arc": "在西门见面",
+              "shuffle": "一一一一一一一一一一一一一一一一十一一一一一一一一一一",
+              "bridge": "在西门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "382a888edc31114481c7a363ce6bc5589f83d80673dd302908bde94d8ec8ee55",
+            "pair": "n01",
+            "side": "A",
+            "text": "请开灯",
+            "predictions": {
+              "arc": "请开灯",
+              "shuffle": "一一一一一一二一一一一一一一一一一一一",
+              "bridge": "请开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "ab9321623e0c3dbd66313689e8caa26127146b9193dbd609247008d0e1de7c70",
+            "pair": "n01",
+            "side": "B",
+            "text": "请别开灯",
+            "predictions": {
+              "arc": "请别开灯",
+              "shuffle": "一一一二一一一一一一一一八一一一一一一一一一一一一",
+              "bridge": "请别开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "71277aa242c9810590861b55ca6d51e84c1f0f8b82386aa788feb1bcb0cff526",
+            "pair": "p01",
+            "side": "A",
+            "text": "去图书馆集合",
+            "predictions": {
+              "arc": "去图书馆集合",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一一一一一一一一一一一一十一一一一一一一",
+              "bridge": "去图书馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b2e01d07bc438b2456b03c2aeb236d7b44d225d6b3e49615e8f8546d22c9692f",
+            "pair": "p01",
+            "side": "B",
+            "text": "去体育馆集合",
+            "predictions": {
+              "arc": "去体育馆集合",
+              "shuffle": "二一一一九一一一一一八一一一一一一一八一一八一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "去体育馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "db95565ea37cf5259b899664eb4d0caf22c2cc3b834e4b6924c04441795a18a3",
+            "pair": "q01",
+            "side": "A",
+            "text": "打印十二份",
+            "predictions": {
+              "arc": "打印十二份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印十二份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "d8c435e0a80a475b3085799a737940147faedf3b29a4cab9c71b42a04c1975be",
+            "pair": "q01",
+            "side": "B",
+            "text": "打印二十份",
+            "predictions": {
+              "arc": "打印二十份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印二十份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "cf46a78162a9026b28c766237b03a6d40b5f7928eeab2780d6efc2513b13b1b6",
+            "pair": "t01",
+            "side": "A",
+            "text": "下午三点开会",
+            "predictions": {
+              "arc": "下午三点开会",
+              "shuffle": "一一一十一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "下午三点开会"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e32ef12d5a96e46aab347846137d7d7277c23194e065d8932fe1e89cbcef525f",
+            "pair": "t01",
+            "side": "B",
+            "text": "下午四点开会",
+            "predictions": {
+              "arc": "下午四点开会",
+              "shuffle": "一一一十一八一一一一一一一二一一一一一一一一一一一一一一",
+              "bridge": "下午四点开会"
+            },
+            "bridged": []
+          }
+        ]
+      },
+      "test": {
+        "summary": {
+          "arc": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 36,
+            "exact_pairs": 0,
+            "pairs": 18,
+            "edits": 1598,
+            "chars": 264
+          },
+          "bridge": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          }
+        },
+        "trials": [
+          {
+            "sha256": "1ca54bd16c6911bf32edd30670a8e65ffd2ec0a2062ad1812d01b252ec4e96e9",
+            "pair": "c02",
+            "side": "A",
+            "text": "上课时间从下午两点改到下午三点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午三点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午三点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "c3566c75dc1b6dac5c2f5064eff75382cbb24ec97d471cf6a75b4dc42be0317e",
+            "pair": "c02",
+            "side": "B",
+            "text": "上课时间从下午两点改到下午五点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午五点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "28bc3e6460b958abd6fc1a6bc8b3e6b006139641dfaccfee370dd9c8ac072afe",
+            "pair": "c03",
+            "side": "A",
+            "text": "出发时间从上午十点改到上午八点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午八点",
+              "shuffle": "一一一一一一八一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午八点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "df7fbad033823fad5e61d310af983b921d0cc49d9990a710b0a61f41d848076d",
+            "pair": "c03",
+            "side": "B",
+            "text": "出发时间从上午十点改到上午九点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午九点",
+              "shuffle": "一一一一一一八一一一一一一一八一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "45cfb00a32921cbf99668590c9b56e983b67ba003aae88ef5fa839a58f7e1dbe",
+            "pair": "c04",
+            "side": "A",
+            "text": "把周二晚上八点的演出改到晚上七点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上七点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上七点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "1cf711ba2c48d559da8a4344664fba126fcc855cf1d78d25acc46c97890082d9",
+            "pair": "c04",
+            "side": "B",
+            "text": "把周二晚上八点的演出改到晚上九点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上九点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "dd7fd2f35091a138ffe76c3e09198b75eed726386ca54e460e251883f1b8c782",
+            "pair": "d02",
+            "side": "A",
+            "text": "到路口向左转",
+            "predictions": {
+              "arc": "到路口向左转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向左转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3ffc40032f0d0ee3226eadd2e692046ae9c240891daaf8f6ba310b7863478a73",
+            "pair": "d02",
+            "side": "B",
+            "text": "到路口向右转",
+            "predictions": {
+              "arc": "到路口向右转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向右转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "d9700f8b9d6245e7fa19623985941eb28641ee2278eddeae65ace6565d930106",
+            "pair": "d03",
+            "side": "A",
+            "text": "把箱子往上搬",
+            "predictions": {
+              "arc": "把箱子往上搬",
+              "shuffle": "一一一一门一一一八十二十一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往上搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a7dcbf7af8b941a5b9e348b6a19142dbc1c0d8d4f0314fb076160aea2443ce5f",
+            "pair": "d03",
+            "side": "B",
+            "text": "把箱子往下搬",
+            "predictions": {
+              "arc": "把箱子往下搬",
+              "shuffle": "一一一一门一一一八十二一一一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往下搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "075e7c905f49e13ca26237ee7d2c0f56c9ae9f48ce8f8123612d936e9fc4a9c5",
+            "pair": "d04",
+            "side": "A",
+            "text": "沿河向南走",
+            "predictions": {
+              "arc": "沿河向南走",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一八一十一一一一一一一一一一一一一",
+              "bridge": "沿河向南走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "59c3e70704d5d206c6cf07cbfb0a46354d6a9f06b06c397f2cd11669b13ce211",
+            "pair": "d04",
+            "side": "B",
+            "text": "沿河向北走",
+            "predictions": {
+              "arc": "沿河向北走",
+              "shuffle": "一一一一一一一一一一一一一一一一一一十一一一八一一一一一一一一一",
+              "bridge": "沿河向北走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "7ec759d3c11f8075753ca73c3962a6de84bcb83acab9df73f5bfebe659e0e84f",
+            "pair": "n02",
+            "side": "A",
+            "text": "请不要关窗",
+            "predictions": {
+              "arc": "请不要关窗",
+              "shuffle": "一一一一一一一八一一二一一八一一一一一十一一一一一一二一一一一一一一一一",
+              "bridge": "请不要关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "70419221dddf98f9398d9795f81e4585bd0473d985fddc1ca43223dbb7486998",
+            "pair": "n02",
+            "side": "B",
+            "text": "请关窗",
+            "predictions": {
+              "arc": "请关窗",
+              "shuffle": "一一一二一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "请关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "479389ee2f10f5cbe52643e9d47b3a388b5ec6341f06a2ce4f26407959b02ced",
+            "pair": "n03",
+            "side": "A",
+            "text": "现在出发",
+            "predictions": {
+              "arc": "现在出发",
+              "shuffle": "一一一一一一九一一十十一九一一一一一一一",
+              "bridge": "现在出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b1b0c1fb44b45694c5ec14101e5088fd3d16faa8754ded25bb55c0bbf2303d60",
+            "pair": "n03",
+            "side": "B",
+            "text": "现在别出发",
+            "predictions": {
+              "arc": "现在别出发",
+              "shuffle": "一一一十一一一一一一十一一一一一一一一一一一一一一一一一一",
+              "bridge": "现在别出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "c6cc4f0441f86dae6ec56f3323a3ac49ab7847d76f41aeccf27713891871899e",
+            "pair": "n04",
+            "side": "A",
+            "text": "请别带伞",
+            "predictions": {
+              "arc": "请别带伞",
+              "shuffle": "一一一一一一一一十一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "请别带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "05fa9f6377fd8c6848487a41b0ec2cdc487121ecbd74237c91a423df5ccf9233",
+            "pair": "n04",
+            "side": "B",
+            "text": "请带伞",
+            "predictions": {
+              "arc": "请带伞",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一",
+              "bridge": "请带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a2550ffb8c91a76ac2fbff118f04c99adec97f6fbac4e109fb61a8c305b15464",
+            "pair": "p02",
+            "side": "A",
+            "text": "在车站等我",
+            "predictions": {
+              "arc": "在车站等我",
+              "shuffle": "一一一一一一八一一一一一一八一一一一十一八一一一一一二一一一一一一一",
+              "bridge": "在车站等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "1acc4721763338c6a7cd74c702771b749a0a6fd2fc22e72a6a682451ce609cda",
+            "pair": "p02",
+            "side": "B",
+            "text": "在机场等我",
+            "predictions": {
+              "arc": "在机场等我",
+              "shuffle": "一一一一一一九一一一一一一一一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "在机场等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "eacda50b9c027c4918b188319e16faff926a7fff48f80965f350f8a1d370156a",
+            "pair": "p03",
+            "side": "A",
+            "text": "把包送到前台",
+            "predictions": {
+              "arc": "把包送到前台",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到前台"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "187c52a88e8615dc7ee74b8ab8fc6a69e603c60b70509e7a9eb32c53e41fea0b",
+            "pair": "p03",
+            "side": "B",
+            "text": "把包送到门卫室",
+            "predictions": {
+              "arc": "把包送到门卫室",
+              "shuffle": "一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到门卫室"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "f390ca134987d45391ad315baf04fdb64051cedd18f7fa4db9508819a8b96bc1",
+            "pair": "p04",
+            "side": "A",
+            "text": "周六去公园拍照",
+            "predictions": {
+              "arc": "周六去公园拍照",
+              "shuffle": "门一一二一一一一一十一一一一一一一一一一一九一一一八一一一一一一一一九一一一一一一一",
+              "bridge": "周六去公园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "ccd7060e5bf5130596954ea4110f82cd77cd911887612e5b9f0e8573f498c029",
+            "pair": "p04",
+            "side": "B",
+            "text": "周六去校园拍照",
+            "predictions": {
+              "arc": "周六去校园拍照",
+              "shuffle": "一一一一门一一一一一一一一一一一一一一一一一一一一一一九一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周六去校园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "4766b86214f07159f57fc9be813020fc426e765332ee1a94113c3c356469d42a",
+            "pair": "q02",
+            "side": "A",
+            "text": "预订三张车票",
+            "predictions": {
+              "arc": "预订三张车票",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一",
+              "bridge": "预订三张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b4a164577d70f56758da466d545199936aa449593b14ab408b5666b6f68196eb",
+            "pair": "q02",
+            "side": "B",
+            "text": "预订四张车票",
+            "predictions": {
+              "arc": "预订四张车票",
+              "shuffle": "一一一一一一八一一一一一一一二一一一一一八一一一一一一九九一一一一一一一",
+              "bridge": "预订四张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "4adcfaae128ce0c0eb2ad9be91ba008c974fbf5e19808b10e5bc3dfb404619ba",
+            "pair": "q03",
+            "side": "A",
+            "text": "买十五瓶水",
+            "predictions": {
+              "arc": "买十五瓶水",
+              "shuffle": "一一一一一一一一一一一一九八一一一一一一一一一一",
+              "bridge": "买十五瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a9b9063b72ae6f17b9c8a067299b33215e31b26e0275467dfe045a9ee74d0bcf",
+            "pair": "q03",
+            "side": "B",
+            "text": "买五十瓶水",
+            "predictions": {
+              "arc": "买五十瓶水",
+              "shuffle": "一一一一一一一一一一一一八八一一一一一一一一一一",
+              "bridge": "买五十瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "f0d7def2f9ff75eaadaed38c121141e5c14c0f6fb88939a8013ef4863f5ffcb7",
+            "pair": "q04",
+            "side": "A",
+            "text": "借两本书",
+            "predictions": {
+              "arc": "借两本书",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一",
+              "bridge": "借两本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0429cb7f980ffeaba38663ca687e91e2ec5fd40ca73ff6fb06da1893269789fc",
+            "pair": "q04",
+            "side": "B",
+            "text": "借六本书",
+            "predictions": {
+              "arc": "借六本书",
+              "shuffle": "一十一九一一一八一一一一一一一一一一一一",
+              "bridge": "借六本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "2cd52295a3a2428303c8c01bbf670df0e18967bff09d2fa8dd2390a2e50b1728",
+            "pair": "t02",
+            "side": "A",
+            "text": "早上八点出发",
+            "predictions": {
+              "arc": "早上八点出发",
+              "shuffle": "一一一一一一一一一一一十一一一一一一一一一一一一一一一一一",
+              "bridge": "早上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "f0b5e73b5b45274440058227416fafbaab8bb27cc3ac78384eb96dcc38bafe81",
+            "pair": "t02",
+            "side": "B",
+            "text": "晚上八点出发",
+            "predictions": {
+              "arc": "晚上八点出发",
+              "shuffle": "一一一一一一一二一八一一二十一一一一一一一一一一一一一一一一一",
+              "bridge": "晚上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "d177885bd4d4d66e2c9db4b1c55440e7187c181ee0c9acd62f6a84d121ab8060",
+            "pair": "t03",
+            "side": "A",
+            "text": "周五上午九点一刻上课",
+            "predictions": {
+              "arc": "周五上午九点一刻上课",
+              "shuffle": "一一一一一二一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点一刻上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "591544bad0551ba7987c8b6e03b56fc6aa2c3334fc6a9a0c304f624c43f84df6",
+            "pair": "t03",
+            "side": "B",
+            "text": "周五上午九点半上课",
+            "predictions": {
+              "arc": "周五上午九点半上课",
+              "shuffle": "一一一一一二一一一一一十一一九一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点半上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "2ddf3647a2c4f9a04ab9f194193302ab21fff1bc130cf87dedea645c870ab879",
+            "pair": "t04",
+            "side": "A",
+            "text": "周日上午七点接站",
+            "predictions": {
+              "arc": "周日上午七点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午七点接站"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "693a1907898a74fb12b645dc32c672fb021f9d144e96cf42e5015927d89e9a77",
+            "pair": "t04",
+            "side": "B",
+            "text": "周日上午十点接站",
+            "predictions": {
+              "arc": "周日上午十点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午十点接站"
+            },
+            "bridged": []
+          }
+        ]
+      }
+    },
+    "kinematic-v1": {
+      "dev": {
+        "summary": {
+          "arc": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 12,
+            "exact_pairs": 0,
+            "pairs": 6,
+            "edits": 453,
+            "chars": 83
+          },
+          "bridge": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          }
+        },
+        "trials": [
+          {
+            "sha256": "d35486c92b9a2c589eccda885a83b713a8b084c2856c6b11682afac4203c603b",
+            "pair": "c01",
+            "side": "A",
+            "text": "把周三下午三点的会议改到下午五点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午五点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3d750ce45e967e328dea13e53dc283199b47c5040d39e53afa519c2c7089e27a",
+            "pair": "c01",
+            "side": "B",
+            "text": "把周三下午三点的会议改到下午六点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午六点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午六点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9832198d619587068a64b0859a6744157a9de7043cb8522e6aed508db2188621",
+            "pair": "d01",
+            "side": "A",
+            "text": "在东门见面",
+            "predictions": {
+              "arc": "在东门见面",
+              "shuffle": "八一八一一一一一一一一七十一一一一一一一一一一",
+              "bridge": "在东门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "1fd132661deda75a455f70be17052c3ca2ddc7226270148c673902f068a5dd1d",
+            "pair": "d01",
+            "side": "B",
+            "text": "在西门见面",
+            "predictions": {
+              "arc": "在西门见面",
+              "shuffle": "一一一一一一一一一一一一一一一一十一一一一一一一一一一",
+              "bridge": "在西门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "93102810f4d51d3a5ed4496196b9c8aab9b018a8fc8b1ded27e008e4ad8aa9ce",
+            "pair": "n01",
+            "side": "A",
+            "text": "请开灯",
+            "predictions": {
+              "arc": "请开灯",
+              "shuffle": "一一一一一一二一一一一一一一一一一一一",
+              "bridge": "请开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "93bf29182dc6a445e977f6bfbcdafafba11860fe1ca13eab193a2751a4b1440a",
+            "pair": "n01",
+            "side": "B",
+            "text": "请别开灯",
+            "predictions": {
+              "arc": "请别开灯",
+              "shuffle": "一一一二一一一一一一一一八一一一一一一一一一一一一",
+              "bridge": "请别开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e3ab3e584c2a610146b2e494ad3b75b380c6fec879c5a196325ba1909553e69b",
+            "pair": "p01",
+            "side": "A",
+            "text": "去图书馆集合",
+            "predictions": {
+              "arc": "去图书馆集合",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一一一一一一一一一一一一十一一一一一一一",
+              "bridge": "去图书馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "672d9eff4edb25d55016f0e5f0be354b18a8da11f27ac413c7ae6a4e8795bd71",
+            "pair": "p01",
+            "side": "B",
+            "text": "去体育馆集合",
+            "predictions": {
+              "arc": "去体育馆集合",
+              "shuffle": "二一一一九一一一一一一一一一一一一一一八一一八一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "去体育馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b7690b56e30c894d426af6a15246b2fb024ef23c5faeaebb2fd2a07cd0cfefac",
+            "pair": "q01",
+            "side": "A",
+            "text": "打印十二份",
+            "predictions": {
+              "arc": "打印十二份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印十二份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b71d1dc45045b795a3c02c103c563fbac5533518f890435d82a2fc02b28b0fe8",
+            "pair": "q01",
+            "side": "B",
+            "text": "打印二十份",
+            "predictions": {
+              "arc": "打印二十份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印二十份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "66a6d569c431e2ddc8798311a6e6611ca2906ce2e97446b2316583bf520930eb",
+            "pair": "t01",
+            "side": "A",
+            "text": "下午三点开会",
+            "predictions": {
+              "arc": "下午三点开会",
+              "shuffle": "一一一十一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "下午三点开会"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "5568cf2353a04dbd2691635825c66a7e13cc83a9cee1c14298fd8a429f15422b",
+            "pair": "t01",
+            "side": "B",
+            "text": "下午四点开会",
+            "predictions": {
+              "arc": "下午四点开会",
+              "shuffle": "一一一十一八一一一一一一一二一一一一一一一一一一一一一一",
+              "bridge": "下午四点开会"
+            },
+            "bridged": []
+          }
+        ]
+      },
+      "test": {
+        "summary": {
+          "arc": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 36,
+            "exact_pairs": 0,
+            "pairs": 18,
+            "edits": 1600,
+            "chars": 264
+          },
+          "bridge": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          }
+        },
+        "trials": [
+          {
+            "sha256": "d2dce922bbe5305dedccb3c0cd97b9220aca7e03b034392463e293b09135860d",
+            "pair": "c02",
+            "side": "A",
+            "text": "上课时间从下午两点改到下午三点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午三点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午三点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9e23888fde3b4e6c75d30f7faa249629f7e6a1300115bd750f4f1b6eab680878",
+            "pair": "c02",
+            "side": "B",
+            "text": "上课时间从下午两点改到下午五点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午五点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e7ae3ca6f20a41f67d551e320df7af58da6b9b4170753cfb8f9e88ae3ed33511",
+            "pair": "c03",
+            "side": "A",
+            "text": "出发时间从上午十点改到上午八点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午八点",
+              "shuffle": "一一一一一一八一一一一一一一八一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午八点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "c5176abe45fa48b83eb1361beba182eb5c31d254ed65adde8fd441c408a87c5b",
+            "pair": "c03",
+            "side": "B",
+            "text": "出发时间从上午十点改到上午九点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午九点",
+              "shuffle": "一一一一一一八一一一一一一一八一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "bb4042f3dfd798260691dbf023065c6862763472181d8997d0dd600c26aa5e21",
+            "pair": "c04",
+            "side": "A",
+            "text": "把周二晚上八点的演出改到晚上七点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上七点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上七点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "680152e6b99b5deb61c96b63e284e9afdad2286fa6f450ddef9d9cb0246c075b",
+            "pair": "c04",
+            "side": "B",
+            "text": "把周二晚上八点的演出改到晚上九点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上九点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a5d30a22e5eb1957e5ca587a43e494d57d10c39ea58cc7af66316247cde600fc",
+            "pair": "d02",
+            "side": "A",
+            "text": "到路口向左转",
+            "predictions": {
+              "arc": "到路口向左转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向左转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e467ea502486a267a35c1c6a8ae2f9057c7198789bd1f378a29d36376f722f50",
+            "pair": "d02",
+            "side": "B",
+            "text": "到路口向右转",
+            "predictions": {
+              "arc": "到路口向右转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向右转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "93703ea8a9903580be09d68c4e283d5bffe112df884ad491c535284d0ceb3fe0",
+            "pair": "d03",
+            "side": "A",
+            "text": "把箱子往上搬",
+            "predictions": {
+              "arc": "把箱子往上搬",
+              "shuffle": "一一一一门一一一八十二十一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往上搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9b14d38e3d81dbd19fb970d2380bdfe8d76dd9bd225d1b821602074d02775cf1",
+            "pair": "d03",
+            "side": "B",
+            "text": "把箱子往下搬",
+            "predictions": {
+              "arc": "把箱子往下搬",
+              "shuffle": "一一一一门一一一八十二一一一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往下搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "1e66ed8ac3e5ab528cf1e1c9e0440e65b1b52537ca55e00f8a9cd3ba0faeb701",
+            "pair": "d04",
+            "side": "A",
+            "text": "沿河向南走",
+            "predictions": {
+              "arc": "沿河向南走",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一八一十一一一一一一一一一一一一一",
+              "bridge": "沿河向南走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "97abbd7cd888550fde34d7bd03a0c62769aa00435b50249634b61907d61f9c71",
+            "pair": "d04",
+            "side": "B",
+            "text": "沿河向北走",
+            "predictions": {
+              "arc": "沿河向北走",
+              "shuffle": "一一一一一一一九一一一一一一一一一十一一一九一一一一一一一一一",
+              "bridge": "沿河向北走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0ce4713d3827d6cf4ffb0fd153500db8f913d370214969ea46b9941af74e1801",
+            "pair": "n02",
+            "side": "A",
+            "text": "请不要关窗",
+            "predictions": {
+              "arc": "请不要关窗",
+              "shuffle": "一一一一一一一一一一一二一一八一一一一一十一一一一一一二一一一一一一一一一",
+              "bridge": "请不要关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e570c62d4a67dc4cf2f77b1acb55e9de553b9187431536332ec19b161510f22c",
+            "pair": "n02",
+            "side": "B",
+            "text": "请关窗",
+            "predictions": {
+              "arc": "请关窗",
+              "shuffle": "一一一二一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "请关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b0ddc1df61680b3408de7a38b0c19633ceff15c46f3fbb36b88106e9e1edcf89",
+            "pair": "n03",
+            "side": "A",
+            "text": "现在出发",
+            "predictions": {
+              "arc": "现在出发",
+              "shuffle": "一一一一一一九一一十十一九一一一一一一一",
+              "bridge": "现在出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "500c12b1fe5e84d4bd9d95812ef3ddbd4b23696752cb6a7f6966af61b38774dd",
+            "pair": "n03",
+            "side": "B",
+            "text": "现在别出发",
+            "predictions": {
+              "arc": "现在别出发",
+              "shuffle": "一一一十一一一一一一十一一一一一一一一一一一一一一一一一一",
+              "bridge": "现在别出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "adb3d217111ef11e106969be1d97d5a8293b958d0e1148aaf35a7794d4d2725e",
+            "pair": "n04",
+            "side": "A",
+            "text": "请别带伞",
+            "predictions": {
+              "arc": "请别带伞",
+              "shuffle": "一一一一一一一一十一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "请别带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "584e80e67396b303b4f87c229fd557061b380c43ed665b251970beed8f6f067d",
+            "pair": "n04",
+            "side": "B",
+            "text": "请带伞",
+            "predictions": {
+              "arc": "请带伞",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一",
+              "bridge": "请带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a186f2767490d921a84d432fa6748a89b2eec96eeb2e6f01ec2a799e8973fbb4",
+            "pair": "p02",
+            "side": "A",
+            "text": "在车站等我",
+            "predictions": {
+              "arc": "在车站等我",
+              "shuffle": "一一一一一一九一一一一一一八一一一一十一八一一一一一二一一一一一一一",
+              "bridge": "在车站等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "ad089b8aee713d0e81eeabcebaa76c881b5e8ec26f7500f57c58a9ff127b4539",
+            "pair": "p02",
+            "side": "B",
+            "text": "在机场等我",
+            "predictions": {
+              "arc": "在机场等我",
+              "shuffle": "一一一一一一九一一一一一一一一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "在机场等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "18c9fd6e408299fed7b30a5616e567b7bbabe31b2dc41d8c9b9524cd08e635c0",
+            "pair": "p03",
+            "side": "A",
+            "text": "把包送到前台",
+            "predictions": {
+              "arc": "把包送到前台",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到前台"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "2caeed29429789ba53644b0fbeb026088fe12f6e0bf531527f5c5d627a205a12",
+            "pair": "p03",
+            "side": "B",
+            "text": "把包送到门卫室",
+            "predictions": {
+              "arc": "把包送到门卫室",
+              "shuffle": "一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到门卫室"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "5507e893ab444b7c10bd4fe3c01b43d656bec8e82b1f3fcfb54969e1ccce6a23",
+            "pair": "p04",
+            "side": "A",
+            "text": "周六去公园拍照",
+            "predictions": {
+              "arc": "周六去公园拍照",
+              "shuffle": "门一一二一一一一一十一一一一一一一一一一一九一一一八一一一一一一一一九一一一一一一一",
+              "bridge": "周六去公园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "08cc5f9fe392d2a364d81b4fa1785f0befc775a885ac80798ceb098e0cb1faa9",
+            "pair": "p04",
+            "side": "B",
+            "text": "周六去校园拍照",
+            "predictions": {
+              "arc": "周六去校园拍照",
+              "shuffle": "一一一一门一一一一一一一一一一一一一一一一一一一一一一九一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周六去校园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "10673869bab25f895c23bc0304ee0d5ccca2d53f71a59690eb7c0f2cc7373534",
+            "pair": "q02",
+            "side": "A",
+            "text": "预订三张车票",
+            "predictions": {
+              "arc": "预订三张车票",
+              "shuffle": "一一一一一一一一一一一一一一八一一一一八一一一一一一一一一一一一一一一一一",
+              "bridge": "预订三张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "c7e155b68a327dfbee186a8d13e3fc457974fd687d30a076c45b4745c9ff4632",
+            "pair": "q02",
+            "side": "B",
+            "text": "预订四张车票",
+            "predictions": {
+              "arc": "预订四张车票",
+              "shuffle": "一一一一一一一一一一一一一一一二一一一一一八一一一一一一九九一一一一一一一",
+              "bridge": "预订四张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9e9e18cc91eca9206be0e08da20a319a3b960d701c09dddd3a68e7f1df9cc296",
+            "pair": "q03",
+            "side": "A",
+            "text": "买十五瓶水",
+            "predictions": {
+              "arc": "买十五瓶水",
+              "shuffle": "一一一一一一一一一一一一九八一一一一一一一一一一",
+              "bridge": "买十五瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "5ddb191eccfe321fef77b5123f083922679bed049cfc4d8150766266ea438572",
+            "pair": "q03",
+            "side": "B",
+            "text": "买五十瓶水",
+            "predictions": {
+              "arc": "买五十瓶水",
+              "shuffle": "一一一一一一一一一一一一八八一一一一一一一一一一",
+              "bridge": "买五十瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "97efc2befc6e11280b8ba925d73e87bcefc4511140d4c3543271411b5ef3011f",
+            "pair": "q04",
+            "side": "A",
+            "text": "借两本书",
+            "predictions": {
+              "arc": "借两本书",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一",
+              "bridge": "借两本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "4e9d8381e3b27ec550b94c3ab0f60e6dbab4e14341cbc5741e09945b8b03cf0a",
+            "pair": "q04",
+            "side": "B",
+            "text": "借六本书",
+            "predictions": {
+              "arc": "借六本书",
+              "shuffle": "一十一九一一一八一一一一一一一一一一一一",
+              "bridge": "借六本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "fec95b03259905d07aad392ae51192ba54fbc88c2b55acb0f5a5602d5a571921",
+            "pair": "t02",
+            "side": "A",
+            "text": "早上八点出发",
+            "predictions": {
+              "arc": "早上八点出发",
+              "shuffle": "一一一一一一一一一一一十一一一一一一一一一一一一一一一一一",
+              "bridge": "早上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "46b733ffe15331dc8403b13c91c8ccbd6d241366b719246338105992da9c84d0",
+            "pair": "t02",
+            "side": "B",
+            "text": "晚上八点出发",
+            "predictions": {
+              "arc": "晚上八点出发",
+              "shuffle": "一一一一一一一二一八一一二十一一一一一一一一一一一一一一一一一",
+              "bridge": "晚上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "55ab003a29eec6cc1b47c81e0fbe8876cc50797b9b2f120b645d0cc313f8b484",
+            "pair": "t03",
+            "side": "A",
+            "text": "周五上午九点一刻上课",
+            "predictions": {
+              "arc": "周五上午九点一刻上课",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点一刻上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "6858e1ff2da24be074e62fb5bb1d42bc6cc50cfa8379fe796802dd90950583a9",
+            "pair": "t03",
+            "side": "B",
+            "text": "周五上午九点半上课",
+            "predictions": {
+              "arc": "周五上午九点半上课",
+              "shuffle": "一一一一一一一一一一一一十一一九一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点半上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "42b5037d44094d14bc9802ee032fce6f2ae349663d1d2ff08206a572d2ed43f8",
+            "pair": "t04",
+            "side": "A",
+            "text": "周日上午七点接站",
+            "predictions": {
+              "arc": "周日上午七点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午七点接站"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "4e5ab288e63e18341b18fe655d8f51f3bb538e55e5f52bbe1f4637c63925dd3e",
+            "pair": "t04",
+            "side": "B",
+            "text": "周日上午十点接站",
+            "predictions": {
+              "arc": "周日上午十点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午十点接站"
+            },
+            "bridged": []
+          }
+        ]
+      }
+    },
+    "kinematic-matched-v1": {
+      "dev": {
+        "summary": {
+          "arc": {
+            "exact": 11,
+            "n": 12,
+            "exact_pairs": 5,
+            "pairs": 6,
+            "edits": 3,
+            "chars": 83
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 12,
+            "exact_pairs": 0,
+            "pairs": 6,
+            "edits": 455,
+            "chars": 83
+          },
+          "bridge": {
+            "exact": 12,
+            "n": 12,
+            "exact_pairs": 6,
+            "pairs": 6,
+            "edits": 0,
+            "chars": 83
+          }
+        },
+        "trials": [
+          {
+            "sha256": "b7d2fcdcc7888ed572e61f2e923bb1ebac396074c3a7a1ae9095773cb0599979",
+            "pair": "c01",
+            "side": "A",
+            "text": "把周三下午三点的会议改到下午五点",
+            "predictions": {
+              "arc": "把周三下午三点的会议改到下午五点",
+              "shuffle": "一一一八一一一一一一一一八一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一",
+              "bridge": "把周三下午三点的会议改到下午五点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "33efe1a099a2e1ec34989aa533e887f56e26e81c1c4a600d6267c08fc2f152f0",
+            "pair": "c01",
+            "side": "B",
+            "text": "把周三下午三点的会议改到下午六点",
+            "predictions": {
+              "arc": "把周二一一下午三点的会议改到下午六点",
+              "shuffle": "一一一一一一一一一一一八一十一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一十一一一",
+              "bridge": "把周三下午三点的会议改到下午六点"
+            },
+            "bridged": [
+              251
+            ]
+          },
+          {
+            "sha256": "2543a7ba1eac09d87e7e80d4f272d5fadca49b008e4ce2dd13e5e6ba735f2c16",
+            "pair": "d01",
+            "side": "A",
+            "text": "在东门见面",
+            "predictions": {
+              "arc": "在东门见面",
+              "shuffle": "八一八一一一一一一一一七十一一一一一一一一一一",
+              "bridge": "在东门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "68bd019b8418d14af42e2b12a50f66857d4245bd5e644ffb7d04745dd33a6f29",
+            "pair": "d01",
+            "side": "B",
+            "text": "在西门见面",
+            "predictions": {
+              "arc": "在西门见面",
+              "shuffle": "一一一一一一一一一一一一一一一一十一一一一一一一一一一",
+              "bridge": "在西门见面"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "975bc33881f3bceb4571e06a8d2a3bf432597af0d1ba4512cfd0e882698dc430",
+            "pair": "n01",
+            "side": "A",
+            "text": "请开灯",
+            "predictions": {
+              "arc": "请开灯",
+              "shuffle": "一一一一一一二一一一一一一一一一一一一",
+              "bridge": "请开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3d4a03a72276fd61f63f933e27eb22581d24a02617a2a63a8447f057a887921a",
+            "pair": "n01",
+            "side": "B",
+            "text": "请别开灯",
+            "predictions": {
+              "arc": "请别开灯",
+              "shuffle": "一一一二一一一一一一一一八一一一一一一一一一一一一",
+              "bridge": "请别开灯"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "999cf857449b550f7f7781f6850afa988d0bedb47953acb0ad915de0336d75c7",
+            "pair": "p01",
+            "side": "A",
+            "text": "去图书馆集合",
+            "predictions": {
+              "arc": "去图书馆集合",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一一一一一一一一一一一一十一一一一一一一",
+              "bridge": "去图书馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "38d42fbbf8c7b1480f0ac852020bd57b80fdaffd0fd3159db7a5842e451322f8",
+            "pair": "p01",
+            "side": "B",
+            "text": "去体育馆集合",
+            "predictions": {
+              "arc": "去体育馆集合",
+              "shuffle": "二一一一九一一一一一一一一一一一一一一八一一八一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "去体育馆集合"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "282a0a3a1b79f723a1c7606e6005e8a8fd56cbd3c34de0d1f288504a0687997b",
+            "pair": "q01",
+            "side": "A",
+            "text": "打印十二份",
+            "predictions": {
+              "arc": "打印十二份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印十二份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "dae7549df7b2c20e08e90ae1835b3fc8005dc34ff91f330998dee5ce39298e66",
+            "pair": "q01",
+            "side": "B",
+            "text": "打印二十份",
+            "predictions": {
+              "arc": "打印二十份",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "打印二十份"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "604667a67559602746d942f5188e15fdf714203a33078fd5481a87a41c9d4c8d",
+            "pair": "t01",
+            "side": "A",
+            "text": "下午三点开会",
+            "predictions": {
+              "arc": "下午三点开会",
+              "shuffle": "一一一十一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "下午三点开会"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b44c0c8bda1e1b89d8951ed12d38ba17cf755ba11abe710773592188f221de20",
+            "pair": "t01",
+            "side": "B",
+            "text": "下午四点开会",
+            "predictions": {
+              "arc": "下午四点开会",
+              "shuffle": "一一一十一八一一一一一一一二一一一一一一一一一一一一一一",
+              "bridge": "下午四点开会"
+            },
+            "bridged": []
+          }
+        ]
+      },
+      "test": {
+        "summary": {
+          "arc": {
+            "exact": 35,
+            "n": 36,
+            "exact_pairs": 17,
+            "pairs": 18,
+            "edits": 1,
+            "chars": 264
+          },
+          "shuffle": {
+            "exact": 0,
+            "n": 36,
+            "exact_pairs": 0,
+            "pairs": 18,
+            "edits": 1598,
+            "chars": 264
+          },
+          "bridge": {
+            "exact": 36,
+            "n": 36,
+            "exact_pairs": 18,
+            "pairs": 18,
+            "edits": 0,
+            "chars": 264
+          }
+        },
+        "trials": [
+          {
+            "sha256": "60cb4bed37c076ac2c9aba36801a7075887bc6460a44b2d1313f6d1fef8ed8eb",
+            "pair": "c02",
+            "side": "A",
+            "text": "上课时间从下午两点改到下午三点",
+            "predictions": {
+              "arc": "上课时间从下午两点改到下午三点",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一二一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一八一一十一一一",
+              "bridge": "上课时间从下午两点改到下午三点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "343071604f9674e78e7b91abdf37476788b1581ac294b1ecc86fd980f19c1cfe",
+            "pair": "c02",
+            "side": "B",
+            "text": "上课时间从下午两点改到下午五点",
+            "predictions": {
+              "arc": "上课时间一从下午两点改到下午五点",
+              "shuffle": "一一一九一一二一一一一十一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "上课时间从下午两点改到下午五点"
+            },
+            "bridged": [
+              354
+            ]
+          },
+          {
+            "sha256": "e96b710d70faa69740495b754a0b253f69d695bada36a08d058c39e7875bcb03",
+            "pair": "c03",
+            "side": "A",
+            "text": "出发时间从上午十点改到上午八点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午八点",
+              "shuffle": "一一一一一一八一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午八点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3dbe2681481eba5657adbbd437ea3a93f14bb0c2399e9e5e084c9cf931bb93f0",
+            "pair": "c03",
+            "side": "B",
+            "text": "出发时间从上午十点改到上午九点",
+            "predictions": {
+              "arc": "出发时间从上午十点改到上午九点",
+              "shuffle": "一一一一一一八一一一一一一一八一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "出发时间从上午十点改到上午九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "1b8600c91002896ce8736b35a0419b065dfd30fa9020935458e9ede87ab2cbf7",
+            "pair": "c04",
+            "side": "A",
+            "text": "把周二晚上八点的演出改到晚上七点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上七点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上七点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "cd2117a7b6cdf4d114a28f8e6863c13c18af5d7819b7768a005d545e97ccc10c",
+            "pair": "c04",
+            "side": "B",
+            "text": "把周二晚上八点的演出改到晚上九点",
+            "predictions": {
+              "arc": "把周二晚上八点的演出改到晚上九点",
+              "shuffle": "一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一十一一一一一一一一一一八一一一",
+              "bridge": "把周二晚上八点的演出改到晚上九点"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a0622ad57b2eeab18ba03ceeee202c0b10e1c5c17c28a71502f93e600e645415",
+            "pair": "d02",
+            "side": "A",
+            "text": "到路口向左转",
+            "predictions": {
+              "arc": "到路口向左转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向左转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0e3c10e9851caaba5673a0b6f4f2d14fd7365abda8e0f47b5066ce9c37cd16b4",
+            "pair": "d02",
+            "side": "B",
+            "text": "到路口向右转",
+            "predictions": {
+              "arc": "到路口向右转",
+              "shuffle": "一一一一一一一一一一一一一一一二二一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "到路口向右转"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "d24187d9da42818fb9192ebb4c4d086f420352d54c8859461f4fbb4579fe7888",
+            "pair": "d03",
+            "side": "A",
+            "text": "把箱子往上搬",
+            "predictions": {
+              "arc": "把箱子往上搬",
+              "shuffle": "一一一一门一一一八十二十一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往上搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "6f5bb74e9cab8ac80f850e07dab54f207058a1b863c06b838fc49ea30fbfe414",
+            "pair": "d03",
+            "side": "B",
+            "text": "把箱子往下搬",
+            "predictions": {
+              "arc": "把箱子往下搬",
+              "shuffle": "一一一一门一一一八十二一一一一二一一一一一一一一二一一一八一一一一一一一一一一一一",
+              "bridge": "把箱子往下搬"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e18c5db9b094c0c213ff03d2d6f01480e18d5c981e8a5c4ed3fe50c82441732f",
+            "pair": "d04",
+            "side": "A",
+            "text": "沿河向南走",
+            "predictions": {
+              "arc": "沿河向南走",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一八一十一一一一一一一一一一一一一",
+              "bridge": "沿河向南走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "cd2dc1c1672c0341d8e2b9c8789aa20338cccf53ea75602466f0336a871a4d03",
+            "pair": "d04",
+            "side": "B",
+            "text": "沿河向北走",
+            "predictions": {
+              "arc": "沿河向北走",
+              "shuffle": "一一一一一一一一一一一一一一一一一一十一一一八一一一一一一一一一",
+              "bridge": "沿河向北走"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "14ace0b470270a5b2a0fe3b9cdf5f7f3e4c1818b99911f6679961b00122b123b",
+            "pair": "n02",
+            "side": "A",
+            "text": "请不要关窗",
+            "predictions": {
+              "arc": "请不要关窗",
+              "shuffle": "一一一一一一一八一一二一一八一一一一一十一一一一一一二一一一一一一一一一",
+              "bridge": "请不要关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "2eb6c0e67188372e76fb62598eb68590b6ff41e14866dffc241e50c2b6fe901d",
+            "pair": "n02",
+            "side": "B",
+            "text": "请关窗",
+            "predictions": {
+              "arc": "请关窗",
+              "shuffle": "一一一二一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "请关窗"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "21eda63d12def5627b6fd7fb56fc16d6442f645eb84431343cf2f5c2e06e420b",
+            "pair": "n03",
+            "side": "A",
+            "text": "现在出发",
+            "predictions": {
+              "arc": "现在出发",
+              "shuffle": "一一一一一一九一一十十一九一一一一一一一",
+              "bridge": "现在出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "03af67d5648a88159d2abdb6804398b8d4a4d27f56e926f57fa51f40f079772d",
+            "pair": "n03",
+            "side": "B",
+            "text": "现在别出发",
+            "predictions": {
+              "arc": "现在别出发",
+              "shuffle": "一一一十一一一一一一十一一一一一一一一一一一一一一一一一一",
+              "bridge": "现在别出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0fbce0582eabec53cd8461cac0766c6a5a75e1d61b9af83ce329795bf809b92d",
+            "pair": "n04",
+            "side": "A",
+            "text": "请别带伞",
+            "predictions": {
+              "arc": "请别带伞",
+              "shuffle": "一一一一一一一一十一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "请别带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "502a918c2094b3edddc96e4ee5b97e5317832440db721389eedb361fb0c4f526",
+            "pair": "n04",
+            "side": "B",
+            "text": "请带伞",
+            "predictions": {
+              "arc": "请带伞",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一",
+              "bridge": "请带伞"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "e70a45651d30f91dc11e18cccdfe8fcc3b091ba3881593cb04868ac67a4a51dc",
+            "pair": "p02",
+            "side": "A",
+            "text": "在车站等我",
+            "predictions": {
+              "arc": "在车站等我",
+              "shuffle": "一一一一一一九一一一一一一八一一一一十一八一一一一一二一一一一一一一",
+              "bridge": "在车站等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "fd415ac2f33d9b31ebae3f6f008063f3edce0c38878d82243cea54a228a8be46",
+            "pair": "p02",
+            "side": "B",
+            "text": "在机场等我",
+            "predictions": {
+              "arc": "在机场等我",
+              "shuffle": "一一一一一一九一一一一一一一一一一一一一八一一一一一一一一一一一一一一",
+              "bridge": "在机场等我"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "84b52edb09f8b0a3089be57509cf7d3af4cd9f6b6785eb06dc4b1cdc701573ec",
+            "pair": "p03",
+            "side": "A",
+            "text": "把包送到前台",
+            "predictions": {
+              "arc": "把包送到前台",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到前台"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9e9f33894ca95b168ffa38854dad5d7158fdb8f8b452e697b50518e6a0441c55",
+            "pair": "p03",
+            "side": "B",
+            "text": "把包送到门卫室",
+            "predictions": {
+              "arc": "把包送到门卫室",
+              "shuffle": "一一一一一一一一八一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "把包送到门卫室"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "1a033aecc59f559f9c98004e0069cb00de80b1287220f075960cfe329c883ede",
+            "pair": "p04",
+            "side": "A",
+            "text": "周六去公园拍照",
+            "predictions": {
+              "arc": "周六去公园拍照",
+              "shuffle": "门一一二一一一一一十一一一一一一一一一一一八一一一八一一一一一一一一九一一一一一一一",
+              "bridge": "周六去公园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "3b7c5c82ff2d97b3f07de7b31d2fee82dd5775ebc13a3fc14616ce386be7f4e3",
+            "pair": "p04",
+            "side": "B",
+            "text": "周六去校园拍照",
+            "predictions": {
+              "arc": "周六去校园拍照",
+              "shuffle": "一一一一门一一一一一一一一一一一一一一一一一一一一一一九一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周六去校园拍照"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "02794fc6ef5709d708153a20a548f99845b5e9a4a33b30f7790ed6f31c4b0242",
+            "pair": "q02",
+            "side": "A",
+            "text": "预订三张车票",
+            "predictions": {
+              "arc": "预订三张车票",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一八一一一一一一一一一一一一一一一一一",
+              "bridge": "预订三张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "7ead4c3403527d5da77f3ae60a4d8edf92f4fe03b66c816d47240f3c93af3836",
+            "pair": "q02",
+            "side": "B",
+            "text": "预订四张车票",
+            "predictions": {
+              "arc": "预订四张车票",
+              "shuffle": "一一一一一一八一一一一一一一一一一一一一一八一一一一一一九九一一一一一一一",
+              "bridge": "预订四张车票"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "157bff6dcba56adbf783b57c8acb84d5c5db83b04e7099facf25ca1d14409430",
+            "pair": "q03",
+            "side": "A",
+            "text": "买十五瓶水",
+            "predictions": {
+              "arc": "买十五瓶水",
+              "shuffle": "一一一一一一一一一一一一九八一一一一一一一一一一",
+              "bridge": "买十五瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b201d90b1cfea14351a3b6e6b573739014030cdbce9f456b76821292a0e3bdf6",
+            "pair": "q03",
+            "side": "B",
+            "text": "买五十瓶水",
+            "predictions": {
+              "arc": "买五十瓶水",
+              "shuffle": "一一一一一一一一一一一一八八一一一一一一一一一一",
+              "bridge": "买五十瓶水"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "b503207f26ceda8e169d272b2a3edd1af75b812c8ae8d9af261e357d7afe72e9",
+            "pair": "q04",
+            "side": "A",
+            "text": "借两本书",
+            "predictions": {
+              "arc": "借两本书",
+              "shuffle": "一一一一一一一一一一一一十一一一一一一一一一一一一",
+              "bridge": "借两本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9dddf3756fd6e246e81963c9458583d238f0ca7b2eb8a168013f8ccf47f1e037",
+            "pair": "q04",
+            "side": "B",
+            "text": "借六本书",
+            "predictions": {
+              "arc": "借六本书",
+              "shuffle": "一十一九一一一八一一一一一一一一一一一一",
+              "bridge": "借六本书"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "a172d0b708f6d67661dc08b6ee111d9ade0e350675959474bc79f15274af89ae",
+            "pair": "t02",
+            "side": "A",
+            "text": "早上八点出发",
+            "predictions": {
+              "arc": "早上八点出发",
+              "shuffle": "一一一一一一一一一一一十一一一一一一一一一一一一一一一一一",
+              "bridge": "早上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "9ad59b0b8373d91b02190b4c60f2f4f568da7826c8158831bde7c2662b018427",
+            "pair": "t02",
+            "side": "B",
+            "text": "晚上八点出发",
+            "predictions": {
+              "arc": "晚上八点出发",
+              "shuffle": "一一一一一一一二一八一一二十一一一一一一一一一一一一一一一一一",
+              "bridge": "晚上八点出发"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "7d59c99116d815216592b7d83d693c52583d5342a6468b8f9ea600d929ab7cd2",
+            "pair": "t03",
+            "side": "A",
+            "text": "周五上午九点一刻上课",
+            "predictions": {
+              "arc": "周五上午九点一刻上课",
+              "shuffle": "一一一一一二一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点一刻上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0f62d45b58965e8978e314c5d60edcb5f43ba40ffe22c3618018357f6b8a35b9",
+            "pair": "t03",
+            "side": "B",
+            "text": "周五上午九点半上课",
+            "predictions": {
+              "arc": "周五上午九点半上课",
+              "shuffle": "八一一一二一一一一一十一一九一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周五上午九点半上课"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "0dd6ada9ef70a18fa72ec9c5bb80554df9a63a81623c7fb5c1683ecf933830df",
+            "pair": "t04",
+            "side": "A",
+            "text": "周日上午七点接站",
+            "predictions": {
+              "arc": "周日上午七点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午七点接站"
+            },
+            "bridged": []
+          },
+          {
+            "sha256": "fc68b81d8deff05d34b706ac560dd0feae53b7719b046805f1868e308c95b910",
+            "pair": "t04",
+            "side": "B",
+            "text": "周日上午十点接站",
+            "predictions": {
+              "arc": "周日上午十点接站",
+              "shuffle": "一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一",
+              "bridge": "周日上午十点接站"
+            },
+            "bridged": []
+          }
+        ]
+      }
+    }
+  }
+}

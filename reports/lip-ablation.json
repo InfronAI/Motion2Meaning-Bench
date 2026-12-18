@@ -1,0 +1,997 @@
+{
+  "status": "post_hoc",
+  "predictions": {
+    "fb95a6c8a84d5c9c42581eed6d23bab2ddfd05caca5335470a4736de1aa78602": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "木",
+      "center-trim-4": "软",
+      "located-full-0": "木",
+      "located-full-4": "木",
+      "located-trim-0": "木",
+      "located-trim-4": "木"
+    },
+    "95dd4a8222e49b076d39a64add0e41f7105df9cde6917cda8a41ff6942dc329f": {
+      "center-full-0": "扔",
+      "center-full-4": "满",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "玩",
+      "located-full-4": "软",
+      "located-trim-0": "驴",
+      "located-trim-4": "玩"
+    },
+    "0f645feef29a01f5332f0d55c55d0f33029f601e87550dc14bc1d7f2a3d6e2fa": {
+      "center-full-0": "美",
+      "center-full-4": "美",
+      "center-trim-0": "热",
+      "center-trim-4": "美",
+      "located-full-0": "软",
+      "located-full-4": "鹅",
+      "located-trim-0": "银",
+      "located-trim-4": "银"
+    },
+    "1207f2ec0fc28999887b922e3ec296f10cdad13b3f6347f60aec6d93dab06aa4": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "热",
+      "center-trim-4": "热",
+      "located-full-0": "木",
+      "located-full-4": "软",
+      "located-trim-0": "鸟",
+      "located-trim-4": "软"
+    },
+    "3672eb3ed77f41bcfd7e1096172e3f4f3d4871019ab86e4d643157eece8934e2": {
+      "center-full-0": "鹅",
+      "center-full-4": "鹅",
+      "center-trim-0": "举",
+      "center-trim-4": "举",
+      "located-full-0": "驴",
+      "located-full-4": "摸",
+      "located-trim-0": "驴",
+      "located-trim-4": "摸"
+    },
+    "048c110176861fc3131e7cb304c62def91e5bec5f2f3bc2260a4588ef41feddc": {
+      "center-full-0": "鸟",
+      "center-full-4": "鸟",
+      "center-trim-0": "鸟",
+      "center-trim-4": "鸟",
+      "located-full-0": "木",
+      "located-full-4": "木",
+      "located-trim-0": "美",
+      "located-trim-4": "木"
+    },
+    "159f271b03f4ba3fa2515004c0d19c23372b4d6a2ea67f07d42a9c2d310a9762": {
+      "center-full-0": "满",
+      "center-full-4": "满",
+      "center-trim-0": "满",
+      "center-trim-4": "满",
+      "located-full-0": "银",
+      "located-full-4": "美",
+      "located-trim-0": "银",
+      "located-trim-4": "美"
+    },
+    "298e3f588a6c9e32ec9270eae03633d6da99dd861ae54fb416d7a0c3c3b1f22a": {
+      "center-full-0": "热",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "鸟",
+      "located-full-4": "软",
+      "located-trim-0": "热",
+      "located-trim-4": "热"
+    },
+    "b58056915caea0e41d4dd780862357baa46405ef469d685021dff19f96d14e2d": {
+      "center-full-0": "满",
+      "center-full-4": "猫",
+      "center-trim-0": "软",
+      "center-trim-4": "猫",
+      "located-full-0": "鸟",
+      "located-full-4": "猫",
+      "located-trim-0": "软",
+      "located-trim-4": "猫"
+    },
+    "07f994f15a8abcde5bbc672cffd80722c915cf3fd57e86c321c05fd8b7758d2f": {
+      "center-full-0": "美",
+      "center-full-4": "美",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "玩",
+      "located-full-4": "软",
+      "located-trim-0": "玩",
+      "located-trim-4": "玩"
+    },
+    "53803aa473351434ab27e4b342c6aa477daa5b0d18b1531adaa88a481a5edb72": {
+      "center-full-0": "摸",
+      "center-full-4": "美",
+      "center-trim-0": "摸",
+      "center-trim-4": "美",
+      "located-full-0": "银",
+      "located-full-4": "美",
+      "located-trim-0": "银",
+      "located-trim-4": "美"
+    },
+    "5eb3b0ac8ad7f3c9e2157756ae2ee5fa0ff45a461c69ee4fbeb953fcff72b019": {
+      "center-full-0": "满",
+      "center-full-4": "满",
+      "center-trim-0": "满",
+      "center-trim-4": "软",
+      "located-full-0": "软",
+      "located-full-4": "软",
+      "located-trim-0": "软",
+      "located-trim-4": "软"
+    },
+    "450534f09d1ea411909fd5a246f1741f97ab2fd57784026d5dfc32ca2c033f12": {
+      "center-full-0": "扔",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "扔",
+      "located-full-4": "银",
+      "located-trim-0": "玩",
+      "located-trim-4": "软"
+    },
+    "bff435573c8c9826b77388652664ab877a80ac93050ade19aed69feeca605a7c": {
+      "center-full-0": "摸",
+      "center-full-4": "满",
+      "center-trim-0": "满",
+      "center-trim-4": "热",
+      "located-full-0": "晕",
+      "located-full-4": "举",
+      "located-trim-0": "木",
+      "located-trim-4": "木"
+    },
+    "afdae3ad70e64e5d62d9c494a80a7d512a5ca2ba765902e6bcc1c84614d1fd10": {
+      "center-full-0": "摸",
+      "center-full-4": "扔",
+      "center-trim-0": "摸",
+      "center-trim-4": "扔",
+      "located-full-0": "银",
+      "located-full-4": "银",
+      "located-trim-0": "银",
+      "located-trim-4": "银"
+    },
+    "6ee555f159459cfb0828c81effa1d71929fd6756361c66a565978f0571a74364": {
+      "center-full-0": "软",
+      "center-full-4": "鸟",
+      "center-trim-0": "热",
+      "center-trim-4": "满",
+      "located-full-0": "鸟",
+      "located-full-4": "热",
+      "located-trim-0": "美",
+      "located-trim-4": "美"
+    },
+    "82260a8cfcf001513a7f21e27c227c6fe2ed23099d973f0100a29135cc6670a5": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "鹅",
+      "located-full-4": "热",
+      "located-trim-0": "鹅",
+      "located-trim-4": "热"
+    },
+    "6310c15a6d8789a5b2bf2ff0d2d0915db33330f4ebb03ba0d2528a2451a7ee4d": {
+      "center-full-0": "热",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "乱",
+      "located-full-4": "摸",
+      "located-trim-0": "玩",
+      "located-trim-4": "扔"
+    },
+    "cf52ea0cb9fe1e1a974c5e13b1c42f1b3adefe826fe0349e6bca10ec872414ef": {
+      "center-full-0": "扔",
+      "center-full-4": "摸",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "扔",
+      "located-full-4": "扔",
+      "located-trim-0": "扔",
+      "located-trim-4": "扔"
+    },
+    "d73ec48e4112dd310f51039b18f917845c9940174c07bc70ac1aa433e64e6b6d": {
+      "center-full-0": "热",
+      "center-full-4": "猫",
+      "center-trim-0": "软",
+      "center-trim-4": "猫",
+      "located-full-0": "举",
+      "located-full-4": "猫",
+      "located-trim-0": "驴",
+      "located-trim-4": "猫"
+    },
+    "bbf8294fdec8ea136adc802e6ce0a75caebb45509117c2deffd29e8a9a89a4ce": {
+      "center-full-0": "热",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "玩",
+      "located-full-4": "摸",
+      "located-trim-0": "玩",
+      "located-trim-4": "扔"
+    },
+    "84d280b1bb7aed9473ff49e1c0a9c2f56d540201848713754a3f068d6ad40d76": {
+      "center-full-0": "举",
+      "center-full-4": "举",
+      "center-trim-0": "举",
+      "center-trim-4": "举",
+      "located-full-0": "木",
+      "located-full-4": "木",
+      "located-trim-0": "木",
+      "located-trim-4": "木"
+    },
+    "9db4713f93059fe39add1fbcf9be8189c84fcf1c212c293347a592858a089355": {
+      "center-full-0": "软",
+      "center-full-4": "美",
+      "center-trim-0": "驴",
+      "center-trim-4": "驴",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "热",
+      "located-trim-4": "美"
+    },
+    "d59fc2c81417303f08b9f46aeaa0c5209195dbf2685ecdcc3407dea148e51898": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "扔",
+      "located-full-4": "扔",
+      "located-trim-0": "扔",
+      "located-trim-4": "扔"
+    },
+    "96cf1ad6ee560da3ea40c638392b884e8f0a6cab4df9cb8ee2eb7872068737c4": {
+      "center-full-0": "木",
+      "center-full-4": "猫",
+      "center-trim-0": "鸟",
+      "center-trim-4": "鸟",
+      "located-full-0": "乱",
+      "located-full-4": "猫",
+      "located-trim-0": "猫",
+      "located-trim-4": "猫"
+    },
+    "39e351d2daece460e4878c65cf691d35c7761a6be4a8dec9eb47b36c0b57e7d4": {
+      "center-full-0": "乱",
+      "center-full-4": "摸",
+      "center-trim-0": "猫",
+      "center-trim-4": "猫",
+      "located-full-0": "热",
+      "located-full-4": "摸",
+      "located-trim-0": "摸",
+      "located-trim-4": "摸"
+    },
+    "e478a4a18f6ad25035f1be1f727408986bb0cbc632373874c3a012e7da02f86c": {
+      "center-full-0": "美",
+      "center-full-4": "美",
+      "center-trim-0": "摸",
+      "center-trim-4": "摸",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "摸",
+      "located-trim-4": "美"
+    },
+    "4267a8afc654d55482708fe2a95a0f4b6db940590977a6966997fe656b7f062a": {
+      "center-full-0": "热",
+      "center-full-4": "摸",
+      "center-trim-0": "猫",
+      "center-trim-4": "软",
+      "located-full-0": "玩",
+      "located-full-4": "软",
+      "located-trim-0": "玩",
+      "located-trim-4": "玩"
+    },
+    "e7cfef5a8fe51ee04f202538d25556e82944cd9d5ea55628a99c7e549d66c258": {
+      "center-full-0": "扔",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "扔",
+      "located-full-4": "扔",
+      "located-trim-0": "扔",
+      "located-trim-4": "扔"
+    },
+    "d0ea60833c8109f410ec581d4fdf728741e792459393c2146b2a616fe18269b4": {
+      "center-full-0": "举",
+      "center-full-4": "举",
+      "center-trim-0": "举",
+      "center-trim-4": "举",
+      "located-full-0": "举",
+      "located-full-4": "摸",
+      "located-trim-0": "举",
+      "located-trim-4": "举"
+    },
+    "33865df936b6d0cddd8e3e3a0fcf183f3ba89f19b6c9096e1a4c4a906cc258d5": {
+      "center-full-0": "驴",
+      "center-full-4": "鹅",
+      "center-trim-0": "鹅",
+      "center-trim-4": "鹅",
+      "located-full-0": "鸟",
+      "located-full-4": "鸟",
+      "located-trim-0": "鸟",
+      "located-trim-4": "鸟"
+    },
+    "bafb400492cfabc4c56bb665c20986f7a30e1e9b2c5c1929d7fd455c76af5db8": {
+      "center-full-0": "摸",
+      "center-full-4": "摸",
+      "center-trim-0": "鸟",
+      "center-trim-4": "热",
+      "located-full-0": "摸",
+      "located-full-4": "鸟",
+      "located-trim-0": "热",
+      "located-trim-4": "软"
+    },
+    "ad677dd4fa702538d4145e686e27f43a1dd040a1320e444eb206789873cb7e56": {
+      "center-full-0": "木",
+      "center-full-4": "摸",
+      "center-trim-0": "摸",
+      "center-trim-4": "摸",
+      "located-full-0": "木",
+      "located-full-4": "举",
+      "located-trim-0": "软",
+      "located-trim-4": "鹅"
+    },
+    "92d8a8456c1923534450ddc0f1fc9db4745527f98d1ebc8737b2618b02992ecb": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "鹅",
+      "center-trim-4": "鹅",
+      "located-full-0": "鹅",
+      "located-full-4": "鹅",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "3d0c0ef8071de88668749c0afd4aaa88ef5588944e352783445729a7980e27a0": {
+      "center-full-0": "扔",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "扔",
+      "located-full-4": "鹅",
+      "located-trim-0": "扔",
+      "located-trim-4": "扔"
+    },
+    "293a5e89533cc69f8433a4002cedbefa2b3d1d3912b3a7fd088cf48824db965c": {
+      "center-full-0": "木",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "举",
+      "located-full-4": "软",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "82e8e05181951a64d69fc981af33522843397c3efab90e1c05363cab9cbcb718": {
+      "center-full-0": "热",
+      "center-full-4": "热",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "木",
+      "located-full-4": "晕",
+      "located-trim-0": "软",
+      "located-trim-4": "软"
+    },
+    "faa1068587b39120819a3090c975eb9d71d606bf5b2467b29b0f92fe0ebacbde": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "驴",
+      "center-trim-4": "木",
+      "located-full-0": "木",
+      "located-full-4": "木",
+      "located-trim-0": "美",
+      "located-trim-4": "木"
+    },
+    "39cf971522f382f0fdc083b9ffb9a7710d1d063f6388f32c5dc92472ee151d92": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "满",
+      "center-trim-4": "木",
+      "located-full-0": "美",
+      "located-full-4": "扔",
+      "located-trim-0": "扔",
+      "located-trim-4": "扔"
+    },
+    "258cd382cad2b41b61312eb95a74288e43ac38e6a03bc01454f9d329585951c0": {
+      "center-full-0": "扔",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "扔",
+      "located-full-4": "鹅",
+      "located-trim-0": "扔",
+      "located-trim-4": "扔"
+    },
+    "b0f3afba04c3c344f7d6e5aa038372f4bea05cdc2333371f6eedd81bc4fe7215": {
+      "center-full-0": "银",
+      "center-full-4": "鹅",
+      "center-trim-0": "鹅",
+      "center-trim-4": "鹅",
+      "located-full-0": "鸟",
+      "located-full-4": "满",
+      "located-trim-0": "猫",
+      "located-trim-4": "猫"
+    },
+    "2605ecb4646d4ce981b2c9e77a800ce029078db333f3114f94a86d811c74a380": {
+      "center-full-0": "扔",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "玩",
+      "located-full-4": "软",
+      "located-trim-0": "银",
+      "located-trim-4": "软"
+    },
+    "c163cda0243a1653648d16baf795cf4a3da16f76a81967a638591e5a383fe67a": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "美",
+      "located-full-0": "软",
+      "located-full-4": "满",
+      "located-trim-0": "软",
+      "located-trim-4": "美"
+    },
+    "945cb0e7ef7e12980eb5281422d2101ddd8b43e7ad3da1743e47d122c7cc4868": {
+      "center-full-0": "美",
+      "center-full-4": "扔",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "软",
+      "located-full-4": "软",
+      "located-trim-0": "软",
+      "located-trim-4": "软"
+    },
+    "ed09dfd62c6c12fc530f10e57deefbe97c0ab2ff9a58947a2d9f284e73629606": {
+      "center-full-0": "美",
+      "center-full-4": "美",
+      "center-trim-0": "扔",
+      "center-trim-4": "扔",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "620a46cc6836563120e525cbb46bd50cfc0f9672a525fe5f50374fcadc8441c4": {
+      "center-full-0": "美",
+      "center-full-4": "美",
+      "center-trim-0": "摸",
+      "center-trim-4": "摸",
+      "located-full-0": "木",
+      "located-full-4": "鹅",
+      "located-trim-0": "晕",
+      "located-trim-4": "鹅"
+    },
+    "5e9b71280b0157a6c8e74db79969e4f7bedb17b0ec7801bf99d2d67575704a47": {
+      "center-full-0": "银",
+      "center-full-4": "银",
+      "center-trim-0": "银",
+      "center-trim-4": "银",
+      "located-full-0": "美",
+      "located-full-4": "鹅",
+      "located-trim-0": "鹅",
+      "located-trim-4": "银"
+    },
+    "34588c1886143e1f1680fdaa2f2dcc82d49157781ad3e4ff936f3b5e5cf53200": {
+      "center-full-0": "软",
+      "center-full-4": "摸",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "软",
+      "located-full-4": "软",
+      "located-trim-0": "软",
+      "located-trim-4": "软"
+    },
+    "e0134f1f700a39ab7465a6c4d1cbf8fd92b7ffb911818cd5121746de2483c996": {
+      "center-full-0": "热",
+      "center-full-4": "热",
+      "center-trim-0": "满",
+      "center-trim-4": "软",
+      "located-full-0": "乱",
+      "located-full-4": "软",
+      "located-trim-0": "乱",
+      "located-trim-4": "软"
+    },
+    "f551ce5eeba4920f29088c476c8369a71035b54bbd06d88c8f24fd3cde35c940": {
+      "center-full-0": "扔",
+      "center-full-4": "扔",
+      "center-trim-0": "驴",
+      "center-trim-4": "扔",
+      "located-full-0": "鹅",
+      "located-full-4": "扔",
+      "located-trim-0": "晕",
+      "located-trim-4": "热"
+    },
+    "ba51989a7cdb0c4049fd4400e4af4e84ea5691086cc77a733b2341f09a381b8f": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "满",
+      "center-trim-4": "满",
+      "located-full-0": "鸟",
+      "located-full-4": "美",
+      "located-trim-0": "猫",
+      "located-trim-4": "猫"
+    },
+    "b4cb6670588115a978bbc56b4eca4e50c2d7d16c59730e3e8cf0e02d3a5795b5": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "软",
+      "located-full-4": "软",
+      "located-trim-0": "扔",
+      "located-trim-4": "软"
+    },
+    "ec3dedd4a4653142a361d6996f07208220d2e3aa68b4604879f4367341e0b64a": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "鹅",
+      "center-trim-4": "鹅",
+      "located-full-0": "木",
+      "located-full-4": "木",
+      "located-trim-0": "美",
+      "located-trim-4": "猫"
+    },
+    "b85b0cc1bfafef69312090304eea462a2c0dbec26ee348baea0183e21e7a7db0": {
+      "center-full-0": "美",
+      "center-full-4": "木",
+      "center-trim-0": "鸟",
+      "center-trim-4": "美",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "美",
+      "located-trim-4": "美"
+    },
+    "074416198b1036d17b63a884a36c90b8de167df6619e502b091b7a0379341d1f": {
+      "center-full-0": "猫",
+      "center-full-4": "扔",
+      "center-trim-0": "热",
+      "center-trim-4": "扔",
+      "located-full-0": "驴",
+      "located-full-4": "驴",
+      "located-trim-0": "银",
+      "located-trim-4": "热"
+    },
+    "3285a70d01ee6140e261bc82a145ede618098d7ae0146b5795e8b963e9b09e1d": {
+      "center-full-0": "木",
+      "center-full-4": "木",
+      "center-trim-0": "银",
+      "center-trim-4": "鸟",
+      "located-full-0": "猫",
+      "located-full-4": "猫",
+      "located-trim-0": "猫",
+      "located-trim-4": "猫"
+    },
+    "603428d00c65f8dc7c42e9e4c55f04dfabcf48cb7bd841c7646864961fcbeae8": {
+      "center-full-0": "玩",
+      "center-full-4": "软",
+      "center-trim-0": "乱",
+      "center-trim-4": "软",
+      "located-full-0": "玩",
+      "located-full-4": "乱",
+      "located-trim-0": "玩",
+      "located-trim-4": "乱"
+    },
+    "9df3f2d65f632d36ed745a48c29424cd8109d63ee4e08c3ffd68556772224819": {
+      "center-full-0": "美",
+      "center-full-4": "木",
+      "center-trim-0": "美",
+      "center-trim-4": "木",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "美",
+      "located-trim-4": "美"
+    },
+    "8835fdb61939e0c6a22426713ed65601190373d935b18ab92d1f55fbabec3869": {
+      "center-full-0": "热",
+      "center-full-4": "鸟",
+      "center-trim-0": "热",
+      "center-trim-4": "热",
+      "located-full-0": "扔",
+      "located-full-4": "软",
+      "located-trim-0": "乱",
+      "located-trim-4": "玩"
+    },
+    "3d882127d6a890ac9510f2b43a35b7ab4d976db0041c8692abdca95cf1fdb864": {
+      "center-full-0": "软",
+      "center-full-4": "热",
+      "center-trim-0": "举",
+      "center-trim-4": "热",
+      "located-full-0": "鹅",
+      "located-full-4": "热",
+      "located-trim-0": "热",
+      "located-trim-4": "热"
+    },
+    "818af9777f4036f2d7c973d61f5ab7a44dbf6de533fe8b5d0908fdd6c30b1009": {
+      "center-full-0": "热",
+      "center-full-4": "猫",
+      "center-trim-0": "软",
+      "center-trim-4": "热",
+      "located-full-0": "乱",
+      "located-full-4": "晕",
+      "located-trim-0": "乱",
+      "located-trim-4": "晕"
+    },
+    "35dc884bb5e9f9347b0ab6805cb52f59e771785895b29253c2fe37013c7d94d0": {
+      "center-full-0": "举",
+      "center-full-4": "热",
+      "center-trim-0": "举",
+      "center-trim-4": "热",
+      "located-full-0": "扔",
+      "located-full-4": "鸟",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "ae36962f417bceb81978a19d6b401f4c8613fe484737fa1a2c2602b504dfb755": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "扔",
+      "located-full-4": "银",
+      "located-trim-0": "银",
+      "located-trim-4": "银"
+    },
+    "162253a475b83440a529372647f776ed6dab4d670cf3ea08503d42cf87430ba1": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "软",
+      "located-full-4": "软",
+      "located-trim-0": "美",
+      "located-trim-4": "鹅"
+    },
+    "831e89108d5d1b3873a882f04319a188122bf8170d27073f6fe3bf3a52035d38": {
+      "center-full-0": "驴",
+      "center-full-4": "鹅",
+      "center-trim-0": "鹅",
+      "center-trim-4": "鹅",
+      "located-full-0": "软",
+      "located-full-4": "玩",
+      "located-trim-0": "软",
+      "located-trim-4": "软"
+    },
+    "734fb019c1a5658bf053f81e965f553f23e58fef37904cc0c79324638c429305": {
+      "center-full-0": "摸",
+      "center-full-4": "摸",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "鸟",
+      "located-full-4": "鸟",
+      "located-trim-0": "鹅",
+      "located-trim-4": "软"
+    },
+    "1b93a8e4ae4a2fc4c8d92f8b69adcda224e7fc432d14acbbad8b79201354a6f3": {
+      "center-full-0": "举",
+      "center-full-4": "美",
+      "center-trim-0": "美",
+      "center-trim-4": "美",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "美",
+      "located-trim-4": "美"
+    },
+    "20949e2be6978b294809acb6bd27c6ff170654a133514e62762c7ef60a4eb1fe": {
+      "center-full-0": "摸",
+      "center-full-4": "美",
+      "center-trim-0": "摸",
+      "center-trim-4": "满",
+      "located-full-0": "满",
+      "located-full-4": "满",
+      "located-trim-0": "满",
+      "located-trim-4": "美"
+    },
+    "fb8cec0b369e41a95e35b563fe690b73ee8a8d3d328b636afb797a40a882524c": {
+      "center-full-0": "鸟",
+      "center-full-4": "举",
+      "center-trim-0": "美",
+      "center-trim-4": "热",
+      "located-full-0": "满",
+      "located-full-4": "木",
+      "located-trim-0": "木",
+      "located-trim-4": "木"
+    },
+    "cb8f60000a3f3f0491a1761bf6244a2d5af09a609f458450d6f4470b875ed471": {
+      "center-full-0": "热",
+      "center-full-4": "美",
+      "center-trim-0": "热",
+      "center-trim-4": "热",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "0dbc0a5a0883a92f87c6b2edf2546c5b71078f40f9d061e7503839b2bb753342": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "银",
+      "center-trim-4": "银",
+      "located-full-0": "银",
+      "located-full-4": "银",
+      "located-trim-0": "银",
+      "located-trim-4": "银"
+    },
+    "22e5be0fe9aa98fbcd717ff4b2129a7d3f4f34a41b8a7ee368ef294307224f50": {
+      "center-full-0": "热",
+      "center-full-4": "木",
+      "center-trim-0": "猫",
+      "center-trim-4": "猫",
+      "located-full-0": "木",
+      "located-full-4": "猫",
+      "located-trim-0": "猫",
+      "located-trim-4": "猫"
+    },
+    "5d1d5494cf22a2e4a87a606c75c57a48a75b11d1becda565264b936da551deb9": {
+      "center-full-0": "举",
+      "center-full-4": "美",
+      "center-trim-0": "美",
+      "center-trim-4": "美",
+      "located-full-0": "满",
+      "located-full-4": "美",
+      "located-trim-0": "美",
+      "located-trim-4": "美"
+    },
+    "89eda6dbdb26c498ed56ad89cb5853f72987b62b455ec8cc971a166127124511": {
+      "center-full-0": "鸟",
+      "center-full-4": "美",
+      "center-trim-0": "热",
+      "center-trim-4": "热",
+      "located-full-0": "鸟",
+      "located-full-4": "美",
+      "located-trim-0": "银",
+      "located-trim-4": "鹅"
+    },
+    "13690441b20a0c8272232252d0cabc6b75f220d7a01737d28f4a62224afa3a88": {
+      "center-full-0": "举",
+      "center-full-4": "美",
+      "center-trim-0": "木",
+      "center-trim-4": "木",
+      "located-full-0": "美",
+      "located-full-4": "美",
+      "located-trim-0": "美",
+      "located-trim-4": "鹅"
+    },
+    "fe5bf3ed64a5e4332160639f31d9f5289fb8d817de11331bd84dde55c95c282c": {
+      "center-full-0": "软",
+      "center-full-4": "热",
+      "center-trim-0": "热",
+      "center-trim-4": "热",
+      "located-full-0": "鸟",
+      "located-full-4": "软",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "84f260a0ee07f3555cecb5cb3d82b663fead93bfb476c776be73d8aea7dde363": {
+      "center-full-0": "举",
+      "center-full-4": "摸",
+      "center-trim-0": "举",
+      "center-trim-4": "热",
+      "located-full-0": "软",
+      "located-full-4": "热",
+      "located-trim-0": "热",
+      "located-trim-4": "软"
+    },
+    "a507caab9f5f940063ab502043a1570d9fccdff65dbd4e07e2d1a320b9d9db35": {
+      "center-full-0": "银",
+      "center-full-4": "银",
+      "center-trim-0": "鹅",
+      "center-trim-4": "鹅",
+      "located-full-0": "软",
+      "located-full-4": "美",
+      "located-trim-0": "美",
+      "located-trim-4": "美"
+    },
+    "511bdbc84895714d547a1d6dd1c2710251b1c9c71249592d46b4bb22c0dfffdf": {
+      "center-full-0": "摸",
+      "center-full-4": "美",
+      "center-trim-0": "摸",
+      "center-trim-4": "摸",
+      "located-full-0": "鸟",
+      "located-full-4": "鹅",
+      "located-trim-0": "鹅",
+      "located-trim-4": "鹅"
+    },
+    "703c3424595480ae010a3e4d2671c1534c4565993deefa2cefd10a255d164812": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "举",
+      "located-full-4": "举",
+      "located-trim-0": "举",
+      "located-trim-4": "举"
+    },
+    "463edeaf27629010a681e3ba4040d7e2f28f8380bddf8102b0fa9f5b757b9c8e": {
+      "center-full-0": "鸟",
+      "center-full-4": "鸟",
+      "center-trim-0": "鸟",
+      "center-trim-4": "鸟",
+      "located-full-0": "软",
+      "located-full-4": "乱",
+      "located-trim-0": "木",
+      "located-trim-4": "热"
+    },
+    "6ad7c0b3fb040346afd6867e49c3b01f10ef4fc87b2e46b98d7ccf7dfff66e34": {
+      "center-full-0": "驴",
+      "center-full-4": "鹅",
+      "center-trim-0": "驴",
+      "center-trim-4": "驴",
+      "located-full-0": "扔",
+      "located-full-4": "扔",
+      "located-trim-0": "木",
+      "located-trim-4": "扔"
+    },
+    "2ec0a6539e68526fb0e7cc1e45ccb148d1545a5095b6534db0bdd2588b83d8ab": {
+      "center-full-0": "猫",
+      "center-full-4": "鸟",
+      "center-trim-0": "软",
+      "center-trim-4": "鸟",
+      "located-full-0": "木",
+      "located-full-4": "猫",
+      "located-trim-0": "木",
+      "located-trim-4": "木"
+    },
+    "03b3995387ea7bc57ba3f3d3558d15085b7509075577877319f675795857887d": {
+      "center-full-0": "驴",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "举",
+      "located-full-4": "举",
+      "located-trim-0": "举",
+      "located-trim-4": "举"
+    },
+    "efef2c5c8b143e144e8069d9f79abde0ad0e17d81a709a647b3e5d01be374361": {
+      "center-full-0": "驴",
+      "center-full-4": "驴",
+      "center-trim-0": "驴",
+      "center-trim-4": "驴",
+      "located-full-0": "驴",
+      "located-full-4": "驴",
+      "located-trim-0": "驴",
+      "located-trim-4": "驴"
+    },
+    "611ee0a40e8af59d0e678f49fd4ddc13bdb0a9693a1da97bb7f21d1d612e4cce": {
+      "center-full-0": "美",
+      "center-full-4": "晕",
+      "center-trim-0": "驴",
+      "center-trim-4": "驴",
+      "located-full-0": "美",
+      "located-full-4": "软",
+      "located-trim-0": "摸",
+      "located-trim-4": "软"
+    },
+    "01d9044ff46947f8fc2fc15723645c24b6dd6d95cecf059c93779902d6063028": {
+      "center-full-0": "鸟",
+      "center-full-4": "鸟",
+      "center-trim-0": "鸟",
+      "center-trim-4": "鸟",
+      "located-full-0": "扔",
+      "located-full-4": "扔",
+      "located-trim-0": "摸",
+      "located-trim-4": "木"
+    },
+    "8ba731bcdcc342df3856096a6596841fce2ca5eb6e29a399f7b7b309d3af1bf2": {
+      "center-full-0": "驴",
+      "center-full-4": "猫",
+      "center-trim-0": "满",
+      "center-trim-4": "满",
+      "located-full-0": "驴",
+      "located-full-4": "猫",
+      "located-trim-0": "驴",
+      "located-trim-4": "猫"
+    },
+    "1dcc77ab704cce9b4916a15c8803151c5baeff0fd4a751f05a09ea06babc7dc7": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "软",
+      "located-full-4": "玩",
+      "located-trim-0": "软",
+      "located-trim-4": "玩"
+    },
+    "fbe580c550b9051749c4980d09d188161d27a3464f300e076de166fa4d1cbb26": {
+      "center-full-0": "玩",
+      "center-full-4": "玩",
+      "center-trim-0": "满",
+      "center-trim-4": "猫",
+      "located-full-0": "鸟",
+      "located-full-4": "美",
+      "located-trim-0": "玩",
+      "located-trim-4": "玩"
+    },
+    "37e316f507c0fc919211ac960dd7a0f35e53780ae531f3b95c3e16b90f01e762": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "软",
+      "located-full-0": "软",
+      "located-full-4": "乱",
+      "located-trim-0": "乱",
+      "located-trim-4": "软"
+    },
+    "90565d9b1723fcac74d855030ef642785b734eda787d24cfa09f05d6227d7560": {
+      "center-full-0": "驴",
+      "center-full-4": "鹅",
+      "center-trim-0": "银",
+      "center-trim-4": "银",
+      "located-full-0": "银",
+      "located-full-4": "银",
+      "located-trim-0": "银",
+      "located-trim-4": "银"
+    },
+    "8f08164c3dc75bd25509a8f9e72a0e38e05296ce4f217ca91779cf4022b87fed": {
+      "center-full-0": "举",
+      "center-full-4": "美",
+      "center-trim-0": "木",
+      "center-trim-4": "木",
+      "located-full-0": "举",
+      "located-full-4": "举",
+      "located-trim-0": "举",
+      "located-trim-4": "举"
+    },
+    "e21b9cd9bf1a65e00e2a22188928a47c3bf138a4ba137529f15bf360c0c41d83": {
+      "center-full-0": "摸",
+      "center-full-4": "摸",
+      "center-trim-0": "摸",
+      "center-trim-4": "摸",
+      "located-full-0": "鸟",
+      "located-full-4": "鸟",
+      "located-trim-0": "鸟",
+      "located-trim-4": "鸟"
+    },
+    "2643a4fb6e1d9ad8dabd5a7e426a47b6958686ffd85ed1512961f916a7120d16": {
+      "center-full-0": "软",
+      "center-full-4": "软",
+      "center-trim-0": "软",
+      "center-trim-4": "鹅",
+      "located-full-0": "软",
+      "located-full-4": "热",
+      "located-trim-0": "热",
+      "located-trim-4": "鹅"
+    }
+  },
+  "counts": {
+    "center-full-0": {
+      "balanced": 9,
+      "sensitivity": 11,
+      "all": 11
+    },
+    "center-full-4": {
+      "balanced": 10,
+      "sensitivity": 12,
+      "all": 12
+    },
+    "center-trim-0": {
+      "balanced": 7,
+      "sensitivity": 9,
+      "all": 9
+    },
+    "center-trim-4": {
+      "balanced": 11,
+      "sensitivity": 13,
+      "all": 14
+    },
+    "located-full-0": {
+      "balanced": 18,
+      "sensitivity": 22,
+      "all": 22
+    },
+    "located-full-4": {
+      "balanced": 29,
+      "sensitivity": 32,
+      "all": 33
+    },
+    "located-trim-0": {
+      "balanced": 17,
+      "sensitivity": 19,
+      "all": 20
+    },
+    "located-trim-4": {
+      "balanced": 25,
+      "sensitivity": 28,
+      "all": 30
+    }
+  }
+}

@@ -1,0 +1,813 @@
+{
+  "schema": 1,
+  "sha256": "0ad78969ef05ed84d4e664e1af3a87e9986268197c9dfc847674ff45833d466e",
+  "run": {
+    "id": "qwen3vl-words-native-dev",
+    "suite": "46b3ead8c310f7ee55f442ecf9422621b3423547cd5125cefded5b2c43f82409",
+    "planned": [
+      "m2m-071e7661225ba4a9",
+      "m2m-2008aea8f7827a2c",
+      "m2m-342aa906faf35c50",
+      "m2m-683ce0674ef02bfe",
+      "m2m-6c5b11678c4bf15d",
+      "m2m-8052291deac65fe5",
+      "m2m-93128de0ad870565",
+      "m2m-9ea607b18dd0065d",
+      "m2m-a2bdbf64453bc283",
+      "m2m-bbc4e0f47d5312c2",
+      "m2m-ed98eb1ffba0bec2",
+      "m2m-fded4c3ca423d43c"
+    ],
+    "started_at": "2026-12-16T23:51:50.336526+08:00",
+    "finished_at": "2026-12-17T00:01:53.220020+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-native",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-071e7661225ba4a9",
+        "digest": "sha256:c04e8198496db5f75804b22f5a30b115c7e0091eddd4d9a0625ac08b1c0f6dfd",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:51:52.227358Z",
+        "finished_at": "2026-12-16T15:53:44.694235Z",
+        "seconds": 112.466877,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:51:52.330001Z",
+            "finished_at": "2026-12-16T15:52:06.732805Z",
+            "seconds": 14.402804
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:52:06.732898Z",
+            "finished_at": "2026-12-16T15:52:06.732961Z",
+            "seconds": 6.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:52:06.733135Z",
+            "finished_at": "2026-12-16T15:52:42.682072Z",
+            "seconds": 35.948937
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:52:56.946975Z",
+            "finished_at": "2026-12-16T15:53:44.692470Z",
+            "seconds": 47.745495
+          }
+        },
+        "input_tokens": 3947,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "703dc2f81b3eedbb9263bbc485407dfd51a86d96434be1055147db34b842c0ba",
+          "media_sha256": "071e7661225ba4a9829948e8a703579532b900ea7d75c4fa15d21c55bcfb0010",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"玩\",\"facts\":{\"词义\":\"玩\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-2008aea8f7827a2c",
+        "digest": "sha256:40b9bb7125ac9f73c5160b37ae1ec97ae13632eb1563d74440d5f5d952e8028f",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:51:52.325981Z",
+        "finished_at": "2026-12-16T15:53:46.178127Z",
+        "seconds": 113.852146,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:51:52.422280Z",
+            "finished_at": "2026-12-16T15:52:06.626942Z",
+            "seconds": 14.204662
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:52:06.629284Z",
+            "finished_at": "2026-12-16T15:52:06.629837Z",
+            "seconds": 0.000553
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:52:06.631066Z",
+            "finished_at": "2026-12-16T15:52:23.918567Z",
+            "seconds": 17.287501
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:52:56.065344Z",
+            "finished_at": "2026-12-16T15:53:46.177222Z",
+            "seconds": 50.111878
+          }
+        },
+        "input_tokens": 791,
+        "output_tokens": 10,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "99333328d2a86ee2a161ed8ff191ff935867e31b23fb4dc77a7aae90081a76a4",
+          "media_sha256": "2008aea8f7827a2c7bd6db4795385eb95f6f5cf02833d65b60129d927a08d6e7",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 448,
+            "sampled_frames": 14,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"摸\",\"facts\":\"摸\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-342aa906faf35c50",
+        "digest": "sha256:b49b33c291a7047e091035e24ed9bbcdda4ea1454edab59298d631d4209f16ba",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:53:44.830139Z",
+        "finished_at": "2026-12-16T15:58:00.876546Z",
+        "seconds": 256.046407,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:53:44.840800Z",
+            "finished_at": "2026-12-16T15:55:10.290994Z",
+            "seconds": 85.450194
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:55:10.291718Z",
+            "finished_at": "2026-12-16T15:55:10.291800Z",
+            "seconds": 8.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:55:10.292405Z",
+            "finished_at": "2026-12-16T15:55:49.215438Z",
+            "seconds": 38.923033
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:57:32.300673Z",
+            "finished_at": "2026-12-16T15:58:00.876506Z",
+            "seconds": 28.575833
+          }
+        },
+        "input_tokens": 3947,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "703dc2f81b3eedbb9263bbc485407dfd51a86d96434be1055147db34b842c0ba",
+          "media_sha256": "342aa906faf35c50853ac66cf783689f53cd1555d4db58bdb6c123a72e702047",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"玩\",\"facts\":{\"词义\":\"玩\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-683ce0674ef02bfe",
+        "digest": "sha256:3b74dd0f654577da64c4e9f43d01c97f30f298e0e40ddf7d5c423fe740eb1562",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:53:46.248179Z",
+        "finished_at": "2026-12-16T15:58:00.555226Z",
+        "seconds": 254.307047,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:53:46.264401Z",
+            "finished_at": "2026-12-16T15:55:10.096829Z",
+            "seconds": 83.832428
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:55:10.105778Z",
+            "finished_at": "2026-12-16T15:55:10.115978Z",
+            "seconds": 0.0102
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:55:10.133188Z",
+            "finished_at": "2026-12-16T15:55:40.287547Z",
+            "seconds": 30.154359
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:57:32.571750Z",
+            "finished_at": "2026-12-16T15:58:00.554758Z",
+            "seconds": 27.983008
+          }
+        },
+        "input_tokens": 2807,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "703dc2f81b3eedbb9263bbc485407dfd51a86d96434be1055147db34b842c0ba",
+          "media_sha256": "683ce0674ef02bfe217bd0c48be3ce396b3643b3a20b618787375c1dccaf875a",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2420,
+            "sampled_frames": 22,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"玩\",\"facts\":{\"词义\":\"玩\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6c5b11678c4bf15d",
+        "digest": "sha256:40b5b633c867c9990e1f0b0b48d889b92fab9bcfea266061d9ad5a22aed2ec3b",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:58:00.682931Z",
+        "finished_at": "2026-12-16T15:59:09.750943Z",
+        "seconds": 69.068012,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:58:00.696124Z",
+            "finished_at": "2026-12-16T15:58:12.211594Z",
+            "seconds": 11.51547
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:58:12.211667Z",
+            "finished_at": "2026-12-16T15:58:12.211759Z",
+            "seconds": 9.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:58:12.212116Z",
+            "finished_at": "2026-12-16T15:58:27.972775Z",
+            "seconds": 15.760659
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:58:43.992561Z",
+            "finished_at": "2026-12-16T15:59:09.750896Z",
+            "seconds": 25.758335
+          }
+        },
+        "input_tokens": 1230,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "1fcb3014651a90936cd76e2371b4fa1a74e710bee1c31c4cb2e256a0148598e2",
+          "media_sha256": "6c5b11678c4bf15d572c23ab741bbad111b46328e4002e560b60a44e721f3bea",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 900,
+            "sampled_frames": 12,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"热\",\"facts\":{\"词义\":\"热\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8052291deac65fe5",
+        "digest": "sha256:f1d9282c69ed7d98e54102f2cbaa29fc7cc4346765f3b79fabce1f53671bc9bf",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:58:00.904497Z",
+        "finished_at": "2026-12-16T15:59:08.864469Z",
+        "seconds": 67.959972,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:58:00.908075Z",
+            "finished_at": "2026-12-16T15:58:11.651010Z",
+            "seconds": 10.742935
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:58:11.651335Z",
+            "finished_at": "2026-12-16T15:58:11.652062Z",
+            "seconds": 0.000727
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:58:11.652704Z",
+            "finished_at": "2026-12-16T15:58:20.509392Z",
+            "seconds": 8.856688
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:58:33.588871Z",
+            "finished_at": "2026-12-16T15:59:08.864316Z",
+            "seconds": 35.275445
+          }
+        },
+        "input_tokens": 1072,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "1fcb3014651a90936cd76e2371b4fa1a74e710bee1c31c4cb2e256a0148598e2",
+          "media_sha256": "8052291deac65fe55c789f446d65100e6455817fc7d67ac17bf56d67650081c8",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 750,
+            "sampled_frames": 10,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"热\",\"facts\":{\"词义\":\"热\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-93128de0ad870565",
+        "digest": "sha256:6f15b66c7ee7766b9cc9d41802e89a14c35ccb1bb68e539a14dcc2c5ab48b14e",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:59:08.955912Z",
+        "finished_at": "2026-12-16T15:59:51.629543Z",
+        "seconds": 42.673631,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:59:08.963852Z",
+            "finished_at": "2026-12-16T15:59:16.134965Z",
+            "seconds": 7.171113
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:59:16.136458Z",
+            "finished_at": "2026-12-16T15:59:16.137233Z",
+            "seconds": 0.000775
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:59:16.137666Z",
+            "finished_at": "2026-12-16T15:59:19.781656Z",
+            "seconds": 3.64399
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:59:27.040755Z",
+            "finished_at": "2026-12-16T15:59:51.629478Z",
+            "seconds": 24.588723
+          }
+        },
+        "input_tokens": 863,
+        "output_tokens": 10,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "99333328d2a86ee2a161ed8ff191ff935867e31b23fb4dc77a7aae90081a76a4",
+          "media_sha256": "93128de0ad87056576fcc632b4b4045dd5baa04a5d95dc3380f05f4a63e02fd9",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 512,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"摸\",\"facts\":\"摸\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9ea607b18dd0065d",
+        "digest": "sha256:15b48930178042690c7ac9eb511d8b5d8fd0528a0e959b9611d8bde9bc6d5e7e",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:59:09.787938Z",
+        "finished_at": "2026-12-16T15:59:51.422852Z",
+        "seconds": 41.634914,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:59:09.792851Z",
+            "finished_at": "2026-12-16T15:59:16.600742Z",
+            "seconds": 6.807891
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:59:16.600814Z",
+            "finished_at": "2026-12-16T15:59:16.600875Z",
+            "seconds": 6.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:59:16.600970Z",
+            "finished_at": "2026-12-16T15:59:21.375123Z",
+            "seconds": 4.774153
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:59:27.427225Z",
+            "finished_at": "2026-12-16T15:59:51.422735Z",
+            "seconds": 23.99551
+          }
+        },
+        "input_tokens": 863,
+        "output_tokens": 10,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "99333328d2a86ee2a161ed8ff191ff935867e31b23fb4dc77a7aae90081a76a4",
+          "media_sha256": "9ea607b18dd0065db347f3f302480440a65a71f828d2eb22741694a790fa691c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 512,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"摸\",\"facts\":\"摸\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a2bdbf64453bc283",
+        "digest": "sha256:c909abe5a3717b0c82b7cffd5f9ad4b3a84c9b4b870d2314cf636112a2b7aa92",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:59:51.449679Z",
+        "finished_at": "2026-12-16T16:00:36.688349Z",
+        "seconds": 45.23867,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:59:51.453603Z",
+            "finished_at": "2026-12-16T15:59:59.996623Z",
+            "seconds": 8.54302
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:59:59.996786Z",
+            "finished_at": "2026-12-16T15:59:59.996949Z",
+            "seconds": 0.000163
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:59:59.997284Z",
+            "finished_at": "2026-12-16T16:00:04.688045Z",
+            "seconds": 4.690761
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:00:10.611188Z",
+            "finished_at": "2026-12-16T16:00:36.688221Z",
+            "seconds": 26.077033
+          }
+        },
+        "input_tokens": 863,
+        "output_tokens": 10,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "99333328d2a86ee2a161ed8ff191ff935867e31b23fb4dc77a7aae90081a76a4",
+          "media_sha256": "a2bdbf64453bc2839e7323cc21d8b7988ace9f1182aa9f18e6cd04288c1c683c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 512,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"摸\",\"facts\":\"摸\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bbc4e0f47d5312c2",
+        "digest": "sha256:7b5d6d975fd79ebbb83ff4f918084b749ec1166cc223d64f3bbac68727cf75b1",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:59:51.651927Z",
+        "finished_at": "2026-12-16T16:00:42.439562Z",
+        "seconds": 50.787635,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:59:51.656893Z",
+            "finished_at": "2026-12-16T16:00:00.157960Z",
+            "seconds": 8.501067
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:00:00.158023Z",
+            "finished_at": "2026-12-16T16:00:00.158171Z",
+            "seconds": 0.000148
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:00:00.159402Z",
+            "finished_at": "2026-12-16T16:00:11.069481Z",
+            "seconds": 10.910079
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:00:18.055555Z",
+            "finished_at": "2026-12-16T16:00:42.439293Z",
+            "seconds": 24.383738
+          }
+        },
+        "input_tokens": 1546,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "1fcb3014651a90936cd76e2371b4fa1a74e710bee1c31c4cb2e256a0148598e2",
+          "media_sha256": "bbc4e0f47d5312c201eb8da7ec258901947021424b36b8363aaf861e325d5b75",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"热\",\"facts\":{\"词义\":\"热\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-ed98eb1ffba0bec2",
+        "digest": "sha256:4b50035d1cdafc6726a56417f2caec1bd7bf8f6647c06877f2b961cfe8d1bf79",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:00:36.721307Z",
+        "finished_at": "2026-12-16T16:01:53.105408Z",
+        "seconds": 76.384101,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:00:36.731220Z",
+            "finished_at": "2026-12-16T16:00:44.472365Z",
+            "seconds": 7.741145
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:00:44.472550Z",
+            "finished_at": "2026-12-16T16:00:44.472723Z",
+            "seconds": 0.000173
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:00:44.473131Z",
+            "finished_at": "2026-12-16T16:00:48.997187Z",
+            "seconds": 4.524056
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:01:04.633946Z",
+            "finished_at": "2026-12-16T16:01:53.105187Z",
+            "seconds": 48.471241
+          }
+        },
+        "input_tokens": 914,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "1fcb3014651a90936cd76e2371b4fa1a74e710bee1c31c4cb2e256a0148598e2",
+          "media_sha256": "ed98eb1ffba0bec27f88e09739dfb6d44424146f8969ded6bffd8a5c551c810c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 600,
+            "sampled_frames": 8,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"热\",\"facts\":{\"词义\":\"热\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-fded4c3ca423d43c",
+        "digest": "sha256:3d372fd71f0a02f082108239174034486ad47fc9df60bb0a6752d42cb45df3c6",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:00:42.497292Z",
+        "finished_at": "2026-12-16T16:01:48.468083Z",
+        "seconds": 65.970791,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:00:42.503879Z",
+            "finished_at": "2026-12-16T16:00:49.226620Z",
+            "seconds": 6.722741
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:00:49.226794Z",
+            "finished_at": "2026-12-16T16:00:49.227491Z",
+            "seconds": 0.000697
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:00:49.227697Z",
+            "finished_at": "2026-12-16T16:00:57.760031Z",
+            "seconds": 8.532334
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:01:07.004284Z",
+            "finished_at": "2026-12-16T16:01:48.464382Z",
+            "seconds": 41.460098
+          }
+        },
+        "input_tokens": 3491,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "703dc2f81b3eedbb9263bbc485407dfd51a86d96434be1055147db34b842c0ba",
+          "media_sha256": "fded4c3ca423d43cec96e61d1e7c6b02656f7847b126761959dccf2462dfaab9",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3080,
+            "sampled_frames": 28,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"玩\",\"facts\":{\"词义\":\"玩\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

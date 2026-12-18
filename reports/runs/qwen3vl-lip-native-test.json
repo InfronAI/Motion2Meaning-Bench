@@ -1,0 +1,2133 @@
+{
+  "schema": 1,
+  "sha256": "625524a2dace46af218ca769a11b26927296d243e950a0a64c032b8c388fb039",
+  "run": {
+    "id": "qwen3vl-lip-native-test",
+    "suite": "eaa23b00c21cb7097ee3ee1fb0063ae03cc8fa7b0fe2e36aeecaf61a54ae452d",
+    "planned": [
+      "m2m-078d8fe91d83ac7c",
+      "m2m-0888e8cb54c97fc1",
+      "m2m-0adb3785f3b275ef",
+      "m2m-0b4cf4b0c761070d",
+      "m2m-116a242ff004bf90",
+      "m2m-124c4626aad32587",
+      "m2m-18acbfe651540923",
+      "m2m-2b68781b8beadb0c",
+      "m2m-3e3ae1bfe25c58c4",
+      "m2m-3ef178a971c02bca",
+      "m2m-42cf01c06d5327d8",
+      "m2m-4534d18d29fab4a8",
+      "m2m-45e8b45b1ce88781",
+      "m2m-552f406a3432325e",
+      "m2m-60df76d8757ebf11",
+      "m2m-642c3aa8202a298a",
+      "m2m-6433165314bf2591",
+      "m2m-676877923df9cf7b",
+      "m2m-7b604c776daf303a",
+      "m2m-7de10785647ee83f",
+      "m2m-872818e3b850edfd",
+      "m2m-a715dff8baee646c",
+      "m2m-a73bfb4d596d06e3",
+      "m2m-aa379fec2ed79746",
+      "m2m-abfddb5cdcec6073",
+      "m2m-b85926c4cb64953d",
+      "m2m-ba76e5eb08cad501",
+      "m2m-bbcd8306645760a0",
+      "m2m-c31fe203f8dc1063",
+      "m2m-cd1afb46b9e0eb28",
+      "m2m-ddf7e9bc84a75977",
+      "m2m-e11e5d586894628e"
+    ],
+    "started_at": "2026-12-16T22:02:55.117099+08:00",
+    "finished_at": "2026-12-16T22:15:27.194545+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-native",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-078d8fe91d83ac7c",
+        "digest": "sha256:96ee600faea0d4d73a5f6550abf81d5323206cae39b5e41a25af2a3fedf37de2",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:02:57.503133Z",
+        "finished_at": "2026-12-16T14:03:56.163498Z",
+        "seconds": 58.660365,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:02:57.624038Z",
+            "finished_at": "2026-12-16T14:03:08.235337Z",
+            "seconds": 10.611299
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:03:08.235634Z",
+            "finished_at": "2026-12-16T14:03:08.235804Z",
+            "seconds": 0.00017
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:03:08.236165Z",
+            "finished_at": "2026-12-16T14:03:22.888630Z",
+            "seconds": 14.652465
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:03:28.110505Z",
+            "finished_at": "2026-12-16T14:03:56.162800Z",
+            "seconds": 28.052295
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 31,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "078d8fe91d83ac7c665204ebe215d03a92e80aa07eb01cc09c0a232c6a910bc2",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，随后闭合，然后张开，再闭合，重复多次\",\"facts\":{\"动作\":\"张合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 21,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-0888e8cb54c97fc1",
+        "digest": "sha256:b42113d8cd87b61ee0258739ca849f57f28fe08d7cda13490797a36d7a3a5360",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:02:57.620355Z",
+        "finished_at": "2026-12-16T14:04:25.741593Z",
+        "seconds": 88.121238,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:02:57.734367Z",
+            "finished_at": "2026-12-16T14:03:08.261271Z",
+            "seconds": 10.526904
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:03:08.261327Z",
+            "finished_at": "2026-12-16T14:03:08.261382Z",
+            "seconds": 5.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:03:08.261466Z",
+            "finished_at": "2026-12-16T14:03:36.524409Z",
+            "seconds": 28.262943
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:03:45.453869Z",
+            "finished_at": "2026-12-16T14:04:25.741470Z",
+            "seconds": 40.287601
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "0888e8cb54c97fc14fe8df35b168dcbd86582392b61c0b186c220cf55f6dc4de",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，随后上下嘴唇动了动，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿，接着嘴唇闭合，然后嘴巴张开，露出牙齿",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-0adb3785f3b275ef",
+        "digest": "sha256:0f30dc11e4bc321870a2ee5ac95d1270dc7f934656a5bd072f05dcc72bc0750b",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:03:56.240704Z",
+        "finished_at": "2026-12-16T14:04:51.856866Z",
+        "seconds": 55.616162,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:03:56.246723Z",
+            "finished_at": "2026-12-16T14:04:04.398062Z",
+            "seconds": 8.151339
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:04:04.399438Z",
+            "finished_at": "2026-12-16T14:04:04.399952Z",
+            "seconds": 0.000514
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:04:04.401321Z",
+            "finished_at": "2026-12-16T14:04:17.840555Z",
+            "seconds": 13.439234
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:04:28.210206Z",
+            "finished_at": "2026-12-16T14:04:51.856826Z",
+            "seconds": 23.64662
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 12,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "0adb3785f3b275ef045d97bcc487a9ba5d6fa2329b4406d825a9c87b9db9bdc5",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微动\",\"facts\":\"说话\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-0b4cf4b0c761070d",
+        "digest": "sha256:ce0d92406c72122305dbce804921ef3c2fe611e9bb534456044b8a61ce60a9a5",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:04:25.800914Z",
+        "finished_at": "2026-12-16T14:05:10.437703Z",
+        "seconds": 44.636789,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:04:25.822374Z",
+            "finished_at": "2026-12-16T14:04:35.083061Z",
+            "seconds": 9.260687
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:04:35.083399Z",
+            "finished_at": "2026-12-16T14:04:35.083541Z",
+            "seconds": 0.000142
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:04:35.083815Z",
+            "finished_at": "2026-12-16T14:04:43.463372Z",
+            "seconds": 8.379557
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:04:49.591046Z",
+            "finished_at": "2026-12-16T14:05:10.437577Z",
+            "seconds": 20.846531
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "0b4cf4b0c761070d3b3d3c2ca38489d0655d2cd6fbd3aa5a8470ffb066b75e8a",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"男人说话\",\"facts\":{\"动作\":\"说话\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-116a242ff004bf90",
+        "digest": "sha256:5155e94ce633362c57f88128276256de21541bd24a6f737832808c712207158e",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:04:51.878459Z",
+        "finished_at": "2026-12-16T14:05:34.582553Z",
+        "seconds": 42.704094,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:04:51.882136Z",
+            "finished_at": "2026-12-16T14:04:57.107229Z",
+            "seconds": 5.225093
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:04:57.107328Z",
+            "finished_at": "2026-12-16T14:04:57.107412Z",
+            "seconds": 8.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:04:57.107649Z",
+            "finished_at": "2026-12-16T14:05:05.169536Z",
+            "seconds": 8.061887
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:05:10.761592Z",
+            "finished_at": "2026-12-16T14:05:34.582412Z",
+            "seconds": 23.82082
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "116a242ff004bf903bd5817664ab0d13595e6501604047a48d7e198cf55c6b66",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-124c4626aad32587",
+        "digest": "sha256:074eec0b026d52ef164b621c23f665a60ea753ee63cc29aaee83f92426aeee9a",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:05:10.459488Z",
+        "finished_at": "2026-12-16T14:06:01.281594Z",
+        "seconds": 50.822106,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:05:10.463463Z",
+            "finished_at": "2026-12-16T14:05:18.614367Z",
+            "seconds": 8.150904
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:05:18.614578Z",
+            "finished_at": "2026-12-16T14:05:18.614839Z",
+            "seconds": 0.000261
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:05:18.615349Z",
+            "finished_at": "2026-12-16T14:05:30.137263Z",
+            "seconds": 11.521914
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:05:37.019944Z",
+            "finished_at": "2026-12-16T14:06:01.281529Z",
+            "seconds": 24.261585
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "124c4626aad325877aa467a593482e3b817d204d5233c657f0515e2e06a050a8",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张开，上下嘴唇上下移动，嘴唇微微张",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-18acbfe651540923",
+        "digest": "sha256:c8053d6b946b69273b086559339e89d6b9654d43d94586e5a3539b2356fabda1",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:05:34.611542Z",
+        "finished_at": "2026-12-16T14:06:13.635985Z",
+        "seconds": 39.024443,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:05:34.616212Z",
+            "finished_at": "2026-12-16T14:05:42.406003Z",
+            "seconds": 7.789791
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:05:42.406156Z",
+            "finished_at": "2026-12-16T14:05:42.406277Z",
+            "seconds": 0.000121
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:05:42.406567Z",
+            "finished_at": "2026-12-16T14:05:49.271187Z",
+            "seconds": 6.86462
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:05:54.090933Z",
+            "finished_at": "2026-12-16T14:06:13.635888Z",
+            "seconds": 19.544955
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "18acbfe651540923a567d08b849d6f8f1cb84dec32c37ee3a0f1baf72f2a07a9",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":{\"动作\":\"张嘴\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-2b68781b8beadb0c",
+        "digest": "sha256:eb1a194c2393c8e801a5cb64b37c4c558286f8e786121d297ca6ed80bd859825",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:06:01.305340Z",
+        "finished_at": "2026-12-16T14:06:42.915407Z",
+        "seconds": 41.610067,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:06:01.309426Z",
+            "finished_at": "2026-12-16T14:06:06.076021Z",
+            "seconds": 4.766595
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:06:06.076140Z",
+            "finished_at": "2026-12-16T14:06:06.076247Z",
+            "seconds": 0.000107
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:06:06.076409Z",
+            "finished_at": "2026-12-16T14:06:16.362101Z",
+            "seconds": 10.285692
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:06:22.110776Z",
+            "finished_at": "2026-12-16T14:06:42.914408Z",
+            "seconds": 20.803632
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "2b68781b8beadb0c1ccf22221ccd9206cac72a636a7a288e8d76ee7481833575",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合，露出牙齿\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3e3ae1bfe25c58c4",
+        "digest": "sha256:837b2d33ebdd7d505cd730316bf32b12e8e1dc0e0b000ec7e64226647fbe2b7a",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:06:13.660617Z",
+        "finished_at": "2026-12-16T14:06:59.607731Z",
+        "seconds": 45.947114,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:06:13.665069Z",
+            "finished_at": "2026-12-16T14:06:18.433936Z",
+            "seconds": 4.768867
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:06:18.434068Z",
+            "finished_at": "2026-12-16T14:06:18.434214Z",
+            "seconds": 0.000146
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:06:18.434540Z",
+            "finished_at": "2026-12-16T14:06:31.914576Z",
+            "seconds": 13.480036
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:06:38.218197Z",
+            "finished_at": "2026-12-16T14:06:59.606918Z",
+            "seconds": 21.388721
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "3e3ae1bfe25c58c4af4199ca24983d5a9da4a8cec8839bf38968c4ba1a7741ba",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":{\"动作\":\"张嘴\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3ef178a971c02bca",
+        "digest": "sha256:6cddd2e84a55a79ac2757a59fb138f9a7c241f5b35236b68cbc312c1c4ae0515",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:06:42.966949Z",
+        "finished_at": "2026-12-16T14:07:24.347027Z",
+        "seconds": 41.380078,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:06:42.974553Z",
+            "finished_at": "2026-12-16T14:06:48.406839Z",
+            "seconds": 5.432286
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:06:48.406972Z",
+            "finished_at": "2026-12-16T14:06:48.407099Z",
+            "seconds": 0.000127
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:06:48.407390Z",
+            "finished_at": "2026-12-16T14:06:56.340375Z",
+            "seconds": 7.932985
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:07:02.476843Z",
+            "finished_at": "2026-12-16T14:07:24.346934Z",
+            "seconds": 21.870091
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "3ef178a971c02bcab4ff510b25c1da9f688310a598d3b202985b0881fa3a8a84",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":{\"动作\":\"张开\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-42cf01c06d5327d8",
+        "digest": "sha256:f825592cf3e4db0a20871f37a6eade93153377793937350a80709ba6698b52e9",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:06:59.645546Z",
+        "finished_at": "2026-12-16T14:07:44.783077Z",
+        "seconds": 45.137531,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:06:59.649301Z",
+            "finished_at": "2026-12-16T14:07:06.758328Z",
+            "seconds": 7.109027
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:07:06.758509Z",
+            "finished_at": "2026-12-16T14:07:06.758737Z",
+            "seconds": 0.000228
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:07:06.759177Z",
+            "finished_at": "2026-12-16T14:07:14.225313Z",
+            "seconds": 7.466136
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:07:23.360578Z",
+            "finished_at": "2026-12-16T14:07:44.782958Z",
+            "seconds": 21.42238
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 12,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "42cf01c06d5327d8f2e427005f2ac1cd5cefb29324be2d78c36afedfe0c7c301",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微动\",\"facts\":\"说话\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-4534d18d29fab4a8",
+        "digest": "sha256:48e7c0502fada963eec8f8a0cb26da36843ab41660a58b2a05444d43638394f2",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:07:24.382927Z",
+        "finished_at": "2026-12-16T14:08:10.234395Z",
+        "seconds": 45.851468,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:07:24.387892Z",
+            "finished_at": "2026-12-16T14:07:30.307937Z",
+            "seconds": 5.920045
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:07:30.308084Z",
+            "finished_at": "2026-12-16T14:07:30.308187Z",
+            "seconds": 0.000103
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:07:30.308892Z",
+            "finished_at": "2026-12-16T14:07:41.759168Z",
+            "seconds": 11.450276
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:07:46.454030Z",
+            "finished_at": "2026-12-16T14:08:10.234335Z",
+            "seconds": 23.780305
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "4534d18d29fab4a825aa6be7b474e469b84e3b8e177fcb06c1551310b5ce4057",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合，展示牙齿\",\"facts\":\"开合\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-45e8b45b1ce88781",
+        "digest": "sha256:58c002b58267bc6d437b65d5422d1c2ee80908b19eea51047df3b2c4dd122308",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:07:44.816674Z",
+        "finished_at": "2026-12-16T14:08:25.996669Z",
+        "seconds": 41.179995,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:07:44.822050Z",
+            "finished_at": "2026-12-16T14:07:53.000980Z",
+            "seconds": 8.17893
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:07:53.001156Z",
+            "finished_at": "2026-12-16T14:07:53.001309Z",
+            "seconds": 0.000153
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:07:53.001608Z",
+            "finished_at": "2026-12-16T14:07:59.237853Z",
+            "seconds": 6.236245
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:08:03.737092Z",
+            "finished_at": "2026-12-16T14:08:25.996028Z",
+            "seconds": 22.258936
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 23,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "45e8b45b1ce887816a11d8d76a6fa8dbd715d78b5c29ce9b9045f23e9776b479",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微动，随后张开嘴巴，露出牙齿\",\"facts\":{\"动作\":\"张嘴\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 14,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-552f406a3432325e",
+        "digest": "sha256:7be8a307d1b3bc6259a665943bd41b636e0c25a05d973eaaff94cdf000b5631e",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:08:10.262922Z",
+        "finished_at": "2026-12-16T14:08:55.513010Z",
+        "seconds": 45.250088,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:08:10.268535Z",
+            "finished_at": "2026-12-16T14:08:16.148047Z",
+            "seconds": 5.879512
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:08:16.148331Z",
+            "finished_at": "2026-12-16T14:08:16.148508Z",
+            "seconds": 0.000177
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:08:16.148803Z",
+            "finished_at": "2026-12-16T14:08:27.456917Z",
+            "seconds": 11.308114
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:08:32.691348Z",
+            "finished_at": "2026-12-16T14:08:55.512903Z",
+            "seconds": 22.821555
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 18,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "552f406a3432325ed9df030a2340cc1bd4bb10502b613414a57a0e8888e68eea",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合，展示牙齿\",\"facts\":{\"动作\":\"开合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 8,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-60df76d8757ebf11",
+        "digest": "sha256:695a49d850c79eb6f0baec686c3d34ac79390c557fd5319e52ede4972570e5d4",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:08:26.084234Z",
+        "finished_at": "2026-12-16T14:09:09.770111Z",
+        "seconds": 43.685877,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:08:26.092040Z",
+            "finished_at": "2026-12-16T14:08:31.436705Z",
+            "seconds": 5.344665
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:08:31.437698Z",
+            "finished_at": "2026-12-16T14:08:31.439371Z",
+            "seconds": 0.001673
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:08:31.440985Z",
+            "finished_at": "2026-12-16T14:08:40.853402Z",
+            "seconds": 9.412417
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:08:46.730103Z",
+            "finished_at": "2026-12-16T14:09:09.770009Z",
+            "seconds": 23.039906
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 14,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "60df76d8757ebf11ecae6f196247a977e401ba1267d9007474647966131330a1",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微动\",\"facts\":{\"动作\":\"说话\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-642c3aa8202a298a",
+        "digest": "sha256:fa046063de396de9fed6fe82f6e85d26b9099f30776d6cc94d331340ed3e5e07",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:08:55.536041Z",
+        "finished_at": "2026-12-16T14:09:39.736663Z",
+        "seconds": 44.200622,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:08:55.539963Z",
+            "finished_at": "2026-12-16T14:09:01.061345Z",
+            "seconds": 5.521382
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:09:01.061728Z",
+            "finished_at": "2026-12-16T14:09:01.062102Z",
+            "seconds": 0.000374
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:09:01.062673Z",
+            "finished_at": "2026-12-16T14:09:12.196165Z",
+            "seconds": 11.133492
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:09:17.163978Z",
+            "finished_at": "2026-12-16T14:09:39.736552Z",
+            "seconds": 22.572574
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 18,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "642c3aa8202a298ad72cfabfb9c5ee2bb7646c9369b610e90178b6de0ff154df",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合，展示牙齿\",\"facts\":{\"动作\":\"开合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 8,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6433165314bf2591",
+        "digest": "sha256:cb3cd1cff158b76930afcb6b627ad67cb967931d12ce6d2886635d7c791629e9",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:09:09.797621Z",
+        "finished_at": "2026-12-16T14:09:50.940272Z",
+        "seconds": 41.142651,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:09:09.802764Z",
+            "finished_at": "2026-12-16T14:09:15.184587Z",
+            "seconds": 5.381823
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:09:15.185474Z",
+            "finished_at": "2026-12-16T14:09:15.185895Z",
+            "seconds": 0.000421
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:09:15.186757Z",
+            "finished_at": "2026-12-16T14:09:26.109387Z",
+            "seconds": 10.92263
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:09:31.576254Z",
+            "finished_at": "2026-12-16T14:09:50.940150Z",
+            "seconds": 19.363896
+          }
+        },
+        "input_tokens": 2132,
+        "output_tokens": 34,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "6433165314bf2591437f8de9710e444f0bd55622916c0510cccdcd4b1c8f910c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，然后慢慢合上，接着张开，然后慢慢合上，重复多次\",\"facts\":{\"动作\":\"张合嘴唇\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 25,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-676877923df9cf7b",
+        "digest": "sha256:46f58cd5083e3b44633b02b44c46554d54e029d9ddaaedeac8075dadf9c1ab8c",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:09:39.756317Z",
+        "finished_at": "2026-12-16T14:10:22.370710Z",
+        "seconds": 42.614393,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:09:39.760380Z",
+            "finished_at": "2026-12-16T14:09:45.588395Z",
+            "seconds": 5.828015
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:09:45.588552Z",
+            "finished_at": "2026-12-16T14:09:45.588770Z",
+            "seconds": 0.000218
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:09:45.589101Z",
+            "finished_at": "2026-12-16T14:09:53.867713Z",
+            "seconds": 8.278612
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:09:59.279940Z",
+            "finished_at": "2026-12-16T14:10:22.370563Z",
+            "seconds": 23.090623
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 18,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "676877923df9cf7b094997a4d08ca8ddb80d94a297adf3c62cc10d194ea55bd7",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合，展示牙齿\",\"facts\":{\"动作\":\"开合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 8,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7b604c776daf303a",
+        "digest": "sha256:9e968513a5c8fe0ad8836d1effd40a1b520fc1fe90f38c85f35103edc3dc4914",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:09:50.971183Z",
+        "finished_at": "2026-12-16T14:10:31.298407Z",
+        "seconds": 40.327224,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:09:50.976014Z",
+            "finished_at": "2026-12-16T14:09:56.561222Z",
+            "seconds": 5.585208
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:09:56.561297Z",
+            "finished_at": "2026-12-16T14:09:56.561405Z",
+            "seconds": 0.000108
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:09:56.561579Z",
+            "finished_at": "2026-12-16T14:10:06.277427Z",
+            "seconds": 9.715848
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:10:12.250047Z",
+            "finished_at": "2026-12-16T14:10:31.298283Z",
+            "seconds": 19.048236
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 14,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "7b604c776daf303a9c85839c5c6b2efec1c00449bc48c3c33ef15ec0abb245c5",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7de10785647ee83f",
+        "digest": "sha256:74b55cf7047a0a375bdac601882044b3df28190c2fb325c39a87b06be51f9929",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:10:22.425484Z",
+        "finished_at": "2026-12-16T14:11:08.788199Z",
+        "seconds": 46.362715,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:10:22.431848Z",
+            "finished_at": "2026-12-16T14:10:27.553557Z",
+            "seconds": 5.121709
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:10:27.553762Z",
+            "finished_at": "2026-12-16T14:10:27.553930Z",
+            "seconds": 0.000168
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:10:27.554311Z",
+            "finished_at": "2026-12-16T14:10:37.658270Z",
+            "seconds": 10.103959
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:10:47.111914Z",
+            "finished_at": "2026-12-16T14:11:08.788099Z",
+            "seconds": 21.676185
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 12,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "7de10785647ee83f901820817062d7a5da313f15a79ca207e07bae1f7b850615",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合\",\"facts\":\"说话\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-872818e3b850edfd",
+        "digest": "sha256:507129f0253854dc05dbb2484560f0bb824561105ea663d48bb905bb7dc766e7",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:10:31.360255Z",
+        "finished_at": "2026-12-16T14:11:17.882896Z",
+        "seconds": 46.522641,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:10:31.374832Z",
+            "finished_at": "2026-12-16T14:10:38.049260Z",
+            "seconds": 6.674428
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:10:38.049358Z",
+            "finished_at": "2026-12-16T14:10:38.049498Z",
+            "seconds": 0.00014
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:10:38.049709Z",
+            "finished_at": "2026-12-16T14:10:48.654031Z",
+            "seconds": 10.604322
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:10:54.853711Z",
+            "finished_at": "2026-12-16T14:11:17.882630Z",
+            "seconds": 23.028919
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "872818e3b850edfdbf8ac20d766d48821fb4b9d494baf4e6508c287aa9a19d2c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，随后上下嘴唇都动了，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后嘴巴张开，然后嘴巴闭合，然后",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a715dff8baee646c",
+        "digest": "sha256:4f2a42703a7cbd98e5d8dbaed8746f676aa58b5cb9f0008956b7f37c8cc4e740",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:11:08.812816Z",
+        "finished_at": "2026-12-16T14:11:51.602361Z",
+        "seconds": 42.789545,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:11:08.816350Z",
+            "finished_at": "2026-12-16T14:11:15.508933Z",
+            "seconds": 6.692583
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:11:15.509234Z",
+            "finished_at": "2026-12-16T14:11:15.509505Z",
+            "seconds": 0.000271
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:11:15.510109Z",
+            "finished_at": "2026-12-16T14:11:21.337849Z",
+            "seconds": 5.82774
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:11:26.305305Z",
+            "finished_at": "2026-12-16T14:11:51.602315Z",
+            "seconds": 25.29701
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 14,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "a715dff8baee646c34e0e985664f36713b705823763f01d50cd26e8208ed1148",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a73bfb4d596d06e3",
+        "digest": "sha256:db0df4d34e780b0864635ccb13c3922bca65ed63c56e3e91565e953c51858212",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:11:17.927962Z",
+        "finished_at": "2026-12-16T14:12:09.703302Z",
+        "seconds": 51.77534,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:11:17.936388Z",
+            "finished_at": "2026-12-16T14:11:26.388346Z",
+            "seconds": 8.451958
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:11:26.388407Z",
+            "finished_at": "2026-12-16T14:11:26.388507Z",
+            "seconds": 0.0001
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:11:26.388699Z",
+            "finished_at": "2026-12-16T14:11:44.056091Z",
+            "seconds": 17.667392
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:11:48.976474Z",
+            "finished_at": "2026-12-16T14:12:09.703261Z",
+            "seconds": 20.726787
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 31,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "a73bfb4d596d06e3f2a9f446b8ae25f22ea66a11a79e1ac29ce862f145a3132c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，随后上下嘴唇都张开，露出牙齿，然后嘴唇闭合\",\"facts\":{\"动作\":\"张嘴\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 25,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-aa379fec2ed79746",
+        "digest": "sha256:43cf80d4aba138568e4348513985bcc543eff0a82c26aa275d13ed266c1d7447",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:11:51.643970Z",
+        "finished_at": "2026-12-16T14:12:25.360440Z",
+        "seconds": 33.71647,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:11:51.648298Z",
+            "finished_at": "2026-12-16T14:11:57.848774Z",
+            "seconds": 6.200476
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:11:57.848995Z",
+            "finished_at": "2026-12-16T14:11:57.849244Z",
+            "seconds": 0.000249
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:11:57.849524Z",
+            "finished_at": "2026-12-16T14:12:02.769299Z",
+            "seconds": 4.919775
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:12:06.466041Z",
+            "finished_at": "2026-12-16T14:12:25.360406Z",
+            "seconds": 18.894365
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 14,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "aa379fec2ed797469eb94589aee38d61176764c83407bc83a846a44970fc3832",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-abfddb5cdcec6073",
+        "digest": "sha256:f724c2f54febd8249cc3311f3fc9027aa9d73f181fc8e88ed11056fc892c7e5c",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:12:09.718625Z",
+        "finished_at": "2026-12-16T14:12:47.261794Z",
+        "seconds": 37.543169,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:12:09.721718Z",
+            "finished_at": "2026-12-16T14:12:15.868089Z",
+            "seconds": 6.146371
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:12:15.868808Z",
+            "finished_at": "2026-12-16T14:12:15.869025Z",
+            "seconds": 0.000217
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:12:15.869580Z",
+            "finished_at": "2026-12-16T14:12:23.807324Z",
+            "seconds": 7.937744
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:12:27.001577Z",
+            "finished_at": "2026-12-16T14:12:47.261676Z",
+            "seconds": 20.260099
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "abfddb5cdcec6073bec822e3601d0bbbce7ccaa7ac544cb13667e4226b104ca9",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":{\"动作\":\"张嘴\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b85926c4cb64953d",
+        "digest": "sha256:d17651aec24920cc6cebd89fcd4057b160713600c33e664cd6e07dcbe0f46304",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:12:25.381338Z",
+        "finished_at": "2026-12-16T14:13:05.393749Z",
+        "seconds": 40.012411,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:12:25.385248Z",
+            "finished_at": "2026-12-16T14:12:30.282858Z",
+            "seconds": 4.89761
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:12:30.282932Z",
+            "finished_at": "2026-12-16T14:12:30.283010Z",
+            "seconds": 7.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:12:30.283187Z",
+            "finished_at": "2026-12-16T14:12:37.444672Z",
+            "seconds": 7.161485
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:12:44.930764Z",
+            "finished_at": "2026-12-16T14:13:05.393700Z",
+            "seconds": 20.462936
+          }
+        },
+        "input_tokens": 1500,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "b85926c4cb64953d1f2d5dc7205359430ae29236b9bc2cc665da7ce9d2be2d73",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1200,
+            "sampled_frames": 16,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇张开，露出牙齿\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-ba76e5eb08cad501",
+        "digest": "sha256:9c66eb71bb39a7a28098b24a7b9a60b802064fc45f7401ce90d336d882906bd7",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:12:47.323360Z",
+        "finished_at": "2026-12-16T14:13:29.908643Z",
+        "seconds": 42.585283,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:12:47.333638Z",
+            "finished_at": "2026-12-16T14:12:54.303671Z",
+            "seconds": 6.970033
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:12:54.304236Z",
+            "finished_at": "2026-12-16T14:12:54.304557Z",
+            "seconds": 0.000321
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:12:54.305080Z",
+            "finished_at": "2026-12-16T14:13:04.845002Z",
+            "seconds": 10.539922
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:13:09.294190Z",
+            "finished_at": "2026-12-16T14:13:29.908504Z",
+            "seconds": 20.614314
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "ba76e5eb08cad501612c62faf137355b48771fd4e5f6340d5e3a10ace9368c97",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":{\"动作\":\"张开\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bbcd8306645760a0",
+        "digest": "sha256:cb915972093010bffc7c05aeff0a09707bf5df128d4b6b7b1a5063a72c16c202",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:13:05.424596Z",
+        "finished_at": "2026-12-16T14:13:49.582315Z",
+        "seconds": 44.157719,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:13:05.429432Z",
+            "finished_at": "2026-12-16T14:13:11.402391Z",
+            "seconds": 5.972959
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:13:11.402444Z",
+            "finished_at": "2026-12-16T14:13:11.402519Z",
+            "seconds": 7.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:13:11.402694Z",
+            "finished_at": "2026-12-16T14:13:17.712923Z",
+            "seconds": 6.310229
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:13:25.433536Z",
+            "finished_at": "2026-12-16T14:13:49.581496Z",
+            "seconds": 24.14796
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 40,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "bbcd8306645760a0ddfdf592bdc83093f11e81553d00f22c28cda03a4a5e50f4",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开，然后慢慢闭合，接着张开，再慢慢闭合，最后微微张开，然后慢慢闭合\",\"facts\":{\"动作\":\"张合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 33,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-c31fe203f8dc1063",
+        "digest": "sha256:ffac96ffbbc2b71656c0323b325d02392466333971acff78cc7091bf8fe60098",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:13:30.000930Z",
+        "finished_at": "2026-12-16T14:14:24.693162Z",
+        "seconds": 54.692232,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:13:30.005310Z",
+            "finished_at": "2026-12-16T14:13:35.467951Z",
+            "seconds": 5.462641
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:13:35.468088Z",
+            "finished_at": "2026-12-16T14:13:35.468246Z",
+            "seconds": 0.000158
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:13:35.468591Z",
+            "finished_at": "2026-12-16T14:13:50.479251Z",
+            "seconds": 15.01066
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:13:56.735074Z",
+            "finished_at": "2026-12-16T14:14:24.693030Z",
+            "seconds": 27.957956
+          }
+        },
+        "input_tokens": 1974,
+        "output_tokens": 27,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "c31fe203f8dc106345f061d55c5c5dcb4431183f044b649d5b7bf60b48ca1f0e",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1650,
+            "sampled_frames": 22,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇开合，上下移动，嘴唇微微张开，然后闭合\",\"facts\":{\"动作\":\"开合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 18,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-cd1afb46b9e0eb28",
+        "digest": "sha256:6c02fd085364b51885c055d1b7eb15ff2da99325c17efb96c7516182f0aae9d8",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:13:49.630706Z",
+        "finished_at": "2026-12-16T14:14:34.570800Z",
+        "seconds": 44.940094,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:13:49.635671Z",
+            "finished_at": "2026-12-16T14:13:55.132943Z",
+            "seconds": 5.497272
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:13:55.133117Z",
+            "finished_at": "2026-12-16T14:13:55.133291Z",
+            "seconds": 0.000174
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:13:55.133637Z",
+            "finished_at": "2026-12-16T14:14:00.967305Z",
+            "seconds": 5.833668
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:14:10.090363Z",
+            "finished_at": "2026-12-16T14:14:34.568163Z",
+            "seconds": 24.4778
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 14,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "cd1afb46b9e0eb284a6207f6092cc345fca5e42a4084864967e70cdf8fdbb7a3",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-ddf7e9bc84a75977",
+        "digest": "sha256:a924d4fb65ee256e02d6392337a20cbb6ed1ed2b98bf9c0eba34f7dbda307255",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:14:24.780662Z",
+        "finished_at": "2026-12-16T14:15:18.905640Z",
+        "seconds": 54.124978,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:14:24.787825Z",
+            "finished_at": "2026-12-16T14:14:33.154802Z",
+            "seconds": 8.366977
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:14:33.154993Z",
+            "finished_at": "2026-12-16T14:14:33.155440Z",
+            "seconds": 0.000447
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:14:33.155787Z",
+            "finished_at": "2026-12-16T14:14:39.752835Z",
+            "seconds": 6.597048
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:14:52.380269Z",
+            "finished_at": "2026-12-16T14:15:18.905513Z",
+            "seconds": 26.525244
+          }
+        },
+        "input_tokens": 1658,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "ddf7e9bc84a75977f4f0cd915384efc75749eed2fa80fc313102fb550cff750a",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1350,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇微微张开\",\"facts\":{\"动作\":\"张开\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-e11e5d586894628e",
+        "digest": "sha256:59930fbc8db1949f3b515eca1cc2def2982a47610c4dee1a072d333f81089ee8",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T14:14:34.744082Z",
+        "finished_at": "2026-12-16T14:15:27.138204Z",
+        "seconds": 52.394122,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:14:34.779294Z",
+            "finished_at": "2026-12-16T14:14:51.570009Z",
+            "seconds": 16.790715
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:14:51.576876Z",
+            "finished_at": "2026-12-16T14:14:51.579631Z",
+            "seconds": 0.002755
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:14:51.583491Z",
+            "finished_at": "2026-12-16T14:15:02.192842Z",
+            "seconds": 10.609351
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:15:06.693152Z",
+            "finished_at": "2026-12-16T14:15:27.137624Z",
+            "seconds": 20.444472
+          }
+        },
+        "input_tokens": 1816,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "5d2c4101f69b1c3c2e7f076917167a0debd58bad7ea019b2c98caabf9b3cf795",
+          "media_sha256": "e11e5d586894628e2c07b5982f6edd1847c080a97d90ba4937b8dcfeec21bc5c",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1500,
+            "sampled_frames": 20,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"嘴唇张开，露出牙齿\",\"facts\":\"张嘴\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

@@ -1,0 +1,1341 @@
+{
+  "schema": 1,
+  "sha256": "eccc5c4512b713191c72ac418f31f869ccc5c5a2540cdecbdc66ebf35556ca9d",
+  "run": {
+    "id": "qwen3vl-csl-native-dev",
+    "suite": "3d8c8829aabf2029f4c16caa8165d727935f105adb9173150a9171aee97e446d",
+    "planned": [
+      "m2m-136eef52896a4ea5",
+      "m2m-199f97540a043d37",
+      "m2m-2ae382ab16ef6f54",
+      "m2m-300699f9fabb0fa7",
+      "m2m-3446f73790a28b07",
+      "m2m-5428e4b496a992da",
+      "m2m-5e3970e550abf0ae",
+      "m2m-8622d751c6113d95",
+      "m2m-8d83c68de9e1980c",
+      "m2m-90a81ad0f3fc5e8d",
+      "m2m-9cc84ac2ee2f2cd0",
+      "m2m-9fbe4af27ca32c0b",
+      "m2m-bb09fbcd10b79808",
+      "m2m-bede47fb8ee2d583",
+      "m2m-bf37a85c3d90af59",
+      "m2m-c56ab78e70e956a1",
+      "m2m-c9801a1e3ebac4f6",
+      "m2m-d50ab7ad66a309e3",
+      "m2m-dd2ea6de2a3ae606",
+      "m2m-f66fa78aa754754b"
+    ],
+    "started_at": "2026-12-17T00:40:36.022279+08:00",
+    "finished_at": "2026-12-17T00:49:51.956225+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-native",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-136eef52896a4ea5",
+        "digest": "sha256:f9d17e4810752b875b0b2cfd672dd7c9e41099b83c9dfcc6bf26eceb19273294",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:40:37.245676Z",
+        "finished_at": "2026-12-16T16:41:37.773120Z",
+        "seconds": 60.527444,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:40:37.399666Z",
+            "finished_at": "2026-12-16T16:40:46.739263Z",
+            "seconds": 9.339597
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:40:46.739310Z",
+            "finished_at": "2026-12-16T16:40:46.739364Z",
+            "seconds": 5.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:40:46.739480Z",
+            "finished_at": "2026-12-16T16:41:02.896693Z",
+            "seconds": 16.157213
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:41:10.152204Z",
+            "finished_at": "2026-12-16T16:41:37.773009Z",
+            "seconds": 27.620805
+          }
+        },
+        "input_tokens": 2754,
+        "output_tokens": 21,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "136eef52896a4ea5a3fc2d580c807eeeef737347f3b7a1eddc2d804f4345af99",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2420,
+            "sampled_frames": 22,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"女子在绿色背景前做手语动作\",\"facts\":{\"词义\":\"女子\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 13,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-199f97540a043d37",
+        "digest": "sha256:b7721b1947eb1f4e6bbf782c3d8dd497a7a8126cee388d2e2ab9156fc43d3801",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:40:37.393797Z",
+        "finished_at": "2026-12-16T16:41:34.608157Z",
+        "seconds": 57.21436,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:40:37.525575Z",
+            "finished_at": "2026-12-16T16:40:46.712174Z",
+            "seconds": 9.186599
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:40:46.712779Z",
+            "finished_at": "2026-12-16T16:40:46.713156Z",
+            "seconds": 0.000377
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:40:46.713799Z",
+            "finished_at": "2026-12-16T16:40:56.412926Z",
+            "seconds": 9.699127
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:41:04.651623Z",
+            "finished_at": "2026-12-16T16:41:34.607918Z",
+            "seconds": 29.956295
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 15,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "199f97540a043d37e10b7a09140d22dd18d30f271019f847d6e276d3b75e6362",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"做手势\",\"facts\":{\"词义\":\"做手势\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 3,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-2ae382ab16ef6f54",
+        "digest": "sha256:365720e4baa76d836a91de941ff55d41d40dcd895001afe81a0587c0fa5a8e36",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:41:34.672003Z",
+        "finished_at": "2026-12-16T16:42:36.779818Z",
+        "seconds": 62.107815,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:41:34.683181Z",
+            "finished_at": "2026-12-16T16:41:47.695668Z",
+            "seconds": 13.012487
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:41:47.695705Z",
+            "finished_at": "2026-12-16T16:41:47.695746Z",
+            "seconds": 4.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:41:47.695820Z",
+            "finished_at": "2026-12-16T16:42:05.520056Z",
+            "seconds": 17.824236
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:42:13.022482Z",
+            "finished_at": "2026-12-16T16:42:36.779777Z",
+            "seconds": 23.757295
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 15,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "2ae382ab16ef6f545e6f4a853fab5a21a9ef45e645a0be7a3d159a106101d283",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在胸前合十\",\"facts\":\"合十\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-300699f9fabb0fa7",
+        "digest": "sha256:158ef3b05d42bcc35330afabd9ac4d8a04bbd82bac67a79780d82b6fdb4383bf",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:41:37.822844Z",
+        "finished_at": "2026-12-16T16:42:31.584328Z",
+        "seconds": 53.761484,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:41:37.831850Z",
+            "finished_at": "2026-12-16T16:41:47.687733Z",
+            "seconds": 9.855883
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:41:47.687876Z",
+            "finished_at": "2026-12-16T16:41:47.688039Z",
+            "seconds": 0.000163
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:41:47.688808Z",
+            "finished_at": "2026-12-16T16:41:57.969808Z",
+            "seconds": 10.281
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:42:07.453272Z",
+            "finished_at": "2026-12-16T16:42:31.584195Z",
+            "seconds": 24.130923
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 19,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "300699f9fabb0fa7f3f5ca2e7b9498acebe432dd6cc4595e826ec20d82ce44c5",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"女子在绿色背景前做手势\",\"facts\":{\"词义\":\"女子\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 11,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3446f73790a28b07",
+        "digest": "sha256:f76c00823c62cb74d5c828871f4c0b4c3ffd4ebf589cc77f2650ba8c430c0d44",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:42:31.606921Z",
+        "finished_at": "2026-12-16T16:43:23.538501Z",
+        "seconds": 51.93158,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:42:31.610892Z",
+            "finished_at": "2026-12-16T16:42:36.346146Z",
+            "seconds": 4.735254
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:42:36.346207Z",
+            "finished_at": "2026-12-16T16:42:36.346271Z",
+            "seconds": 6.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:42:36.346375Z",
+            "finished_at": "2026-12-16T16:42:57.382738Z",
+            "seconds": 21.036363
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:43:03.540680Z",
+            "finished_at": "2026-12-16T16:43:23.538409Z",
+            "seconds": 19.997729
+          }
+        },
+        "input_tokens": 3210,
+        "output_tokens": 17,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "3446f73790a28b078407c5600e00a5ec4354a00dcaef38423e91964c69db0fc2",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2860,
+            "sampled_frames": 26,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手合十\",\"facts\":{\"词义\":\"双手合十\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 4,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-5428e4b496a992da",
+        "digest": "sha256:2b4d4e3fb1cbea3cbcdc627783a6c1b5cf51bccd962fff2e2b7f50d7cf7e7048",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:42:36.800766Z",
+        "finished_at": "2026-12-16T16:43:42.920693Z",
+        "seconds": 66.119927,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:42:36.804851Z",
+            "finished_at": "2026-12-16T16:42:42.281018Z",
+            "seconds": 5.476167
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:42:42.281164Z",
+            "finished_at": "2026-12-16T16:42:42.281267Z",
+            "seconds": 0.000103
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:42:42.281564Z",
+            "finished_at": "2026-12-16T16:43:10.340619Z",
+            "seconds": 28.059055
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:43:18.106815Z",
+            "finished_at": "2026-12-16T16:43:42.920561Z",
+            "seconds": 24.813746
+          }
+        },
+        "input_tokens": 3666,
+        "output_tokens": 10,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "5428e4b496a992da77c91f7cda5f49169728b65fe00c62fb30e420ccc1667f2b",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3300,
+            "sampled_frames": 30,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"女子\",\"facts\":\"女子\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-5e3970e550abf0ae",
+        "digest": "sha256:f252e776abf6ae12535e69e106c0c6c6f231dea3c204d17a623e6242dcdbffde",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:43:23.571445Z",
+        "finished_at": "2026-12-16T16:44:20.042001Z",
+        "seconds": 56.470556,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:43:23.576938Z",
+            "finished_at": "2026-12-16T16:43:36.150860Z",
+            "seconds": 12.573922
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:43:36.151069Z",
+            "finished_at": "2026-12-16T16:43:36.151240Z",
+            "seconds": 0.000171
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:43:36.151555Z",
+            "finished_at": "2026-12-16T16:43:47.918156Z",
+            "seconds": 11.766601
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:43:58.908868Z",
+            "finished_at": "2026-12-16T16:44:20.041920Z",
+            "seconds": 21.133052
+          }
+        },
+        "input_tokens": 2754,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "5e3970e550abf0aee705c7dcf0a45697845c8fae512c93eacd69e4e90402fa93",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2420,
+            "sampled_frames": 22,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手交叉于胸前\",\"facts\":\"双手交叉于胸前\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8622d751c6113d95",
+        "digest": "sha256:3ac108a7873289e6a045e0345521a34982257053a8812ae55e357d87c03af448",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:43:42.946060Z",
+        "finished_at": "2026-12-16T16:44:41.618622Z",
+        "seconds": 58.672562,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:43:42.949804Z",
+            "finished_at": "2026-12-16T16:43:49.365328Z",
+            "seconds": 6.415524
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:43:49.365394Z",
+            "finished_at": "2026-12-16T16:43:49.365464Z",
+            "seconds": 7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:43:49.365607Z",
+            "finished_at": "2026-12-16T16:44:15.358247Z",
+            "seconds": 25.99264
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:44:20.888185Z",
+            "finished_at": "2026-12-16T16:44:41.618566Z",
+            "seconds": 20.730381
+          }
+        },
+        "input_tokens": 3666,
+        "output_tokens": 107,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "8622d751c6113d9578a24aa96f298c3d2225d6576a9509f7f1d4038a956970ed",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3300,
+            "sampled_frames": 30,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"一位女士站在绿色背景前，穿着黑色上衣和灰色裤子，头发扎成马尾，戴着眼镜。她面向画面左侧，身体微微前倾，右手自然下垂，左手抬起，似乎在做手势。\",\"facts\":{\"词义\":\"一位女士站在绿色背景前，穿着黑色上衣和灰色裤子，头发扎成马尾，戴着眼镜。她面向画面左侧，身体微微前倾，右手自然下垂，左手抬起，似乎在做手势。\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 1,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8d83c68de9e1980c",
+        "digest": "sha256:04006e26f8dd220b0743f2bab2e2be0f8a15f567c3f8276ddb83cb7b78f8b375",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:44:20.060442Z",
+        "finished_at": "2026-12-16T16:45:02.953509Z",
+        "seconds": 42.893067,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:44:20.063485Z",
+            "finished_at": "2026-12-16T16:44:25.512858Z",
+            "seconds": 5.449373
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:44:25.512962Z",
+            "finished_at": "2026-12-16T16:44:25.513076Z",
+            "seconds": 0.000114
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:44:25.513347Z",
+            "finished_at": "2026-12-16T16:44:35.005180Z",
+            "seconds": 9.491833
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:44:39.964462Z",
+            "finished_at": "2026-12-16T16:45:02.953364Z",
+            "seconds": 22.988902
+          }
+        },
+        "input_tokens": 3666,
+        "output_tokens": 14,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "8d83c68de9e1980c859b01932dda1222fbaa4c7c71cb557d8d86b492894108f5",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3300,
+            "sampled_frames": 30,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手合十\",\"facts\":\"双手合十\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-90a81ad0f3fc5e8d",
+        "digest": "sha256:2fa368fe5ba45a490e6c84010196d5fef7fd4c759dc6e8528660788c2b9015dc",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:44:41.636378Z",
+        "finished_at": "2026-12-16T16:45:43.599595Z",
+        "seconds": 61.963217,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:44:41.639433Z",
+            "finished_at": "2026-12-16T16:44:46.917484Z",
+            "seconds": 5.278051
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:44:46.917665Z",
+            "finished_at": "2026-12-16T16:44:46.917888Z",
+            "seconds": 0.000223
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:44:46.918322Z",
+            "finished_at": "2026-12-16T16:45:09.387840Z",
+            "seconds": 22.469518
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:45:16.144418Z",
+            "finished_at": "2026-12-16T16:45:43.599476Z",
+            "seconds": 27.455058
+          }
+        },
+        "input_tokens": 3666,
+        "output_tokens": 22,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "90a81ad0f3fc5e8daabec8c87e383bc1524d4c091b82b6fee9ee084e225b87ad",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3300,
+            "sampled_frames": 30,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"一位女性在绿色背景前做手语动作\",\"facts\":{\"词义\":\"女性\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 15,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9cc84ac2ee2f2cd0",
+        "digest": "sha256:2e8933f428ade995dbd2ff23b7b2d888037d8534989698525b3b799fe3740e45",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:45:02.998908Z",
+        "finished_at": "2026-12-16T16:45:44.626762Z",
+        "seconds": 41.627854,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:45:03.008530Z",
+            "finished_at": "2026-12-16T16:45:08.850797Z",
+            "seconds": 5.842267
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:45:08.851019Z",
+            "finished_at": "2026-12-16T16:45:08.851190Z",
+            "seconds": 0.000171
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:45:08.851531Z",
+            "finished_at": "2026-12-16T16:45:14.668304Z",
+            "seconds": 5.816773
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:45:21.893317Z",
+            "finished_at": "2026-12-16T16:45:44.626725Z",
+            "seconds": 22.733408
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 15,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "9cc84ac2ee2f2cd0039abebb9e2ec109b0643ff0e99ef5dc2be2b80e6c88913f",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"做操\",\"facts\":{\"词义\":\"做操\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9fbe4af27ca32c0b",
+        "digest": "sha256:56573c95c3298c983bdcac8dd50310b105c69056bff9ff580d8f0089bec76731",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:45:43.628130Z",
+        "finished_at": "2026-12-16T16:46:25.721064Z",
+        "seconds": 42.092934,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:45:43.631454Z",
+            "finished_at": "2026-12-16T16:45:49.512318Z",
+            "seconds": 5.880864
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:45:49.512516Z",
+            "finished_at": "2026-12-16T16:45:49.512700Z",
+            "seconds": 0.000184
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:45:49.513181Z",
+            "finished_at": "2026-12-16T16:45:55.726069Z",
+            "seconds": 6.212888
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:46:03.392439Z",
+            "finished_at": "2026-12-16T16:46:25.720905Z",
+            "seconds": 22.328466
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 21,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "9fbe4af27ca32c0b19653fd18279397c53b62d87a37a873190b97f2c514c8086",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在胸前合十\",\"facts\":{\"词义\":\"双手在胸前合十\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 7,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bb09fbcd10b79808",
+        "digest": "sha256:71016dd0e131147b8fe2af37ca6e331d6b0e40bea1daef02868cc58248aeaddb",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:45:44.640826Z",
+        "finished_at": "2026-12-16T16:46:28.815197Z",
+        "seconds": 44.174371,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:45:44.643656Z",
+            "finished_at": "2026-12-16T16:45:49.734802Z",
+            "seconds": 5.091146
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:45:49.734873Z",
+            "finished_at": "2026-12-16T16:45:49.734931Z",
+            "seconds": 5.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:45:49.735047Z",
+            "finished_at": "2026-12-16T16:46:00.873218Z",
+            "seconds": 11.138171
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:46:07.384891Z",
+            "finished_at": "2026-12-16T16:46:28.815063Z",
+            "seconds": 21.430172
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 15,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "bb09fbcd10b7980828d77c949ffbdb95f205c29a43596acd8967c0ae713e6a74",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在胸前合十\",\"facts\":\"合十\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bede47fb8ee2d583",
+        "digest": "sha256:5b6ff01daded138c5a9a809a20e28392d62c4ac73b212bd0b1c3c710cacd45df",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:46:25.745982Z",
+        "finished_at": "2026-12-16T16:47:27.928769Z",
+        "seconds": 62.182787,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:46:25.751724Z",
+            "finished_at": "2026-12-16T16:46:32.829635Z",
+            "seconds": 7.077911
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:46:32.829728Z",
+            "finished_at": "2026-12-16T16:46:32.829829Z",
+            "seconds": 0.000101
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:46:32.830054Z",
+            "finished_at": "2026-12-16T16:46:50.068810Z",
+            "seconds": 17.238756
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:46:58.813094Z",
+            "finished_at": "2026-12-16T16:47:27.928645Z",
+            "seconds": 29.115551
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 21,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "bede47fb8ee2d583fda699cd9fdc8475ece53bf317e091c9968ec9f3bb260cef",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"女子在绿色背景前做手语动作\",\"facts\":{\"词义\":\"女子\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 13,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bf37a85c3d90af59",
+        "digest": "sha256:15e7585175f6edbe73759d14f7580a9afa3bccae7a53789b627f276c4156a76a",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:46:28.836517Z",
+        "finished_at": "2026-12-16T16:47:30.284338Z",
+        "seconds": 61.447821,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:46:28.839946Z",
+            "finished_at": "2026-12-16T16:46:34.249136Z",
+            "seconds": 5.40919
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:46:34.249261Z",
+            "finished_at": "2026-12-16T16:46:34.249344Z",
+            "seconds": 8.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:46:34.249546Z",
+            "finished_at": "2026-12-16T16:47:04.624567Z",
+            "seconds": 30.375021
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:47:10.151263Z",
+            "finished_at": "2026-12-16T16:47:30.284281Z",
+            "seconds": 20.133018
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 21,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "bf37a85c3d90af590b6e9a50e85d63abfbc8d4cb5c3f247fa89af658fed525ed",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在胸前合十\",\"facts\":{\"词义\":\"双手在胸前合十\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 7,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-c56ab78e70e956a1",
+        "digest": "sha256:059620fd095ddf010bb36d0034b37e355a05af54571305dbe20b49294af5d2ed",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:47:27.948812Z",
+        "finished_at": "2026-12-16T16:48:10.340145Z",
+        "seconds": 42.391333,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:47:27.951854Z",
+            "finished_at": "2026-12-16T16:47:33.947484Z",
+            "seconds": 5.99563
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:47:33.947547Z",
+            "finished_at": "2026-12-16T16:47:33.947613Z",
+            "seconds": 6.6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:47:33.947738Z",
+            "finished_at": "2026-12-16T16:47:44.296162Z",
+            "seconds": 10.348424
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:47:49.378284Z",
+            "finished_at": "2026-12-16T16:48:10.340036Z",
+            "seconds": 20.961752
+          }
+        },
+        "input_tokens": 2298,
+        "output_tokens": 16,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "c56ab78e70e956a1a056e01e8cdcdd417a77b32fe92769391965b50c0879064e",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1980,
+            "sampled_frames": 18,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在胸前交叉\",\"facts\":\"双手在胸前交叉\"}",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-c9801a1e3ebac4f6",
+        "digest": "sha256:5378bcf460e9d7eb3fc41524ee077515bb4d494be3194a5ec5c3a81cf16ef9d0",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:47:30.302513Z",
+        "finished_at": "2026-12-16T16:48:25.103071Z",
+        "seconds": 54.800558,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:47:30.305530Z",
+            "finished_at": "2026-12-16T16:47:34.803788Z",
+            "seconds": 4.498258
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:47:34.803860Z",
+            "finished_at": "2026-12-16T16:47:34.803926Z",
+            "seconds": 6.6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:47:34.804042Z",
+            "finished_at": "2026-12-16T16:47:55.709624Z",
+            "seconds": 20.905582
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:48:01.753472Z",
+            "finished_at": "2026-12-16T16:48:25.102158Z",
+            "seconds": 23.348686
+          }
+        },
+        "input_tokens": 3210,
+        "output_tokens": 20,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "c9801a1e3ebac4f6400b144b3c22ab9352fa3e927e2e30007a8dadfaaacdd968",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2860,
+            "sampled_frames": 26,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"她举起右手食指\",\"facts\":{\"词义\":\"举起右手食指\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 7,
+          "characters": 1,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d50ab7ad66a309e3",
+        "digest": "sha256:a494830413ea700e7243eecb00f2fa51e25f5cf74f32404f09221f7ac354840e",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:48:10.379238Z",
+        "finished_at": "2026-12-16T16:49:12.849041Z",
+        "seconds": 62.469803,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:48:10.383085Z",
+            "finished_at": "2026-12-16T16:48:15.821868Z",
+            "seconds": 5.438783
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:48:15.821946Z",
+            "finished_at": "2026-12-16T16:48:15.822025Z",
+            "seconds": 7.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:48:15.822199Z",
+            "finished_at": "2026-12-16T16:48:40.496215Z",
+            "seconds": 24.674016
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:48:51.760772Z",
+            "finished_at": "2026-12-16T16:49:12.848893Z",
+            "seconds": 21.088121
+          }
+        },
+        "input_tokens": 3894,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "d50ab7ad66a309e36378ceedbc2993ffa2b294a8a216fddda9e19f7c6631f022",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3520,
+            "sampled_frames": 32,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"你好\",\"facts\":{\"词义\":\"你好\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-dd2ea6de2a3ae606",
+        "digest": "sha256:b77e368e271348685db4ee39da5d035e71f1022b5fd46d2cfabb705bbeaedf30",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:48:25.168497Z",
+        "finished_at": "2026-12-16T16:49:13.853601Z",
+        "seconds": 48.685104,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:48:25.176201Z",
+            "finished_at": "2026-12-16T16:48:31.625480Z",
+            "seconds": 6.449279
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:48:31.625608Z",
+            "finished_at": "2026-12-16T16:48:31.625709Z",
+            "seconds": 0.000101
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:48:31.626021Z",
+            "finished_at": "2026-12-16T16:48:46.910276Z",
+            "seconds": 15.284255
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:48:54.643232Z",
+            "finished_at": "2026-12-16T16:49:13.853554Z",
+            "seconds": 19.210322
+          }
+        },
+        "input_tokens": 2754,
+        "output_tokens": 21,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "dd2ea6de2a3ae6066e2139a42f2293b9e720a8126e7dec5b8a8399ec17b8e6b0",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 2420,
+            "sampled_frames": 22,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"女子在绿色背景前做手语动作\",\"facts\":{\"词义\":\"女子\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 13,
+          "characters": 2,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f66fa78aa754754b",
+        "digest": "sha256:67dea48631c91ef9177cbf807fa3395911df6a458d15d1e494e472e5fabdeaa5",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T16:49:12.869783Z",
+        "finished_at": "2026-12-16T16:49:51.925412Z",
+        "seconds": 39.055629,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T16:49:12.873575Z",
+            "finished_at": "2026-12-16T16:49:18.170281Z",
+            "seconds": 5.296706
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T16:49:18.170358Z",
+            "finished_at": "2026-12-16T16:49:18.170435Z",
+            "seconds": 7.7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T16:49:18.170598Z",
+            "finished_at": "2026-12-16T16:49:27.283176Z",
+            "seconds": 9.112578
+          },
+          "verifier": {
+            "started_at": "2026-12-16T16:49:33.076407Z",
+            "finished_at": "2026-12-16T16:49:51.925318Z",
+            "seconds": 18.848911
+          }
+        },
+        "input_tokens": 3666,
+        "output_tokens": 13,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "54df1f46a5d5c69b1e66754b25154bbd27fa7efc371234a9df460a889098f56a",
+          "media_sha256": "f66fa78aa754754bc889d8f219cac0a016a0468a55cfe00ec414c983de145f96",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 3300,
+            "sampled_frames": 30,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"你好\",\"facts\":{\"词义\":\"你好\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 2,
+          "characters": 2,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

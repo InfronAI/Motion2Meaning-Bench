@@ -1,0 +1,42 @@
+{
+  "harbor": "0.28.0",
+  "always_a_simulation": {
+    "n": 300,
+    "valid": 300,
+    "accuracy": 0.5,
+    "target_accuracy": 0.5,
+    "fact_f1": 0.8456375838926175,
+    "pair": {
+      "n": 150,
+      "accuracy": 0.0
+    },
+    "three_way": {
+      "n": 100,
+      "accuracy": 0.5
+    },
+    "cer": 0.0935754189944134,
+    "text_accuracy": 0.5
+  },
+  "dev-nop": {
+    "task": "motion2meaning/m2m-035be8bc56e31570",
+    "reward": 0,
+    "agent_info": {
+      "name": "nop",
+      "version": "1.0.0",
+      "model_info": null
+    }
+  },
+  "local-mock-native": {
+    "task": "motion2meaning/m2m-3422d47c54a19202",
+    "reward": 1,
+    "agent_info": {
+      "name": "m2m-native",
+      "version": "0.1.0",
+      "model_info": {
+        "name": "mock",
+        "provider": null
+      }
+    },
+    "video_requests": 1
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "sha256": "921aff8a36f86b3b90a4d8f6569eff95225f0dde089e4bd5bc5401549a12c2c0",
+  "run": {
+    "id": "oracle-grid-dev",
+    "suite": "9e4a944e736b0af5fcb246c7e3c923a02134d812550b01d661b8cd93a24ae159",
+    "planned": [
+      "m2m-16f0d1536e74ebd0",
+      "m2m-1c6b69c2270c32c8",
+      "m2m-3941e4bebbbd4db6",
+      "m2m-3b6c5e2b6a052a24",
+      "m2m-7f9b6002f1816b99",
+      "m2m-82df0af87b8e04c2",
+      "m2m-a3efe7e5451c9165",
+      "m2m-b2829a151d64a599"
+    ],
+    "started_at": "2026-12-16T23:05:04.497381+08:00",
+    "finished_at": "2026-12-16T23:07:56.347030+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "oracle",
+    "model": null,
+    "trials": [
+      {
+        "name": "m2m-16f0d1536e74ebd0",
+        "digest": "sha256:2869c76676976606f60df03e273b54e71f349100b3eb81c8f1faab54294f7f0a",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:05:04.995984Z",
+        "finished_at": "2026-12-16T15:05:41.372043Z",
+        "seconds": 36.376059,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:05:05.066521Z",
+            "finished_at": "2026-12-16T15:05:10.929353Z",
+            "seconds": 5.862832
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:05:10.929651Z",
+            "finished_at": "2026-12-16T15:05:10.929793Z",
+            "seconds": 0.000142
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:05:10.930112Z",
+            "finished_at": "2026-12-16T15:05:11.358873Z",
+            "seconds": 0.428761
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:05:19.710992Z",
+            "finished_at": "2026-12-16T15:05:41.371693Z",
+            "seconds": 21.660701
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"place white in j five again\", \"facts\": {\"动作\": \"place\", \"颜色\": \"white\", \"字母\": \"j\", \"数字\": \"5\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 22,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-1c6b69c2270c32c8",
+        "digest": "sha256:bffef0da7dd6dd404f60228d7bf6092c3f04433ad796bfe074b7aa1dca97b907",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:05:05.063972Z",
+        "finished_at": "2026-12-16T15:05:41.720743Z",
+        "seconds": 36.656771,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:05:05.133354Z",
+            "finished_at": "2026-12-16T15:05:10.997044Z",
+            "seconds": 5.86369
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:05:10.997117Z",
+            "finished_at": "2026-12-16T15:05:10.997177Z",
+            "seconds": 6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:05:10.997421Z",
+            "finished_at": "2026-12-16T15:05:11.370075Z",
+            "seconds": 0.372654
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:05:20.129844Z",
+            "finished_at": "2026-12-16T15:05:41.720705Z",
+            "seconds": 21.590861
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"set green with x one please\", \"facts\": {\"动作\": \"set\", \"颜色\": \"green\", \"字母\": \"x\", \"数字\": \"1\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 22,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3941e4bebbbd4db6",
+        "digest": "sha256:2c7174a999c48a1cca66bad590eff4f295a865d76f4872327b8d8abb5b3a720d",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:05:41.412001Z",
+        "finished_at": "2026-12-16T15:06:21.605624Z",
+        "seconds": 40.193623,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:05:41.417213Z",
+            "finished_at": "2026-12-16T15:05:46.360101Z",
+            "seconds": 4.942888
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:05:46.360285Z",
+            "finished_at": "2026-12-16T15:05:46.360459Z",
+            "seconds": 0.000174
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:05:46.360881Z",
+            "finished_at": "2026-12-16T15:05:46.795213Z",
+            "seconds": 0.434332
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:05:54.908158Z",
+            "finished_at": "2026-12-16T15:06:21.602109Z",
+            "seconds": 26.693951
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"lay red by e seven soon\", \"facts\": {\"动作\": \"lay\", \"颜色\": \"red\", \"字母\": \"e\", \"数字\": \"7\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 18,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3b6c5e2b6a052a24",
+        "digest": "sha256:9215e8799ab99021cfbf2218a5c163eddc697f2f87f050ebbaf5b49e09aa57cd",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:05:41.744011Z",
+        "finished_at": "2026-12-16T15:06:22.277745Z",
+        "seconds": 40.533734,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:05:41.747272Z",
+            "finished_at": "2026-12-16T15:05:46.690119Z",
+            "seconds": 4.942847
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:05:46.690183Z",
+            "finished_at": "2026-12-16T15:05:46.690232Z",
+            "seconds": 4.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:05:46.690346Z",
+            "finished_at": "2026-12-16T15:05:47.075932Z",
+            "seconds": 0.385586
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:05:55.864169Z",
+            "finished_at": "2026-12-16T15:06:22.277665Z",
+            "seconds": 26.413496
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"lay red by e four soon\", \"facts\": {\"动作\": \"lay\", \"颜色\": \"red\", \"字母\": \"e\", \"数字\": \"4\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 17,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-7f9b6002f1816b99",
+        "digest": "sha256:fe01dd4e3d97a35115756565b843e2211123e737b76ccec722370bc6607e4052",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:06:21.640051Z",
+        "finished_at": "2026-12-16T15:07:07.088533Z",
+        "seconds": 45.448482,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:06:21.643465Z",
+            "finished_at": "2026-12-16T15:06:29.258580Z",
+            "seconds": 7.615115
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:06:29.258806Z",
+            "finished_at": "2026-12-16T15:06:29.258941Z",
+            "seconds": 0.000135
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:06:29.259341Z",
+            "finished_at": "2026-12-16T15:06:29.731596Z",
+            "seconds": 0.472255
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:06:36.424152Z",
+            "finished_at": "2026-12-16T15:07:07.084662Z",
+            "seconds": 30.66051
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"place white in j two again\", \"facts\": {\"动作\": \"place\", \"颜色\": \"white\", \"字母\": \"j\", \"数字\": \"2\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 21,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-82df0af87b8e04c2",
+        "digest": "sha256:d8aa378225d16d350183e6ceaf1f60c01432de76c13e1230e79c3513d64c5e14",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:06:22.298729Z",
+        "finished_at": "2026-12-16T15:07:07.971544Z",
+        "seconds": 45.672815,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:06:22.302801Z",
+            "finished_at": "2026-12-16T15:06:29.268533Z",
+            "seconds": 6.965732
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:06:29.268579Z",
+            "finished_at": "2026-12-16T15:06:29.268620Z",
+            "seconds": 4.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:06:29.268760Z",
+            "finished_at": "2026-12-16T15:06:29.735716Z",
+            "seconds": 0.466956
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:06:36.919445Z",
+            "finished_at": "2026-12-16T15:07:07.971304Z",
+            "seconds": 31.051859
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"bin blue at l three now\", \"facts\": {\"动作\": \"bin\", \"颜色\": \"blue\", \"字母\": \"l\", \"数字\": \"3\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 18,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a3efe7e5451c9165",
+        "digest": "sha256:9c2ee1376079df1bd3d2864e7389212356e7a39702d1dc4bf6ad74b2c2496d0c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:07:07.194859Z",
+        "finished_at": "2026-12-16T15:07:55.822370Z",
+        "seconds": 48.627511,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:07:07.203329Z",
+            "finished_at": "2026-12-16T15:07:15.189584Z",
+            "seconds": 7.986255
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:07:15.190170Z",
+            "finished_at": "2026-12-16T15:07:15.190301Z",
+            "seconds": 0.000131
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:07:15.190892Z",
+            "finished_at": "2026-12-16T15:07:16.853447Z",
+            "seconds": 1.662555
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:07:29.059332Z",
+            "finished_at": "2026-12-16T15:07:55.820989Z",
+            "seconds": 26.761657
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"bin blue at l six now\", \"facts\": {\"动作\": \"bin\", \"颜色\": \"blue\", \"字母\": \"l\", \"数字\": \"6\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 16,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b2829a151d64a599",
+        "digest": "sha256:bcb25f0574802128d9f541d3d47e1fc5084634ccce205093b8f6506591b4c7e0",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T15:07:08.003276Z",
+        "finished_at": "2026-12-16T15:07:56.312336Z",
+        "seconds": 48.30906,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:07:08.008386Z",
+            "finished_at": "2026-12-16T15:07:16.267388Z",
+            "seconds": 8.259002
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:07:16.268907Z",
+            "finished_at": "2026-12-16T15:07:16.275029Z",
+            "seconds": 0.006122
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:07:16.278099Z",
+            "finished_at": "2026-12-16T15:07:18.430078Z",
+            "seconds": 2.151979
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:07:31.396976Z",
+            "finished_at": "2026-12-16T15:07:56.312322Z",
+            "seconds": 24.915346
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"set green with x four please\", \"facts\": {\"动作\": \"set\", \"颜色\": \"green\", \"字母\": \"x\", \"数字\": \"4\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 23,
+          "text_exact": 1
+        }
+      }
+    ],
+    "active": {}
+  }
+}

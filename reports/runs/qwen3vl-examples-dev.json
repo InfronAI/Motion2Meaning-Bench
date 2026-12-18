@@ -1,0 +1,837 @@
+{
+  "schema": 1,
+  "sha256": "d68ea57e15b62866fe551e193f929b542b6970ed6c94ebcd3544d554865c424f",
+  "run": {
+    "id": "qwen3vl-examples-dev",
+    "suite": "ba62279a96aeead74d3e9601b5ea9fcf6f91c0bd45d3d0a7a40ede55a46273b7",
+    "planned": [
+      "m2m-035be8bc56e31570",
+      "m2m-146705d9502c43df",
+      "m2m-3422d47c54a19202",
+      "m2m-53df37b408b17b4f",
+      "m2m-90149357ebe934aa",
+      "m2m-9681a8ecae0e0396",
+      "m2m-a2afb2a03b934c1a",
+      "m2m-a6a1c34e0ee184d9",
+      "m2m-bb9bc3ab0e42c702",
+      "m2m-f34ac53637e9b6a9",
+      "m2m-f8cf86a9a9804679",
+      "m2m-fe3012acf5467c9e"
+    ],
+    "started_at": "2026-12-16T18:07:16.912942+08:00",
+    "finished_at": "2026-12-16T18:15:28.323767+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-trace-examples",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-035be8bc56e31570",
+        "digest": "sha256:0a42822f57565ecdceccfd31443c71d490a3a4aca3b0d98d5775fa359ae39e9e",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:07:31.768527Z",
+        "finished_at": "2026-12-16T10:09:48.743269Z",
+        "seconds": 136.974742,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:07:32.225504Z",
+            "finished_at": "2026-12-16T10:07:57.907618Z",
+            "seconds": 25.682114
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:07:57.907684Z",
+            "finished_at": "2026-12-16T10:07:57.907747Z",
+            "seconds": 6.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:07:57.908705Z",
+            "finished_at": "2026-12-16T10:08:25.289275Z",
+            "seconds": 27.38057
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:08:48.292727Z",
+            "finished_at": "2026-12-16T10:09:48.739725Z",
+            "seconds": 60.446998
+          }
+        },
+        "input_tokens": 590,
+        "output_tokens": 19,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "20312a14a338fac3327f8f09b078a31a3a5cf63f4550a1a0ada3f3e3e1b4bbac",
+          "trace": {
+            "frames": 385,
+            "contact_frames": 233,
+            "strokes": 27
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 261,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"请别开灯\",\"facts\":{\"事项\":\"开\",\"对象\":\"灯\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 3,
+          "edits": 0,
+          "characters": 4,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-146705d9502c43df",
+        "digest": "sha256:565c266ce13723d81018d62c86ae768ec095971212261c6c4d025c24ddc4b94a",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:07:32.217683Z",
+        "finished_at": "2026-12-16T10:09:49.066915Z",
+        "seconds": 136.849232,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:07:33.297185Z",
+            "finished_at": "2026-12-16T10:07:57.778611Z",
+            "seconds": 24.481426
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:07:57.783614Z",
+            "finished_at": "2026-12-16T10:07:57.785981Z",
+            "seconds": 0.002367
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:07:57.790073Z",
+            "finished_at": "2026-12-16T10:08:25.966710Z",
+            "seconds": 28.176637
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:08:48.700814Z",
+            "finished_at": "2026-12-16T10:09:49.066780Z",
+            "seconds": 60.365966
+          }
+        },
+        "input_tokens": 644,
+        "output_tokens": 20,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "917a49a3b79b0c4975212ad00db3638629a9c7212c41046eee0bea5edcc8afc5",
+          "trace": {
+            "frames": 404,
+            "contact_frames": 252,
+            "strokes": 27
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 315,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"在东门见面\",\"facts\":{\"事项\":\"见面\",\"地点\":\"东门\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3422d47c54a19202",
+        "digest": "sha256:531f654881b8717e465d49c27d07347b5a6edafcbf7b9180d0cd64f75bf04bf6",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:09:48.897645Z",
+        "finished_at": "2026-12-16T10:11:40.793413Z",
+        "seconds": 111.895768,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:09:48.910479Z",
+            "finished_at": "2026-12-16T10:10:06.025766Z",
+            "seconds": 17.115287
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:10:06.025928Z",
+            "finished_at": "2026-12-16T10:10:06.027139Z",
+            "seconds": 0.001211
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:10:06.028303Z",
+            "finished_at": "2026-12-16T10:10:17.905818Z",
+            "seconds": 11.877515
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:10:40.482336Z",
+            "finished_at": "2026-12-16T10:11:40.781434Z",
+            "seconds": 60.299098
+          }
+        },
+        "input_tokens": 653,
+        "output_tokens": 23,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "7fc306ae5919013355a507dd18aef919828329c8cece268cd9026e1cf8e50a05",
+          "trace": {
+            "frames": 320,
+            "contact_frames": 198,
+            "strokes": 20
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 324,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"打印十二份\",\"facts\":{\"事项\":\"打印\",\"数量\":\"12\",\"单位\":\"份\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-53df37b408b17b4f",
+        "digest": "sha256:27e1a127d39cd8bc7e958f8b29e57e3e41cd21f1a676044d9c1f6bc66cb64fba",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:09:49.088017Z",
+        "finished_at": "2026-12-16T10:11:42.870455Z",
+        "seconds": 113.782438,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:09:49.092929Z",
+            "finished_at": "2026-12-16T10:10:06.635695Z",
+            "seconds": 17.542766
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:10:06.635762Z",
+            "finished_at": "2026-12-16T10:10:06.635851Z",
+            "seconds": 8.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:10:06.636011Z",
+            "finished_at": "2026-12-16T10:10:19.323806Z",
+            "seconds": 12.687795
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:10:43.361136Z",
+            "finished_at": "2026-12-16T10:11:42.866470Z",
+            "seconds": 59.505334
+          }
+        },
+        "input_tokens": 716,
+        "output_tokens": 22,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "3be9619ad1e8dab2fda8250a9450877b4c2d2f4b2a392dfff83b2351206eb800",
+          "trace": {
+            "frames": 618,
+            "contact_frames": 375,
+            "strokes": 46
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 387,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"去图书馆集合\",\"facts\":{\"事项\":\"去\",\"地点\":\"图书馆\",\"方向\":\"集合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 3,
+          "expected": 2,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-90149357ebe934aa",
+        "digest": "sha256:28238e77b78e725f22eb2e49a6cb95f412d42599650de6c65ab322bc625fffdb",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:11:41.275141Z",
+        "finished_at": "2026-12-16T10:12:51.257295Z",
+        "seconds": 69.982154,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:11:41.330450Z",
+            "finished_at": "2026-12-16T10:12:06.783164Z",
+            "seconds": 25.452714
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:12:06.786273Z",
+            "finished_at": "2026-12-16T10:12:06.787380Z",
+            "seconds": 0.001107
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:12:06.792628Z",
+            "finished_at": "2026-12-16T10:12:15.028482Z",
+            "seconds": 8.235854
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:12:27.035365Z",
+            "finished_at": "2026-12-16T10:12:51.257257Z",
+            "seconds": 24.221892
+          }
+        },
+        "input_tokens": 707,
+        "output_tokens": 23,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "8c018615383f52444acb0b176c0f0afd038b3cb75b49638c69245835b9b76cde",
+          "trace": {
+            "frames": 442,
+            "contact_frames": 258,
+            "strokes": 31
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 378,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"下午四点开会\",\"facts\":{\"事项\":\"开会\",\"时间\":\"16:00\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-9681a8ecae0e0396",
+        "digest": "sha256:ff97a202df9b5abec3671da8a5f74888337916f4f56809a33e3b5490389e2e04",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:11:42.980769Z",
+        "finished_at": "2026-12-16T10:12:50.827071Z",
+        "seconds": 67.846302,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:11:42.986904Z",
+            "finished_at": "2026-12-16T10:12:06.820692Z",
+            "seconds": 23.833788
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:12:06.820798Z",
+            "finished_at": "2026-12-16T10:12:06.821062Z",
+            "seconds": 0.000264
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:12:06.821549Z",
+            "finished_at": "2026-12-16T10:12:15.881576Z",
+            "seconds": 9.060027
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:12:27.548112Z",
+            "finished_at": "2026-12-16T10:12:50.825551Z",
+            "seconds": 23.277439
+          }
+        },
+        "input_tokens": 644,
+        "output_tokens": 20,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "4c50172510fae2d668cd2f0278072dd4ae48e589a4a4efe80b11de478ff3f06e",
+          "trace": {
+            "frames": 429,
+            "contact_frames": 269,
+            "strokes": 28
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 315,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"在西门见面\",\"facts\":{\"事项\":\"见面\",\"地点\":\"西门\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a2afb2a03b934c1a",
+        "digest": "sha256:7c7c8f50b2b26dcf45dfaf53b8f59d138d4f559c5cf8a817d667550008ae1dc6",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:12:50.920663Z",
+        "finished_at": "2026-12-16T10:13:45.379383Z",
+        "seconds": 54.45872,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:12:50.932071Z",
+            "finished_at": "2026-12-16T10:13:00.208268Z",
+            "seconds": 9.276197
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:13:00.208651Z",
+            "finished_at": "2026-12-16T10:13:00.209879Z",
+            "seconds": 0.001228
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:13:00.210632Z",
+            "finished_at": "2026-12-16T10:13:05.495304Z",
+            "seconds": 5.284672
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:13:11.571469Z",
+            "finished_at": "2026-12-16T10:13:45.376713Z",
+            "seconds": 33.805244
+          }
+        },
+        "input_tokens": 716,
+        "output_tokens": 22,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "42e94e1221b0776bd656ed91817a27f227e9114ac09a05e101c7813839bd0b25",
+          "trace": {
+            "frames": 638,
+            "contact_frames": 380,
+            "strokes": 49
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 387,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"去体育馆集合\",\"facts\":{\"事项\":\"去\",\"地点\":\"体育馆\",\"方向\":\"集合\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 3,
+          "expected": 2,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a6a1c34e0ee184d9",
+        "digest": "sha256:b2c62a864c24643d562a4fed12f908ded28a35e5f73f0e510c3eb2d0d8fa88b4",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:12:51.282535Z",
+        "finished_at": "2026-12-16T10:13:46.097968Z",
+        "seconds": 54.815433,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:12:51.285043Z",
+            "finished_at": "2026-12-16T10:13:00.235202Z",
+            "seconds": 8.950159
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:13:00.235269Z",
+            "finished_at": "2026-12-16T10:13:00.235340Z",
+            "seconds": 7.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:13:00.235462Z",
+            "finished_at": "2026-12-16T10:13:04.062961Z",
+            "seconds": 3.827499
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:13:11.375653Z",
+            "finished_at": "2026-12-16T10:13:46.097913Z",
+            "seconds": 34.72226
+          }
+        },
+        "input_tokens": 653,
+        "output_tokens": 23,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "4d0d7e245c233b9ffae08915e787c62bc4a984633b3d703f4097533dc9a17f35",
+          "trace": {
+            "frames": 320,
+            "contact_frames": 198,
+            "strokes": 20
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 324,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"打印二十份\",\"facts\":{\"事项\":\"打印\",\"数量\":\"20\",\"单位\":\"份\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-bb9bc3ab0e42c702",
+        "digest": "sha256:c1953e7f88557241be62f8daf9224f5392d28c033c3e04e3a48366dfb4fd1aa5",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:13:45.528911Z",
+        "finished_at": "2026-12-16T10:14:25.482801Z",
+        "seconds": 39.95389,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:13:45.541107Z",
+            "finished_at": "2026-12-16T10:13:53.835076Z",
+            "seconds": 8.293969
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:13:53.835274Z",
+            "finished_at": "2026-12-16T10:13:53.835476Z",
+            "seconds": 0.000202
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:13:53.836057Z",
+            "finished_at": "2026-12-16T10:14:01.719728Z",
+            "seconds": 7.883671
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:14:06.903703Z",
+            "finished_at": "2026-12-16T10:14:25.481937Z",
+            "seconds": 18.578234
+          }
+        },
+        "input_tokens": 716,
+        "output_tokens": 22,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "1c503c821380098dc50a61d6944910577646ef1fdada98c8cd0c55a8fd02c374",
+          "trace": {
+            "frames": 412,
+            "contact_frames": 237,
+            "strokes": 29
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 387,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"下午三点开会\",\"facts\":{\"事项\":\"开会\",\"时间\":\"15:00\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f34ac53637e9b6a9",
+        "digest": "sha256:112aedd64794c9afaae363c1e4448de87f545f2106cf1d2a762915695e2e86ad",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:13:46.134415Z",
+        "finished_at": "2026-12-16T10:14:34.222146Z",
+        "seconds": 48.087731,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:13:46.139583Z",
+            "finished_at": "2026-12-16T10:13:53.844803Z",
+            "seconds": 7.70522
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:13:53.844874Z",
+            "finished_at": "2026-12-16T10:13:53.844935Z",
+            "seconds": 6.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:13:53.845040Z",
+            "finished_at": "2026-12-16T10:14:06.712988Z",
+            "seconds": 12.867948
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:14:10.155537Z",
+            "finished_at": "2026-12-16T10:14:34.221618Z",
+            "seconds": 24.066081
+          }
+        },
+        "input_tokens": 1064,
+        "output_tokens": 52,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "b00153fb22c42d6da6ab5aff985710573df2562981e670547dea77cf8fb240e9",
+          "trace": {
+            "frames": 1245,
+            "contact_frames": 731,
+            "strokes": 91
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 735,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"把周三下午三点的会议改到下午六点\",\"facts\":{\"事项\":\"改\",\"对象\":\"会议\",\"时间\":\"15:00\",\"原时间\":\"15:00\",\"星期\":\"3\",\"地点\":\"会议\"}}\n\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 2,
+          "predicted": 6,
+          "expected": 4,
+          "edits": 0,
+          "characters": 16,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f8cf86a9a9804679",
+        "digest": "sha256:b0202d2f1bf95d745bbd900181a4901e33a9e5628560fc74062f052bef4ef8c4",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:14:25.533814Z",
+        "finished_at": "2026-12-16T10:15:20.219955Z",
+        "seconds": 54.686141,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:14:25.537824Z",
+            "finished_at": "2026-12-16T10:14:35.584810Z",
+            "seconds": 10.046986
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:14:35.585105Z",
+            "finished_at": "2026-12-16T10:14:35.585433Z",
+            "seconds": 0.000328
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:14:35.585926Z",
+            "finished_at": "2026-12-16T10:14:47.986421Z",
+            "seconds": 12.400495
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:14:53.517179Z",
+            "finished_at": "2026-12-16T10:15:20.209989Z",
+            "seconds": 26.69281
+          }
+        },
+        "input_tokens": 1064,
+        "output_tokens": 52,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "e424a3dadfe6d38fd9a4ceaaee9c2a9904a07fd0407e0a5c9e783f159dffdf15",
+          "trace": {
+            "frames": 1259,
+            "contact_frames": 747,
+            "strokes": 91
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 735,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"把周三下午三点的会议改到下午五点\",\"facts\":{\"事项\":\"改\",\"对象\":\"会议\",\"时间\":\"15:00\",\"原时间\":\"15:00\",\"星期\":\"3\",\"地点\":\"会议\"}}\n\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 2,
+          "predicted": 6,
+          "expected": 4,
+          "edits": 0,
+          "characters": 16,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-fe3012acf5467c9e",
+        "digest": "sha256:0b32ae5b51259b1ae565eed1c50ef3fbd4e71a64f350817d3398dbc4b3a1eb6a",
+        "agent": "m2m-trace-examples",
+        "version": "0.2.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T10:14:34.320837Z",
+        "finished_at": "2026-12-16T10:15:28.211725Z",
+        "seconds": 53.890888,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T10:14:34.332356Z",
+            "finished_at": "2026-12-16T10:14:51.886482Z",
+            "seconds": 17.554126
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T10:14:51.886592Z",
+            "finished_at": "2026-12-16T10:14:51.886715Z",
+            "seconds": 0.000123
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T10:14:51.886917Z",
+            "finished_at": "2026-12-16T10:14:55.844657Z",
+            "seconds": 3.95774
+          },
+          "verifier": {
+            "started_at": "2026-12-16T10:15:06.105687Z",
+            "finished_at": "2026-12-16T10:15:28.211354Z",
+            "seconds": 22.105667
+          }
+        },
+        "input_tokens": 527,
+        "output_tokens": 18,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "11763c96ab1948501cc036348bc1fd89990efbd706cd2056085ff48f15641e9d",
+          "media_sha256": "d555b72c203cc1fa72b267a4f6141eab3c76727a8c8606061ebe5f5e95dcc5d7",
+          "trace": {
+            "frames": 279,
+            "contact_frames": 166,
+            "strokes": 20
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 198,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"请开灯\",\"facts\":{\"事项\":\"开\",\"对象\":\"灯\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      }
+    ],
+    "active": {}
+  }
+}

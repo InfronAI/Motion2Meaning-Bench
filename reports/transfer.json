@@ -1,0 +1,2893 @@
+{
+  "score_sha256": "71a15fe1c083159334d777785633e8d5bb419f68a520bdbca99ab76d6673abde",
+  "clips": 208,
+  "test": 112,
+  "original_clips": 32,
+  "results": {
+    "full": {
+      "temporal": {
+        "by_mode": {
+          "lip": {
+            "exact": 1,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 22,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 7,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 25,
+            "n": 48,
+            "ties": 0,
+            "exact_pairs": 6,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 1,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 0,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 11,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 3,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 11,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 4,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 9,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 2,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 11,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 4,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 5,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 2,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 0,
+            "热": 2,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 1,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 1,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      },
+      "pooled": {
+        "by_mode": {
+          "lip": {
+            "exact": 4,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 13,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 1,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 30,
+            "n": 48,
+            "ties": 0,
+            "exact_pairs": 10,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 2,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 2,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 7,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 1,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 6,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 12,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 5,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 12,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 4,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 6,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 1,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 2,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 2,
+            "热": 0,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "2": 4,
+                "3": 4
+              },
+              "expected": 2.5,
+              "delta": -0.5,
+              "p_two_sided": 1.0,
+              "status": "informative"
+            },
+            "sign": {
+              "distribution": {
+                "2": 4,
+                "3": 4
+              },
+              "expected": 2.5,
+              "delta": -0.5,
+              "p_two_sided": 1.0,
+              "status": "informative"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 1,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 1,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      },
+      "shuffle": {
+        "by_mode": {
+          "lip": {
+            "exact": 3,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 1,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 17,
+            "n": 48,
+            "ties": 0,
+            "exact_pairs": 2,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 2,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 1,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 1,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 0,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 6,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 7,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 2,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 4,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 0,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 0,
+            "热": 0,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      },
+      "middle": {
+        "by_mode": {
+          "lip": {
+            "exact": 0,
+            "n": 32,
+            "ties": 32,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 0,
+            "n": 32,
+            "ties": 32,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 0,
+            "n": 48,
+            "ties": 48,
+            "exact_pairs": 0,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 0,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 0,
+            "热": 0,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      },
+      "duration": {
+        "by_mode": {
+          "lip": {
+            "exact": 2,
+            "n": 32,
+            "ties": 15,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 0,
+            "n": 32,
+            "ties": 32,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 0,
+            "n": 48,
+            "ties": 48,
+            "exact_pairs": 0,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 1,
+              "n": 16,
+              "ties": 10,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 1,
+              "n": 16,
+              "ties": 5,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 0,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 0,
+            "热": 0,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      }
+    },
+    "options": {
+      "temporal": {
+        "by_mode": {
+          "lip": {
+            "exact": 12,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 1,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 30,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 14,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 39,
+            "n": 48,
+            "ties": 0,
+            "exact_pairs": 15,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 5,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 7,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 1,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 15,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 7,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 15,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 7,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 13,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 5,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 14,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 6,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 12,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 4,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 57,
+          "n": 192,
+          "by_content": {
+            "扔": 4,
+            "举": 0,
+            "摸": 0,
+            "玩": 2,
+            "猫": 12,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 12,
+            "木": 0,
+            "银": 6,
+            "满": 0,
+            "软": 6,
+            "美": 6,
+            "乱": 6,
+            "热": 3,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "53": 2,
+                "57": 2,
+                "61": 2,
+                "65": 2
+              },
+              "expected": 59.0,
+              "delta": -2.0,
+              "p_two_sided": 1.0,
+              "status": "informative"
+            },
+            "write": {
+              "distribution": {
+                "57": 8
+              },
+              "expected": 57.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "53": 2,
+                "57": 2,
+                "61": 2,
+                "65": 2
+              },
+              "expected": 59.0,
+              "delta": -2.0,
+              "p_two_sided": 1.0,
+              "status": "informative"
+            }
+          }
+        },
+        "six": {
+          "exact": 6,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 6,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "6": 8
+              },
+              "expected": 6.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "6": 8
+              },
+              "expected": 6.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "6": 8
+              },
+              "expected": 6.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 3,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 4,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 3,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 4,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 5,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 4,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 6,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 6,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 5,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 6,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 6,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 5,
+            "six": 1
+          }
+        ]
+      },
+      "pooled": {
+        "by_mode": {
+          "lip": {
+            "exact": 17,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 2,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 28,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 12,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 43,
+            "n": 48,
+            "ties": 0,
+            "exact_pairs": 19,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 9,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 1,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 8,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 1,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 13,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 5,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 15,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 7,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 16,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 8,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 15,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 7,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 12,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 4,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 75,
+          "n": 192,
+          "by_content": {
+            "扔": 8,
+            "举": 0,
+            "摸": 12,
+            "玩": 6,
+            "猫": 6,
+            "鸟": 0,
+            "鹅": 3,
+            "驴": 6,
+            "木": 2,
+            "银": 6,
+            "满": 0,
+            "软": 12,
+            "美": 0,
+            "乱": 6,
+            "热": 8,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "75": 8
+              },
+              "expected": 75.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "75": 8
+              },
+              "expected": 75.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "75": 8
+              },
+              "expected": 75.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 6,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 6,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "4": 4,
+                "6": 4
+              },
+              "expected": 5.0,
+              "delta": 1.0,
+              "p_two_sided": 1.0,
+              "status": "informative"
+            },
+            "write": {
+              "distribution": {
+                "6": 8
+              },
+              "expected": 6.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "4": 4,
+                "6": 4
+              },
+              "expected": 5.0,
+              "delta": 1.0,
+              "p_two_sided": 1.0,
+              "status": "informative"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 7,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 6,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 6,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 8,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 7,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 6,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 6,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 5,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 5,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 7,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 6,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 6,
+            "six": 1
+          }
+        ]
+      },
+      "shuffle": {
+        "by_mode": {
+          "lip": {
+            "exact": 19,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 5,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 16,
+            "n": 32,
+            "ties": 0,
+            "exact_pairs": 4,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 31,
+            "n": 48,
+            "ties": 0,
+            "exact_pairs": 9,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 10,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 3,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 9,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 2,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 8,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 2,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 8,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 2,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 12,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 4,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 10,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 3,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 9,
+              "n": 16,
+              "ties": 0,
+              "exact_pairs": 2,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 27,
+          "n": 192,
+          "by_content": {
+            "扔": 2,
+            "举": 0,
+            "摸": 8,
+            "玩": 4,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 4,
+            "木": 0,
+            "银": 0,
+            "满": 3,
+            "软": 0,
+            "美": 2,
+            "乱": 0,
+            "热": 4,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "27": 1,
+                "29": 2,
+                "31": 1,
+                "33": 1,
+                "35": 2,
+                "37": 1
+              },
+              "expected": 32.0,
+              "delta": -5.0,
+              "p_two_sided": 0.25,
+              "status": "informative"
+            },
+            "write": {
+              "distribution": {
+                "27": 2,
+                "29": 2,
+                "35": 2,
+                "37": 2
+              },
+              "expected": 32.0,
+              "delta": -5.0,
+              "p_two_sided": 0.5,
+              "status": "informative"
+            },
+            "sign": {
+              "distribution": {
+                "27": 2,
+                "29": 2,
+                "31": 2,
+                "33": 2
+              },
+              "expected": 30.0,
+              "delta": -3.0,
+              "p_two_sided": 0.5,
+              "status": "informative"
+            }
+          }
+        },
+        "six": {
+          "exact": 2,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 2,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "2": 8
+              },
+              "expected": 2.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 3,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 2,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 4,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 2,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 1,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 3,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 3,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 2,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 3,
+            "six": 1
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 2,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 2,
+            "six": 0
+          }
+        ]
+      },
+      "middle": {
+        "by_mode": {
+          "lip": {
+            "exact": 0,
+            "n": 32,
+            "ties": 32,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 0,
+            "n": 32,
+            "ties": 32,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 0,
+            "n": 48,
+            "ties": 48,
+            "exact_pairs": 0,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 0,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 0,
+            "热": 0,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      },
+      "duration": {
+        "by_mode": {
+          "lip": {
+            "exact": 12,
+            "n": 32,
+            "ties": 4,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "write": {
+            "exact": 0,
+            "n": 32,
+            "ties": 32,
+            "exact_pairs": 0,
+            "pairs": 16
+          },
+          "sign": {
+            "exact": 21,
+            "n": 48,
+            "ties": 16,
+            "exact_pairs": 5,
+            "pairs": 24
+          }
+        },
+        "by_actor": {
+          "lip": {
+            "Fdx": {
+              "exact": 5,
+              "n": 16,
+              "ties": 2,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "Mccy": {
+              "exact": 7,
+              "n": 16,
+              "ties": 2,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "write": {
+            "P3": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            },
+            "P4": {
+              "exact": 0,
+              "n": 16,
+              "ties": 16,
+              "exact_pairs": 0,
+              "pairs": 8
+            }
+          },
+          "sign": {
+            "01": {
+              "exact": 9,
+              "n": 16,
+              "ties": 3,
+              "exact_pairs": 2,
+              "pairs": 8
+            },
+            "02": {
+              "exact": 6,
+              "n": 16,
+              "ties": 7,
+              "exact_pairs": 2,
+              "pairs": 8
+            },
+            "03": {
+              "exact": 6,
+              "n": 16,
+              "ties": 6,
+              "exact_pairs": 1,
+              "pairs": 8
+            }
+          }
+        },
+        "three": {
+          "exact": 0,
+          "n": 192,
+          "by_content": {
+            "扔": 0,
+            "举": 0,
+            "摸": 0,
+            "玩": 0,
+            "猫": 0,
+            "鸟": 0,
+            "鹅": 0,
+            "驴": 0,
+            "木": 0,
+            "银": 0,
+            "满": 0,
+            "软": 0,
+            "美": 0,
+            "乱": 0,
+            "热": 0,
+            "晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "six": {
+          "exact": 0,
+          "n": 96,
+          "by_content": {
+            "扔举": 0,
+            "摸玩": 0,
+            "猫鸟": 0,
+            "鹅驴": 0,
+            "木银": 0,
+            "满软": 0,
+            "美乱": 0,
+            "热晕": 0
+          },
+          "alignment": {
+            "lip": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "write": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            },
+            "sign": {
+              "distribution": {
+                "0": 8
+              },
+              "expected": 0.0,
+              "delta": 0.0,
+              "p_two_sided": null,
+              "status": "constant_null"
+            }
+          }
+        },
+        "combinations": [
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Fdx",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P3",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "01"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "02"
+            },
+            "three": 0,
+            "six": 0
+          },
+          {
+            "actors": {
+              "lip": "Mccy",
+              "write": "P4",
+              "sign": "03"
+            },
+            "three": 0,
+            "six": 0
+          }
+        ]
+      }
+    }
+  }
+}

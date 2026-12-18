@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "sha256": "43e9d1d687c18e4b0d6be7afff500b1d20f79c38432197789e385726ed5ee9b2",
+  "run": {
+    "id": "local-mock-native",
+    "suite": "ba62279a96aeead74d3e9601b5ea9fcf6f91c0bd45d3d0a7a40ede55a46273b7",
+    "planned": [
+      "m2m-3422d47c54a19202"
+    ],
+    "started_at": "2026-12-16T16:47:02.244033+08:00",
+    "finished_at": "2026-12-16T16:47:52.406163+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 4,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-native",
+    "model": "mock",
+    "trials": [
+      {
+        "name": "m2m-3422d47c54a19202",
+        "digest": "sha256:531f654881b8717e465d49c27d07347b5a6edafcbf7b9180d0cd64f75bf04bf6",
+        "agent": "m2m-native",
+        "version": "0.1.0",
+        "provider": null,
+        "model": "mock",
+        "started_at": "2026-12-16T08:47:02.715100Z",
+        "finished_at": "2026-12-16T08:47:52.398707Z",
+        "seconds": 49.683607,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:47:02.768414Z",
+            "finished_at": "2026-12-16T08:47:07.446238Z",
+            "seconds": 4.677824
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:47:07.446379Z",
+            "finished_at": "2026-12-16T08:47:07.446468Z",
+            "seconds": 8.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:47:07.446619Z",
+            "finished_at": "2026-12-16T08:47:07.605488Z",
+            "seconds": 0.158869
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:47:21.863321Z",
+            "finished_at": "2026-12-16T08:47:52.397762Z",
+            "seconds": 30.534441
+          }
+        },
+        "input_tokens": 200,
+        "output_tokens": 3,
+        "cost_usd": 0.0,
+        "metadata": {
+          "video_requests": 1,
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"打印十二份\", \"facts\": {\"事项\": \"打印\", \"单位\": \"份\", \"数量\": \"12\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      }
+    ],
+    "active": {}
+  }
+}

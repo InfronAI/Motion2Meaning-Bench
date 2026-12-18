@@ -1,0 +1,549 @@
+{
+  "schema": 1,
+  "sha256": "02ee161a6febb485fc6e465533f1d627a299ed5a458494c017f97bfbfde040d2",
+  "run": {
+    "id": "qwen3vl-grid-native-dev",
+    "suite": "9e4a944e736b0af5fcb246c7e3c923a02134d812550b01d661b8cd93a24ae159",
+    "planned": [
+      "m2m-16f0d1536e74ebd0",
+      "m2m-1c6b69c2270c32c8",
+      "m2m-3941e4bebbbd4db6",
+      "m2m-3b6c5e2b6a052a24",
+      "m2m-7f9b6002f1816b99",
+      "m2m-82df0af87b8e04c2",
+      "m2m-a3efe7e5451c9165",
+      "m2m-b2829a151d64a599"
+    ],
+    "started_at": "2026-12-16T23:33:43.942152+08:00",
+    "finished_at": "2026-12-16T23:38:38.199034+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-native",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-16f0d1536e74ebd0",
+        "digest": "sha256:2869c76676976606f60df03e273b54e71f349100b3eb81c8f1faab54294f7f0a",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:33:45.288744Z",
+        "finished_at": "2026-12-16T15:34:51.544536Z",
+        "seconds": 66.255792,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:33:45.352940Z",
+            "finished_at": "2026-12-16T15:33:57.928161Z",
+            "seconds": 12.575221
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:33:57.928491Z",
+            "finished_at": "2026-12-16T15:33:57.928638Z",
+            "seconds": 0.000147
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:33:57.928980Z",
+            "finished_at": "2026-12-16T15:34:14.669170Z",
+            "seconds": 16.74019
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:34:22.683147Z",
+            "finished_at": "2026-12-16T15:34:51.543026Z",
+            "seconds": 28.859879
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 38,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "16f0d1536e74ebd021e026e4b46e0d832bb56921ca5d9a605c8051ce64a67784",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm a little bit tired of the way i'm being treated\",\"facts\":{\"动作\":\"treat\",\"颜色\":\"blue\",\"字母\":\"b\",\"数字\":\"1\"}}\n\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 30,
+          "characters": 22,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-1c6b69c2270c32c8",
+        "digest": "sha256:bffef0da7dd6dd404f60228d7bf6092c3f04433ad796bfe074b7aa1dca97b907",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:33:45.350257Z",
+        "finished_at": "2026-12-16T15:34:56.828921Z",
+        "seconds": 71.478664,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:33:45.416370Z",
+            "finished_at": "2026-12-16T15:33:57.947663Z",
+            "seconds": 12.531293
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:33:57.947714Z",
+            "finished_at": "2026-12-16T15:33:57.947765Z",
+            "seconds": 5.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:33:57.947857Z",
+            "finished_at": "2026-12-16T15:34:22.426437Z",
+            "seconds": 24.47858
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:34:28.739912Z",
+            "finished_at": "2026-12-16T15:34:56.828794Z",
+            "seconds": 28.088882
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "1c6b69c2270c32c8f3c50a1f9faf3cd8e70bbcb4252b3a6515a62486ebc00dcd",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i am a little bit tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 22,
+          "characters": 22,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3941e4bebbbd4db6",
+        "digest": "sha256:2c7174a999c48a1cca66bad590eff4f295a865d76f4872327b8d8abb5b3a720d",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:34:51.662000Z",
+        "finished_at": "2026-12-16T15:36:07.879981Z",
+        "seconds": 76.217981,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:34:51.672119Z",
+            "finished_at": "2026-12-16T15:35:00.126971Z",
+            "seconds": 8.454852
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:35:00.127815Z",
+            "finished_at": "2026-12-16T15:35:00.128659Z",
+            "seconds": 0.000844
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:35:00.129508Z",
+            "finished_at": "2026-12-16T15:35:26.430097Z",
+            "seconds": 26.300589
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:35:42.131918Z",
+            "finished_at": "2026-12-16T15:36:07.878908Z",
+            "seconds": 25.74699
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "3941e4bebbbd4db64f47657c19e3d3292083e310d07991e829b264cfef5ee7fc",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm a little bit tired of the work i'm doing now i'm just sitting here and i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it i'm just thinking about it",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 18,
+          "characters": 18,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3b6c5e2b6a052a24",
+        "digest": "sha256:9215e8799ab99021cfbf2218a5c163eddc697f2f87f050ebbaf5b49e09aa57cd",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:34:56.874451Z",
+        "finished_at": "2026-12-16T15:36:08.678038Z",
+        "seconds": 71.803587,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:34:56.879409Z",
+            "finished_at": "2026-12-16T15:35:04.081784Z",
+            "seconds": 7.202375
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:35:04.081990Z",
+            "finished_at": "2026-12-16T15:35:04.082380Z",
+            "seconds": 0.00039
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:35:04.082929Z",
+            "finished_at": "2026-12-16T15:35:37.270807Z",
+            "seconds": 33.187878
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:35:43.450612Z",
+            "finished_at": "2026-12-16T15:36:08.677987Z",
+            "seconds": 25.227375
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "3b6c5e2b6a052a243ef699487dc14cd0ce0ce8b911812d8be4b32bbefaf2fea4",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm just talking about the weather and the temperature and the temperature is rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising and rising",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 17,
+          "characters": 17,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7f9b6002f1816b99",
+        "digest": "sha256:fe01dd4e3d97a35115756565b843e2211123e737b76ccec722370bc6607e4052",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:36:07.979529Z",
+        "finished_at": "2026-12-16T15:37:13.610382Z",
+        "seconds": 65.630853,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:36:07.990300Z",
+            "finished_at": "2026-12-16T15:36:15.275579Z",
+            "seconds": 7.285279
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:36:15.275745Z",
+            "finished_at": "2026-12-16T15:36:15.275866Z",
+            "seconds": 0.000121
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:36:15.276184Z",
+            "finished_at": "2026-12-16T15:36:26.127953Z",
+            "seconds": 10.851769
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:36:40.590741Z",
+            "finished_at": "2026-12-16T15:37:13.609634Z",
+            "seconds": 33.018893
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 34,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "7f9b6002f1816b99cc59802bdd49481ac275c4ed8666373119fc63d026d9da89",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm not sure i know what you're saying\",\"facts\":{\"动作\":\"speak\",\"颜色\":\"white\",\"字母\":\"s\",\"数字\":\"1\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 22,
+          "characters": 21,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-82df0af87b8e04c2",
+        "digest": "sha256:d8aa378225d16d350183e6ceaf1f60c01432de76c13e1230e79c3513d64c5e14",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:36:08.701278Z",
+        "finished_at": "2026-12-16T15:37:15.466158Z",
+        "seconds": 66.76488,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:36:08.706709Z",
+            "finished_at": "2026-12-16T15:36:15.387144Z",
+            "seconds": 6.680435
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:36:15.387205Z",
+            "finished_at": "2026-12-16T15:36:15.387255Z",
+            "seconds": 5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:36:15.387350Z",
+            "finished_at": "2026-12-16T15:36:39.117178Z",
+            "seconds": 23.729828
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:36:46.645094Z",
+            "finished_at": "2026-12-16T15:37:15.465780Z",
+            "seconds": 28.820686
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "82df0af87b8e04c2e87cfc85f939e4bf45e4aded21016e15d1d36017bc1bd526",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i am a little bit tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of the work i am tired of",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 18,
+          "characters": 18,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a3efe7e5451c9165",
+        "digest": "sha256:9c2ee1376079df1bd3d2864e7389212356e7a39702d1dc4bf6ad74b2c2496d0c",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:37:13.737445Z",
+        "finished_at": "2026-12-16T15:38:23.824381Z",
+        "seconds": 70.086936,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:37:13.749843Z",
+            "finished_at": "2026-12-16T15:37:24.852709Z",
+            "seconds": 11.102866
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:37:24.852865Z",
+            "finished_at": "2026-12-16T15:37:24.853661Z",
+            "seconds": 0.000796
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:37:24.854261Z",
+            "finished_at": "2026-12-16T15:37:38.087505Z",
+            "seconds": 13.233244
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:37:51.551000Z",
+            "finished_at": "2026-12-16T15:38:23.823941Z",
+            "seconds": 32.272941
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 35,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "a3efe7e5451c9165db934a3f56ea20b7e1b0e32ecb5319e3bccdfee1044e9475",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm a little bit tired of the way i'm talking\",\"facts\":{\"动作\":\"talk\",\"颜色\":\"blue\",\"字母\":\"i\",\"数字\":\"1\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 28,
+          "characters": 16,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b2829a151d64a599",
+        "digest": "sha256:bcb25f0574802128d9f541d3d47e1fc5084634ccce205093b8f6506591b4c7e0",
+        "agent": "m2m-native",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:37:15.510471Z",
+        "finished_at": "2026-12-16T15:38:38.156108Z",
+        "seconds": 82.645637,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:37:15.513875Z",
+            "finished_at": "2026-12-16T15:37:24.913649Z",
+            "seconds": 9.399774
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:37:24.913729Z",
+            "finished_at": "2026-12-16T15:37:24.913805Z",
+            "seconds": 7.6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:37:24.913949Z",
+            "finished_at": "2026-12-16T15:37:57.042216Z",
+            "seconds": 32.128267
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:38:11.962267Z",
+            "finished_at": "2026-12-16T15:38:38.155949Z",
+            "seconds": 26.193682
+          }
+        },
+        "input_tokens": 2174,
+        "output_tokens": 37,
+        "cost_usd": null,
+        "metadata": {
+          "video_requests": 1,
+          "prompt_sha256": "72c834c107cc3c7fa65b78a7791c5c47b2626b38788857d3ae96ebd7e46d4879",
+          "media_sha256": "b2829a151d64a599e816159fad2128d0672521caed1fe798ce8b1471ab45e29b",
+          "trace": {},
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 1800,
+            "sampled_frames": 24,
+            "max_tokens": 256,
+            "requested_fps": 8,
+            "max_frames": 32
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm a little bit tired of the way i'm talking\",\"facts\":{\"动作\":\"talking\",\"颜色\":\"blue\",\"字母\":\"b\",\"数字\":\"1\"}}\n\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 28,
+          "characters": 23,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

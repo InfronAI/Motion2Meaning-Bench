@@ -1,0 +1,2661 @@
+{
+  "schema": 1,
+  "sha256": "0024badc474c825aea2cf3e0638d2e27360de40a0b25140b612a13bceaada50d",
+  "run": {
+    "id": "oracle-csl-sparse-dev",
+    "suite": "561e3262dbe6d32c79dbe49cf470470800c8f2ed4c51af74e8fc53524c67a8e5",
+    "planned": [
+      "m2m-0cf0335921b10141",
+      "m2m-0f42e886a6c9888c",
+      "m2m-134b541be6a11275",
+      "m2m-1f3162ae503254e5",
+      "m2m-26de1a0742128d6a",
+      "m2m-2b3228e7e19dc1d9",
+      "m2m-2beefc5bdf7359b5",
+      "m2m-30c582541301f670",
+      "m2m-342f4fdf06db18a7",
+      "m2m-3530752fdf88b77b",
+      "m2m-3b1fe402132d49b5",
+      "m2m-3c26bc7c6787ec0b",
+      "m2m-3dac4389eafcc47a",
+      "m2m-4847e798a892dfd8",
+      "m2m-4bbc6637b5b71d93",
+      "m2m-4be779b2942fd369",
+      "m2m-4c78f75c63cc0822",
+      "m2m-69f7e85612053edb",
+      "m2m-70838e7ec64266e0",
+      "m2m-71a8fa654d7ac2b1",
+      "m2m-7661ac493552bbba",
+      "m2m-8670c2cf0032cbc6",
+      "m2m-86aa080d0200a44b",
+      "m2m-89395e976c106b9e",
+      "m2m-8e2a576d2c2209bb",
+      "m2m-94472c46357c9b9c",
+      "m2m-9b696ced37c76cd3",
+      "m2m-9e4dde859c27f7b8",
+      "m2m-a14d8689e7c96901",
+      "m2m-a606e7ddd6e0618f",
+      "m2m-a7dc69acedf0ac4d",
+      "m2m-a9c3dc6d63688769",
+      "m2m-b0743c07b7f8a35a",
+      "m2m-b08f0a19e37965af",
+      "m2m-b3c8ef4f8f902d18",
+      "m2m-b96793afef84adc9",
+      "m2m-c2b6aab8a2017ecc",
+      "m2m-c5da96ece3a4a6b1",
+      "m2m-cfc8972fbf3bf1e1",
+      "m2m-d72c8e072ad07af3",
+      "m2m-e4c4bd8d413573f6",
+      "m2m-e5e599b81f72deff",
+      "m2m-eb1fe7f38c457666",
+      "m2m-f124bcff8b986594",
+      "m2m-f2a06bce8e4d3dfd",
+      "m2m-f2b3b0c858c04e58",
+      "m2m-f307f58c18ba987e",
+      "m2m-f5eba14f69745e33"
+    ],
+    "started_at": "2026-12-17T01:11:25.752133+08:00",
+    "finished_at": "2026-12-17T01:48:03.087471+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 1,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "oracle",
+    "model": null,
+    "trials": [
+      {
+        "name": "m2m-0cf0335921b10141",
+        "digest": "sha256:abe1180ce5c1c2691e9b0c55e33afb30a13d0872dd3fceab60945dfe8cb46491",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:11:26.745174Z",
+        "finished_at": "2026-12-16T17:12:15.012774Z",
+        "seconds": 48.2676,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:11:26.785555Z",
+            "finished_at": "2026-12-16T17:11:33.630293Z",
+            "seconds": 6.844738
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:11:33.631741Z",
+            "finished_at": "2026-12-16T17:11:33.631945Z",
+            "seconds": 0.000204
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:11:33.632404Z",
+            "finished_at": "2026-12-16T17:11:34.164013Z",
+            "seconds": 0.531609
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:11:40.412836Z",
+            "finished_at": "2026-12-16T17:12:15.012669Z",
+            "seconds": 34.599833
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"睡觉\", \"facts\": {\"词义\": \"睡觉\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-0f42e886a6c9888c",
+        "digest": "sha256:b015da38d555092878ab7f5f23dbe42de361f35b006e15c7156964131d0cedba",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:12:15.041495Z",
+        "finished_at": "2026-12-16T17:13:00.595607Z",
+        "seconds": 45.554112,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:12:15.046215Z",
+            "finished_at": "2026-12-16T17:12:21.172827Z",
+            "seconds": 6.126612
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:12:21.173014Z",
+            "finished_at": "2026-12-16T17:12:21.173164Z",
+            "seconds": 0.00015
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:12:21.173551Z",
+            "finished_at": "2026-12-16T17:12:21.948345Z",
+            "seconds": 0.774794
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:12:31.926958Z",
+            "finished_at": "2026-12-16T17:13:00.595234Z",
+            "seconds": 28.668276
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"老师\", \"facts\": {\"词义\": \"老师\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-134b541be6a11275",
+        "digest": "sha256:77febcc5357f580a9e1bf0b35b427879e33fcaeb0a27a7a1dc7b3117d08ebdd5",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:13:00.638274Z",
+        "finished_at": "2026-12-16T17:13:46.781772Z",
+        "seconds": 46.143498,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:13:00.642520Z",
+            "finished_at": "2026-12-16T17:13:08.777837Z",
+            "seconds": 8.135317
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:13:08.778075Z",
+            "finished_at": "2026-12-16T17:13:08.778385Z",
+            "seconds": 0.00031
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:13:08.778931Z",
+            "finished_at": "2026-12-16T17:13:09.594082Z",
+            "seconds": 0.815151
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:13:19.372893Z",
+            "finished_at": "2026-12-16T17:13:46.781632Z",
+            "seconds": 27.408739
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"火车\", \"facts\": {\"词义\": \"火车\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-1f3162ae503254e5",
+        "digest": "sha256:01df16e5ac3f415224440ebbb030bea584181a37288b281ce61598ef69f3b697",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:13:46.811192Z",
+        "finished_at": "2026-12-16T17:14:29.665807Z",
+        "seconds": 42.854615,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:13:46.814580Z",
+            "finished_at": "2026-12-16T17:13:52.172025Z",
+            "seconds": 5.357445
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:13:52.172160Z",
+            "finished_at": "2026-12-16T17:13:52.172325Z",
+            "seconds": 0.000165
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:13:52.172734Z",
+            "finished_at": "2026-12-16T17:13:52.580436Z",
+            "seconds": 0.407702
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:14:02.681301Z",
+            "finished_at": "2026-12-16T17:14:29.665658Z",
+            "seconds": 26.984357
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"足球\", \"facts\": {\"词义\": \"足球\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-26de1a0742128d6a",
+        "digest": "sha256:6e956fb14d1e7a9ee822489ebdf5cc38c682f91827a857a89baab3305d898ed4",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:14:29.693086Z",
+        "finished_at": "2026-12-16T17:15:08.727295Z",
+        "seconds": 39.034209,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:14:29.697453Z",
+            "finished_at": "2026-12-16T17:14:36.367669Z",
+            "seconds": 6.670216
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:14:36.367727Z",
+            "finished_at": "2026-12-16T17:14:36.367784Z",
+            "seconds": 5.7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:14:36.367922Z",
+            "finished_at": "2026-12-16T17:14:36.898250Z",
+            "seconds": 0.530328
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:14:43.161301Z",
+            "finished_at": "2026-12-16T17:15:08.727217Z",
+            "seconds": 25.565916
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"右\", \"facts\": {\"词义\": \"右\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-2b3228e7e19dc1d9",
+        "digest": "sha256:3790b6448821316d5db28b163fcd0d4aef0d5cbc45e924a314d65be4d2d1bd2c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:15:08.751196Z",
+        "finished_at": "2026-12-16T17:15:56.509241Z",
+        "seconds": 47.758045,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:15:08.754580Z",
+            "finished_at": "2026-12-16T17:15:14.269890Z",
+            "seconds": 5.51531
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:15:14.270012Z",
+            "finished_at": "2026-12-16T17:15:14.270155Z",
+            "seconds": 0.000143
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:15:14.270501Z",
+            "finished_at": "2026-12-16T17:15:14.597365Z",
+            "seconds": 0.326864
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:15:25.187329Z",
+            "finished_at": "2026-12-16T17:15:56.509116Z",
+            "seconds": 31.321787
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"来\", \"facts\": {\"词义\": \"来\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-2beefc5bdf7359b5",
+        "digest": "sha256:b23dc8df2382b3acdff9943d78e72b8155c8a7d5ad30d146bd39f9ef95c73a29",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:15:56.549798Z",
+        "finished_at": "2026-12-16T17:16:52.702261Z",
+        "seconds": 56.152463,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:15:56.557876Z",
+            "finished_at": "2026-12-16T17:16:03.787638Z",
+            "seconds": 7.229762
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:16:03.787779Z",
+            "finished_at": "2026-12-16T17:16:03.787932Z",
+            "seconds": 0.000153
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:16:03.788562Z",
+            "finished_at": "2026-12-16T17:16:04.237765Z",
+            "seconds": 0.449203
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:16:21.413555Z",
+            "finished_at": "2026-12-16T17:16:52.701502Z",
+            "seconds": 31.287947
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"图书馆\", \"facts\": {\"词义\": \"图书馆\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-30c582541301f670",
+        "digest": "sha256:d4840d198c44161151c15ba55e0e6c9ae81b57f5902b146cedd51a681748edd2",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:16:52.749498Z",
+        "finished_at": "2026-12-16T17:17:48.386354Z",
+        "seconds": 55.636856,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:16:52.754628Z",
+            "finished_at": "2026-12-16T17:17:07.209220Z",
+            "seconds": 14.454592
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:17:07.209342Z",
+            "finished_at": "2026-12-16T17:17:07.209481Z",
+            "seconds": 0.000139
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:17:07.209961Z",
+            "finished_at": "2026-12-16T17:17:07.630805Z",
+            "seconds": 0.420844
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:17:18.983469Z",
+            "finished_at": "2026-12-16T17:17:48.386244Z",
+            "seconds": 29.402775
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"你\", \"facts\": {\"词义\": \"你\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-342f4fdf06db18a7",
+        "digest": "sha256:4d376bb05a32dd9c7a0982e7666cb84a7af79b5b90f8d45f68e2bd4124ec02dc",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:17:48.425694Z",
+        "finished_at": "2026-12-16T17:18:33.248927Z",
+        "seconds": 44.823233,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:17:48.431021Z",
+            "finished_at": "2026-12-16T17:17:56.269820Z",
+            "seconds": 7.838799
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:17:56.272301Z",
+            "finished_at": "2026-12-16T17:17:56.276325Z",
+            "seconds": 0.004024
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:17:56.289863Z",
+            "finished_at": "2026-12-16T17:17:56.858912Z",
+            "seconds": 0.569049
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:18:10.346986Z",
+            "finished_at": "2026-12-16T17:18:33.248840Z",
+            "seconds": 22.901854
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"今天\", \"facts\": {\"词义\": \"今天\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3530752fdf88b77b",
+        "digest": "sha256:a8b15e5ed167fd2813592d51e31ae756f24b734dd24a596105fded72465315cc",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:18:33.270275Z",
+        "finished_at": "2026-12-16T17:19:17.031308Z",
+        "seconds": 43.761033,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:18:33.275149Z",
+            "finished_at": "2026-12-16T17:18:44.573233Z",
+            "seconds": 11.298084
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:18:44.573347Z",
+            "finished_at": "2026-12-16T17:18:44.573536Z",
+            "seconds": 0.000189
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:18:44.573976Z",
+            "finished_at": "2026-12-16T17:18:45.203185Z",
+            "seconds": 0.629209
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:18:53.888202Z",
+            "finished_at": "2026-12-16T17:19:17.031234Z",
+            "seconds": 23.143032
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"右\", \"facts\": {\"词义\": \"右\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3b1fe402132d49b5",
+        "digest": "sha256:2fd9935e236a58f1ccae1d5a5c62a95878761a596011d665426817a3e5609f15",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:19:17.055638Z",
+        "finished_at": "2026-12-16T17:19:50.924422Z",
+        "seconds": 33.868784,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:19:17.059368Z",
+            "finished_at": "2026-12-16T17:19:22.392312Z",
+            "seconds": 5.332944
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:19:22.392369Z",
+            "finished_at": "2026-12-16T17:19:22.392417Z",
+            "seconds": 4.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:19:22.392541Z",
+            "finished_at": "2026-12-16T17:19:22.775664Z",
+            "seconds": 0.383123
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:19:27.734959Z",
+            "finished_at": "2026-12-16T17:19:50.924310Z",
+            "seconds": 23.189351
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"昨天\", \"facts\": {\"词义\": \"昨天\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3c26bc7c6787ec0b",
+        "digest": "sha256:9886280eacfe2ed4fdca0ff1ef35c5743c987b91eb63a9ceacd4a9964cc56151",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:19:50.950735Z",
+        "finished_at": "2026-12-16T17:20:30.819148Z",
+        "seconds": 39.868413,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:19:50.953884Z",
+            "finished_at": "2026-12-16T17:19:56.381878Z",
+            "seconds": 5.427994
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:19:56.382064Z",
+            "finished_at": "2026-12-16T17:19:56.382244Z",
+            "seconds": 0.00018
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:19:56.382790Z",
+            "finished_at": "2026-12-16T17:19:56.821540Z",
+            "seconds": 0.43875
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:20:04.045492Z",
+            "finished_at": "2026-12-16T17:20:30.819012Z",
+            "seconds": 26.77352
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"去\", \"facts\": {\"词义\": \"去\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3dac4389eafcc47a",
+        "digest": "sha256:3a8b3a62e5cf64e76a6851afe12467f1afc05c0655525633ed211ac6119c08bd",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:20:30.845726Z",
+        "finished_at": "2026-12-16T17:21:18.552025Z",
+        "seconds": 47.706299,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:20:30.851646Z",
+            "finished_at": "2026-12-16T17:20:37.791053Z",
+            "seconds": 6.939407
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:20:37.791195Z",
+            "finished_at": "2026-12-16T17:20:37.791345Z",
+            "seconds": 0.00015
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:20:37.791732Z",
+            "finished_at": "2026-12-16T17:20:38.410566Z",
+            "seconds": 0.618834
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:20:46.027958Z",
+            "finished_at": "2026-12-16T17:21:18.551492Z",
+            "seconds": 32.523534
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"篮球\", \"facts\": {\"词义\": \"篮球\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4847e798a892dfd8",
+        "digest": "sha256:3b6ecc79a9880215cbdf3c9a89c4b94612c9ef9411f189cf46f98123cd9e07f7",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:21:18.652188Z",
+        "finished_at": "2026-12-16T17:22:00.528449Z",
+        "seconds": 41.876261,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:21:18.662564Z",
+            "finished_at": "2026-12-16T17:21:27.289789Z",
+            "seconds": 8.627225
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:21:27.289965Z",
+            "finished_at": "2026-12-16T17:21:27.290159Z",
+            "seconds": 0.000194
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:21:27.290957Z",
+            "finished_at": "2026-12-16T17:21:27.810509Z",
+            "seconds": 0.519552
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:21:35.772686Z",
+            "finished_at": "2026-12-16T17:22:00.527851Z",
+            "seconds": 24.755165
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"体育馆\", \"facts\": {\"词义\": \"体育馆\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4bbc6637b5b71d93",
+        "digest": "sha256:f174c358f422677767be20b693696b429ee9caa2a4982b32c2c752013c545551",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:22:00.569175Z",
+        "finished_at": "2026-12-16T17:22:36.032760Z",
+        "seconds": 35.463585,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:22:00.573809Z",
+            "finished_at": "2026-12-16T17:22:05.512584Z",
+            "seconds": 4.938775
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:22:05.512646Z",
+            "finished_at": "2026-12-16T17:22:05.512704Z",
+            "seconds": 5.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:22:05.512844Z",
+            "finished_at": "2026-12-16T17:22:05.866468Z",
+            "seconds": 0.353624
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:22:11.018703Z",
+            "finished_at": "2026-12-16T17:22:36.032673Z",
+            "seconds": 25.01397
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"学生\", \"facts\": {\"词义\": \"学生\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4be779b2942fd369",
+        "digest": "sha256:01f710da34ff9b6bb3994e8eadb73e82d10c22ef0c40f0e8a57ecee09f2f77c1",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:22:36.062665Z",
+        "finished_at": "2026-12-16T17:23:23.161294Z",
+        "seconds": 47.098629,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:22:36.067455Z",
+            "finished_at": "2026-12-16T17:22:41.327312Z",
+            "seconds": 5.259857
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:22:41.327449Z",
+            "finished_at": "2026-12-16T17:22:41.327594Z",
+            "seconds": 0.000145
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:22:41.328005Z",
+            "finished_at": "2026-12-16T17:22:41.676303Z",
+            "seconds": 0.348298
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:22:55.565667Z",
+            "finished_at": "2026-12-16T17:23:23.160711Z",
+            "seconds": 27.595044
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"来\", \"facts\": {\"词义\": \"来\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4c78f75c63cc0822",
+        "digest": "sha256:c7e4c855b3b15813249b38df95bfdccbbde821f1f7c7747a921bba456e1528e5",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:23:23.194504Z",
+        "finished_at": "2026-12-16T17:24:09.129126Z",
+        "seconds": 45.934622,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:23:23.197536Z",
+            "finished_at": "2026-12-16T17:23:31.843328Z",
+            "seconds": 8.645792
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:23:31.843449Z",
+            "finished_at": "2026-12-16T17:23:31.843582Z",
+            "seconds": 0.000133
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:23:31.843944Z",
+            "finished_at": "2026-12-16T17:23:32.179904Z",
+            "seconds": 0.33596
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:23:39.977885Z",
+            "finished_at": "2026-12-16T17:24:09.128981Z",
+            "seconds": 29.151096
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"白天\", \"facts\": {\"词义\": \"白天\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-69f7e85612053edb",
+        "digest": "sha256:11f0c87044822a3bbbb4137769ab579e41d76d38543352b01ccb09868eaf8d2c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:24:09.156937Z",
+        "finished_at": "2026-12-16T17:24:58.830888Z",
+        "seconds": 49.673951,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:24:09.160299Z",
+            "finished_at": "2026-12-16T17:24:19.176182Z",
+            "seconds": 10.015883
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:24:19.176389Z",
+            "finished_at": "2026-12-16T17:24:19.176591Z",
+            "seconds": 0.000202
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:24:19.177296Z",
+            "finished_at": "2026-12-16T17:24:19.679097Z",
+            "seconds": 0.501801
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:24:29.008393Z",
+            "finished_at": "2026-12-16T17:24:58.830748Z",
+            "seconds": 29.822355
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"足球\", \"facts\": {\"词义\": \"足球\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-70838e7ec64266e0",
+        "digest": "sha256:fa8195c7961134f5dd57fdb428292497dbdd44d23277e16b24e00d30ebb760fa",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:24:58.859106Z",
+        "finished_at": "2026-12-16T17:25:37.972766Z",
+        "seconds": 39.11366,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:24:58.862482Z",
+            "finished_at": "2026-12-16T17:25:05.051364Z",
+            "seconds": 6.188882
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:25:05.051565Z",
+            "finished_at": "2026-12-16T17:25:05.051742Z",
+            "seconds": 0.000177
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:25:05.052357Z",
+            "finished_at": "2026-12-16T17:25:05.884768Z",
+            "seconds": 0.832411
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:25:12.326505Z",
+            "finished_at": "2026-12-16T17:25:37.972628Z",
+            "seconds": 25.646123
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"下\", \"facts\": {\"词义\": \"下\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-71a8fa654d7ac2b1",
+        "digest": "sha256:d0d5affa64464a2221f892eddcbd714900aa051e3c2db263760c4a70269a79dd",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:25:38.018837Z",
+        "finished_at": "2026-12-16T17:26:33.038431Z",
+        "seconds": 55.019594,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:25:38.025472Z",
+            "finished_at": "2026-12-16T17:25:50.741013Z",
+            "seconds": 12.715541
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:25:50.741797Z",
+            "finished_at": "2026-12-16T17:25:50.742678Z",
+            "seconds": 0.000881
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:25:50.748311Z",
+            "finished_at": "2026-12-16T17:25:51.867443Z",
+            "seconds": 1.119132
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:26:03.621111Z",
+            "finished_at": "2026-12-16T17:26:33.038286Z",
+            "seconds": 29.417175
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"晚上\", \"facts\": {\"词义\": \"晚上\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-7661ac493552bbba",
+        "digest": "sha256:9ddfc77f237ba465fd19b9ae0660efa657586d2edee51f7645b72c3e1fdfad97",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:26:33.065717Z",
+        "finished_at": "2026-12-16T17:27:14.698650Z",
+        "seconds": 41.632933,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:26:33.072044Z",
+            "finished_at": "2026-12-16T17:26:38.821832Z",
+            "seconds": 5.749788
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:26:38.822050Z",
+            "finished_at": "2026-12-16T17:26:38.822289Z",
+            "seconds": 0.000239
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:26:38.822955Z",
+            "finished_at": "2026-12-16T17:26:39.602499Z",
+            "seconds": 0.779544
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:26:47.504454Z",
+            "finished_at": "2026-12-16T17:27:14.698557Z",
+            "seconds": 27.194103
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"左\", \"facts\": {\"词义\": \"左\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-8670c2cf0032cbc6",
+        "digest": "sha256:2690034db9bb8fddbaaa47f80ed46b5e055e3d42192533d7f46426ee52f11511",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:27:14.723647Z",
+        "finished_at": "2026-12-16T17:28:01.335270Z",
+        "seconds": 46.611623,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:27:14.727557Z",
+            "finished_at": "2026-12-16T17:27:20.761134Z",
+            "seconds": 6.033577
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:27:20.761235Z",
+            "finished_at": "2026-12-16T17:27:20.761341Z",
+            "seconds": 0.000106
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:27:20.761588Z",
+            "finished_at": "2026-12-16T17:27:21.163187Z",
+            "seconds": 0.401599
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:27:31.036889Z",
+            "finished_at": "2026-12-16T17:28:01.335169Z",
+            "seconds": 30.29828
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"学生\", \"facts\": {\"词义\": \"学生\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-86aa080d0200a44b",
+        "digest": "sha256:b9fc3b7bb429ae376d8e73a9392cbef733fe8fed1c664227751bb37eafb0a4f4",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:28:01.374454Z",
+        "finished_at": "2026-12-16T17:28:42.105455Z",
+        "seconds": 40.731001,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:28:01.391078Z",
+            "finished_at": "2026-12-16T17:28:11.916001Z",
+            "seconds": 10.524923
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:28:11.916113Z",
+            "finished_at": "2026-12-16T17:28:11.916262Z",
+            "seconds": 0.000149
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:28:11.916620Z",
+            "finished_at": "2026-12-16T17:28:12.304939Z",
+            "seconds": 0.388319
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:28:18.844542Z",
+            "finished_at": "2026-12-16T17:28:42.105342Z",
+            "seconds": 23.2608
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"飞机\", \"facts\": {\"词义\": \"飞机\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-89395e976c106b9e",
+        "digest": "sha256:4bce65d24bfbc5f02d39d154a483ee76b75962f189e8e920c15a83c1c2e106e7",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:28:42.128507Z",
+        "finished_at": "2026-12-16T17:29:25.022590Z",
+        "seconds": 42.894083,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:28:42.132528Z",
+            "finished_at": "2026-12-16T17:28:48.954241Z",
+            "seconds": 6.821713
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:28:48.954374Z",
+            "finished_at": "2026-12-16T17:28:48.954563Z",
+            "seconds": 0.000189
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:28:48.954998Z",
+            "finished_at": "2026-12-16T17:28:49.302663Z",
+            "seconds": 0.347665
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:28:56.788481Z",
+            "finished_at": "2026-12-16T17:29:25.022486Z",
+            "seconds": 28.234005
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"我\", \"facts\": {\"词义\": \"我\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-8e2a576d2c2209bb",
+        "digest": "sha256:5a7b84c89a6182283e9aca61793db4f1b4c4504e8df860f2a4a418bb4cd13433",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:29:25.049313Z",
+        "finished_at": "2026-12-16T17:30:14.816415Z",
+        "seconds": 49.767102,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:29:25.052677Z",
+            "finished_at": "2026-12-16T17:29:31.405245Z",
+            "seconds": 6.352568
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:29:31.405307Z",
+            "finished_at": "2026-12-16T17:29:31.405372Z",
+            "seconds": 6.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:29:31.405506Z",
+            "finished_at": "2026-12-16T17:29:31.997675Z",
+            "seconds": 0.592169
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:29:44.692899Z",
+            "finished_at": "2026-12-16T17:30:14.816059Z",
+            "seconds": 30.12316
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"起床\", \"facts\": {\"词义\": \"起床\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-94472c46357c9b9c",
+        "digest": "sha256:08146acb3738376ac266fbf7079c69d251e1a16fcdb8016e446cd5b3611d5887",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:30:14.860498Z",
+        "finished_at": "2026-12-16T17:30:53.886919Z",
+        "seconds": 39.026421,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:30:14.865783Z",
+            "finished_at": "2026-12-16T17:30:22.067706Z",
+            "seconds": 7.201923
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:30:22.067793Z",
+            "finished_at": "2026-12-16T17:30:22.067881Z",
+            "seconds": 8.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:30:22.068125Z",
+            "finished_at": "2026-12-16T17:30:22.450480Z",
+            "seconds": 0.382355
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:30:28.914308Z",
+            "finished_at": "2026-12-16T17:30:53.886826Z",
+            "seconds": 24.972518
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"起床\", \"facts\": {\"词义\": \"起床\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-9b696ced37c76cd3",
+        "digest": "sha256:ab4a1c885dafd4211e51fe13319cad86c5fc64299828558fa8d10feb8892e822",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:30:53.909743Z",
+        "finished_at": "2026-12-16T17:31:36.881214Z",
+        "seconds": 42.971471,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:30:53.912720Z",
+            "finished_at": "2026-12-16T17:31:02.674804Z",
+            "seconds": 8.762084
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:31:02.674862Z",
+            "finished_at": "2026-12-16T17:31:02.674920Z",
+            "seconds": 5.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:31:02.675066Z",
+            "finished_at": "2026-12-16T17:31:03.078947Z",
+            "seconds": 0.403881
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:31:09.193161Z",
+            "finished_at": "2026-12-16T17:31:36.881126Z",
+            "seconds": 27.687965
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"你\", \"facts\": {\"词义\": \"你\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-9e4dde859c27f7b8",
+        "digest": "sha256:661bd6d0489a5443fcdaff4bbc8b7f35a4baba19ebebd20e03f65eedc21e7b4e",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:31:36.904114Z",
+        "finished_at": "2026-12-16T17:32:26.844056Z",
+        "seconds": 49.939942,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:31:36.907086Z",
+            "finished_at": "2026-12-16T17:31:46.693904Z",
+            "seconds": 9.786818
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:31:46.694043Z",
+            "finished_at": "2026-12-16T17:31:46.694237Z",
+            "seconds": 0.000194
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:31:46.694694Z",
+            "finished_at": "2026-12-16T17:31:47.123350Z",
+            "seconds": 0.428656
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:31:56.594535Z",
+            "finished_at": "2026-12-16T17:32:26.843564Z",
+            "seconds": 30.249029
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"体育馆\", \"facts\": {\"词义\": \"体育馆\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a14d8689e7c96901",
+        "digest": "sha256:e54010d964e25fd5e2835c8836ccffef0fd1ee3a640a1c5ac384950f991d3dad",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:32:26.871434Z",
+        "finished_at": "2026-12-16T17:33:10.699896Z",
+        "seconds": 43.828462,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:32:26.875962Z",
+            "finished_at": "2026-12-16T17:32:32.932482Z",
+            "seconds": 6.05652
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:32:32.932536Z",
+            "finished_at": "2026-12-16T17:32:32.933031Z",
+            "seconds": 0.000495
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:32:32.933167Z",
+            "finished_at": "2026-12-16T17:32:33.246404Z",
+            "seconds": 0.313237
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:32:40.257112Z",
+            "finished_at": "2026-12-16T17:33:10.699789Z",
+            "seconds": 30.442677
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"老师\", \"facts\": {\"词义\": \"老师\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a606e7ddd6e0618f",
+        "digest": "sha256:12872534188cf53973739aedb37ab2155e7673a219ff1cad647abb72b7c3f56c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:33:10.726323Z",
+        "finished_at": "2026-12-16T17:33:55.383203Z",
+        "seconds": 44.65688,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:33:10.730031Z",
+            "finished_at": "2026-12-16T17:33:16.232998Z",
+            "seconds": 5.502967
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:33:16.233071Z",
+            "finished_at": "2026-12-16T17:33:16.233171Z",
+            "seconds": 0.0001
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:33:16.233878Z",
+            "finished_at": "2026-12-16T17:33:17.562282Z",
+            "seconds": 1.328404
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:33:26.991378Z",
+            "finished_at": "2026-12-16T17:33:55.383051Z",
+            "seconds": 28.391673
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"去\", \"facts\": {\"词义\": \"去\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a7dc69acedf0ac4d",
+        "digest": "sha256:24314f1cf635d330eee88049b7ab9301fcc6a2fe94a84bd7ac99747637dcbce1",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:33:55.416102Z",
+        "finished_at": "2026-12-16T17:34:36.644905Z",
+        "seconds": 41.228803,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:33:55.420035Z",
+            "finished_at": "2026-12-16T17:34:02.405385Z",
+            "seconds": 6.98535
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:34:02.405524Z",
+            "finished_at": "2026-12-16T17:34:02.405720Z",
+            "seconds": 0.000196
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:34:02.406240Z",
+            "finished_at": "2026-12-16T17:34:02.818149Z",
+            "seconds": 0.411909
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:34:08.545027Z",
+            "finished_at": "2026-12-16T17:34:36.644830Z",
+            "seconds": 28.099803
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"睡觉\", \"facts\": {\"词义\": \"睡觉\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a9c3dc6d63688769",
+        "digest": "sha256:ce03c707cfcaa1198e6b3c644d23519adba6125388865c2d3e2add720dc8827e",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:34:36.665226Z",
+        "finished_at": "2026-12-16T17:35:13.397067Z",
+        "seconds": 36.731841,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:34:36.668035Z",
+            "finished_at": "2026-12-16T17:34:43.669578Z",
+            "seconds": 7.001543
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:34:43.669631Z",
+            "finished_at": "2026-12-16T17:34:43.669689Z",
+            "seconds": 5.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:34:43.669804Z",
+            "finished_at": "2026-12-16T17:34:43.989672Z",
+            "seconds": 0.319868
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:34:49.780128Z",
+            "finished_at": "2026-12-16T17:35:13.396656Z",
+            "seconds": 23.616528
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"左\", \"facts\": {\"词义\": \"左\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b0743c07b7f8a35a",
+        "digest": "sha256:48ed37c52246c06883a2f2ddbd82ad283c7d1e055091fa6dd67a694295b7db97",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:35:13.425576Z",
+        "finished_at": "2026-12-16T17:35:55.857068Z",
+        "seconds": 42.431492,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:35:13.429193Z",
+            "finished_at": "2026-12-16T17:35:19.878551Z",
+            "seconds": 6.449358
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:35:19.878723Z",
+            "finished_at": "2026-12-16T17:35:19.878906Z",
+            "seconds": 0.000183
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:35:19.879306Z",
+            "finished_at": "2026-12-16T17:35:20.220313Z",
+            "seconds": 0.341007
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:35:26.844718Z",
+            "finished_at": "2026-12-16T17:35:55.856961Z",
+            "seconds": 29.012243
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"白天\", \"facts\": {\"词义\": \"白天\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b08f0a19e37965af",
+        "digest": "sha256:ac4d579559c4a187db82d5d43c95e7369d932274ad82a548c0ea94f585605822",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:35:55.881240Z",
+        "finished_at": "2026-12-16T17:36:44.368910Z",
+        "seconds": 48.48767,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:35:55.884789Z",
+            "finished_at": "2026-12-16T17:36:03.233774Z",
+            "seconds": 7.348985
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:36:03.233922Z",
+            "finished_at": "2026-12-16T17:36:03.234080Z",
+            "seconds": 0.000158
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:36:03.234482Z",
+            "finished_at": "2026-12-16T17:36:03.940702Z",
+            "seconds": 0.70622
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:36:15.369248Z",
+            "finished_at": "2026-12-16T17:36:44.368795Z",
+            "seconds": 28.999547
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"晚上\", \"facts\": {\"词义\": \"晚上\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b3c8ef4f8f902d18",
+        "digest": "sha256:4967092bb1d0d945f41e42cf2e7d506299a4ac20a9b684b9d56d58862858f817",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:36:44.403356Z",
+        "finished_at": "2026-12-16T17:37:30.159507Z",
+        "seconds": 45.756151,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:36:44.408109Z",
+            "finished_at": "2026-12-16T17:36:53.219260Z",
+            "seconds": 8.811151
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:36:53.219638Z",
+            "finished_at": "2026-12-16T17:36:53.219899Z",
+            "seconds": 0.000261
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:36:53.220923Z",
+            "finished_at": "2026-12-16T17:36:54.234064Z",
+            "seconds": 1.013141
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:37:02.072332Z",
+            "finished_at": "2026-12-16T17:37:30.159405Z",
+            "seconds": 28.087073
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"图书馆\", \"facts\": {\"词义\": \"图书馆\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b96793afef84adc9",
+        "digest": "sha256:dcaf08e429c96811123fa147f8bc4aa9ee2642837c820697efcf6dbb3b6b885e",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:37:30.186170Z",
+        "finished_at": "2026-12-16T17:38:17.147174Z",
+        "seconds": 46.961004,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:37:30.190439Z",
+            "finished_at": "2026-12-16T17:37:39.379267Z",
+            "seconds": 9.188828
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:37:39.379405Z",
+            "finished_at": "2026-12-16T17:37:39.379599Z",
+            "seconds": 0.000194
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:37:39.379998Z",
+            "finished_at": "2026-12-16T17:37:39.806750Z",
+            "seconds": 0.426752
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:37:49.937447Z",
+            "finished_at": "2026-12-16T17:38:17.147086Z",
+            "seconds": 27.209639
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"我\", \"facts\": {\"词义\": \"我\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-c2b6aab8a2017ecc",
+        "digest": "sha256:23f985127f438c3a7e7613a0bc4fa95955ed7d8b3ffdb6a693839fca89b585af",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:38:17.171686Z",
+        "finished_at": "2026-12-16T17:38:59.955520Z",
+        "seconds": 42.783834,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:38:17.174827Z",
+            "finished_at": "2026-12-16T17:38:27.251009Z",
+            "seconds": 10.076182
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:38:27.251126Z",
+            "finished_at": "2026-12-16T17:38:27.251275Z",
+            "seconds": 0.000149
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:38:27.251640Z",
+            "finished_at": "2026-12-16T17:38:27.874541Z",
+            "seconds": 0.622901
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:38:33.911412Z",
+            "finished_at": "2026-12-16T17:38:59.955424Z",
+            "seconds": 26.044012
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"北京\", \"facts\": {\"词义\": \"北京\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-c5da96ece3a4a6b1",
+        "digest": "sha256:4e8e53f2262996d8a74aefea6d66e51805a589d8445b3562945198acb3899f41",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:38:59.977904Z",
+        "finished_at": "2026-12-16T17:39:46.135527Z",
+        "seconds": 46.157623,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:38:59.981086Z",
+            "finished_at": "2026-12-16T17:39:10.116424Z",
+            "seconds": 10.135338
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:39:10.116541Z",
+            "finished_at": "2026-12-16T17:39:10.116663Z",
+            "seconds": 0.000122
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:39:10.116982Z",
+            "finished_at": "2026-12-16T17:39:10.455452Z",
+            "seconds": 0.33847
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:39:18.650947Z",
+            "finished_at": "2026-12-16T17:39:46.135436Z",
+            "seconds": 27.484489
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"上\", \"facts\": {\"词义\": \"上\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-cfc8972fbf3bf1e1",
+        "digest": "sha256:3aacc5cf61139a258f3700ad23cf2cec46cc8020737fcdc4f82f2626581f3ab6",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:39:46.158084Z",
+        "finished_at": "2026-12-16T17:40:32.941440Z",
+        "seconds": 46.783356,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:39:46.161716Z",
+            "finished_at": "2026-12-16T17:39:53.243330Z",
+            "seconds": 7.081614
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:39:53.243414Z",
+            "finished_at": "2026-12-16T17:39:53.243509Z",
+            "seconds": 9.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:39:53.243738Z",
+            "finished_at": "2026-12-16T17:39:53.723121Z",
+            "seconds": 0.479383
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:40:05.817191Z",
+            "finished_at": "2026-12-16T17:40:32.941343Z",
+            "seconds": 27.124152
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"昨天\", \"facts\": {\"词义\": \"昨天\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-d72c8e072ad07af3",
+        "digest": "sha256:5f900cdfd68c84f9674d957177ae19e08bb829f661f24428882a2d961a27321d",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:40:32.963336Z",
+        "finished_at": "2026-12-16T17:41:19.091344Z",
+        "seconds": 46.128008,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:40:32.966424Z",
+            "finished_at": "2026-12-16T17:40:39.938952Z",
+            "seconds": 6.972528
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:40:39.939099Z",
+            "finished_at": "2026-12-16T17:40:39.939258Z",
+            "seconds": 0.000159
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:40:39.939657Z",
+            "finished_at": "2026-12-16T17:40:40.441503Z",
+            "seconds": 0.501846
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:40:49.462761Z",
+            "finished_at": "2026-12-16T17:41:19.091160Z",
+            "seconds": 29.628399
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"下\", \"facts\": {\"词义\": \"下\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-e4c4bd8d413573f6",
+        "digest": "sha256:b557d07871fd6d05caf2f0b2ab7ac67f5b16f4375ed6945b2f47c4365f29ec1d",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:41:19.123240Z",
+        "finished_at": "2026-12-16T17:41:58.484886Z",
+        "seconds": 39.361646,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:41:19.129931Z",
+            "finished_at": "2026-12-16T17:41:24.819339Z",
+            "seconds": 5.689408
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:41:24.819435Z",
+            "finished_at": "2026-12-16T17:41:24.819533Z",
+            "seconds": 9.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:41:24.819777Z",
+            "finished_at": "2026-12-16T17:41:25.360113Z",
+            "seconds": 0.540336
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:41:31.993418Z",
+            "finished_at": "2026-12-16T17:41:58.484764Z",
+            "seconds": 26.491346
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"上海\", \"facts\": {\"词义\": \"上海\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-e5e599b81f72deff",
+        "digest": "sha256:9d0c8fd55507fb02f5d163107d9c2a974f61be98e9dffc5103b1a34737653f05",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:41:58.511070Z",
+        "finished_at": "2026-12-16T17:42:47.121275Z",
+        "seconds": 48.610205,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:41:58.514215Z",
+            "finished_at": "2026-12-16T17:42:07.234830Z",
+            "seconds": 8.720615
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:42:07.234967Z",
+            "finished_at": "2026-12-16T17:42:07.235128Z",
+            "seconds": 0.000161
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:42:07.235565Z",
+            "finished_at": "2026-12-16T17:42:07.695868Z",
+            "seconds": 0.460303
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:42:19.185536Z",
+            "finished_at": "2026-12-16T17:42:47.121185Z",
+            "seconds": 27.935649
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"北京\", \"facts\": {\"词义\": \"北京\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-eb1fe7f38c457666",
+        "digest": "sha256:50e6bd944b2b997590e62fca52becdde67a0d7df2dfa2715607a8c956e709529",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:42:47.177517Z",
+        "finished_at": "2026-12-16T17:43:36.538392Z",
+        "seconds": 49.360875,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:42:47.182044Z",
+            "finished_at": "2026-12-16T17:42:56.105785Z",
+            "seconds": 8.923741
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:42:56.105940Z",
+            "finished_at": "2026-12-16T17:42:56.106155Z",
+            "seconds": 0.000215
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:42:56.106650Z",
+            "finished_at": "2026-12-16T17:42:56.914789Z",
+            "seconds": 0.808139
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:43:06.978853Z",
+            "finished_at": "2026-12-16T17:43:36.538287Z",
+            "seconds": 29.559434
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"篮球\", \"facts\": {\"词义\": \"篮球\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f124bcff8b986594",
+        "digest": "sha256:bac54aa9988f30e0c041db13124ed0f8f59ec7b4b7a7ee54a3393c174c36b8ae",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:43:36.565677Z",
+        "finished_at": "2026-12-16T17:44:28.011052Z",
+        "seconds": 51.445375,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:43:36.568975Z",
+            "finished_at": "2026-12-16T17:43:44.790849Z",
+            "seconds": 8.221874
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:43:44.791013Z",
+            "finished_at": "2026-12-16T17:43:44.791161Z",
+            "seconds": 0.000148
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:43:44.791511Z",
+            "finished_at": "2026-12-16T17:43:45.306868Z",
+            "seconds": 0.515357
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:43:55.104940Z",
+            "finished_at": "2026-12-16T17:44:28.010935Z",
+            "seconds": 32.905995
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"飞机\", \"facts\": {\"词义\": \"飞机\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f2a06bce8e4d3dfd",
+        "digest": "sha256:f9d0dc050267e36f667e579a062cb23bcffd4d8b5045b602f980d914bfe2ef4f",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:44:28.034550Z",
+        "finished_at": "2026-12-16T17:45:18.750253Z",
+        "seconds": 50.715703,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:44:28.037859Z",
+            "finished_at": "2026-12-16T17:44:37.591752Z",
+            "seconds": 9.553893
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:44:37.592153Z",
+            "finished_at": "2026-12-16T17:44:37.592422Z",
+            "seconds": 0.000269
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:44:37.593033Z",
+            "finished_at": "2026-12-16T17:44:38.136639Z",
+            "seconds": 0.543606
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:44:49.764331Z",
+            "finished_at": "2026-12-16T17:45:18.750159Z",
+            "seconds": 28.985828
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"上海\", \"facts\": {\"词义\": \"上海\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f2b3b0c858c04e58",
+        "digest": "sha256:6575f4df55329b0c78da924ce1489fca924ec52e3399b6b59eaee956439510a0",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:45:18.775898Z",
+        "finished_at": "2026-12-16T17:46:12.538006Z",
+        "seconds": 53.762108,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:45:18.780944Z",
+            "finished_at": "2026-12-16T17:45:28.492314Z",
+            "seconds": 9.71137
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:45:28.492426Z",
+            "finished_at": "2026-12-16T17:45:28.492552Z",
+            "seconds": 0.000126
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:45:28.493225Z",
+            "finished_at": "2026-12-16T17:45:28.828272Z",
+            "seconds": 0.335047
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:45:35.848014Z",
+            "finished_at": "2026-12-16T17:46:12.537602Z",
+            "seconds": 36.689588
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"上\", \"facts\": {\"词义\": \"上\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 1,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f307f58c18ba987e",
+        "digest": "sha256:34b9b03539110764d9cb482136d021be09673f4187c6bfb03e32efe208adcbc4",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:46:12.573355Z",
+        "finished_at": "2026-12-16T17:47:14.333658Z",
+        "seconds": 61.760303,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:46:12.577873Z",
+            "finished_at": "2026-12-16T17:46:21.898360Z",
+            "seconds": 9.320487
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:46:21.898554Z",
+            "finished_at": "2026-12-16T17:46:21.898744Z",
+            "seconds": 0.00019
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:46:21.899426Z",
+            "finished_at": "2026-12-16T17:46:23.105334Z",
+            "seconds": 1.205908
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:46:37.135018Z",
+            "finished_at": "2026-12-16T17:47:14.333218Z",
+            "seconds": 37.1982
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"火车\", \"facts\": {\"词义\": \"火车\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-f5eba14f69745e33",
+        "digest": "sha256:f3096b49d4a43f1ad618219dd737b8f92d4f996a66fbc30fa30790fd1ddceef9",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T17:47:14.390136Z",
+        "finished_at": "2026-12-16T17:48:03.048048Z",
+        "seconds": 48.657912,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T17:47:14.399274Z",
+            "finished_at": "2026-12-16T17:47:21.186911Z",
+            "seconds": 6.787637
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T17:47:21.187058Z",
+            "finished_at": "2026-12-16T17:47:21.187433Z",
+            "seconds": 0.000375
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T17:47:21.187808Z",
+            "finished_at": "2026-12-16T17:47:21.806731Z",
+            "seconds": 0.618923
+          },
+          "verifier": {
+            "started_at": "2026-12-16T17:47:29.417663Z",
+            "finished_at": "2026-12-16T17:48:03.047918Z",
+            "seconds": 33.630255
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"今天\", \"facts\": {\"词义\": \"今天\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 2,
+          "text_exact": 1
+        }
+      }
+    ],
+    "active": {}
+  }
+}

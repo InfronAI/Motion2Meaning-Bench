@@ -1,0 +1,374 @@
+{
+  "tasks": 720,
+  "by_mode": {
+    "gesture": 48,
+    "lip": 176,
+    "sign": 352,
+    "write": 144
+  },
+  "by_stimulus": {
+    "frames": 208,
+    "recording": 320,
+    "sequence": 48,
+    "synthetic": 144
+  },
+  "distinct_originals": 528,
+  "originals_by_split": {
+    "csl": {
+      "dev": 20,
+      "test": 60
+    },
+    "csl_sparse": {
+      "dev": 52,
+      "test": 156
+    },
+    "gestures": {
+      "dev": 12,
+      "test": 36
+    },
+    "grid": {
+      "dev": 8,
+      "test": 24
+    },
+    "mandarin": {
+      "dev": 46,
+      "test": 74
+    },
+    "tsl": {
+      "dev": 10,
+      "test": 30
+    }
+  },
+  "participant_split_checked": [
+    "csl",
+    "gestures",
+    "grid",
+    "mandarin"
+  ],
+  "participant_split_unverified": [
+    "tsl"
+  ],
+  "recipes": {
+    "assets.json": "31555532cfb9a99052c8ea59657ab25564bddaafc9cadfdebfc64852fc6f7e5b",
+    "collections.json": "3f2eb9fb480052e3076867483f30535a524504e5bc695c90a5594b6f3b6e64ed",
+    "national.json": "01a7f62fba1a0ea0d90c414d882ca912027f96c5caaf8fa52f04995147c01e9a",
+    "published.json": "dd87e676f48efdfe736625c61722156c2835005de45198a963e9b8e33f907cda",
+    "tasks-csl-sparse.jsonl": "3176cc1942e5c71b37f5708b9de97d1c942705e63c81aa9e9b2c66b37d40df08",
+    "tasks-csl.jsonl": "9c163e31b9458efa9ff0d7433ddd316aa0722f99ec7d76da382304197b8d66ef",
+    "tasks-digits.jsonl": "c4cffa1f6f7b3af43ec3a47ae365deffb57d31692ef6b744baa5d513ffe5d3b3",
+    "tasks-gesture.jsonl": "33ff72a5a3d2aeda598a40ed9295240e5b1a13afb5f9e4e75b4e59c6039bb030",
+    "tasks-grid.jsonl": "ccdcaf644c71798c36c831e4547bb64042848e02d41c4d4e9eabd4b57fe2eed9",
+    "tasks-lip.jsonl": "745be4d05911964b7b753904fc93fdda15e77f601d140bc3cbadf528ec0defe5",
+    "tasks-sign.jsonl": "5f8c9c6027fcc71802c4c03eba665893d676c3a14fb852a8607d038bf8855651",
+    "tasks-syllables.jsonl": "27ca9cbaf349045e0e4e3c5527053612a5db7ee0d740ee46980e4a88a8e6361d",
+    "tasks-words.jsonl": "3ee71b5b37bd9bc6e31ba416b33c5f19d40fa3e274193a63667642718a766dd4"
+  },
+  "duration_controls": {
+    "tasks-csl": {
+      "dev": 20,
+      "test": 60,
+      "classes": 10,
+      "tied_labels": 33,
+      "uniform_accuracy": 0.1,
+      "nearest_duration_accuracy": 0.17777777777777778
+    },
+    "tasks-csl-sparse": {
+      "dev": 48,
+      "test": 144,
+      "classes": 24,
+      "tied_labels": 141,
+      "uniform_accuracy": 0.041666666666666664,
+      "nearest_duration_accuracy": 0.07685185185185185
+    },
+    "tasks-gesture": {
+      "dev": 12,
+      "test": 36,
+      "classes": 12,
+      "tied_labels": 12,
+      "uniform_accuracy": 0.08333333333333333,
+      "nearest_duration_accuracy": 0.12962962962962962
+    },
+    "tasks-syllables": {
+      "dev": 24,
+      "test": 24,
+      "classes": 12,
+      "tied_labels": 4,
+      "uniform_accuracy": 0.08333333333333333,
+      "nearest_duration_accuracy": 0.0625
+    }
+  },
+  "catalog": {
+    "tasks": {
+      "dev": {
+        "cohort": "ba62279a96aeead74d3e9601b5ea9fcf6f91c0bd45d3d0a7a40ede55a46273b7",
+        "tasks": 12,
+        "ab_pairs": 6,
+        "frames": 6751,
+        "stimuli": {
+          "synthetic": 12
+        },
+        "distinct_sources": 0,
+        "participants_with_ids": 0
+      },
+      "test": {
+        "cohort": "c0a3f7ed5d81a981bb0e72547ea61f89721be3eadda965719db563388fe8f08b",
+        "tasks": 36,
+        "ab_pairs": 18,
+        "frames": 23307,
+        "stimuli": {
+          "synthetic": 36
+        },
+        "distinct_sources": 0,
+        "participants_with_ids": 0
+      }
+    },
+    "tasks-controlled": {
+      "dev": {
+        "cohort": "5077d2654af7e2b956bf04be0fddc837970530c13f101c3e80e376f833875343",
+        "tasks": 12,
+        "ab_pairs": 6,
+        "frames": 7080,
+        "stimuli": {
+          "synthetic": 12
+        },
+        "distinct_sources": 0,
+        "participants_with_ids": 0
+      },
+      "test": {
+        "cohort": "cabf912f2cc2254ec82962bf65b6ef63e258ed7810f0f3f3e2889885d70b2b60",
+        "tasks": 36,
+        "ab_pairs": 18,
+        "frames": 24540,
+        "stimuli": {
+          "synthetic": 36
+        },
+        "distinct_sources": 0,
+        "participants_with_ids": 0
+      }
+    },
+    "tasks-csl": {
+      "dev": {
+        "cohort": "3d8c8829aabf2029f4c16caa8165d727935f105adb9173150a9171aee97e446d",
+        "tasks": 20,
+        "ab_pairs": 10,
+        "frames": 2846,
+        "stimuli": {
+          "recording": 20
+        },
+        "distinct_sources": 20,
+        "participants_with_ids": 1
+      },
+      "test": {
+        "cohort": "c2144bb8eebb0988b42d58dcc051ca2e241363931103fc6aa55e7e8e0de1a9bd",
+        "tasks": 60,
+        "ab_pairs": 30,
+        "frames": 9650,
+        "stimuli": {
+          "recording": 60
+        },
+        "distinct_sources": 60,
+        "participants_with_ids": 3
+      }
+    },
+    "tasks-csl-sparse": {
+      "dev": {
+        "cohort": "561e3262dbe6d32c79dbe49cf470470800c8f2ed4c51af74e8fc53524c67a8e5",
+        "tasks": 48,
+        "ab_pairs": 24,
+        "frames": 653,
+        "stimuli": {
+          "frames": 48
+        },
+        "distinct_sources": 48,
+        "participants_with_ids": 1
+      },
+      "test": {
+        "cohort": "64e382c8f485e9d78efac8eac20a2593fe02f346b33998386990767bc5f67de3",
+        "tasks": 144,
+        "ab_pairs": 72,
+        "frames": 2180,
+        "stimuli": {
+          "frames": 144
+        },
+        "distinct_sources": 144,
+        "participants_with_ids": 3
+      }
+    },
+    "tasks-digits": {
+      "dev": {
+        "cohort": "dffe69473120e5e15f77f7c82c432a9f2bc4648082eaed119d260531120f78db",
+        "tasks": 24,
+        "ab_pairs": 12,
+        "frames": 2876,
+        "stimuli": {
+          "recording": 4,
+          "sequence": 12,
+          "synthetic": 8
+        },
+        "distinct_sources": 4,
+        "participants_with_ids": 1
+      },
+      "test": {
+        "cohort": "8a400dcfc41b1a23d8e5b7368e66fd0a194dbe16322687381000a84163d5f2d8",
+        "tasks": 72,
+        "ab_pairs": 36,
+        "frames": 9131,
+        "stimuli": {
+          "recording": 12,
+          "sequence": 36,
+          "synthetic": 24
+        },
+        "distinct_sources": 12,
+        "participants_with_ids": 1
+      }
+    },
+    "tasks-gesture": {
+      "dev": {
+        "cohort": "4d05fbc3559bb2fbf7d270330d845331f352692b11e77e13a41c58f0311b9b98",
+        "tasks": 12,
+        "ab_pairs": 6,
+        "frames": 510,
+        "stimuli": {
+          "recording": 12
+        },
+        "distinct_sources": 12,
+        "participants_with_ids": 1
+      },
+      "test": {
+        "cohort": "b8c16ab28747176e6a63670c6123f296e41083e57d2ed6687365d440016d8953",
+        "tasks": 36,
+        "ab_pairs": 18,
+        "frames": 1392,
+        "stimuli": {
+          "recording": 36
+        },
+        "distinct_sources": 36,
+        "participants_with_ids": 3
+      }
+    },
+    "tasks-grid": {
+      "dev": {
+        "cohort": "9e4a944e736b0af5fcb246c7e3c923a02134d812550b01d661b8cd93a24ae159",
+        "tasks": 8,
+        "ab_pairs": 4,
+        "frames": 600,
+        "stimuli": {
+          "recording": 8
+        },
+        "distinct_sources": 8,
+        "participants_with_ids": 2
+      },
+      "test": {
+        "cohort": "2c11f312dea04a51177bd4815508666a7c5e45a1f2c03cec731ace362aa648f9",
+        "tasks": 24,
+        "ab_pairs": 12,
+        "frames": 1800,
+        "stimuli": {
+          "recording": 24
+        },
+        "distinct_sources": 24,
+        "participants_with_ids": 4
+      }
+    },
+    "tasks-lip": {
+      "dev": {
+        "cohort": "a1236338d401684fdd25ef87bb5abce688ec7e762a9edaaa6bcd9155515f07b9",
+        "tasks": 16,
+        "ab_pairs": 8,
+        "frames": 1172,
+        "stimuli": {
+          "recording": 16
+        },
+        "distinct_sources": 16,
+        "participants_with_ids": 2
+      },
+      "test": {
+        "cohort": "eaa23b00c21cb7097ee3ee1fb0063ae03cc8fa7b0fe2e36aeecaf61a54ae452d",
+        "tasks": 32,
+        "ab_pairs": 16,
+        "frames": 2307,
+        "stimuli": {
+          "recording": 32
+        },
+        "distinct_sources": 32,
+        "participants_with_ids": 2
+      }
+    },
+    "tasks-sign": {
+      "dev": {
+        "cohort": "7de5b1b3efcf09e2c2e931a1539145db17351eea7b772b5826f6ffe1325e72c0",
+        "tasks": 8,
+        "ab_pairs": 4,
+        "frames": 568,
+        "stimuli": {
+          "recording": 8
+        },
+        "distinct_sources": 8,
+        "participants_with_ids": 0
+      },
+      "test": {
+        "cohort": "39429355ed3410a0cc09e22fdac58774a01311e3b55912f6e2c04d8556f68be4",
+        "tasks": 24,
+        "ab_pairs": 12,
+        "frames": 1795,
+        "stimuli": {
+          "recording": 24
+        },
+        "distinct_sources": 24,
+        "participants_with_ids": 0
+      }
+    },
+    "tasks-syllables": {
+      "dev": {
+        "cohort": "2bdfdf1d8736ad1652aff4ced01924bebff959ef4541c73493e840e70331b4dc",
+        "tasks": 24,
+        "ab_pairs": 12,
+        "frames": 1145,
+        "stimuli": {
+          "recording": 24
+        },
+        "distinct_sources": 24,
+        "participants_with_ids": 2
+      },
+      "test": {
+        "cohort": "0542af7c3a692f9d8d741830b29f55adc52c97132d59a76c30bf65f4f1a2e2e0",
+        "tasks": 24,
+        "ab_pairs": 12,
+        "frames": 925,
+        "stimuli": {
+          "recording": 24
+        },
+        "distinct_sources": 24,
+        "participants_with_ids": 2
+      }
+    },
+    "tasks-words": {
+      "dev": {
+        "cohort": "46b3ead8c310f7ee55f442ecf9422621b3423547cd5125cefded5b2c43f82409",
+        "tasks": 12,
+        "ab_pairs": 6,
+        "frames": 760,
+        "stimuli": {
+          "frames": 4,
+          "recording": 4,
+          "synthetic": 4
+        },
+        "distinct_sources": 8,
+        "participants_with_ids": 3
+      },
+      "test": {
+        "cohort": "6ea70eda5ae56e70443e2c1e612af33a6909d475ab13cc37a79960517839190f",
+        "tasks": 36,
+        "ab_pairs": 18,
+        "frames": 2083,
+        "stimuli": {
+          "frames": 12,
+          "recording": 12,
+          "synthetic": 12
+        },
+        "distinct_sources": 24,
+        "participants_with_ids": 5
+      }
+    }
+  }
+}

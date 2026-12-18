@@ -1,0 +1,901 @@
+{
+  "schema": 1,
+  "sha256": "51c7c4725a24adfa9eee9ac79dc1f3f316fb8e2ad960b1a729d250da760ebe95",
+  "run": {
+    "id": "oracle-lip-dev",
+    "suite": "a1236338d401684fdd25ef87bb5abce688ec7e762a9edaaa6bcd9155515f07b9",
+    "planned": [
+      "m2m-03eb4843fd6ae739",
+      "m2m-1c1739d1528f0d12",
+      "m2m-1dd50432581f629c",
+      "m2m-2152365643669365",
+      "m2m-48e89cb66726ecb3",
+      "m2m-70731b7863bdd9a3",
+      "m2m-84b957630624489d",
+      "m2m-8dd7ec14acf5eabd",
+      "m2m-93d913fd2828fcb2",
+      "m2m-9b0748a395980d03",
+      "m2m-ae1888259a16e8c4",
+      "m2m-b1183224283f28c3",
+      "m2m-b590c32bbfb1681b",
+      "m2m-c1b1ed94ccc73963",
+      "m2m-d53b6476122dbfbd",
+      "m2m-d786b44089943eef"
+    ],
+    "started_at": "2026-12-16T21:57:25.331438+08:00",
+    "finished_at": "2026-12-16T22:01:33.721457+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "oracle",
+    "model": null,
+    "trials": [
+      {
+        "name": "m2m-03eb4843fd6ae739",
+        "digest": "sha256:7ef571b5a9d6da8d036f5398a3f12d131960a7b16641e4f9fbbf8bb3e9161d62",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:57:25.952414Z",
+        "finished_at": "2026-12-16T13:58:00.496014Z",
+        "seconds": 34.5436,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:57:26.004663Z",
+            "finished_at": "2026-12-16T13:57:32.966797Z",
+            "seconds": 6.962134
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:57:32.966852Z",
+            "finished_at": "2026-12-16T13:57:32.966884Z",
+            "seconds": 3.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:57:32.967119Z",
+            "finished_at": "2026-12-16T13:57:33.577014Z",
+            "seconds": 0.609895
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:57:39.051863Z",
+            "finished_at": "2026-12-16T13:58:00.495872Z",
+            "seconds": 21.444009
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"孙英开飞机\", \"facts\": {\"动作\": \"开\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-1c1739d1528f0d12",
+        "digest": "sha256:8e4c4f5d945d23606fce537a1a2daed1438c3db5eb4aa3658a5d62546540567a",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:57:26.002146Z",
+        "finished_at": "2026-12-16T13:58:00.751495Z",
+        "seconds": 34.749349,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:57:26.063701Z",
+            "finished_at": "2026-12-16T13:57:32.946028Z",
+            "seconds": 6.882327
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:57:32.946573Z",
+            "finished_at": "2026-12-16T13:57:32.946785Z",
+            "seconds": 0.000212
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:57:32.947132Z",
+            "finished_at": "2026-12-16T13:57:33.597841Z",
+            "seconds": 0.650709
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:57:39.478122Z",
+            "finished_at": "2026-12-16T13:58:00.751456Z",
+            "seconds": 21.273334
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"小宝逮老鼠\", \"facts\": {\"动作\": \"逮\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-1dd50432581f629c",
+        "digest": "sha256:53792624f06679a97cf6a3c97b844f231ab9a09bcb69974a6cc1ab23f91fdd7d",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:58:00.530218Z",
+        "finished_at": "2026-12-16T13:58:29.683191Z",
+        "seconds": 29.152973,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:58:00.534103Z",
+            "finished_at": "2026-12-16T13:58:05.554345Z",
+            "seconds": 5.020242
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:58:05.554419Z",
+            "finished_at": "2026-12-16T13:58:05.554489Z",
+            "seconds": 7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:58:05.554716Z",
+            "finished_at": "2026-12-16T13:58:05.915795Z",
+            "seconds": 0.361079
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:58:09.763073Z",
+            "finished_at": "2026-12-16T13:58:29.683037Z",
+            "seconds": 19.919964
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"农民盖起厂房\", \"facts\": {\"动作\": \"盖起\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-2152365643669365",
+        "digest": "sha256:5b1db08a8f475a4cb363e5454b0deaa8974f7629e33105212d1aa1ae1c411e18",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:58:00.769602Z",
+        "finished_at": "2026-12-16T13:58:29.954960Z",
+        "seconds": 29.185358,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:58:00.772790Z",
+            "finished_at": "2026-12-16T13:58:05.989243Z",
+            "seconds": 5.216453
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:58:05.989312Z",
+            "finished_at": "2026-12-16T13:58:05.989361Z",
+            "seconds": 4.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:58:05.989529Z",
+            "finished_at": "2026-12-16T13:58:06.369358Z",
+            "seconds": 0.379829
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:58:10.255325Z",
+            "finished_at": "2026-12-16T13:58:29.954921Z",
+            "seconds": 19.699596
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"人们保留资格\", \"facts\": {\"动作\": \"保留\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-48e89cb66726ecb3",
+        "digest": "sha256:b8581c9429890aabd88f4122cac33884bbb832a757be1617fd10151ca1ca3df5",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:58:29.706315Z",
+        "finished_at": "2026-12-16T13:59:01.079880Z",
+        "seconds": 31.373565,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:58:29.709698Z",
+            "finished_at": "2026-12-16T13:58:34.524574Z",
+            "seconds": 4.814876
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:58:34.524676Z",
+            "finished_at": "2026-12-16T13:58:34.524793Z",
+            "seconds": 0.000117
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:58:34.525041Z",
+            "finished_at": "2026-12-16T13:58:34.869088Z",
+            "seconds": 0.344047
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:58:40.545500Z",
+            "finished_at": "2026-12-16T13:59:01.079177Z",
+            "seconds": 20.533677
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"我们需要帮助\", \"facts\": {\"动作\": \"需要\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-70731b7863bdd9a3",
+        "digest": "sha256:cffcb5410037b7f6b5ffe6e77ba5c9970345a983a7dc74b8c90456d4042b99da",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:58:29.974599Z",
+        "finished_at": "2026-12-16T13:59:01.352487Z",
+        "seconds": 31.377888,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:58:29.979309Z",
+            "finished_at": "2026-12-16T13:58:34.801768Z",
+            "seconds": 4.822459
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:58:34.801838Z",
+            "finished_at": "2026-12-16T13:58:34.801885Z",
+            "seconds": 4.7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:58:34.802043Z",
+            "finished_at": "2026-12-16T13:58:35.141889Z",
+            "seconds": 0.339846
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:58:40.736858Z",
+            "finished_at": "2026-12-16T13:59:01.352457Z",
+            "seconds": 20.615599
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"员工询问老板\", \"facts\": {\"动作\": \"询问\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-84b957630624489d",
+        "digest": "sha256:eb859cb836686fdcaaa249b1dabc4e9e03358d1aa85415aa0666e042a86c06af",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:59:01.127918Z",
+        "finished_at": "2026-12-16T13:59:32.891656Z",
+        "seconds": 31.763738,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:59:01.132153Z",
+            "finished_at": "2026-12-16T13:59:07.493061Z",
+            "seconds": 6.360908
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:59:07.493215Z",
+            "finished_at": "2026-12-16T13:59:07.493349Z",
+            "seconds": 0.000134
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:59:07.493720Z",
+            "finished_at": "2026-12-16T13:59:07.905872Z",
+            "seconds": 0.412152
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:59:12.204410Z",
+            "finished_at": "2026-12-16T13:59:32.891622Z",
+            "seconds": 20.687212
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"他们支持中国\", \"facts\": {\"动作\": \"支持\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-8dd7ec14acf5eabd",
+        "digest": "sha256:4724662aad772d57886183254f716c95f705f50733a3859f13047355715647fa",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:59:01.375506Z",
+        "finished_at": "2026-12-16T13:59:32.643398Z",
+        "seconds": 31.267892,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:59:01.379183Z",
+            "finished_at": "2026-12-16T13:59:07.567838Z",
+            "seconds": 6.188655
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:59:07.567897Z",
+            "finished_at": "2026-12-16T13:59:07.567940Z",
+            "seconds": 4.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:59:07.568081Z",
+            "finished_at": "2026-12-16T13:59:07.973845Z",
+            "seconds": 0.405764
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:59:12.398820Z",
+            "finished_at": "2026-12-16T13:59:32.643248Z",
+            "seconds": 20.244428
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"银行拥有保安\", \"facts\": {\"动作\": \"拥有\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-93d913fd2828fcb2",
+        "digest": "sha256:6b0a0441ee11f94b4c34170e6a73e5842c251863201c8208d8f3422d94cb8ab8",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:59:32.673789Z",
+        "finished_at": "2026-12-16T14:00:03.664797Z",
+        "seconds": 30.991008,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:59:32.677495Z",
+            "finished_at": "2026-12-16T13:59:38.524834Z",
+            "seconds": 5.847339
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:59:38.525015Z",
+            "finished_at": "2026-12-16T13:59:38.525158Z",
+            "seconds": 0.000143
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:59:38.525583Z",
+            "finished_at": "2026-12-16T13:59:39.123885Z",
+            "seconds": 0.598302
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:59:43.543280Z",
+            "finished_at": "2026-12-16T14:00:03.664763Z",
+            "seconds": 20.121483
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"员工询问老板\", \"facts\": {\"动作\": \"询问\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-9b0748a395980d03",
+        "digest": "sha256:667cdf1d06a4d353981db0a0c68d75cae805936b4664d36b05bf8b59b7218e68",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T13:59:32.912022Z",
+        "finished_at": "2026-12-16T14:00:03.421185Z",
+        "seconds": 30.509163,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T13:59:32.915749Z",
+            "finished_at": "2026-12-16T13:59:38.595740Z",
+            "seconds": 5.679991
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T13:59:38.595810Z",
+            "finished_at": "2026-12-16T13:59:38.595860Z",
+            "seconds": 5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T13:59:38.595988Z",
+            "finished_at": "2026-12-16T13:59:39.143043Z",
+            "seconds": 0.547055
+          },
+          "verifier": {
+            "started_at": "2026-12-16T13:59:43.336876Z",
+            "finished_at": "2026-12-16T14:00:03.421091Z",
+            "seconds": 20.084215
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"孙英开飞机\", \"facts\": {\"动作\": \"开\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-ae1888259a16e8c4",
+        "digest": "sha256:25559ab48c374359085638f8ab15c4b7e3b301d7f8357e1c5b34dabab7a9f75f",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T14:00:03.449185Z",
+        "finished_at": "2026-12-16T14:00:32.807934Z",
+        "seconds": 29.358749,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:00:03.453761Z",
+            "finished_at": "2026-12-16T14:00:09.612570Z",
+            "seconds": 6.158809
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:00:09.612614Z",
+            "finished_at": "2026-12-16T14:00:09.612647Z",
+            "seconds": 3.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:00:09.612748Z",
+            "finished_at": "2026-12-16T14:00:10.027424Z",
+            "seconds": 0.414676
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:00:13.951139Z",
+            "finished_at": "2026-12-16T14:00:32.807902Z",
+            "seconds": 18.856763
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"他们支持中国\", \"facts\": {\"动作\": \"支持\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b1183224283f28c3",
+        "digest": "sha256:dfe66e989eac3e5a62f908a2cb6e0671952475620b6a2b6b8288785c97243836",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T14:00:03.686702Z",
+        "finished_at": "2026-12-16T14:00:32.647875Z",
+        "seconds": 28.961173,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:00:03.690033Z",
+            "finished_at": "2026-12-16T14:00:09.604416Z",
+            "seconds": 5.914383
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:00:09.604547Z",
+            "finished_at": "2026-12-16T14:00:09.604673Z",
+            "seconds": 0.000126
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:00:09.605003Z",
+            "finished_at": "2026-12-16T14:00:10.031787Z",
+            "seconds": 0.426784
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:00:14.134138Z",
+            "finished_at": "2026-12-16T14:00:32.647782Z",
+            "seconds": 18.513644
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"农民盖起厂房\", \"facts\": {\"动作\": \"盖起\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b590c32bbfb1681b",
+        "digest": "sha256:c7bbbdcd270fbaa5c3a071f17386965260e6d7559ec7f461b77ca3ef05b3429a",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T14:00:32.672544Z",
+        "finished_at": "2026-12-16T14:01:04.835783Z",
+        "seconds": 32.163239,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:00:32.675660Z",
+            "finished_at": "2026-12-16T14:00:38.978547Z",
+            "seconds": 6.302887
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:00:38.978585Z",
+            "finished_at": "2026-12-16T14:00:38.978615Z",
+            "seconds": 3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:00:38.978731Z",
+            "finished_at": "2026-12-16T14:00:39.491794Z",
+            "seconds": 0.513063
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:00:44.222484Z",
+            "finished_at": "2026-12-16T14:01:04.835746Z",
+            "seconds": 20.613262
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"小宝逮老鼠\", \"facts\": {\"动作\": \"逮\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-c1b1ed94ccc73963",
+        "digest": "sha256:50791bca9d5d946ed5549acaad4b4bce980dd3011b9254473377c9a58614f338",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T14:00:32.825620Z",
+        "finished_at": "2026-12-16T14:01:04.565303Z",
+        "seconds": 31.739683,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:00:32.828399Z",
+            "finished_at": "2026-12-16T14:00:38.962311Z",
+            "seconds": 6.133912
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:00:38.962439Z",
+            "finished_at": "2026-12-16T14:00:38.962550Z",
+            "seconds": 0.000111
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:00:38.962855Z",
+            "finished_at": "2026-12-16T14:00:39.487358Z",
+            "seconds": 0.524503
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:00:44.531382Z",
+            "finished_at": "2026-12-16T14:01:04.565140Z",
+            "seconds": 20.033758
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"人们保留资格\", \"facts\": {\"动作\": \"保留\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-d53b6476122dbfbd",
+        "digest": "sha256:477160b510e50d3f8d466d88f0413dd9863ede122728ddd843eef43ab98f45ed",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T14:01:04.631694Z",
+        "finished_at": "2026-12-16T14:01:33.529587Z",
+        "seconds": 28.897893,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:01:04.640827Z",
+            "finished_at": "2026-12-16T14:01:10.566978Z",
+            "seconds": 5.926151
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:01:10.567040Z",
+            "finished_at": "2026-12-16T14:01:10.567091Z",
+            "seconds": 5.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:01:10.567216Z",
+            "finished_at": "2026-12-16T14:01:10.914749Z",
+            "seconds": 0.347533
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:01:14.991074Z",
+            "finished_at": "2026-12-16T14:01:33.529476Z",
+            "seconds": 18.538402
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"银行拥有保安\", \"facts\": {\"动作\": \"拥有\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-d786b44089943eef",
+        "digest": "sha256:b86c830d984c362cbf095d041885878389d10d9fbd3900558de893e07e4523e7",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T14:01:04.876030Z",
+        "finished_at": "2026-12-16T14:01:33.698553Z",
+        "seconds": 28.822523,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T14:01:04.883406Z",
+            "finished_at": "2026-12-16T14:01:10.491972Z",
+            "seconds": 5.608566
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T14:01:10.492063Z",
+            "finished_at": "2026-12-16T14:01:10.492170Z",
+            "seconds": 0.000107
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T14:01:10.492418Z",
+            "finished_at": "2026-12-16T14:01:10.831523Z",
+            "seconds": 0.339105
+          },
+          "verifier": {
+            "started_at": "2026-12-16T14:01:14.811723Z",
+            "finished_at": "2026-12-16T14:01:33.698535Z",
+            "seconds": 18.886812
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"我们需要帮助\", \"facts\": {\"动作\": \"需要\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 1,
+          "expected": 1,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      }
+    ],
+    "active": {}
+  }
+}

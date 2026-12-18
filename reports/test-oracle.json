@@ -1,0 +1,227 @@
+{
+  "cohort": "c0a3f7ed5d81a981bb0e72547ea61f89721be3eadda965719db563388fe8f08b",
+  "track": "control",
+  "revision": null,
+  "runtime": null,
+  "agent": "oracle",
+  "version": "1.0.0",
+  "provider": null,
+  "model": null,
+  "complete": true,
+  "missing": [],
+  "errors": {},
+  "verified_artifacts": 36,
+  "agent_seconds_mean": 4.906174777777778,
+  "timed_trials": 36,
+  "cost_usd_observed": null,
+  "priced_trials": 0,
+  "diagnostics": {
+    "transcripts": 36,
+    "artifacts": 36,
+    "readable_text": 36,
+    "text_only_exact": 36,
+    "text_only_accuracy": 1.0,
+    "text_exact_but_invalid": 0,
+    "text_exact_but_wrong_facts": 0,
+    "format_failures": {},
+    "graded_facts": 36,
+    "fact_fields": {
+      "事项": {
+        "match": 36,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "单位": {
+        "match": 6,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "原时间": {
+        "match": 6,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "否定": {
+        "match": 3,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "地点": {
+        "match": 10,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "对象": {
+        "match": 16,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "数量": {
+        "match": 6,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "方向": {
+        "match": 6,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "时间": {
+        "match": 14,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "星期": {
+        "match": 8,
+        "wrong": 0,
+        "missing": 0,
+        "extra": 0
+      }
+    }
+  },
+  "source": "synthetic",
+  "split": "test",
+  "coverage": "write",
+  "profile": "standard",
+  "overall": {
+    "n": 36,
+    "valid": 36,
+    "accuracy": 1,
+    "target_accuracy": 1,
+    "fact_f1": 1.0,
+    "pair": {
+      "n": 18,
+      "accuracy": 1.0
+    },
+    "three_way": null,
+    "cer": 0.0,
+    "text_accuracy": 1
+  },
+  "by_mode": {
+    "write": {
+      "n": 36,
+      "valid": 36,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 18,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    }
+  },
+  "by_dimension": {
+    "time": {
+      "n": 6,
+      "valid": 6,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    },
+    "direction": {
+      "n": 6,
+      "valid": 6,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    },
+    "quantity": {
+      "n": 6,
+      "valid": 6,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    },
+    "correction": {
+      "n": 6,
+      "valid": 6,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    },
+    "negation": {
+      "n": 6,
+      "valid": 6,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    },
+    "location": {
+      "n": 6,
+      "valid": 6,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    }
+  },
+  "by_role": {
+    "write-1": {
+      "n": 36,
+      "valid": 36,
+      "accuracy": 1,
+      "target_accuracy": 1,
+      "fact_f1": 1.0,
+      "pair": {
+        "n": 18,
+        "accuracy": 1.0
+      },
+      "three_way": null,
+      "cer": 0.0,
+      "text_accuracy": 1
+    }
+  }
+}

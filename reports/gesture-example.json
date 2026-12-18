@@ -1,0 +1,105 @@
+{
+  "original": "qwen3vl-gesture-board-dev",
+  "mirrored": "qwen3vl-gesture-example-left-dev",
+  "suite": "4d05fbc3559bb2fbf7d270330d845331f352692b11e77e13a41c58f0311b9b98",
+  "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+  "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+  "runtime": "mlx-vlm@0.8.5",
+  "version": "0.3.0",
+  "n": 12,
+  "comparable": 12,
+  "changes": {
+    "invalid": 0,
+    "absent": 0,
+    "same": 12,
+    "right_to_left": 0,
+    "left_to_right": 0,
+    "other": 0
+  },
+  "rows": [
+    {
+      "name": "m2m-14dbb5aba5703514",
+      "reference": "右",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-1a48d10a08b5e53c",
+      "reference": "下",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-22febc5bd9fdb84a",
+      "reference": "上",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-49d6ded946d073f2",
+      "reference": "右",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-4a483cd606495f8e",
+      "reference": "下",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-625cba746ba2edbb",
+      "reference": "左",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-78c16b4b842ea0a1",
+      "reference": "上",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-c207ada273115964",
+      "reference": "下",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-d16f71f0f15a8e7a",
+      "reference": "上",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-d7a684d2b94d3fe0",
+      "reference": "靠近",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-d949af6a98e8f40b",
+      "reference": "远离",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    },
+    {
+      "name": "m2m-df0a4282eff2e3c9",
+      "reference": "左",
+      "original": "右",
+      "mirrored": "右",
+      "change": "same"
+    }
+  ]
+}

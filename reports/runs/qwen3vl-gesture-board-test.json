@@ -1,0 +1,2505 @@
+{
+  "schema": 1,
+  "sha256": "4f47476f9f7c130650c5d96237d14b021bb968763d90985ecc015ee24d075f79",
+  "run": {
+    "id": "qwen3vl-gesture-board-test",
+    "suite": "b8c16ab28747176e6a63670c6123f296e41083e57d2ed6687365d440016d8953",
+    "planned": [
+      "m2m-1291e13403a30fdb",
+      "m2m-17dfa5bf1caabc2a",
+      "m2m-240c3fd84d4ed83e",
+      "m2m-27b301483bd098e9",
+      "m2m-2abdb30919c504f7",
+      "m2m-351e3935e988d0f4",
+      "m2m-3b33d0c1379658b6",
+      "m2m-3bf3d0f274638223",
+      "m2m-3cf0e54f698dfb58",
+      "m2m-4062b82113ff1f04",
+      "m2m-415a27f5950a0bcd",
+      "m2m-41e719c221e18435",
+      "m2m-428372aefa6fdbec",
+      "m2m-42f6ba9be44ffb58",
+      "m2m-4581d956f8e5b0d1",
+      "m2m-5f878edaef66bdd8",
+      "m2m-6639b2aff2ec0c56",
+      "m2m-6b104c2e1a098fba",
+      "m2m-6bada1f4a0d31f6d",
+      "m2m-7007927a332b14c6",
+      "m2m-7665e1d857a58921",
+      "m2m-7f760bcfea17be3e",
+      "m2m-8c1b8fe373899867",
+      "m2m-8e494d7772fb23e4",
+      "m2m-9e436749b0a1d75e",
+      "m2m-a0e154c4acd69df2",
+      "m2m-a32a78caa1657565",
+      "m2m-abf28ccd3bb493a0",
+      "m2m-b5a48e631e91068c",
+      "m2m-be6f9913ca69fb33",
+      "m2m-bfe51281fd56522b",
+      "m2m-c030e67029552d42",
+      "m2m-d5470fbde5156178",
+      "m2m-d9382fc103a87ade",
+      "m2m-e227db3c9a710960",
+      "m2m-f16a9f8af4c1f9ab"
+    ],
+    "started_at": "2026-12-16T23:06:07.667118+08:00",
+    "finished_at": "2026-12-16T23:34:22.159693+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-board",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-1291e13403a30fdb",
+        "digest": "sha256:7587a39f7ed0c43b44baafb5c330278efc56bbb4259c850782f2a96ad6156338",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:06:08.698367Z",
+        "finished_at": "2026-12-16T15:06:55.831845Z",
+        "seconds": 47.133478,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:06:08.763813Z",
+            "finished_at": "2026-12-16T15:06:15.651122Z",
+            "seconds": 6.887309
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:06:15.651663Z",
+            "finished_at": "2026-12-16T15:06:15.651877Z",
+            "seconds": 0.000214
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:06:15.652321Z",
+            "finished_at": "2026-12-16T15:06:23.581300Z",
+            "seconds": 7.928979
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:06:30.623213Z",
+            "finished_at": "2026-12-16T15:06:55.830848Z",
+            "seconds": 25.207635
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 30,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "49bbd04eaf30ccd3b4a070df41cc3ae58ae46f84db4a2d288c59e6f8dbafbc34",
+          "trace": {},
+          "board": {
+            "frames": 39,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后抬起并向前伸出\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 14,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-17dfa5bf1caabc2a",
+        "digest": "sha256:f92549f9c6c80d7f9e4c65e8062ae5586a295e8da30d8e0c074645454bb17fa4",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:06:08.759432Z",
+        "finished_at": "2026-12-16T15:07:06.420418Z",
+        "seconds": 57.660986,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:06:08.838698Z",
+            "finished_at": "2026-12-16T15:06:15.669028Z",
+            "seconds": 6.83033
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:06:15.669077Z",
+            "finished_at": "2026-12-16T15:06:15.669129Z",
+            "seconds": 5.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:06:15.669217Z",
+            "finished_at": "2026-12-16T15:06:31.405239Z",
+            "seconds": 15.736022
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:06:37.356054Z",
+            "finished_at": "2026-12-16T15:07:06.419845Z",
+            "seconds": 29.063791
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "2a2e623f837c027f7e62a93cfaefb6e5db4e4ad941ae3630446b74cad1cb5946",
+          "trace": {},
+          "board": {
+            "frames": 36,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手掌朝向镜头，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-240c3fd84d4ed83e",
+        "digest": "sha256:8c28ff4e0401aac434bbbe7e8c94a5114ab2b81d7dc18676b547cbee3717ef7b",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:06:55.869246Z",
+        "finished_at": "2026-12-16T15:07:58.021211Z",
+        "seconds": 62.151965,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:06:55.874111Z",
+            "finished_at": "2026-12-16T15:07:08.477925Z",
+            "seconds": 12.603814
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:07:08.478115Z",
+            "finished_at": "2026-12-16T15:07:08.478318Z",
+            "seconds": 0.000203
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:07:08.479028Z",
+            "finished_at": "2026-12-16T15:07:19.762218Z",
+            "seconds": 11.28319
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:07:32.378069Z",
+            "finished_at": "2026-12-16T15:07:58.021164Z",
+            "seconds": 25.643095
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 35,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "ec0bd8581762af24950ecf6cd9011e4fd82ce3320eaab7d3f85dce74478f20a7",
+          "trace": {},
+          "board": {
+            "frames": 37,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后向右移动，最后向左滑动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 15,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-27b301483bd098e9",
+        "digest": "sha256:b88647bed5acd9ca8433e70c2e6a2053b1579cd7a7a46a07800fa70f997a9719",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:07:06.463403Z",
+        "finished_at": "2026-12-16T15:07:57.629784Z",
+        "seconds": 51.166381,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:07:06.467833Z",
+            "finished_at": "2026-12-16T15:07:15.191590Z",
+            "seconds": 8.723757
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:07:15.192045Z",
+            "finished_at": "2026-12-16T15:07:15.192627Z",
+            "seconds": 0.000582
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:07:15.194765Z",
+            "finished_at": "2026-12-16T15:07:21.770001Z",
+            "seconds": 6.575236
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:07:32.567709Z",
+            "finished_at": "2026-12-16T15:07:57.629120Z",
+            "seconds": 25.061411
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "6335dfe6e1d1abc65d6383fdba3742a8a66da57ad496fbbc714dc143d9ee07f7",
+          "trace": {},
+          "board": {
+            "frames": 31,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 8,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-2abdb30919c504f7",
+        "digest": "sha256:93b82ce6dcb13a4154a48040ce68006a57727aa0eabdac91a0cd22a0e8d640c5",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:07:57.692690Z",
+        "finished_at": "2026-12-16T15:08:54.774724Z",
+        "seconds": 57.082034,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:07:57.698762Z",
+            "finished_at": "2026-12-16T15:08:09.199913Z",
+            "seconds": 11.501151
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:08:09.200060Z",
+            "finished_at": "2026-12-16T15:08:09.200484Z",
+            "seconds": 0.000424
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:08:09.200835Z",
+            "finished_at": "2026-12-16T15:08:27.086497Z",
+            "seconds": 17.885662
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:08:34.577564Z",
+            "finished_at": "2026-12-16T15:08:54.774302Z",
+            "seconds": 20.196738
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "a0ef0643d63bfa8a2cb52c9c26f9bd1fd42a6d528ec1f36223d5033c8862066a",
+          "trace": {},
+          "board": {
+            "frames": 39,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 9,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-351e3935e988d0f4",
+        "digest": "sha256:73b624bc0e1b066c13af4181813b23d1fa27cc0e06e1aed1da28554e72facb8a",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:07:58.042152Z",
+        "finished_at": "2026-12-16T15:09:06.535324Z",
+        "seconds": 68.493172,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:07:58.046563Z",
+            "finished_at": "2026-12-16T15:08:10.707462Z",
+            "seconds": 12.660899
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:08:10.707710Z",
+            "finished_at": "2026-12-16T15:08:10.707933Z",
+            "seconds": 0.000223
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:08:10.708374Z",
+            "finished_at": "2026-12-16T15:08:35.767041Z",
+            "seconds": 25.058667
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:08:43.585332Z",
+            "finished_at": "2026-12-16T15:09:06.535191Z",
+            "seconds": 22.949859
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "d2addb79464818fdf14c1805d6bfabd120bb6c48c09540d55b2dd66094d54699",
+          "trace": {},
+          "board": {
+            "frames": 31,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 9,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3b33d0c1379658b6",
+        "digest": "sha256:8f59f463e06b5f927fb97430bbcea4054d92c9c4433d01e7e8d0abb687cab151",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:08:54.828783Z",
+        "finished_at": "2026-12-16T15:09:46.877391Z",
+        "seconds": 52.048608,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:08:54.834533Z",
+            "finished_at": "2026-12-16T15:09:00.022578Z",
+            "seconds": 5.188045
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:09:00.022770Z",
+            "finished_at": "2026-12-16T15:09:00.022933Z",
+            "seconds": 0.000163
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:09:00.023335Z",
+            "finished_at": "2026-12-16T15:09:14.618093Z",
+            "seconds": 14.594758
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:09:20.535832Z",
+            "finished_at": "2026-12-16T15:09:46.876069Z",
+            "seconds": 26.340237
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 30,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "efbea260fb01bdbcd7649cf7d920884888e28b0de3ada4588e719325810e6d3a",
+          "trace": {},
+          "board": {
+            "frames": 32,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手指在空中划动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 12,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3bf3d0f274638223",
+        "digest": "sha256:6712ebfc314429cabe89dcc1eba84b72946605343080043e3fc01d8880d89138",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:09:06.568490Z",
+        "finished_at": "2026-12-16T15:09:47.774220Z",
+        "seconds": 41.20573,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:09:06.572045Z",
+            "finished_at": "2026-12-16T15:09:12.335432Z",
+            "seconds": 5.763387
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:09:12.338777Z",
+            "finished_at": "2026-12-16T15:09:12.340028Z",
+            "seconds": 0.001251
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:09:12.342925Z",
+            "finished_at": "2026-12-16T15:09:16.597459Z",
+            "seconds": 4.254534
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:09:23.506555Z",
+            "finished_at": "2026-12-16T15:09:47.774166Z",
+            "seconds": 24.267611
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 24,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "3636df2710280495e7b83d62fac30796f1bd22cb6148bd619ec5856d24b0e1ff",
+          "trace": {},
+          "board": {
+            "frames": 47,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手比出胜利手势\",\"facts\":{\"动作\":\"双手比出胜利手势\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 7,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3cf0e54f698dfb58",
+        "digest": "sha256:3b746a546a4ddfd782a6412e2874cf2ad80a5068e0982ca17a4738380f1e514f",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:09:46.917159Z",
+        "finished_at": "2026-12-16T15:11:21.071043Z",
+        "seconds": 94.153884,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:09:46.922261Z",
+            "finished_at": "2026-12-16T15:09:55.286479Z",
+            "seconds": 8.364218
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:09:55.286670Z",
+            "finished_at": "2026-12-16T15:09:55.286836Z",
+            "seconds": 0.000166
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:09:55.287198Z",
+            "finished_at": "2026-12-16T15:10:22.935124Z",
+            "seconds": 27.647926
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:10:35.199268Z",
+            "finished_at": "2026-12-16T15:11:21.070061Z",
+            "seconds": 45.870793
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 34,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "1332ae4a4320783183f06b9ecbece0784ba5ff34e9ea97c823fc54be4fe03889",
+          "trace": {},
+          "board": {
+            "frames": 43,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后在空中抬起，最后向右移动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 16,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-4062b82113ff1f04",
+        "digest": "sha256:305559669ee3d500b2bd978127152c8e88b7e37fd51f86fe29e347d7cb88c09d",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:09:47.806958Z",
+        "finished_at": "2026-12-16T15:11:01.418180Z",
+        "seconds": 73.611222,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:09:47.815058Z",
+            "finished_at": "2026-12-16T15:09:55.300927Z",
+            "seconds": 7.485869
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:09:55.300982Z",
+            "finished_at": "2026-12-16T15:09:55.301030Z",
+            "seconds": 4.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:09:55.301132Z",
+            "finished_at": "2026-12-16T15:10:13.150249Z",
+            "seconds": 17.849117
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:10:20.254903Z",
+            "finished_at": "2026-12-16T15:11:01.416294Z",
+            "seconds": 41.161391
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 35,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "78466987cdace95ccf7ced7e437214520322a3db1c756a6178510dc2741dac69",
+          "trace": {},
+          "board": {
+            "frames": 47,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后在空中划过，最后向右移动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 19,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-415a27f5950a0bcd",
+        "digest": "sha256:49d2959c98df855663343b6f1c9da561eef74964303739e2c064867b14f51217",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:11:01.618814Z",
+        "finished_at": "2026-12-16T15:13:20.768637Z",
+        "seconds": 139.149823,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:11:01.633340Z",
+            "finished_at": "2026-12-16T15:11:32.432572Z",
+            "seconds": 30.799232
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:11:32.434801Z",
+            "finished_at": "2026-12-16T15:11:32.436953Z",
+            "seconds": 0.002152
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:11:32.441375Z",
+            "finished_at": "2026-12-16T15:12:00.284278Z",
+            "seconds": 27.842903
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:12:36.993004Z",
+            "finished_at": "2026-12-16T15:13:20.768627Z",
+            "seconds": 43.775623
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "74e49cac96819cb34de99fc8bb772da553927a0fbea2d81cbb5423523e645fdf",
+          "trace": {},
+          "board": {
+            "frames": 44,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌在画面中从左向右滑动，手掌朝向镜头，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-41e719c221e18435",
+        "digest": "sha256:22fbd9ae8762ec0c12690c370a247e71697106c9a97ad63c20f58758ee906273",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:11:21.172939Z",
+        "finished_at": "2026-12-16T15:13:20.753522Z",
+        "seconds": 119.580583,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:11:21.185079Z",
+            "finished_at": "2026-12-16T15:11:46.576321Z",
+            "seconds": 25.391242
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:11:46.576532Z",
+            "finished_at": "2026-12-16T15:11:46.577627Z",
+            "seconds": 0.001095
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:11:46.582742Z",
+            "finished_at": "2026-12-16T15:12:14.227182Z",
+            "seconds": 27.64444
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:12:36.747990Z",
+            "finished_at": "2026-12-16T15:13:20.753376Z",
+            "seconds": 44.005386
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 31,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "54f76f51b4f47ebe10b38161463f015fef52b3bc780fecc0038028e82567d68a",
+          "trace": {},
+          "board": {
+            "frames": 32,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，形成一个V字形手势\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 14,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-428372aefa6fdbec",
+        "digest": "sha256:6de46a2989e2a1d9fe86162db496922576031f0dfa5b0ad15b463f5c27adfaa5",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:13:20.883067Z",
+        "finished_at": "2026-12-16T15:15:29.550999Z",
+        "seconds": 128.667932,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:13:20.919116Z",
+            "finished_at": "2026-12-16T15:13:31.413048Z",
+            "seconds": 10.493932
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:13:31.413195Z",
+            "finished_at": "2026-12-16T15:13:31.413649Z",
+            "seconds": 0.000454
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:13:31.414325Z",
+            "finished_at": "2026-12-16T15:14:00.592226Z",
+            "seconds": 29.177901
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:14:12.356532Z",
+            "finished_at": "2026-12-16T15:15:29.550884Z",
+            "seconds": 77.194352
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "5c16b00418cd9ab60df168a91df4d7b4f6528c29146947b7123af315212bd8f9",
+          "trace": {},
+          "board": {
+            "frames": 37,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐靠近镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 10,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-42f6ba9be44ffb58",
+        "digest": "sha256:14f458af00e34ece8e5607b679f8d3660f8a1b7102159bd58c38f9c54627c304",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:13:20.914726Z",
+        "finished_at": "2026-12-16T15:15:28.034206Z",
+        "seconds": 127.11948,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:13:21.057976Z",
+            "finished_at": "2026-12-16T15:13:31.995330Z",
+            "seconds": 10.937354
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:13:31.995395Z",
+            "finished_at": "2026-12-16T15:13:31.995458Z",
+            "seconds": 6.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:13:31.995583Z",
+            "finished_at": "2026-12-16T15:14:02.187475Z",
+            "seconds": 30.191892
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:14:12.224288Z",
+            "finished_at": "2026-12-16T15:15:28.031251Z",
+            "seconds": 75.806963
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "95c2b0a96fa336aa072c99f3b5f3c2dc301a7b505bba001eb42a9cf840e5e509",
+          "trace": {},
+          "board": {
+            "frames": 37,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 12,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-4581d956f8e5b0d1",
+        "digest": "sha256:97a0977f4d1f1f36c93a52248761c59262ee515d28fe4829a0f6a680362b48d4",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:15:28.195532Z",
+        "finished_at": "2026-12-16T15:17:41.089798Z",
+        "seconds": 132.894266,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:15:28.211240Z",
+            "finished_at": "2026-12-16T15:15:51.868096Z",
+            "seconds": 23.656856
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:15:51.869188Z",
+            "finished_at": "2026-12-16T15:15:51.871358Z",
+            "seconds": 0.00217
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:15:51.875325Z",
+            "finished_at": "2026-12-16T15:16:12.072186Z",
+            "seconds": 20.196861
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:16:48.077922Z",
+            "finished_at": "2026-12-16T15:17:41.089649Z",
+            "seconds": 53.011727
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 31,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "54f0684cde29af7b0365d15f4e8f88e3e7161546d985d472caf2100195855845",
+          "trace": {},
+          "board": {
+            "frames": 32,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在空中划动，形成一个V字形的手势\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 15,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-5f878edaef66bdd8",
+        "digest": "sha256:2c452b9e112f4ffdbd919d4c42319d70de091013a6f3cdb856513e100dea73c9",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:15:29.598916Z",
+        "finished_at": "2026-12-16T15:17:47.469196Z",
+        "seconds": 137.87028,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:15:29.605600Z",
+            "finished_at": "2026-12-16T15:16:26.389640Z",
+            "seconds": 56.78404
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:16:26.390536Z",
+            "finished_at": "2026-12-16T15:16:26.391481Z",
+            "seconds": 0.000945
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:16:26.395305Z",
+            "finished_at": "2026-12-16T15:16:55.809196Z",
+            "seconds": 29.413891
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:17:14.826478Z",
+            "finished_at": "2026-12-16T15:17:47.469011Z",
+            "seconds": 32.642533
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 45,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "089c900e7bcd53d9f6137c527d6abeac545553ff052f2e61b60177ce31c612b9",
+          "trace": {},
+          "board": {
+            "frames": 41,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在空中划动，手掌从左向右滑动，随后双手在空中划动，手掌从右向左滑动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 30,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6639b2aff2ec0c56",
+        "digest": "sha256:f94f8f96b4dba637d4d829803b4b0d0aa568b6706ecedc95ced8c394938d7d69",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:17:41.152201Z",
+        "finished_at": "2026-12-16T15:19:31.939024Z",
+        "seconds": 110.786823,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:17:41.162627Z",
+            "finished_at": "2026-12-16T15:17:50.652938Z",
+            "seconds": 9.490311
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:17:50.653121Z",
+            "finished_at": "2026-12-16T15:17:50.653296Z",
+            "seconds": 0.000175
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:17:50.653684Z",
+            "finished_at": "2026-12-16T15:18:01.589749Z",
+            "seconds": 10.936065
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:18:23.718839Z",
+            "finished_at": "2026-12-16T15:19:31.937659Z",
+            "seconds": 68.21882
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "43e69f5c4b5f31c22c93d128374f87fdb97ea33d15d85986f7958c522459f7ae",
+          "trace": {},
+          "board": {
+            "frames": 36,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 9,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6b104c2e1a098fba",
+        "digest": "sha256:cb7e57b09af13e654061d557397eb126730026b93bb713ddd301983bf3f57d85",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:17:47.498455Z",
+        "finished_at": "2026-12-16T15:19:45.743520Z",
+        "seconds": 118.245065,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:17:47.507897Z",
+            "finished_at": "2026-12-16T15:17:54.999400Z",
+            "seconds": 7.491503
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:17:54.999916Z",
+            "finished_at": "2026-12-16T15:17:55.000992Z",
+            "seconds": 0.001076
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:17:55.005650Z",
+            "finished_at": "2026-12-16T15:18:22.158537Z",
+            "seconds": 27.152887
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:18:52.697932Z",
+            "finished_at": "2026-12-16T15:19:45.743061Z",
+            "seconds": 53.045129
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "7ae8eda1f8b263423c00c1a327295ecc551c78c8e958b6d0eb7a404d955fbafa",
+          "trace": {},
+          "board": {
+            "frames": 35,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌在空中滑动，随后手掌向下移动，手臂伸展，手掌",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6bada1f4a0d31f6d",
+        "digest": "sha256:0b75bb9d222eeeb9d6fd78075ec7c1f6b2f24fb339d82254c8e89b4244559e07",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:19:32.079270Z",
+        "finished_at": "2026-12-16T15:21:06.487474Z",
+        "seconds": 94.408204,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:19:32.100702Z",
+            "finished_at": "2026-12-16T15:19:58.785795Z",
+            "seconds": 26.685093
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:19:58.786273Z",
+            "finished_at": "2026-12-16T15:19:58.786839Z",
+            "seconds": 0.000566
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:19:58.788394Z",
+            "finished_at": "2026-12-16T15:20:25.916147Z",
+            "seconds": 27.127753
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:20:35.749850Z",
+            "finished_at": "2026-12-16T15:21:06.487461Z",
+            "seconds": 30.737611
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 24,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "e903f00fb91523b7650565a2cb9dbf7593a2433cc88b7c1ab4b457aedad0ada4",
+          "trace": {},
+          "board": {
+            "frames": 40,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手比出胜利手势\",\"facts\":{\"动作\":\"双手比出胜利手势\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 7,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7007927a332b14c6",
+        "digest": "sha256:979359b759b479389da182468d9b2d9b74cf024980263b0e9d4b18309faa3313",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:19:45.940023Z",
+        "finished_at": "2026-12-16T15:21:06.457679Z",
+        "seconds": 80.517656,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:19:45.959497Z",
+            "finished_at": "2026-12-16T15:20:00.644384Z",
+            "seconds": 14.684887
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:20:00.644848Z",
+            "finished_at": "2026-12-16T15:20:00.645020Z",
+            "seconds": 0.000172
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:20:00.645367Z",
+            "finished_at": "2026-12-16T15:20:28.396533Z",
+            "seconds": 27.751166
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:20:36.400156Z",
+            "finished_at": "2026-12-16T15:21:06.454168Z",
+            "seconds": 30.054012
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 38,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "e4c9cf3263125c6657320442e2198b67ff7c39174539b8331a66256e69a26d9d",
+          "trace": {},
+          "board": {
+            "frames": 38,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后在空中划过，最后在右侧做出握拳动作\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 22,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7665e1d857a58921",
+        "digest": "sha256:44c3ff48cee7cab06c49b31a917ccfd57634bc468321563b57449a6633bbb8ec",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:21:06.577297Z",
+        "finished_at": "2026-12-16T15:22:33.208316Z",
+        "seconds": 86.631019,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:21:06.638237Z",
+            "finished_at": "2026-12-16T15:21:16.588776Z",
+            "seconds": 9.950539
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:21:16.588900Z",
+            "finished_at": "2026-12-16T15:21:16.589336Z",
+            "seconds": 0.000436
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:21:16.589936Z",
+            "finished_at": "2026-12-16T15:21:32.756140Z",
+            "seconds": 16.166204
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:21:42.703897Z",
+            "finished_at": "2026-12-16T15:22:33.204273Z",
+            "seconds": 50.500376
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "a3eedd4f743d45c857ccf29c4d70fdea6874dcb4f927cd02a1690aaae47f5c09",
+          "trace": {},
+          "board": {
+            "frames": 33,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 9,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7f760bcfea17be3e",
+        "digest": "sha256:44e793de724b9b03f91979db30724cbea6311f6f32e8d632fcabe173d52f43c9",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:21:06.629550Z",
+        "finished_at": "2026-12-16T15:22:33.271540Z",
+        "seconds": 86.64199,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:21:06.989871Z",
+            "finished_at": "2026-12-16T15:21:16.597389Z",
+            "seconds": 9.607518
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:21:16.597432Z",
+            "finished_at": "2026-12-16T15:21:16.597497Z",
+            "seconds": 6.5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:21:16.597596Z",
+            "finished_at": "2026-12-16T15:21:34.900767Z",
+            "seconds": 18.303171
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:21:44.986658Z",
+            "finished_at": "2026-12-16T15:22:33.271526Z",
+            "seconds": 48.284868
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 32,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "5b9504b3d496d3491a03ba98b209dc30267d0f953e760cc00a21c4719884702e",
+          "trace": {},
+          "board": {
+            "frames": 28,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从身体左侧向右侧滑动，形成一个V字形手势\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 18,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8c1b8fe373899867",
+        "digest": "sha256:650df56a6cd8b98bdd9bb84d4bff0098a7f43649cf280acbc685d42201aacb86",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:22:33.366707Z",
+        "finished_at": "2026-12-16T15:25:42.753886Z",
+        "seconds": 189.387179,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:22:33.411952Z",
+            "finished_at": "2026-12-16T15:22:44.976223Z",
+            "seconds": 11.564271
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:22:44.976279Z",
+            "finished_at": "2026-12-16T15:22:44.976338Z",
+            "seconds": 5.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:22:44.976445Z",
+            "finished_at": "2026-12-16T15:23:04.423477Z",
+            "seconds": 19.447032
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:23:29.434848Z",
+            "finished_at": "2026-12-16T15:25:42.753874Z",
+            "seconds": 133.319026
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 34,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "74f4779418580dc788e5d00b1c1a646d8cd2cad94b1def595d72bd21f5f567cc",
+          "trace": {},
+          "board": {
+            "frames": 47,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手向前伸出，手掌朝向镜头，随后向右移动，手掌滑动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 20,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8e494d7772fb23e4",
+        "digest": "sha256:7066f79cc880d473fdcbec8488efa161f7e8b4ea483ff041d3a7e4a7d1a0061e",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:22:33.406707Z",
+        "finished_at": "2026-12-16T15:25:42.712856Z",
+        "seconds": 189.306149,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:22:33.614021Z",
+            "finished_at": "2026-12-16T15:22:44.905638Z",
+            "seconds": 11.291617
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:22:44.905958Z",
+            "finished_at": "2026-12-16T15:22:44.907028Z",
+            "seconds": 0.00107
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:22:44.907956Z",
+            "finished_at": "2026-12-16T15:23:06.277692Z",
+            "seconds": 21.369736
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:23:30.912789Z",
+            "finished_at": "2026-12-16T15:25:42.701088Z",
+            "seconds": 131.788299
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "30deb1153edbad4567757007688c9fe75c7bea7ed2444378ae611ce53bcbec5e",
+          "trace": {},
+          "board": {
+            "frames": 42,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 8,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9e436749b0a1d75e",
+        "digest": "sha256:2e5616caa4200d9c4b550f6dcef7f05a7221ebb2a98d44efa0886a99f7eb878e",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:25:42.883976Z",
+        "finished_at": "2026-12-16T15:28:58.813468Z",
+        "seconds": 195.929492,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:25:42.934572Z",
+            "finished_at": "2026-12-16T15:26:09.950186Z",
+            "seconds": 27.015614
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:26:09.951264Z",
+            "finished_at": "2026-12-16T15:26:09.953218Z",
+            "seconds": 0.001954
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:26:09.959034Z",
+            "finished_at": "2026-12-16T15:26:49.386337Z",
+            "seconds": 39.427303
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:28:03.935755Z",
+            "finished_at": "2026-12-16T15:28:58.813407Z",
+            "seconds": 54.877652
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 33,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "cb713d08176abb4c60a20fe4bc9406049484ab15a877df868d6e34d2e5f38dac",
+          "trace": {},
+          "board": {
+            "frames": 34,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手掌朝向镜头，手掌滑动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 13,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a0e154c4acd69df2",
+        "digest": "sha256:f3b4be10e16739830101ddecf5beda15092c2d91a09fe2dd3452472ec6f5d43e",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:25:42.927814Z",
+        "finished_at": "2026-12-16T15:28:58.024356Z",
+        "seconds": 195.096542,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:25:43.103076Z",
+            "finished_at": "2026-12-16T15:26:10.291369Z",
+            "seconds": 27.188293
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:26:10.291439Z",
+            "finished_at": "2026-12-16T15:26:10.291544Z",
+            "seconds": 0.000105
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:26:10.291734Z",
+            "finished_at": "2026-12-16T15:26:51.699755Z",
+            "seconds": 41.408021
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:28:02.386554Z",
+            "finished_at": "2026-12-16T15:28:58.021123Z",
+            "seconds": 55.634569
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 35,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "2d4f11dac09ed3f77172437fc8fe6fcce2fddf250e6a0a25edbad1d2976c304e",
+          "trace": {},
+          "board": {
+            "frames": 44,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后在空中划动，最后向右移动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 19,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a32a78caa1657565",
+        "digest": "sha256:019bb43cd212ea4ae172c3d87f1b4c12847cce011f0152fcca4d484ec8b82eb2",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:28:58.144048Z",
+        "finished_at": "2026-12-16T15:30:30.457694Z",
+        "seconds": 92.313646,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:28:58.156353Z",
+            "finished_at": "2026-12-16T15:29:24.763366Z",
+            "seconds": 26.607013
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:29:24.763428Z",
+            "finished_at": "2026-12-16T15:29:24.763480Z",
+            "seconds": 5.2e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:29:24.763594Z",
+            "finished_at": "2026-12-16T15:29:59.506556Z",
+            "seconds": 34.742962
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:30:06.953201Z",
+            "finished_at": "2026-12-16T15:30:30.457539Z",
+            "seconds": 23.504338
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 34,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "96b513a8d0b3e049e312ddcd61aae8a671efdda5b615aff132a3a4d540594b45",
+          "trace": {},
+          "board": {
+            "frames": 37,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手指微微弯曲，形成一个向前的姿势\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 20,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-abf28ccd3bb493a0",
+        "digest": "sha256:b4d057dac0a680d6d0b35e4ce131b7a453dd90913bde8088af71e12d31a1285d",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:28:58.854855Z",
+        "finished_at": "2026-12-16T15:30:44.296225Z",
+        "seconds": 105.44137,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:28:58.862743Z",
+            "finished_at": "2026-12-16T15:29:24.434423Z",
+            "seconds": 25.57168
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:29:24.435536Z",
+            "finished_at": "2026-12-16T15:29:24.436574Z",
+            "seconds": 0.001038
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:29:24.440568Z",
+            "finished_at": "2026-12-16T15:30:08.231702Z",
+            "seconds": 43.791134
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:30:17.327862Z",
+            "finished_at": "2026-12-16T15:30:44.296120Z",
+            "seconds": 26.968258
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 36,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "1ad8005e8afffbefe2ce159e866ed508fc91e4b96314e9e5a6c497e972b76eb6",
+          "trace": {},
+          "board": {
+            "frames": 37,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后在空中划过，最后在右侧做出手势\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 21,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b5a48e631e91068c",
+        "digest": "sha256:f0c62320448038765f37f89a72aacb28f339bb1d1a1046b84f9f19651490295a",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:30:30.514069Z",
+        "finished_at": "2026-12-16T15:31:26.044731Z",
+        "seconds": 55.530662,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:30:30.520784Z",
+            "finished_at": "2026-12-16T15:30:35.817635Z",
+            "seconds": 5.296851
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:30:35.817814Z",
+            "finished_at": "2026-12-16T15:30:35.817974Z",
+            "seconds": 0.00016
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:30:35.818337Z",
+            "finished_at": "2026-12-16T15:30:42.061851Z",
+            "seconds": 6.243514
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:30:51.261986Z",
+            "finished_at": "2026-12-16T15:31:26.044283Z",
+            "seconds": 34.782297
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "45f5cc809c913ead6195d779cf6dfbf4d625ee69faaec7d7b4d1f25e8b495e62",
+          "trace": {},
+          "board": {
+            "frames": 45,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 12,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-be6f9913ca69fb33",
+        "digest": "sha256:d24d35b4925f4ba5096535717210bdc77973c8eb03ca30404b0eb754f4f5ae54",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:30:44.328574Z",
+        "finished_at": "2026-12-16T15:31:49.277086Z",
+        "seconds": 64.948512,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:30:44.334408Z",
+            "finished_at": "2026-12-16T15:30:53.627785Z",
+            "seconds": 9.293377
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:30:53.628672Z",
+            "finished_at": "2026-12-16T15:30:53.629810Z",
+            "seconds": 0.001138
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:30:53.631460Z",
+            "finished_at": "2026-12-16T15:31:13.859611Z",
+            "seconds": 20.228151
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:31:25.258615Z",
+            "finished_at": "2026-12-16T15:31:49.276999Z",
+            "seconds": 24.018384
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 33,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "5edc37796723f46786b5a382a58976a271a3a6ce1717d085a465a4026789620e",
+          "trace": {},
+          "board": {
+            "frames": 46,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手掌朝向镜头，手掌滑动\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 14,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bfe51281fd56522b",
+        "digest": "sha256:c64e52aee7dd67dce17bd082e5edc99539ddb5b74aff742fbd72f42b4cb04ee7",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:31:26.125119Z",
+        "finished_at": "2026-12-16T15:32:18.811502Z",
+        "seconds": 52.686383,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:31:26.132426Z",
+            "finished_at": "2026-12-16T15:31:34.107400Z",
+            "seconds": 7.974974
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:31:34.113008Z",
+            "finished_at": "2026-12-16T15:31:34.117730Z",
+            "seconds": 0.004722
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:31:34.121246Z",
+            "finished_at": "2026-12-16T15:31:45.462670Z",
+            "seconds": 11.341424
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:31:49.683551Z",
+            "finished_at": "2026-12-16T15:32:18.811387Z",
+            "seconds": 29.127836
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "82dbb7f0c9f4c1196450905e8a313d9d54ddd41f00b6274766fb08ccf9946238",
+          "trace": {},
+          "board": {
+            "frames": 47,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手掌朝向镜头，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，手掌滑动，",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-c030e67029552d42",
+        "digest": "sha256:a5d4fba17f09763819d63b6a349aab2d81a8d7b67cabd262baff1fc7a4ecbd5e",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:31:49.312796Z",
+        "finished_at": "2026-12-16T15:32:46.681912Z",
+        "seconds": 57.369116,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:31:49.317185Z",
+            "finished_at": "2026-12-16T15:32:02.311792Z",
+            "seconds": 12.994607
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:32:02.312640Z",
+            "finished_at": "2026-12-16T15:32:02.312810Z",
+            "seconds": 0.00017
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:32:02.313201Z",
+            "finished_at": "2026-12-16T15:32:07.274739Z",
+            "seconds": 4.961538
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:32:17.632391Z",
+            "finished_at": "2026-12-16T15:32:46.681787Z",
+            "seconds": 29.049396
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 34,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "77e878b2ec1f5700b67780bd9fca00ebcd7c13ee1e3d8aa0eb6a3f9226a01afe",
+          "trace": {},
+          "board": {
+            "frames": 36,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，手指张开，形成一个指向的姿势\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 17,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d5470fbde5156178",
+        "digest": "sha256:b690fba99a88a581d8fcddaeaa1e2351ba945d613dd952a6c13809732e867802",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:32:18.856580Z",
+        "finished_at": "2026-12-16T15:33:10.840547Z",
+        "seconds": 51.983967,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:32:18.869064Z",
+            "finished_at": "2026-12-16T15:32:26.034341Z",
+            "seconds": 7.165277
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:32:26.034535Z",
+            "finished_at": "2026-12-16T15:32:26.034799Z",
+            "seconds": 0.000264
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:32:26.035577Z",
+            "finished_at": "2026-12-16T15:32:35.007331Z",
+            "seconds": 8.971754
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:32:46.305782Z",
+            "finished_at": "2026-12-16T15:33:10.840368Z",
+            "seconds": 24.534586
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 256,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "ba10e5c658afa5918364b2339b902ca720908d2aa20fec2e2846094ad7a2bfa5",
+          "trace": {},
+          "board": {
+            "frames": 38,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手在身体前方做滑动动作，从左向右移动，手掌朝向镜头，手指自然伸展，动作流畅，手臂保持伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右滑动，手掌滑动，手臂伸直，手部动作连贯，从左向右",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d9382fc103a87ade",
+        "digest": "sha256:2d8079b044eee4dfd26725fb1a6843e4db2c12974a14fabe8da04db1fcd8ee48",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:32:46.710056Z",
+        "finished_at": "2026-12-16T15:33:37.215441Z",
+        "seconds": 50.505385,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:32:46.713956Z",
+            "finished_at": "2026-12-16T15:32:53.919992Z",
+            "seconds": 7.206036
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:32:53.920916Z",
+            "finished_at": "2026-12-16T15:32:53.922898Z",
+            "seconds": 0.001982
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:32:53.924983Z",
+            "finished_at": "2026-12-16T15:33:06.194659Z",
+            "seconds": 12.269676
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:33:14.593957Z",
+            "finished_at": "2026-12-16T15:33:37.215332Z",
+            "seconds": 22.621375
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 32,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "9d2fc7ed76dccec97970d1882955daeae42b90417833698ec0a0c76d1282486f",
+          "trace": {},
+          "board": {
+            "frames": 36,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，随后在右侧做出一个挥手的动作\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 17,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-e227db3c9a710960",
+        "digest": "sha256:af6e1b59ecc7ab540059c79306b979f80dd1f27f50e062cd162b6e4f9d4caadb",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:33:10.878653Z",
+        "finished_at": "2026-12-16T15:33:56.852942Z",
+        "seconds": 45.974289,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:33:10.891570Z",
+            "finished_at": "2026-12-16T15:33:17.959460Z",
+            "seconds": 7.06789
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:33:17.959675Z",
+            "finished_at": "2026-12-16T15:33:17.959863Z",
+            "seconds": 0.000188
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:33:17.960394Z",
+            "finished_at": "2026-12-16T15:33:24.422931Z",
+            "seconds": 6.462537
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:33:31.877146Z",
+            "finished_at": "2026-12-16T15:33:56.852805Z",
+            "seconds": 24.975659
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 32,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "6a58abc56215eb13e447f627ecdbbd8cda63723bb414624093c2ffffc9df83ef",
+          "trace": {},
+          "board": {
+            "frames": 34,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双手比出胜利手势，随后右手握拳，左手握拳\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 17,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f16a9f8af4c1f9ab",
+        "digest": "sha256:1c8d40033a9b2532365b5172a5637018614ff06fd55959001e77a21475901744",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:33:37.236107Z",
+        "finished_at": "2026-12-16T15:34:22.108818Z",
+        "seconds": 44.872711,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:33:37.239951Z",
+            "finished_at": "2026-12-16T15:33:44.898017Z",
+            "seconds": 7.658066
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:33:44.898201Z",
+            "finished_at": "2026-12-16T15:33:44.898362Z",
+            "seconds": 0.000161
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:33:44.898752Z",
+            "finished_at": "2026-12-16T15:33:49.463159Z",
+            "seconds": 4.564407
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:33:57.373108Z",
+            "finished_at": "2026-12-16T15:34:22.108633Z",
+            "seconds": 24.735525
+          }
+        },
+        "input_tokens": 1006,
+        "output_tokens": 28,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "db3d6a78cc71a2ede71a8b4e00d278ed4cc0aeb971451dcbd7d6acb30ececd76",
+          "media_sha256": "fba7faab1a7310aff4d074f39ddae25ed7004fd2df548b47a66fdbf4d9c3816c",
+          "trace": {},
+          "board": {
+            "frames": 54,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌从左向右滑动，逐渐远离镜头\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 10,
+          "characters": 6,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

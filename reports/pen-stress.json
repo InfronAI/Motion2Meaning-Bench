@@ -1,0 +1,222 @@
+{
+  "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "pillow": "11.3.0",
+  "splits": {
+    "dev": {
+      "split": "dev",
+      "index_sha256": "3aea3f7e1a1fa16687910b1c6f3c5610207a38b568d97d57655f20cea9159caf",
+      "clips": 12,
+      "stride": 1,
+      "frames": 7080,
+      "true_contact": 4252,
+      "conditions": {
+        "clean": {
+          "fixed": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 4251,
+            "mean_error_px_on_hits": 0.3949
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 4251,
+            "mean_error_px_on_hits": 0.396
+          }
+        },
+        "mirror": {
+          "fixed": {
+            "false_contact": 2828,
+            "missed_contact": 0,
+            "within_2px": 0,
+            "mean_error_px_on_hits": 63.9382
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 4251,
+            "mean_error_px_on_hits": 0.396
+          }
+        },
+        "dim": {
+          "fixed": {
+            "false_contact": 587,
+            "missed_contact": 0,
+            "within_2px": 4252,
+            "mean_error_px_on_hits": 1.0447
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 2,
+            "within_2px": 4250,
+            "mean_error_px_on_hits": 0.3967
+          }
+        },
+        "fade": {
+          "fixed": {
+            "false_contact": 1479,
+            "missed_contact": 1931,
+            "within_2px": 12,
+            "mean_error_px_on_hits": 12.6449
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 4251,
+            "mean_error_px_on_hits": 0.4054
+          }
+        },
+        "mirror_fade": {
+          "fixed": {
+            "false_contact": 1504,
+            "missed_contact": 1882,
+            "within_2px": 220,
+            "mean_error_px_on_hits": 4.4131
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 4251,
+            "mean_error_px_on_hits": 0.4054
+          }
+        },
+        "small": {
+          "fixed": {
+            "false_contact": 93,
+            "missed_contact": 0,
+            "within_2px": 0,
+            "mean_error_px_on_hits": 11.186
+          },
+          "adaptive": {
+            "false_contact": 20,
+            "missed_contact": 0,
+            "within_2px": 4151,
+            "mean_error_px_on_hits": 1.2293
+          }
+        },
+        "flatten": {
+          "fixed": {
+            "false_contact": 2828,
+            "missed_contact": 0,
+            "within_2px": 4252,
+            "mean_error_px_on_hits": 0.395
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 4252,
+            "within_2px": 0,
+            "mean_error_px_on_hits": null
+          }
+        }
+      }
+    },
+    "test": {
+      "split": "test",
+      "index_sha256": "b6d0c621f342c18305f26b59bf7c8c181347ada4d727a0c425abef0d8ce7aeee",
+      "clips": 36,
+      "stride": 1,
+      "frames": 24540,
+      "true_contact": 14747,
+      "conditions": {
+        "clean": {
+          "fixed": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 14746,
+            "mean_error_px_on_hits": 0.3921
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 14743,
+            "mean_error_px_on_hits": 0.3925
+          }
+        },
+        "mirror": {
+          "fixed": {
+            "false_contact": 9793,
+            "missed_contact": 0,
+            "within_2px": 0,
+            "mean_error_px_on_hits": 63.9956
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 14743,
+            "mean_error_px_on_hits": 0.3925
+          }
+        },
+        "dim": {
+          "fixed": {
+            "false_contact": 1971,
+            "missed_contact": 0,
+            "within_2px": 14747,
+            "mean_error_px_on_hits": 1.0411
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 1,
+            "within_2px": 14743,
+            "mean_error_px_on_hits": 0.3934
+          }
+        },
+        "fade": {
+          "fixed": {
+            "false_contact": 6088,
+            "missed_contact": 5354,
+            "within_2px": 20,
+            "mean_error_px_on_hits": 12.714
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 0,
+            "within_2px": 14744,
+            "mean_error_px_on_hits": 0.3938
+          }
+        },
+        "mirror_fade": {
+          "fixed": {
+            "false_contact": 6199,
+            "missed_contact": 5102,
+            "within_2px": 670,
+            "mean_error_px_on_hits": 4.5249
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 0,
+            "within_2px": 14744,
+            "mean_error_px_on_hits": 0.3938
+          }
+        },
+        "small": {
+          "fixed": {
+            "false_contact": 276,
+            "missed_contact": 0,
+            "within_2px": 0,
+            "mean_error_px_on_hits": 11.2088
+          },
+          "adaptive": {
+            "false_contact": 79,
+            "missed_contact": 2,
+            "within_2px": 14404,
+            "mean_error_px_on_hits": 1.2229
+          }
+        },
+        "flatten": {
+          "fixed": {
+            "false_contact": 9793,
+            "missed_contact": 0,
+            "within_2px": 14747,
+            "mean_error_px_on_hits": 0.3921
+          },
+          "adaptive": {
+            "false_contact": 0,
+            "missed_contact": 14747,
+            "within_2px": 0,
+            "mean_error_px_on_hits": null
+          }
+        }
+      }
+    }
+  }
+}

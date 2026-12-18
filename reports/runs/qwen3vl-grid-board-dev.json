@@ -1,0 +1,573 @@
+{
+  "schema": 1,
+  "sha256": "789e70098100a2440a8f0ccb3aa5f61db1e1748ee2f4556ffd06b7b3511e6d10",
+  "run": {
+    "id": "qwen3vl-grid-board-dev",
+    "suite": "9e4a944e736b0af5fcb246c7e3c923a02134d812550b01d661b8cd93a24ae159",
+    "planned": [
+      "m2m-16f0d1536e74ebd0",
+      "m2m-1c6b69c2270c32c8",
+      "m2m-3941e4bebbbd4db6",
+      "m2m-3b6c5e2b6a052a24",
+      "m2m-7f9b6002f1816b99",
+      "m2m-82df0af87b8e04c2",
+      "m2m-a3efe7e5451c9165",
+      "m2m-b2829a151d64a599"
+    ],
+    "started_at": "2026-12-16T23:34:29.750839+08:00",
+    "finished_at": "2026-12-16T23:38:39.021245+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 2,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-board",
+    "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+    "trials": [
+      {
+        "name": "m2m-16f0d1536e74ebd0",
+        "digest": "sha256:2869c76676976606f60df03e273b54e71f349100b3eb81c8f1faab54294f7f0a",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:34:30.724672Z",
+        "finished_at": "2026-12-16T15:35:33.091846Z",
+        "seconds": 62.367174,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:34:30.790165Z",
+            "finished_at": "2026-12-16T15:34:38.140726Z",
+            "seconds": 7.350561
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:34:38.140796Z",
+            "finished_at": "2026-12-16T15:34:38.140975Z",
+            "seconds": 0.000179
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:34:38.141095Z",
+            "finished_at": "2026-12-16T15:34:47.983494Z",
+            "seconds": 9.842399
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:34:57.340252Z",
+            "finished_at": "2026-12-16T15:35:33.091007Z",
+            "seconds": 35.750755
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 54,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "c8271ed2af17124169300940d97301516110b6e7b4e4a650773e4df57fda1a13",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "```json\n{\n  \"text\": \"i'm going to the store\",\n  \"facts\": {\n    \"动作\": \"go\",\n    \"颜色\": \"yellow\",\n    \"字母\": \"w\",\n    \"数字\": \"1\"\n  }\n}\n```",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 22,
+          "characters": 22,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-1c6b69c2270c32c8",
+        "digest": "sha256:bffef0da7dd6dd404f60228d7bf6092c3f04433ad796bfe074b7aa1dca97b907",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:34:30.786996Z",
+        "finished_at": "2026-12-16T15:35:27.945891Z",
+        "seconds": 57.158895,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:34:30.886267Z",
+            "finished_at": "2026-12-16T15:34:38.068488Z",
+            "seconds": 7.182221
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:34:38.068800Z",
+            "finished_at": "2026-12-16T15:34:38.069202Z",
+            "seconds": 0.000402
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:34:38.069614Z",
+            "finished_at": "2026-12-16T15:34:43.414104Z",
+            "seconds": 5.34449
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:34:51.540715Z",
+            "finished_at": "2026-12-16T15:35:27.938540Z",
+            "seconds": 36.397825
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 54,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "408f1cdb7aa4174f736ce4fc166f2a5b7ef86e595a75c34271d951a57d61f59d",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "```json\n{\n  \"text\": \"i am going to the store\",\n  \"facts\": {\n    \"动作\": \"go\",\n    \"颜色\": \"yellow\",\n    \"字母\": \"s\",\n    \"数字\": \"1\"\n  }\n}\n```",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 22,
+          "characters": 22,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3941e4bebbbd4db6",
+        "digest": "sha256:2c7174a999c48a1cca66bad590eff4f295a865d76f4872327b8d8abb5b3a720d",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:35:28.319737Z",
+        "finished_at": "2026-12-16T15:36:38.962640Z",
+        "seconds": 70.642903,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:35:28.342044Z",
+            "finished_at": "2026-12-16T15:35:48.583263Z",
+            "seconds": 20.241219
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:35:48.583330Z",
+            "finished_at": "2026-12-16T15:35:48.583393Z",
+            "seconds": 6.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:35:48.583501Z",
+            "finished_at": "2026-12-16T15:35:59.422788Z",
+            "seconds": 10.839287
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:36:08.446269Z",
+            "finished_at": "2026-12-16T15:36:38.961860Z",
+            "seconds": 30.515591
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 54,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "2ce81316648eb646c41eee9f542806ebd9ef8b29dfa0a03860fdddc265463f6d",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "```json\n{\n  \"text\": \"i am going to the store\",\n  \"facts\": {\n    \"动作\": \"go\",\n    \"颜色\": \"yellow\",\n    \"字母\": \"w\",\n    \"数字\": \"1\"\n  }\n}\n```",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 18,
+          "characters": 18,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3b6c5e2b6a052a24",
+        "digest": "sha256:9215e8799ab99021cfbf2218a5c163eddc697f2f87f050ebbaf5b49e09aa57cd",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:35:33.163468Z",
+        "finished_at": "2026-12-16T15:36:25.791309Z",
+        "seconds": 52.627841,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:35:33.173124Z",
+            "finished_at": "2026-12-16T15:35:48.556535Z",
+            "seconds": 15.383411
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:35:48.556737Z",
+            "finished_at": "2026-12-16T15:35:48.557893Z",
+            "seconds": 0.001156
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:35:48.558849Z",
+            "finished_at": "2026-12-16T15:35:54.631033Z",
+            "seconds": 6.072184
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:35:59.604470Z",
+            "finished_at": "2026-12-16T15:36:25.790523Z",
+            "seconds": 26.186053
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 54,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "3c50b05f04bea3383da6ff5ab4d6dcb7c007989a0cdc1a0c99350c630fe25e8b",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "```json\n{\n  \"text\": \"i am going to the store\",\n  \"facts\": {\n    \"动作\": \"go\",\n    \"颜色\": \"yellow\",\n    \"字母\": \"w\",\n    \"数字\": \"1\"\n  }\n}\n```",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 17,
+          "characters": 17,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7f9b6002f1816b99",
+        "digest": "sha256:fe01dd4e3d97a35115756565b843e2211123e737b76ccec722370bc6607e4052",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:36:25.844547Z",
+        "finished_at": "2026-12-16T15:37:16.186678Z",
+        "seconds": 50.342131,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:36:25.852355Z",
+            "finished_at": "2026-12-16T15:36:39.322256Z",
+            "seconds": 13.469901
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:36:39.322699Z",
+            "finished_at": "2026-12-16T15:36:39.323118Z",
+            "seconds": 0.000419
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:36:39.323242Z",
+            "finished_at": "2026-12-16T15:36:46.235100Z",
+            "seconds": 6.911858
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:36:53.020904Z",
+            "finished_at": "2026-12-16T15:37:16.179749Z",
+            "seconds": 23.158845
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 54,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "ddb755f7b8116d35cbb4c2be9bf9f574bf3da4b694fbb9e6b3df517736f26e38",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "```json\n{\n  \"text\": \"i am going to the store\",\n  \"facts\": {\n    \"动作\": \"go\",\n    \"颜色\": \"red\",\n    \"字母\": \"s\",\n    \"数字\": \"1\"\n  }\n}\n```",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 21,
+          "characters": 21,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-82df0af87b8e04c2",
+        "digest": "sha256:d8aa378225d16d350183e6ceaf1f60c01432de76c13e1230e79c3513d64c5e14",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:36:39.033918Z",
+        "finished_at": "2026-12-16T15:37:40.578691Z",
+        "seconds": 61.544773,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:36:39.040019Z",
+            "finished_at": "2026-12-16T15:36:54.476571Z",
+            "seconds": 15.436552
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:36:54.476698Z",
+            "finished_at": "2026-12-16T15:36:54.476830Z",
+            "seconds": 0.000132
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:36:54.477120Z",
+            "finished_at": "2026-12-16T15:37:01.646235Z",
+            "seconds": 7.169115
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:37:09.995002Z",
+            "finished_at": "2026-12-16T15:37:40.577784Z",
+            "seconds": 30.582782
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 33,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "9e7f083177d582426a10d60c7ff5e5c8e5147dc0febf909d2482e87ad45b723f",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i am going to the store to buy some groceries\",\"facts\":{\"动作\":\"go\",\"颜色\":\"yellow\",\"字母\":\"s\",\"数字\":\"1\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 29,
+          "characters": 18,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a3efe7e5451c9165",
+        "digest": "sha256:9c2ee1376079df1bd3d2864e7389212356e7a39702d1dc4bf6ad74b2c2496d0c",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:37:16.479376Z",
+        "finished_at": "2026-12-16T15:38:38.988950Z",
+        "seconds": 82.509574,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:37:16.510738Z",
+            "finished_at": "2026-12-16T15:37:24.834801Z",
+            "seconds": 8.324063
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:37:24.835326Z",
+            "finished_at": "2026-12-16T15:37:24.835446Z",
+            "seconds": 0.00012
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:37:24.835919Z",
+            "finished_at": "2026-12-16T15:37:58.024567Z",
+            "seconds": 33.188648
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:38:12.842714Z",
+            "finished_at": "2026-12-16T15:38:38.988934Z",
+            "seconds": 26.14622
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 35,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "754e2fbdbff421440b52da21ac62a984b4b0a656aead4fd5b00779be6c951e33",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"i'm going to the store to buy some bread and milk\",\"facts\":{\"动作\":\"go\",\"颜色\":\"yellow\",\"字母\":\"w\",\"数字\":\"1\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 32,
+          "characters": 16,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b2829a151d64a599",
+        "digest": "sha256:bcb25f0574802128d9f541d3d47e1fc5084634ccce205093b8f6506591b4c7e0",
+        "agent": "m2m-board",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+        "started_at": "2026-12-16T15:37:40.686452Z",
+        "finished_at": "2026-12-16T15:38:38.981507Z",
+        "seconds": 58.295055,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:37:40.693870Z",
+            "finished_at": "2026-12-16T15:37:59.344706Z",
+            "seconds": 18.650836
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:37:59.346159Z",
+            "finished_at": "2026-12-16T15:37:59.350676Z",
+            "seconds": 0.004517
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:37:59.353849Z",
+            "finished_at": "2026-12-16T15:38:07.111007Z",
+            "seconds": 7.757158
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:38:12.694472Z",
+            "finished_at": "2026-12-16T15:38:38.981344Z",
+            "seconds": 26.286872
+          }
+        },
+        "input_tokens": 935,
+        "output_tokens": 54,
+        "cost_usd": null,
+        "metadata": {
+          "image_requests": 1,
+          "prompt_sha256": "fbed24ffb95f2c8f19cab755423bdae761752a5120c41cfc606cf709856822a2",
+          "media_sha256": "a68105d07078dfdf7de8fd3cafe8cd25d5add5135e15a8b5b6203db261f8f1a6",
+          "trace": {},
+          "board": {
+            "frames": 75,
+            "tiles": 16,
+            "columns": 4
+          },
+          "inference": {
+            "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+            "runtime": "mlx-vlm@0.8.5",
+            "visual_tokens": 588,
+            "sampled_frames": 1,
+            "max_tokens": 256
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "```json\n{\n  \"text\": \"i am going to the store\",\n  \"facts\": {\n    \"动作\": \"go\",\n    \"颜色\": \"yellow\",\n    \"字母\": \"w\",\n    \"数字\": \"1\"\n  }\n}\n```",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 4,
+          "edits": 23,
+          "characters": 23,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

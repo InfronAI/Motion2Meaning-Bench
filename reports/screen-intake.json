@@ -1,0 +1,35 @@
+{
+  "threshold": 4,
+  "scores_sha256": "f3886898454730f351436f159ef912ce8f5efad303de492ce4ec3337a45f326f",
+  "changes": [],
+  "dev": {
+    "single_clips": 96,
+    "flagged_singles": 0,
+    "spliced_clips": 12,
+    "flagged_spliced": 12,
+    "located_spliced": 12,
+    "cuts": 20,
+    "exact_cuts": 20,
+    "other_alerts_on_spliced": 0
+  },
+  "test": {
+    "single_clips": 224,
+    "flagged_singles": 6,
+    "spliced_clips": 36,
+    "flagged_spliced": 36,
+    "located_spliced": 36,
+    "cuts": 60,
+    "exact_cuts": 59,
+    "other_alerts_on_spliced": 0
+  },
+  "newwords": {
+    "single_clips": 118,
+    "flagged_singles": 0,
+    "spliced_clips": 0,
+    "flagged_spliced": 0,
+    "located_spliced": 0,
+    "cuts": 0,
+    "exact_cuts": 0,
+    "other_alerts_on_spliced": 0
+  }
+}

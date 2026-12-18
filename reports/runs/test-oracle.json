@@ -1,0 +1,2001 @@
+{
+  "schema": 1,
+  "sha256": "1deb37b827d2f5d2872c7e922349df5259e95219f88fb16e57bb07889129c2e8",
+  "run": {
+    "id": "test-oracle",
+    "suite": "c0a3f7ed5d81a981bb0e72547ea61f89721be3eadda965719db563388fe8f08b",
+    "planned": [
+      "m2m-0274b29d4b3824fe",
+      "m2m-0e2f4bc8c4088808",
+      "m2m-114ae4024ebfb849",
+      "m2m-17974714bc451e18",
+      "m2m-194ef4ef2986d3ac",
+      "m2m-23b3243067b0e849",
+      "m2m-279e3e3232b882ee",
+      "m2m-3358ce5a80338c8c",
+      "m2m-351ee5655a6525ea",
+      "m2m-39ecdeff88dc3e3a",
+      "m2m-409929427c874846",
+      "m2m-47acf48aa3e5d4f0",
+      "m2m-4a275d82ce04190e",
+      "m2m-4cacf4990ac59945",
+      "m2m-52bd97c5c7387125",
+      "m2m-53ea70cb8b617b4a",
+      "m2m-54a72e315688798e",
+      "m2m-7599eba9365f06b0",
+      "m2m-7fc2bab37c729f66",
+      "m2m-90881d926e6924b3",
+      "m2m-971e5170132f7546",
+      "m2m-9c4b44b5933af245",
+      "m2m-a0fa41bd93923bb5",
+      "m2m-a16bad208118e167",
+      "m2m-aeeeddf1a7e955fe",
+      "m2m-b521da0f73b4aac0",
+      "m2m-b7d5a8f745e7e952",
+      "m2m-bbff79e98b6b2258",
+      "m2m-c26705adb6bd0c0c",
+      "m2m-c8335f40430c184f",
+      "m2m-d187f17bce4ec4e2",
+      "m2m-d3535c280395a82e",
+      "m2m-da4c4e114b7ff035",
+      "m2m-dc551ccea02e4e42",
+      "m2m-ed0e059e8d258c72",
+      "m2m-fa513d48c52e195c"
+    ],
+    "started_at": "2026-12-16T16:47:32.528494+08:00",
+    "finished_at": "2026-12-16T16:57:20.096565+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 5,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "oracle",
+    "model": null,
+    "trials": [
+      {
+        "name": "m2m-0274b29d4b3824fe",
+        "digest": "sha256:67d1a8ae99a62f82cacffd5277b869bd65934b9cf22a7986a646d08c9983ab77",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:47:32.933833Z",
+        "finished_at": "2026-12-16T08:48:27.542155Z",
+        "seconds": 54.608322,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:47:33.031385Z",
+            "finished_at": "2026-12-16T08:47:46.436215Z",
+            "seconds": 13.40483
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:47:46.436363Z",
+            "finished_at": "2026-12-16T08:47:46.439039Z",
+            "seconds": 0.002676
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:47:46.439172Z",
+            "finished_at": "2026-12-16T08:47:47.663485Z",
+            "seconds": 1.224313
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:02.691754Z",
+            "finished_at": "2026-12-16T08:48:27.542118Z",
+            "seconds": 24.850364
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"周五上午九点半上课\", \"facts\": {\"事项\": \"上课\", \"星期\": \"5\", \"时间\": \"09:30\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 9,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-0e2f4bc8c4088808",
+        "digest": "sha256:86672546631c18f56b614976d7fca8febc85b71a8397475ff66edfe732255f06",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:47:32.985049Z",
+        "finished_at": "2026-12-16T08:48:27.248332Z",
+        "seconds": 54.263283,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:47:33.090409Z",
+            "finished_at": "2026-12-16T08:47:46.227107Z",
+            "seconds": 13.136698
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:47:46.227202Z",
+            "finished_at": "2026-12-16T08:47:46.227276Z",
+            "seconds": 7.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:47:46.227454Z",
+            "finished_at": "2026-12-16T08:47:47.634440Z",
+            "seconds": 1.406986
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:02.548119Z",
+            "finished_at": "2026-12-16T08:48:27.248298Z",
+            "seconds": 24.700179
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"把箱子往上搬\", \"facts\": {\"事项\": \"搬\", \"对象\": \"箱子\", \"方向\": \"上\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-114ae4024ebfb849",
+        "digest": "sha256:14598abc1b1ad5301744876aa98ccb392b1d699078e9c046c603a828f7df40ce",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:47:32.999903Z",
+        "finished_at": "2026-12-16T08:48:27.663587Z",
+        "seconds": 54.663684,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:47:33.157196Z",
+            "finished_at": "2026-12-16T08:47:47.476612Z",
+            "seconds": 14.319416
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:47:47.476711Z",
+            "finished_at": "2026-12-16T08:47:47.476789Z",
+            "seconds": 7.8e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:47:47.476913Z",
+            "finished_at": "2026-12-16T08:47:49.164293Z",
+            "seconds": 1.68738
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:03.202247Z",
+            "finished_at": "2026-12-16T08:48:27.663583Z",
+            "seconds": 24.461336
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"预订四张车票\", \"facts\": {\"事项\": \"预订\", \"对象\": \"车票\", \"单位\": \"张\", \"数量\": \"4\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-17974714bc451e18",
+        "digest": "sha256:dac5776f4be86fd7185c6ed2f943f7e747cb16de17937d31aed3737f0c20fb52",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:47:33.015194Z",
+        "finished_at": "2026-12-16T08:48:27.662793Z",
+        "seconds": 54.647599,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:47:33.254877Z",
+            "finished_at": "2026-12-16T08:47:46.777372Z",
+            "seconds": 13.522495
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:47:46.777435Z",
+            "finished_at": "2026-12-16T08:47:46.777495Z",
+            "seconds": 6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:47:46.777602Z",
+            "finished_at": "2026-12-16T08:47:48.333208Z",
+            "seconds": 1.555606
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:02.846372Z",
+            "finished_at": "2026-12-16T08:48:27.662760Z",
+            "seconds": 24.816388
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"周日上午十点接站\", \"facts\": {\"事项\": \"接站\", \"星期\": \"7\", \"时间\": \"10:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 8,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-194ef4ef2986d3ac",
+        "digest": "sha256:2ba0365ec9dbbcc0fb5513ce0bf447cdfe2f5e0ec76d605f48e93bf54b1e67fb",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:47:33.029069Z",
+        "finished_at": "2026-12-16T08:48:25.687471Z",
+        "seconds": 52.658402,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:47:33.325083Z",
+            "finished_at": "2026-12-16T08:47:46.202129Z",
+            "seconds": 12.877046
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:47:46.202615Z",
+            "finished_at": "2026-12-16T08:47:46.203109Z",
+            "seconds": 0.000494
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:47:46.203463Z",
+            "finished_at": "2026-12-16T08:47:47.142577Z",
+            "seconds": 0.939114
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:02.352575Z",
+            "finished_at": "2026-12-16T08:48:25.687366Z",
+            "seconds": 23.334791
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"上课时间从下午两点改到下午三点\", \"facts\": {\"事项\": \"上课\", \"原时间\": \"14:00\", \"时间\": \"15:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 15,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-23b3243067b0e849",
+        "digest": "sha256:311e18206699a4e77e313d3913693a5a4b18b13b2a32f26edb648221653ef734",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:48:25.714621Z",
+        "finished_at": "2026-12-16T08:49:08.452401Z",
+        "seconds": 42.73778,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:48:25.718241Z",
+            "finished_at": "2026-12-16T08:48:33.021485Z",
+            "seconds": 7.303244
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:48:33.021564Z",
+            "finished_at": "2026-12-16T08:48:33.021645Z",
+            "seconds": 8.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:48:33.021836Z",
+            "finished_at": "2026-12-16T08:48:33.633364Z",
+            "seconds": 0.611528
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:45.742052Z",
+            "finished_at": "2026-12-16T08:49:08.451630Z",
+            "seconds": 22.709578
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"现在出发\", \"facts\": {\"事项\": \"出发\", \"时间\": \"现在\", \"否定\": \"0\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 4,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-279e3e3232b882ee",
+        "digest": "sha256:cba378a1c899289dbd794ac6ea9bcbf7f2985dac745ad8ca22ddd8bed48dd946",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:48:27.273844Z",
+        "finished_at": "2026-12-16T08:49:19.370589Z",
+        "seconds": 52.096745,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:48:27.277751Z",
+            "finished_at": "2026-12-16T08:48:34.347680Z",
+            "seconds": 7.069929
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:48:34.347778Z",
+            "finished_at": "2026-12-16T08:48:34.347887Z",
+            "seconds": 0.000109
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:48:34.348089Z",
+            "finished_at": "2026-12-16T08:48:35.034296Z",
+            "seconds": 0.686207
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:49.212352Z",
+            "finished_at": "2026-12-16T08:49:19.370445Z",
+            "seconds": 30.158093
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"借六本书\", \"facts\": {\"事项\": \"借\", \"对象\": \"书\", \"单位\": \"本\", \"数量\": \"6\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 4,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-3358ce5a80338c8c",
+        "digest": "sha256:7cca2d8d1a72a247a4df94a06529ba99e3f91b85c9213d5d7860f36345754e90",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:48:27.562338Z",
+        "finished_at": "2026-12-16T08:49:21.226148Z",
+        "seconds": 53.66381,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:48:27.570284Z",
+            "finished_at": "2026-12-16T08:48:34.634519Z",
+            "seconds": 7.064235
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:48:34.634586Z",
+            "finished_at": "2026-12-16T08:48:34.634632Z",
+            "seconds": 4.6e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:48:34.634740Z",
+            "finished_at": "2026-12-16T08:48:35.465405Z",
+            "seconds": 0.830665
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:49.633381Z",
+            "finished_at": "2026-12-16T08:49:21.226085Z",
+            "seconds": 31.592704
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"请带伞\", \"facts\": {\"事项\": \"带\", \"对象\": \"伞\", \"否定\": \"0\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-351ee5655a6525ea",
+        "digest": "sha256:75ebc7e6d9e09e149450c735eac6565d75d604d7ddcb910fbed203abd4de9a1b",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:48:27.683717Z",
+        "finished_at": "2026-12-16T08:49:20.115189Z",
+        "seconds": 52.431472,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:48:27.713574Z",
+            "finished_at": "2026-12-16T08:48:34.582363Z",
+            "seconds": 6.868789
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:48:34.582431Z",
+            "finished_at": "2026-12-16T08:48:34.582481Z",
+            "seconds": 5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:48:34.582598Z",
+            "finished_at": "2026-12-16T08:48:35.310638Z",
+            "seconds": 0.72804
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:49.391671Z",
+            "finished_at": "2026-12-16T08:49:20.115144Z",
+            "seconds": 30.723473
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"把箱子往下搬\", \"facts\": {\"事项\": \"搬\", \"对象\": \"箱子\", \"方向\": \"下\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-39ecdeff88dc3e3a",
+        "digest": "sha256:52155bd172c506b5fbc524eb560f830fc0fbbecd27b04ef945b29272074074ab",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:48:27.710663Z",
+        "finished_at": "2026-12-16T08:49:21.009079Z",
+        "seconds": 53.298416,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:48:27.795291Z",
+            "finished_at": "2026-12-16T08:48:34.645701Z",
+            "seconds": 6.85041
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:48:34.645762Z",
+            "finished_at": "2026-12-16T08:48:34.645806Z",
+            "seconds": 4.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:48:34.645922Z",
+            "finished_at": "2026-12-16T08:48:35.448619Z",
+            "seconds": 0.802697
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:48:49.558943Z",
+            "finished_at": "2026-12-16T08:49:21.009040Z",
+            "seconds": 31.450097
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"早上八点出发\", \"facts\": {\"事项\": \"出发\", \"时间\": \"08:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-409929427c874846",
+        "digest": "sha256:3462f765d893d238b3dd4d2ae7f41bde4b5ad37e4037717c79b638986b2388a9",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:49:08.480668Z",
+        "finished_at": "2026-12-16T08:51:09.184942Z",
+        "seconds": 120.704274,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:49:08.484113Z",
+            "finished_at": "2026-12-16T08:49:21.576799Z",
+            "seconds": 13.092686
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:49:21.576907Z",
+            "finished_at": "2026-12-16T08:49:21.577025Z",
+            "seconds": 0.000118
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:49:21.578486Z",
+            "finished_at": "2026-12-16T08:49:23.151578Z",
+            "seconds": 1.573092
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:50:36.547730Z",
+            "finished_at": "2026-12-16T08:51:09.183154Z",
+            "seconds": 32.635424
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"把周二晚上八点的演出改到晚上九点\", \"facts\": {\"事项\": \"演出\", \"星期\": \"2\", \"原时间\": \"20:00\", \"时间\": \"21:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 16,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-47acf48aa3e5d4f0",
+        "digest": "sha256:57458ec42bb30a9480e60c17edbd7d215be1066e76b17a9d5893701e8484f056",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:49:19.401581Z",
+        "finished_at": "2026-12-16T08:51:26.170782Z",
+        "seconds": 126.769201,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:49:19.404622Z",
+            "finished_at": "2026-12-16T08:49:37.769256Z",
+            "seconds": 18.364634
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:49:37.771242Z",
+            "finished_at": "2026-12-16T08:49:37.773145Z",
+            "seconds": 0.001903
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:49:37.775012Z",
+            "finished_at": "2026-12-16T08:49:58.412457Z",
+            "seconds": 20.637445
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:50:47.249528Z",
+            "finished_at": "2026-12-16T08:51:26.170659Z",
+            "seconds": 38.921131
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"到路口向左转\", \"facts\": {\"事项\": \"转弯\", \"地点\": \"路口\", \"方向\": \"左\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4a275d82ce04190e",
+        "digest": "sha256:6c04210a4868237813758a74eb9ef968d538f10817fb734ed6f18612a8b345f5",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:49:20.136707Z",
+        "finished_at": "2026-12-16T08:51:26.172156Z",
+        "seconds": 126.035449,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:49:20.144283Z",
+            "finished_at": "2026-12-16T08:49:38.793671Z",
+            "seconds": 18.649388
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:49:38.793748Z",
+            "finished_at": "2026-12-16T08:49:38.793801Z",
+            "seconds": 5.3e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:49:38.793912Z",
+            "finished_at": "2026-12-16T08:50:08.920792Z",
+            "seconds": 30.12688
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:50:47.881358Z",
+            "finished_at": "2026-12-16T08:51:26.172151Z",
+            "seconds": 38.290793
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"沿河向北走\", \"facts\": {\"事项\": \"走\", \"地点\": \"河边\", \"方向\": \"北\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-4cacf4990ac59945",
+        "digest": "sha256:7fdc1f068af0b7494318a0b2494745a9de9382964eb9d625d08a8e4ae3146115",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:49:21.027105Z",
+        "finished_at": "2026-12-16T08:51:25.496092Z",
+        "seconds": 124.468987,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:49:21.035410Z",
+            "finished_at": "2026-12-16T08:49:39.815952Z",
+            "seconds": 18.780542
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:49:39.816061Z",
+            "finished_at": "2026-12-16T08:49:39.816167Z",
+            "seconds": 0.000106
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:49:39.816415Z",
+            "finished_at": "2026-12-16T08:50:09.538842Z",
+            "seconds": 29.722427
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:50:47.564904Z",
+            "finished_at": "2026-12-16T08:51:25.495934Z",
+            "seconds": 37.93103
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"周日上午七点接站\", \"facts\": {\"事项\": \"接站\", \"星期\": \"7\", \"时间\": \"07:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 8,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-52bd97c5c7387125",
+        "digest": "sha256:397f46473167f9d5bc47093e625f98975d3e8d8f6dd9ff63aa9de0fc95e2a567",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:49:21.251281Z",
+        "finished_at": "2026-12-16T08:51:26.172541Z",
+        "seconds": 124.92126,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:49:21.255449Z",
+            "finished_at": "2026-12-16T08:49:54.914894Z",
+            "seconds": 33.659445
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:49:54.934769Z",
+            "finished_at": "2026-12-16T08:49:54.936008Z",
+            "seconds": 0.001239
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:49:54.938677Z",
+            "finished_at": "2026-12-16T08:50:11.461418Z",
+            "seconds": 16.522741
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:50:48.620138Z",
+            "finished_at": "2026-12-16T08:51:26.172522Z",
+            "seconds": 37.552384
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"买五十瓶水\", \"facts\": {\"事项\": \"买\", \"对象\": \"水\", \"单位\": \"瓶\", \"数量\": \"50\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-53ea70cb8b617b4a",
+        "digest": "sha256:767145e0cd1bff57e80d1d04560691255be72e16f1b757a5cc6bd06c2769ae4e",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:51:09.242210Z",
+        "finished_at": "2026-12-16T08:52:07.199348Z",
+        "seconds": 57.957138,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:51:09.250494Z",
+            "finished_at": "2026-12-16T08:51:18.425005Z",
+            "seconds": 9.174511
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:51:18.425188Z",
+            "finished_at": "2026-12-16T08:51:18.425344Z",
+            "seconds": 0.000156
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:51:18.425752Z",
+            "finished_at": "2026-12-16T08:51:19.346042Z",
+            "seconds": 0.92029
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:51:38.690207Z",
+            "finished_at": "2026-12-16T08:52:07.199247Z",
+            "seconds": 28.50904
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"周五上午九点一刻上课\", \"facts\": {\"事项\": \"上课\", \"星期\": \"5\", \"时间\": \"09:15\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 10,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-54a72e315688798e",
+        "digest": "sha256:9053d3e883d3ce3d9019675eef6efe489d3c920e92c017d673f5390fcf4a0c43",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:51:25.575353Z",
+        "finished_at": "2026-12-16T08:52:51.426349Z",
+        "seconds": 85.850996,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:51:25.593647Z",
+            "finished_at": "2026-12-16T08:51:40.271205Z",
+            "seconds": 14.677558
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:51:40.271278Z",
+            "finished_at": "2026-12-16T08:51:40.271327Z",
+            "seconds": 4.9e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:51:40.271455Z",
+            "finished_at": "2026-12-16T08:51:41.223754Z",
+            "seconds": 0.952299
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:52:05.646276Z",
+            "finished_at": "2026-12-16T08:52:51.425467Z",
+            "seconds": 45.779191
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"把包送到前台\", \"facts\": {\"事项\": \"送\", \"对象\": \"包\", \"地点\": \"前台\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-7599eba9365f06b0",
+        "digest": "sha256:309f7541d83b6f65dec13fac1d0a388dbf6b938c65de8ab296ef0c5a26d92989",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:51:26.212974Z",
+        "finished_at": "2026-12-16T08:52:52.422974Z",
+        "seconds": 86.21,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:51:26.343165Z",
+            "finished_at": "2026-12-16T08:51:40.657073Z",
+            "seconds": 14.313908
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:51:40.657186Z",
+            "finished_at": "2026-12-16T08:51:40.657297Z",
+            "seconds": 0.000111
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:51:40.657501Z",
+            "finished_at": "2026-12-16T08:51:41.541288Z",
+            "seconds": 0.883787
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:52:05.505996Z",
+            "finished_at": "2026-12-16T08:52:52.422704Z",
+            "seconds": 46.916708
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"出发时间从上午十点改到上午九点\", \"facts\": {\"事项\": \"出发\", \"原时间\": \"10:00\", \"时间\": \"09:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 15,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-7fc2bab37c729f66",
+        "digest": "sha256:2bb9dbafdbdb9377a7c9f1d2fdbfc72bb7c38f4a314c56474e1aeb99a17deb2d",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:51:26.258333Z",
+        "finished_at": "2026-12-16T08:52:52.425095Z",
+        "seconds": 86.166762,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:51:26.628427Z",
+            "finished_at": "2026-12-16T08:51:40.253392Z",
+            "seconds": 13.624965
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:51:40.253649Z",
+            "finished_at": "2026-12-16T08:51:40.253827Z",
+            "seconds": 0.000178
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:51:40.254209Z",
+            "finished_at": "2026-12-16T08:51:41.259557Z",
+            "seconds": 1.005348
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:52:04.352469Z",
+            "finished_at": "2026-12-16T08:52:52.425090Z",
+            "seconds": 48.072621
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"晚上八点出发\", \"facts\": {\"事项\": \"出发\", \"时间\": \"20:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-90881d926e6924b3",
+        "digest": "sha256:d14c251a0f61f7db5b1cb088b5a1a9b26d33194c47846890ee237e008545adc6",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:51:26.301642Z",
+        "finished_at": "2026-12-16T08:52:52.425557Z",
+        "seconds": 86.123915,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:51:26.772982Z",
+            "finished_at": "2026-12-16T08:51:40.444772Z",
+            "seconds": 13.67179
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:51:40.444853Z",
+            "finished_at": "2026-12-16T08:51:40.444950Z",
+            "seconds": 9.7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:51:40.447010Z",
+            "finished_at": "2026-12-16T08:51:41.362295Z",
+            "seconds": 0.915285
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:52:05.106076Z",
+            "finished_at": "2026-12-16T08:52:52.425554Z",
+            "seconds": 47.319478
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"上课时间从下午两点改到下午五点\", \"facts\": {\"事项\": \"上课\", \"原时间\": \"14:00\", \"时间\": \"17:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 15,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-971e5170132f7546",
+        "digest": "sha256:c20e2a178c59e14d53a73b40baaf5b015a21376b53e24d9433981a7e342a3616",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:52:07.237611Z",
+        "finished_at": "2026-12-16T08:53:25.941087Z",
+        "seconds": 78.703476,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:52:07.246747Z",
+            "finished_at": "2026-12-16T08:52:32.578507Z",
+            "seconds": 25.33176
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:52:32.579306Z",
+            "finished_at": "2026-12-16T08:52:32.579782Z",
+            "seconds": 0.000476
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:52:32.580499Z",
+            "finished_at": "2026-12-16T08:52:33.519836Z",
+            "seconds": 0.939337
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:52:52.426015Z",
+            "finished_at": "2026-12-16T08:53:25.940984Z",
+            "seconds": 33.514969
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"到路口向右转\", \"facts\": {\"事项\": \"转弯\", \"地点\": \"路口\", \"方向\": \"右\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-9c4b44b5933af245",
+        "digest": "sha256:632b3164615392d53cd7564f2879b961f5308e393e9f7e389b69fb355ad45088",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:52:51.481864Z",
+        "finished_at": "2026-12-16T08:53:58.266051Z",
+        "seconds": 66.784187,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:52:51.489978Z",
+            "finished_at": "2026-12-16T08:53:10.732464Z",
+            "seconds": 19.242486
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:53:10.732582Z",
+            "finished_at": "2026-12-16T08:53:10.732659Z",
+            "seconds": 7.7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:53:10.732820Z",
+            "finished_at": "2026-12-16T08:53:14.729781Z",
+            "seconds": 3.996961
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:53:32.232724Z",
+            "finished_at": "2026-12-16T08:53:58.266047Z",
+            "seconds": 26.033323
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"把包送到门卫室\", \"facts\": {\"事项\": \"送\", \"对象\": \"包\", \"地点\": \"门卫室\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 7,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a0fa41bd93923bb5",
+        "digest": "sha256:24e77bc551034cee1c03286737d85be9f39fbb530368eafdd5f152f6d0d04ddb",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:52:52.705255Z",
+        "finished_at": "2026-12-16T08:53:58.266375Z",
+        "seconds": 65.56112,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:52:52.775089Z",
+            "finished_at": "2026-12-16T08:53:10.749477Z",
+            "seconds": 17.974388
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:53:10.749555Z",
+            "finished_at": "2026-12-16T08:53:10.749715Z",
+            "seconds": 0.00016
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:53:10.750095Z",
+            "finished_at": "2026-12-16T08:53:14.749780Z",
+            "seconds": 3.999685
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:53:32.349097Z",
+            "finished_at": "2026-12-16T08:53:58.266372Z",
+            "seconds": 25.917275
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"周六去校园拍照\", \"facts\": {\"事项\": \"拍照\", \"星期\": \"6\", \"地点\": \"校园\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 7,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-a16bad208118e167",
+        "digest": "sha256:e37d2dd59b87804555db07c72eb208a6636d88f9956c2db21b94ea9a25b4755b",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:52:52.730889Z",
+        "finished_at": "2026-12-16T08:53:58.265218Z",
+        "seconds": 65.534329,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:52:53.264832Z",
+            "finished_at": "2026-12-16T08:53:10.547919Z",
+            "seconds": 17.283087
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:53:10.548658Z",
+            "finished_at": "2026-12-16T08:53:10.548994Z",
+            "seconds": 0.000336
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:53:10.549364Z",
+            "finished_at": "2026-12-16T08:53:14.341268Z",
+            "seconds": 3.791904
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:53:32.068734Z",
+            "finished_at": "2026-12-16T08:53:58.265180Z",
+            "seconds": 26.196446
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"借两本书\", \"facts\": {\"事项\": \"借\", \"对象\": \"书\", \"单位\": \"本\", \"数量\": \"2\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 4,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-aeeeddf1a7e955fe",
+        "digest": "sha256:82a078f74c6dcc05d2c95ce85400afda42b3e860023cdc498fae725e75376f71",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:52:52.772319Z",
+        "finished_at": "2026-12-16T08:53:58.116833Z",
+        "seconds": 65.344514,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:52:53.527810Z",
+            "finished_at": "2026-12-16T08:53:11.772453Z",
+            "seconds": 18.244643
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:53:11.773170Z",
+            "finished_at": "2026-12-16T08:53:11.773758Z",
+            "seconds": 0.000588
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:53:11.774508Z",
+            "finished_at": "2026-12-16T08:53:15.226439Z",
+            "seconds": 3.451931
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:53:32.501139Z",
+            "finished_at": "2026-12-16T08:53:58.116738Z",
+            "seconds": 25.615599
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"沿河向南走\", \"facts\": {\"事项\": \"走\", \"地点\": \"河边\", \"方向\": \"南\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b521da0f73b4aac0",
+        "digest": "sha256:4e8d4fc62e5223e01afe951bd1180b9c11331f172b7f856855f1cd5653ecd965",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:53:25.969693Z",
+        "finished_at": "2026-12-16T08:54:07.773173Z",
+        "seconds": 41.80348,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:53:25.972751Z",
+            "finished_at": "2026-12-16T08:53:34.894157Z",
+            "seconds": 8.921406
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:53:34.894304Z",
+            "finished_at": "2026-12-16T08:53:34.894485Z",
+            "seconds": 0.000181
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:53:34.894801Z",
+            "finished_at": "2026-12-16T08:53:35.782453Z",
+            "seconds": 0.887652
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:53:48.935084Z",
+            "finished_at": "2026-12-16T08:54:07.773087Z",
+            "seconds": 18.838003
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"请关窗\", \"facts\": {\"事项\": \"关\", \"对象\": \"窗\", \"否定\": \"0\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 0,
+          "characters": 3,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-b7d5a8f745e7e952",
+        "digest": "sha256:47592c61af608f8927d91f1833c647330ddacb2b62b6aa9eaeb7debb3c8b323c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:53:58.148862Z",
+        "finished_at": "2026-12-16T08:55:35.899931Z",
+        "seconds": 97.751069,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:53:58.153700Z",
+            "finished_at": "2026-12-16T08:54:04.283388Z",
+            "seconds": 6.129688
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:54:04.283528Z",
+            "finished_at": "2026-12-16T08:54:04.283667Z",
+            "seconds": 0.000139
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:54:04.283988Z",
+            "finished_at": "2026-12-16T08:54:04.719016Z",
+            "seconds": 0.435028
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:54:20.954142Z",
+            "finished_at": "2026-12-16T08:55:35.896259Z",
+            "seconds": 74.942117
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"预订三张车票\", \"facts\": {\"事项\": \"预订\", \"对象\": \"车票\", \"单位\": \"张\", \"数量\": \"3\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 6,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-bbff79e98b6b2258",
+        "digest": "sha256:b0d18456444fd7b041f0e79db0424e42f979571136721175854ebdb061890b88",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:53:58.287138Z",
+        "finished_at": "2026-12-16T08:55:36.455160Z",
+        "seconds": 98.168022,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:53:58.346532Z",
+            "finished_at": "2026-12-16T08:54:04.620160Z",
+            "seconds": 6.273628
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:54:04.620236Z",
+            "finished_at": "2026-12-16T08:54:04.620286Z",
+            "seconds": 5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:54:04.620393Z",
+            "finished_at": "2026-12-16T08:54:05.015777Z",
+            "seconds": 0.395384
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:54:21.245504Z",
+            "finished_at": "2026-12-16T08:55:36.455155Z",
+            "seconds": 75.209651
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"周六去公园拍照\", \"facts\": {\"事项\": \"拍照\", \"星期\": \"6\", \"地点\": \"公园\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 7,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-c26705adb6bd0c0c",
+        "digest": "sha256:49892f689984d78ba87071bac3db1fbc2f86381d683d9771c991d3eb79e8a7d2",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:53:58.317004Z",
+        "finished_at": "2026-12-16T08:55:36.452405Z",
+        "seconds": 98.135401,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:53:58.418361Z",
+            "finished_at": "2026-12-16T08:54:04.711145Z",
+            "seconds": 6.292784
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:54:04.711214Z",
+            "finished_at": "2026-12-16T08:54:04.711265Z",
+            "seconds": 5.1e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:54:04.711378Z",
+            "finished_at": "2026-12-16T08:54:05.151322Z",
+            "seconds": 0.439944
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:54:21.308152Z",
+            "finished_at": "2026-12-16T08:55:36.452216Z",
+            "seconds": 75.144064
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"请不要关窗\", \"facts\": {\"事项\": \"关\", \"对象\": \"窗\", \"否定\": \"1\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-c8335f40430c184f",
+        "digest": "sha256:2aaebe795caca0d11e915ecb8b75a48d00bbbb9c46890fd1e2df3fe70dd32a8c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:53:58.342444Z",
+        "finished_at": "2026-12-16T08:55:36.454377Z",
+        "seconds": 98.111933,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:53:58.482331Z",
+            "finished_at": "2026-12-16T08:54:04.599228Z",
+            "seconds": 6.116897
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:54:04.599286Z",
+            "finished_at": "2026-12-16T08:54:04.599340Z",
+            "seconds": 5.4e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:54:04.599490Z",
+            "finished_at": "2026-12-16T08:54:04.982973Z",
+            "seconds": 0.383483
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:54:21.171418Z",
+            "finished_at": "2026-12-16T08:55:36.454370Z",
+            "seconds": 75.282952
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"把周二晚上八点的演出改到晚上七点\", \"facts\": {\"事项\": \"演出\", \"星期\": \"2\", \"原时间\": \"20:00\", \"时间\": \"19:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 16,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-d187f17bce4ec4e2",
+        "digest": "sha256:333a2ad302986a0f830b7d403d06a38a2b6e5ddf0b1d2bce114d2e4a32f5df74",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:54:07.805211Z",
+        "finished_at": "2026-12-16T08:55:39.041396Z",
+        "seconds": 91.236185,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:54:07.809944Z",
+            "finished_at": "2026-12-16T08:54:13.974677Z",
+            "seconds": 6.164733
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:54:13.976255Z",
+            "finished_at": "2026-12-16T08:54:13.977075Z",
+            "seconds": 0.00082
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:54:13.977449Z",
+            "finished_at": "2026-12-16T08:54:14.363713Z",
+            "seconds": 0.386264
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:54:49.465095Z",
+            "finished_at": "2026-12-16T08:55:39.041205Z",
+            "seconds": 49.57611
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"买十五瓶水\", \"facts\": {\"事项\": \"买\", \"对象\": \"水\", \"单位\": \"瓶\", \"数量\": \"15\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 4,
+          "predicted": 4,
+          "expected": 4,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-d3535c280395a82e",
+        "digest": "sha256:1da1e87c4e143bcf0dd459b665f41988bad67dd080fc94e735e6c0e301c22f7e",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:55:36.002449Z",
+        "finished_at": "2026-12-16T08:57:20.035454Z",
+        "seconds": 104.033005,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:55:36.010294Z",
+            "finished_at": "2026-12-16T08:55:54.579809Z",
+            "seconds": 18.569515
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:55:54.580997Z",
+            "finished_at": "2026-12-16T08:55:54.581120Z",
+            "seconds": 0.000123
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:55:54.581358Z",
+            "finished_at": "2026-12-16T08:56:03.141453Z",
+            "seconds": 8.560095
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:56:34.254173Z",
+            "finished_at": "2026-12-16T08:57:20.035444Z",
+            "seconds": 45.781271
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"在机场等我\", \"facts\": {\"事项\": \"等\", \"对象\": \"我\", \"地点\": \"机场\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-da4c4e114b7ff035",
+        "digest": "sha256:08ff13387e31c806eab26524f039ed407248e49c663dc3d125da8e8e4502a04c",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:55:36.485146Z",
+        "finished_at": "2026-12-16T08:57:20.032806Z",
+        "seconds": 103.54766,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:55:36.569802Z",
+            "finished_at": "2026-12-16T08:55:54.545243Z",
+            "seconds": 17.975441
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:55:54.545313Z",
+            "finished_at": "2026-12-16T08:55:54.545383Z",
+            "seconds": 7e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:55:54.545498Z",
+            "finished_at": "2026-12-16T08:56:03.812145Z",
+            "seconds": 9.266647
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:56:34.492914Z",
+            "finished_at": "2026-12-16T08:57:20.032803Z",
+            "seconds": 45.539889
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"现在别出发\", \"facts\": {\"事项\": \"出发\", \"时间\": \"现在\", \"否定\": \"1\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-dc551ccea02e4e42",
+        "digest": "sha256:441daa5a65b721be807cfc997174150828ec29f3f2ed4648bcf907f3eec56182",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:55:36.516838Z",
+        "finished_at": "2026-12-16T08:57:20.032235Z",
+        "seconds": 103.515397,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:55:36.713772Z",
+            "finished_at": "2026-12-16T08:55:54.553445Z",
+            "seconds": 17.839673
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:55:54.553502Z",
+            "finished_at": "2026-12-16T08:55:54.553552Z",
+            "seconds": 5e-05
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:55:54.553656Z",
+            "finished_at": "2026-12-16T08:56:03.064407Z",
+            "seconds": 8.510751
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:56:34.128502Z",
+            "finished_at": "2026-12-16T08:57:20.032223Z",
+            "seconds": 45.903721
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"出发时间从上午十点改到上午八点\", \"facts\": {\"事项\": \"出发\", \"原时间\": \"10:00\", \"时间\": \"08:00\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 15,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-ed0e059e8d258c72",
+        "digest": "sha256:f6dc32651915816de1160c0f631fd4a88cf9388d5363c9e45684ddc338a84529",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:55:36.564973Z",
+        "finished_at": "2026-12-16T08:57:19.534327Z",
+        "seconds": 102.969354,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:55:36.851984Z",
+            "finished_at": "2026-12-16T08:55:54.564079Z",
+            "seconds": 17.712095
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:55:54.564205Z",
+            "finished_at": "2026-12-16T08:55:54.564436Z",
+            "seconds": 0.000231
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:55:54.564684Z",
+            "finished_at": "2026-12-16T08:56:03.188563Z",
+            "seconds": 8.623879
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:56:33.498946Z",
+            "finished_at": "2026-12-16T08:57:19.532895Z",
+            "seconds": 46.033949
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"在车站等我\", \"facts\": {\"事项\": \"等\", \"对象\": \"我\", \"地点\": \"车站\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 5,
+          "text_exact": 1
+        }
+      },
+      {
+        "name": "m2m-fa513d48c52e195c",
+        "digest": "sha256:deb158ca0ccc08911e064247f9f573da6e325d1239727a8332b22e74ae38c127",
+        "agent": "oracle",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:55:39.083117Z",
+        "finished_at": "2026-12-16T08:57:19.961569Z",
+        "seconds": 100.878452,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:55:39.088340Z",
+            "finished_at": "2026-12-16T08:55:54.521665Z",
+            "seconds": 15.433325
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:55:54.524641Z",
+            "finished_at": "2026-12-16T08:55:54.527497Z",
+            "seconds": 0.002856
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:55:54.529772Z",
+            "finished_at": "2026-12-16T08:56:03.350989Z",
+            "seconds": 8.821217
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:56:34.629704Z",
+            "finished_at": "2026-12-16T08:57:19.961556Z",
+            "seconds": 45.331852
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\": \"请别带伞\", \"facts\": {\"事项\": \"带\", \"对象\": \"伞\", \"否定\": \"1\"}}\n",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 3,
+          "predicted": 3,
+          "expected": 3,
+          "edits": 0,
+          "characters": 4,
+          "text_exact": 1
+        }
+      }
+    ],
+    "active": {}
+  }
+}

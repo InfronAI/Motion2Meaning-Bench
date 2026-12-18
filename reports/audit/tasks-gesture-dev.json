@@ -1,0 +1,97 @@
+{
+  "profile": "gesture-v1",
+  "split": "dev",
+  "pairs": 6,
+  "pairs_with_different_lengths": 6,
+  "frames": 510,
+  "source_clips": 12,
+  "stimuli": {
+    "recording": 12
+  },
+  "clips": {
+    "m2m-14dbb5aba5703514": {
+      "frames": 40,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "14dbb5aba5703514ddc5f9725b566a9dd0c8439c54373696855234d7ac4ed9c6"
+    },
+    "m2m-1a48d10a08b5e53c": {
+      "frames": 38,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "1a48d10a08b5e53ce8bbeebd1d468c7db84f3f84ad3655aec37ea84239930ef7"
+    },
+    "m2m-22febc5bd9fdb84a": {
+      "frames": 48,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "22febc5bd9fdb84acae9d4ca8924a42c913a6b370ab903ff6c85c99963b499fa"
+    },
+    "m2m-49d6ded946d073f2": {
+      "frames": 50,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "49d6ded946d073f2c436585601a80d8f15d0f771131f423b145e4c020d3f24a8"
+    },
+    "m2m-4a483cd606495f8e": {
+      "frames": 47,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "4a483cd606495f8e52d80ac54a2bba6cf80040e81ba8b7ebe8ce86ac3a0a57a4"
+    },
+    "m2m-625cba746ba2edbb": {
+      "frames": 42,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "625cba746ba2edbbcfac2cd0f1a4ed096c121e0549cf7e88dbec2a89d589df08"
+    },
+    "m2m-78c16b4b842ea0a1": {
+      "frames": 33,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "78c16b4b842ea0a182f66288f4366bb570531b1d4a3c10e199ddac2a705ef09f"
+    },
+    "m2m-c207ada273115964": {
+      "frames": 37,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "c207ada2731159645a8ac984413c7653e4c01e9401405ff473b987d5e067ec23"
+    },
+    "m2m-d16f71f0f15a8e7a": {
+      "frames": 45,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "d16f71f0f15a8e7af757b9078e91c9c76a0b95df8bb2be39a0dc7c3e8c47fb48"
+    },
+    "m2m-d7a684d2b94d3fe0": {
+      "frames": 47,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "d7a684d2b94d3fe0d4ccb1fb83cfa3a38981bb5693135229efbf0ef39a45b2e6"
+    },
+    "m2m-d949af6a98e8f40b": {
+      "frames": 40,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "d949af6a98e8f40b421790604ac617e0a0a8a900c34f6b4803c071a8b2cad2cb"
+    },
+    "m2m-df0a4282eff2e3c9": {
+      "frames": 43,
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "df0a4282eff2e3c9cee6c794a6c2cb39854b9ed1021da0bca1b02fcb9949c9a6"
+    }
+  }
+}

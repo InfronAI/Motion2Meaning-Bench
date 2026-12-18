@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "sha256": "727a87ff48956066f9b0b0818ac443a482748276b60191fefc59af10eb260701",
+  "run": {
+    "id": "dev-nop",
+    "suite": "ba62279a96aeead74d3e9601b5ea9fcf6f91c0bd45d3d0a7a40ede55a46273b7",
+    "planned": [
+      "m2m-035be8bc56e31570"
+    ],
+    "started_at": "2026-12-16T16:46:32.587220+08:00",
+    "finished_at": "2026-12-16T16:47:13.603612+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 1,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "nop",
+    "model": null,
+    "trials": [
+      {
+        "name": "m2m-035be8bc56e31570",
+        "digest": "sha256:0a42822f57565ecdceccfd31443c71d490a3a4aca3b0d98d5775fa359ae39e9e",
+        "agent": "nop",
+        "version": "1.0.0",
+        "provider": null,
+        "model": null,
+        "started_at": "2026-12-16T08:46:33.063250Z",
+        "finished_at": "2026-12-16T08:47:13.597749Z",
+        "seconds": 40.534499,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T08:46:33.106374Z",
+            "finished_at": "2026-12-16T08:46:39.082338Z",
+            "seconds": 5.975964
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T08:46:39.082577Z",
+            "finished_at": "2026-12-16T08:46:39.082731Z",
+            "seconds": 0.000154
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T08:46:39.083045Z",
+            "finished_at": "2026-12-16T08:46:39.089747Z",
+            "seconds": 0.006702
+          },
+          "verifier": {
+            "started_at": "2026-12-16T08:46:53.886585Z",
+            "finished_at": "2026-12-16T08:47:13.597671Z",
+            "seconds": 19.711086
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "trace": {},
+          "inference": {}
+        },
+        "verifier_mode": "separate",
+        "answer": "",
+        "truncated": false,
+        "metrics": {
+          "valid": 0,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 0,
+          "expected": 3,
+          "edits": 4,
+          "characters": 4,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}

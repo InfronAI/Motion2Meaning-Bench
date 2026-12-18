@@ -1,0 +1,2433 @@
+{
+  "schema": 1,
+  "sha256": "222f068f308722f92f8cfc883cae344bc964c5f0c889ca6b8a8c0f80fc8e9211",
+  "run": {
+    "id": "ridge-gesture-pooled-test",
+    "suite": "b8c16ab28747176e6a63670c6123f296e41083e57d2ed6687365d440016d8953",
+    "planned": [
+      "m2m-1291e13403a30fdb",
+      "m2m-17dfa5bf1caabc2a",
+      "m2m-240c3fd84d4ed83e",
+      "m2m-27b301483bd098e9",
+      "m2m-2abdb30919c504f7",
+      "m2m-351e3935e988d0f4",
+      "m2m-3b33d0c1379658b6",
+      "m2m-3bf3d0f274638223",
+      "m2m-3cf0e54f698dfb58",
+      "m2m-4062b82113ff1f04",
+      "m2m-415a27f5950a0bcd",
+      "m2m-41e719c221e18435",
+      "m2m-428372aefa6fdbec",
+      "m2m-42f6ba9be44ffb58",
+      "m2m-4581d956f8e5b0d1",
+      "m2m-5f878edaef66bdd8",
+      "m2m-6639b2aff2ec0c56",
+      "m2m-6b104c2e1a098fba",
+      "m2m-6bada1f4a0d31f6d",
+      "m2m-7007927a332b14c6",
+      "m2m-7665e1d857a58921",
+      "m2m-7f760bcfea17be3e",
+      "m2m-8c1b8fe373899867",
+      "m2m-8e494d7772fb23e4",
+      "m2m-9e436749b0a1d75e",
+      "m2m-a0e154c4acd69df2",
+      "m2m-a32a78caa1657565",
+      "m2m-abf28ccd3bb493a0",
+      "m2m-b5a48e631e91068c",
+      "m2m-be6f9913ca69fb33",
+      "m2m-bfe51281fd56522b",
+      "m2m-c030e67029552d42",
+      "m2m-d5470fbde5156178",
+      "m2m-d9382fc103a87ade",
+      "m2m-e227db3c9a710960",
+      "m2m-f16a9f8af4c1f9ab"
+    ],
+    "started_at": "2026-12-16T23:09:55.022456+08:00",
+    "finished_at": "2026-12-16T23:48:20.643657+08:00",
+    "harbor": "0.28.0",
+    "concurrency": 1,
+    "retries": 0,
+    "cancelled": 0,
+    "agent": "m2m-ridge",
+    "model": "ridge-gesture-pooled",
+    "trials": [
+      {
+        "name": "m2m-1291e13403a30fdb",
+        "digest": "sha256:7587a39f7ed0c43b44baafb5c330278efc56bbb4259c850782f2a96ad6156338",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:09:56.650954Z",
+        "finished_at": "2026-12-16T15:10:34.143916Z",
+        "seconds": 37.492962,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:09:56.735062Z",
+            "finished_at": "2026-12-16T15:10:03.276716Z",
+            "seconds": 6.541654
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:10:03.277151Z",
+            "finished_at": "2026-12-16T15:10:03.580645Z",
+            "seconds": 0.303494
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:10:03.582878Z",
+            "finished_at": "2026-12-16T15:10:04.172288Z",
+            "seconds": 0.58941
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:10:09.471175Z",
+            "finished_at": "2026-12-16T15:10:34.142435Z",
+            "seconds": 24.67126
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "1291e13403a30fdb08952f38a7ef6d312f5a1e3becbbc40503d0dc6673525470",
+          "trace": {},
+          "classifier": {
+            "frames": 39,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.043469
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-17dfa5bf1caabc2a",
+        "digest": "sha256:f92549f9c6c80d7f9e4c65e8062ae5586a295e8da30d8e0c074645454bb17fa4",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:10:34.239326Z",
+        "finished_at": "2026-12-16T15:12:36.759514Z",
+        "seconds": 122.520188,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:10:34.257375Z",
+            "finished_at": "2026-12-16T15:10:41.967018Z",
+            "seconds": 7.709643
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:10:41.967615Z",
+            "finished_at": "2026-12-16T15:10:42.311336Z",
+            "seconds": 0.343721
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:10:42.312347Z",
+            "finished_at": "2026-12-16T15:10:42.838006Z",
+            "seconds": 0.525659
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:11:13.346256Z",
+            "finished_at": "2026-12-16T15:12:36.755850Z",
+            "seconds": 83.409594
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "17dfa5bf1caabc2ab5fa4a0ae83250798d56d4bfc1ab99938628e0db071f567c",
+          "trace": {},
+          "classifier": {
+            "frames": 36,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.199386
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动右\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-240c3fd84d4ed83e",
+        "digest": "sha256:8c28ff4e0401aac434bbbe7e8c94a5114ab2b81d7dc18676b547cbee3717ef7b",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:12:36.991048Z",
+        "finished_at": "2026-12-16T15:13:26.390402Z",
+        "seconds": 49.399354,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:12:37.017217Z",
+            "finished_at": "2026-12-16T15:12:58.786859Z",
+            "seconds": 21.769642
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:12:58.787042Z",
+            "finished_at": "2026-12-16T15:12:59.048108Z",
+            "seconds": 0.261066
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:12:59.048970Z",
+            "finished_at": "2026-12-16T15:12:59.806527Z",
+            "seconds": 0.757557
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:13:04.701393Z",
+            "finished_at": "2026-12-16T15:13:26.389813Z",
+            "seconds": 21.68842
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "240c3fd84d4ed83e36bc41e26c16f29d5f9cde273679da1235ac0be87a79034f",
+          "trace": {},
+          "classifier": {
+            "frames": 37,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.333797
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-27b301483bd098e9",
+        "digest": "sha256:b88647bed5acd9ca8433e70c2e6a2053b1579cd7a7a46a07800fa70f997a9719",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:13:26.431377Z",
+        "finished_at": "2026-12-16T15:14:11.548838Z",
+        "seconds": 45.117461,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:13:26.437762Z",
+            "finished_at": "2026-12-16T15:13:33.519505Z",
+            "seconds": 7.081743
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:13:33.524654Z",
+            "finished_at": "2026-12-16T15:13:34.338591Z",
+            "seconds": 0.813937
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:13:34.339865Z",
+            "finished_at": "2026-12-16T15:13:34.728773Z",
+            "seconds": 0.388908
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:13:43.174181Z",
+            "finished_at": "2026-12-16T15:14:11.546002Z",
+            "seconds": 28.371821
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "27b301483bd098e9acb1f675db99fb1371d3bd528c37612feb7c595ec0eb9c2a",
+          "trace": {},
+          "classifier": {
+            "frames": 31,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.042197
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"平掌升降下\",\"facts\":{\"动作\":\"平掌升降\",\"方向\":\"下\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-2abdb30919c504f7",
+        "digest": "sha256:93b82ce6dcb13a4154a48040ce68006a57727aa0eabdac91a0cd22a0e8d640c5",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:14:11.670898Z",
+        "finished_at": "2026-12-16T15:16:48.127302Z",
+        "seconds": 156.456404,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:14:11.685878Z",
+            "finished_at": "2026-12-16T15:14:38.650866Z",
+            "seconds": 26.964988
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:14:38.652906Z",
+            "finished_at": "2026-12-16T15:14:40.005890Z",
+            "seconds": 1.352984
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:14:40.008072Z",
+            "finished_at": "2026-12-16T15:14:41.049781Z",
+            "seconds": 1.041709
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:15:11.510561Z",
+            "finished_at": "2026-12-16T15:16:48.121811Z",
+            "seconds": 96.61125
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "2abdb30919c504f71d5337b372d045e4b11ce6199c2179646167561616417a02",
+          "trace": {},
+          "classifier": {
+            "frames": 39,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.02441
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动上\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-351e3935e988d0f4",
+        "digest": "sha256:73b624bc0e1b066c13af4181813b23d1fa27cc0e06e1aed1da28554e72facb8a",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:16:48.485402Z",
+        "finished_at": "2026-12-16T15:18:10.258380Z",
+        "seconds": 81.772978,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:16:48.518671Z",
+            "finished_at": "2026-12-16T15:17:19.472276Z",
+            "seconds": 30.953605
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:17:19.474954Z",
+            "finished_at": "2026-12-16T15:17:20.262700Z",
+            "seconds": 0.787746
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:17:20.268574Z",
+            "finished_at": "2026-12-16T15:17:22.098463Z",
+            "seconds": 1.829889
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:17:30.167702Z",
+            "finished_at": "2026-12-16T15:18:10.240526Z",
+            "seconds": 40.072824
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "351e3935e988d0f47c71837602d79ac66c0f3843c3a52c13a5e414a594d1b598",
+          "trace": {},
+          "classifier": {
+            "frames": 31,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.191936
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"平掌升降下\",\"facts\":{\"动作\":\"平掌升降\",\"方向\":\"下\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3b33d0c1379658b6",
+        "digest": "sha256:8f59f463e06b5f927fb97430bbcea4054d92c9c4433d01e7e8d0abb687cab151",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:18:10.506515Z",
+        "finished_at": "2026-12-16T15:20:26.534316Z",
+        "seconds": 136.027801,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:18:10.520659Z",
+            "finished_at": "2026-12-16T15:18:48.392780Z",
+            "seconds": 37.872121
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:18:48.396950Z",
+            "finished_at": "2026-12-16T15:18:49.277800Z",
+            "seconds": 0.88085
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:18:49.283244Z",
+            "finished_at": "2026-12-16T15:18:51.400941Z",
+            "seconds": 2.117697
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:19:16.876612Z",
+            "finished_at": "2026-12-16T15:20:26.532163Z",
+            "seconds": 69.655551
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3b33d0c1379658b6deb0c4cdd65ec4d19d0d41a2afc6844515bd9504ebf659c4",
+          "trace": {},
+          "classifier": {
+            "frames": 32,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.015262
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动上\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3bf3d0f274638223",
+        "digest": "sha256:6712ebfc314429cabe89dcc1eba84b72946605343080043e3fc01d8880d89138",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:20:26.708081Z",
+        "finished_at": "2026-12-16T15:21:33.473196Z",
+        "seconds": 66.765115,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:20:26.725921Z",
+            "finished_at": "2026-12-16T15:20:42.806449Z",
+            "seconds": 16.080528
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:20:42.807313Z",
+            "finished_at": "2026-12-16T15:20:43.066637Z",
+            "seconds": 0.259324
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:20:43.074945Z",
+            "finished_at": "2026-12-16T15:20:43.958169Z",
+            "seconds": 0.883224
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:20:56.664613Z",
+            "finished_at": "2026-12-16T15:21:33.469951Z",
+            "seconds": 36.805338
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3bf3d0f274638223bafce3676d416541cb21878a9f9ca80f5bfe7efe5f099377",
+          "trace": {},
+          "classifier": {
+            "frames": 47,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.138872
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-3cf0e54f698dfb58",
+        "digest": "sha256:3b746a546a4ddfd782a6412e2874cf2ad80a5068e0982ca17a4738380f1e514f",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:21:33.635954Z",
+        "finished_at": "2026-12-16T15:23:17.346643Z",
+        "seconds": 103.710689,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:21:33.656867Z",
+            "finished_at": "2026-12-16T15:21:47.044062Z",
+            "seconds": 13.387195
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:21:47.044562Z",
+            "finished_at": "2026-12-16T15:21:47.366267Z",
+            "seconds": 0.321705
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:21:47.367096Z",
+            "finished_at": "2026-12-16T15:21:48.000140Z",
+            "seconds": 0.633044
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:22:16.593732Z",
+            "finished_at": "2026-12-16T15:23:17.343555Z",
+            "seconds": 60.749823
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "3cf0e54f698dfb584d29aa936595c2c7bfd0474b9c7646c531d76f5591acd6f5",
+          "trace": {},
+          "classifier": {
+            "frames": 43,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.186305
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-4062b82113ff1f04",
+        "digest": "sha256:305559669ee3d500b2bd978127152c8e88b7e37fd51f86fe29e347d7cb88c09d",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:23:17.745788Z",
+        "finished_at": "2026-12-16T15:28:04.435033Z",
+        "seconds": 286.689245,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:23:17.792310Z",
+            "finished_at": "2026-12-16T15:23:40.714749Z",
+            "seconds": 22.922439
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:23:40.714915Z",
+            "finished_at": "2026-12-16T15:23:41.147310Z",
+            "seconds": 0.432395
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:23:41.148075Z",
+            "finished_at": "2026-12-16T15:23:42.061005Z",
+            "seconds": 0.91293
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:25:14.126416Z",
+            "finished_at": "2026-12-16T15:28:04.431073Z",
+            "seconds": 170.304657
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "4062b82113ff1f047e02dac7c8eae848d5ad9a1f4a7ccf8d35a4cba5aa9be710",
+          "trace": {},
+          "classifier": {
+            "frames": 47,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.277762
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-415a27f5950a0bcd",
+        "digest": "sha256:49d2959c98df855663343b6f1c9da561eef74964303739e2c064867b14f51217",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:28:04.746679Z",
+        "finished_at": "2026-12-16T15:29:36.433664Z",
+        "seconds": 91.686985,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:28:04.769005Z",
+            "finished_at": "2026-12-16T15:28:17.423294Z",
+            "seconds": 12.654289
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:28:17.425441Z",
+            "finished_at": "2026-12-16T15:28:17.699431Z",
+            "seconds": 0.27399
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:28:17.700541Z",
+            "finished_at": "2026-12-16T15:28:19.464936Z",
+            "seconds": 1.764395
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:28:36.604492Z",
+            "finished_at": "2026-12-16T15:29:36.432579Z",
+            "seconds": 59.828087
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "415a27f5950a0bcdf46a787c31a84b4a5a4a36de99d4ce309d9fed3b0ea9c002",
+          "trace": {},
+          "classifier": {
+            "frames": 44,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.002191
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动右\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-41e719c221e18435",
+        "digest": "sha256:22fbd9ae8762ec0c12690c370a247e71697106c9a97ad63c20f58758ee906273",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:29:36.519986Z",
+        "finished_at": "2026-12-16T15:30:17.745861Z",
+        "seconds": 41.225875,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:29:36.530000Z",
+            "finished_at": "2026-12-16T15:29:44.532897Z",
+            "seconds": 8.002897
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:29:44.533332Z",
+            "finished_at": "2026-12-16T15:29:44.971457Z",
+            "seconds": 0.438125
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:29:44.973540Z",
+            "finished_at": "2026-12-16T15:29:45.889441Z",
+            "seconds": 0.915901
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:29:52.476227Z",
+            "finished_at": "2026-12-16T15:30:17.745334Z",
+            "seconds": 25.269107
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "41e719c221e184351892f0c94b075c24ae515fd372839f82106ed794f3a1cb5a",
+          "trace": {},
+          "classifier": {
+            "frames": 32,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.153762
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-428372aefa6fdbec",
+        "digest": "sha256:6de46a2989e2a1d9fe86162db496922576031f0dfa5b0ad15b463f5c27adfaa5",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:30:17.869804Z",
+        "finished_at": "2026-12-16T15:30:56.211981Z",
+        "seconds": 38.342177,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:30:17.885685Z",
+            "finished_at": "2026-12-16T15:30:25.439502Z",
+            "seconds": 7.553817
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:30:25.439660Z",
+            "finished_at": "2026-12-16T15:30:25.611187Z",
+            "seconds": 0.171527
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:30:25.612237Z",
+            "finished_at": "2026-12-16T15:30:26.062686Z",
+            "seconds": 0.450449
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:30:31.028973Z",
+            "finished_at": "2026-12-16T15:30:56.208490Z",
+            "seconds": 25.179517
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "428372aefa6fdbeca64f352875cc6344dafcbce256bf76eb25992afa674acace",
+          "trace": {},
+          "classifier": {
+            "frames": 37,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.050696
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-42f6ba9be44ffb58",
+        "digest": "sha256:14f458af00e34ece8e5607b679f8d3660f8a1b7102159bd58c38f9c54627c304",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:30:56.421204Z",
+        "finished_at": "2026-12-16T15:31:44.159672Z",
+        "seconds": 47.738468,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:30:56.493648Z",
+            "finished_at": "2026-12-16T15:31:09.098725Z",
+            "seconds": 12.605077
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:31:09.100425Z",
+            "finished_at": "2026-12-16T15:31:09.318012Z",
+            "seconds": 0.217587
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:31:09.321093Z",
+            "finished_at": "2026-12-16T15:31:10.023570Z",
+            "seconds": 0.702477
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:31:18.150612Z",
+            "finished_at": "2026-12-16T15:31:44.158662Z",
+            "seconds": 26.00805
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "42f6ba9be44ffb586a630b7f9da0c4889fb9c0f1711c229ff8bbac93e6904c5b",
+          "trace": {},
+          "classifier": {
+            "frames": 37,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.023746
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-4581d956f8e5b0d1",
+        "digest": "sha256:97a0977f4d1f1f36c93a52248761c59262ee515d28fe4829a0f6a680362b48d4",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:31:44.221224Z",
+        "finished_at": "2026-12-16T15:32:30.928947Z",
+        "seconds": 46.707723,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:31:44.227454Z",
+            "finished_at": "2026-12-16T15:31:49.751377Z",
+            "seconds": 5.523923
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:31:49.751559Z",
+            "finished_at": "2026-12-16T15:31:49.965538Z",
+            "seconds": 0.213979
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:31:49.966093Z",
+            "finished_at": "2026-12-16T15:31:50.360392Z",
+            "seconds": 0.394299
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:32:00.869651Z",
+            "finished_at": "2026-12-16T15:32:30.928026Z",
+            "seconds": 30.058375
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "4581d956f8e5b0d1b39a20f0710142088c60c96205ed145fbad8608ae81d6e64",
+          "trace": {},
+          "classifier": {
+            "frames": 32,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.081126
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-5f878edaef66bdd8",
+        "digest": "sha256:2c452b9e112f4ffdbd919d4c42319d70de091013a6f3cdb856513e100dea73c9",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:32:31.056645Z",
+        "finished_at": "2026-12-16T15:33:15.068730Z",
+        "seconds": 44.012085,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:32:31.068036Z",
+            "finished_at": "2026-12-16T15:32:42.363505Z",
+            "seconds": 11.295469
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:32:42.363654Z",
+            "finished_at": "2026-12-16T15:32:42.758211Z",
+            "seconds": 0.394557
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:32:42.758756Z",
+            "finished_at": "2026-12-16T15:32:43.358836Z",
+            "seconds": 0.60008
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:32:50.704798Z",
+            "finished_at": "2026-12-16T15:33:15.067886Z",
+            "seconds": 24.363088
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "5f878edaef66bdd8df972c68cfd70febe5984109ad476ff41df0011f48f113d4",
+          "trace": {},
+          "classifier": {
+            "frames": 41,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.066414
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动上\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6639b2aff2ec0c56",
+        "digest": "sha256:f94f8f96b4dba637d4d829803b4b0d0aa568b6706ecedc95ced8c394938d7d69",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:33:15.180125Z",
+        "finished_at": "2026-12-16T15:33:53.387727Z",
+        "seconds": 38.207602,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:33:15.194970Z",
+            "finished_at": "2026-12-16T15:33:21.436300Z",
+            "seconds": 6.24133
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:33:21.436523Z",
+            "finished_at": "2026-12-16T15:33:21.642373Z",
+            "seconds": 0.20585
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:33:21.642715Z",
+            "finished_at": "2026-12-16T15:33:22.068956Z",
+            "seconds": 0.426241
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:33:26.995751Z",
+            "finished_at": "2026-12-16T15:33:53.387587Z",
+            "seconds": 26.391836
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "6639b2aff2ec0c5653bf78628e36294d67a62d57b29afeb94542d17f6c09772b",
+          "trace": {},
+          "classifier": {
+            "frames": 36,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.362445
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6b104c2e1a098fba",
+        "digest": "sha256:cb7e57b09af13e654061d557397eb126730026b93bb713ddd301983bf3f57d85",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:33:53.432857Z",
+        "finished_at": "2026-12-16T15:34:29.842547Z",
+        "seconds": 36.40969,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:33:53.437584Z",
+            "finished_at": "2026-12-16T15:34:00.141872Z",
+            "seconds": 6.704288
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:34:00.142519Z",
+            "finished_at": "2026-12-16T15:34:00.425983Z",
+            "seconds": 0.283464
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:34:00.426454Z",
+            "finished_at": "2026-12-16T15:34:00.901959Z",
+            "seconds": 0.475505
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:34:07.026468Z",
+            "finished_at": "2026-12-16T15:34:29.842074Z",
+            "seconds": 22.815606
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "6b104c2e1a098fba635b636b2d1d51c801e10250cbf70d7eb3e7120cef3216ff",
+          "trace": {},
+          "classifier": {
+            "frames": 35,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.207998
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"平掌升降下\",\"facts\":{\"动作\":\"平掌升降\",\"方向\":\"下\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-6bada1f4a0d31f6d",
+        "digest": "sha256:0b75bb9d222eeeb9d6fd78075ec7c1f6b2f24fb339d82254c8e89b4244559e07",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:34:29.884766Z",
+        "finished_at": "2026-12-16T15:35:24.791004Z",
+        "seconds": 54.906238,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:34:29.892050Z",
+            "finished_at": "2026-12-16T15:34:36.932912Z",
+            "seconds": 7.040862
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:34:36.933068Z",
+            "finished_at": "2026-12-16T15:34:37.106376Z",
+            "seconds": 0.173308
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:34:37.107030Z",
+            "finished_at": "2026-12-16T15:34:37.434186Z",
+            "seconds": 0.327156
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:34:44.528228Z",
+            "finished_at": "2026-12-16T15:35:24.785840Z",
+            "seconds": 40.257612
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "6bada1f4a0d31f6dc5abc820dc0c6a5e8daa35595d610e35dda9cf1edc5e672a",
+          "trace": {},
+          "classifier": {
+            "frames": 40,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.069564
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7007927a332b14c6",
+        "digest": "sha256:979359b759b479389da182468d9b2d9b74cf024980263b0e9d4b18309faa3313",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:35:24.959014Z",
+        "finished_at": "2026-12-16T15:36:19.222761Z",
+        "seconds": 54.263747,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:35:24.977002Z",
+            "finished_at": "2026-12-16T15:35:48.599000Z",
+            "seconds": 23.621998
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:35:48.599824Z",
+            "finished_at": "2026-12-16T15:35:48.777503Z",
+            "seconds": 0.177679
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:35:48.778141Z",
+            "finished_at": "2026-12-16T15:35:49.147007Z",
+            "seconds": 0.368866
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:35:55.274954Z",
+            "finished_at": "2026-12-16T15:36:19.222220Z",
+            "seconds": 23.947266
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "7007927a332b14c64c647f5f6417a1fcb5815a702b2aa127feccf071be63efc0",
+          "trace": {},
+          "classifier": {
+            "frames": 38,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.055086
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动左\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"左\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7665e1d857a58921",
+        "digest": "sha256:44c3ff48cee7cab06c49b31a917ccfd57634bc468321563b57449a6633bbb8ec",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:36:19.304386Z",
+        "finished_at": "2026-12-16T15:37:13.610507Z",
+        "seconds": 54.306121,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:36:19.312294Z",
+            "finished_at": "2026-12-16T15:36:28.396338Z",
+            "seconds": 9.084044
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:36:28.396515Z",
+            "finished_at": "2026-12-16T15:36:28.612224Z",
+            "seconds": 0.215709
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:36:28.612787Z",
+            "finished_at": "2026-12-16T15:36:29.392950Z",
+            "seconds": 0.780163
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:36:41.924329Z",
+            "finished_at": "2026-12-16T15:37:13.609448Z",
+            "seconds": 31.685119
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "7665e1d857a589210bbe574746dfebf509296c5a044f7a150e3c0e8002f10968",
+          "trace": {},
+          "classifier": {
+            "frames": 33,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.029922
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动左\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"左\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-7f760bcfea17be3e",
+        "digest": "sha256:44e793de724b9b03f91979db30724cbea6311f6f32e8d632fcabe173d52f43c9",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:37:13.699234Z",
+        "finished_at": "2026-12-16T15:38:18.190100Z",
+        "seconds": 64.490866,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:37:13.722293Z",
+            "finished_at": "2026-12-16T15:37:25.725105Z",
+            "seconds": 12.002812
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:37:25.725620Z",
+            "finished_at": "2026-12-16T15:37:26.169599Z",
+            "seconds": 0.443979
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:37:26.170721Z",
+            "finished_at": "2026-12-16T15:37:26.847987Z",
+            "seconds": 0.677266
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:37:39.952803Z",
+            "finished_at": "2026-12-16T15:38:18.189664Z",
+            "seconds": 38.236861
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "7f760bcfea17be3ea9d626690cadcab64ef576e328675572edfa6ef1274581c5",
+          "trace": {},
+          "classifier": {
+            "frames": 28,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.117629
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8c1b8fe373899867",
+        "digest": "sha256:650df56a6cd8b98bdd9bb84d4bff0098a7f43649cf280acbc685d42201aacb86",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:38:18.231589Z",
+        "finished_at": "2026-12-16T15:38:46.965325Z",
+        "seconds": 28.733736,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:38:18.236560Z",
+            "finished_at": "2026-12-16T15:38:22.869117Z",
+            "seconds": 4.632557
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:38:22.869177Z",
+            "finished_at": "2026-12-16T15:38:23.022109Z",
+            "seconds": 0.152932
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:38:23.022278Z",
+            "finished_at": "2026-12-16T15:38:23.277501Z",
+            "seconds": 0.255223
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:38:26.772726Z",
+            "finished_at": "2026-12-16T15:38:46.965193Z",
+            "seconds": 20.192467
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "8c1b8fe3738998670f118da744aff40ee81899bdf838ae0572a4051681df491b",
+          "trace": {},
+          "classifier": {
+            "frames": 47,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.12028
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-8e494d7772fb23e4",
+        "digest": "sha256:7066f79cc880d473fdcbec8488efa161f7e8b4ea483ff041d3a7e4a7d1a0061e",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:38:46.998050Z",
+        "finished_at": "2026-12-16T15:39:30.026277Z",
+        "seconds": 43.028227,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:38:47.006884Z",
+            "finished_at": "2026-12-16T15:38:53.886137Z",
+            "seconds": 6.879253
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:38:53.886356Z",
+            "finished_at": "2026-12-16T15:38:54.181569Z",
+            "seconds": 0.295213
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:38:54.182065Z",
+            "finished_at": "2026-12-16T15:38:55.812480Z",
+            "seconds": 1.630415
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:39:03.785302Z",
+            "finished_at": "2026-12-16T15:39:30.026155Z",
+            "seconds": 26.240853
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "8e494d7772fb23e4ba074031fba10b76128e7db492efaccfb8c8cb0ff9e8a54f",
+          "trace": {},
+          "classifier": {
+            "frames": 42,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.247637
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-9e436749b0a1d75e",
+        "digest": "sha256:2e5616caa4200d9c4b550f6dcef7f05a7221ebb2a98d44efa0886a99f7eb878e",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:39:30.052223Z",
+        "finished_at": "2026-12-16T15:40:05.795349Z",
+        "seconds": 35.743126,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:39:30.055563Z",
+            "finished_at": "2026-12-16T15:39:35.850282Z",
+            "seconds": 5.794719
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:39:35.850903Z",
+            "finished_at": "2026-12-16T15:39:36.092537Z",
+            "seconds": 0.241634
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:39:36.093274Z",
+            "finished_at": "2026-12-16T15:39:36.541213Z",
+            "seconds": 0.447939
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:39:45.957105Z",
+            "finished_at": "2026-12-16T15:40:05.795233Z",
+            "seconds": 19.838128
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "9e436749b0a1d75ec263f4e0d9c52c9364ab8551e66fc8cac48c7a2e79cc7ca0",
+          "trace": {},
+          "classifier": {
+            "frames": 34,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.133357
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a0e154c4acd69df2",
+        "digest": "sha256:f3b4be10e16739830101ddecf5beda15092c2d91a09fe2dd3452472ec6f5d43e",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:40:05.822560Z",
+        "finished_at": "2026-12-16T15:40:49.267730Z",
+        "seconds": 43.44517,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:40:05.827285Z",
+            "finished_at": "2026-12-16T15:40:14.495577Z",
+            "seconds": 8.668292
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:40:14.495937Z",
+            "finished_at": "2026-12-16T15:40:14.782632Z",
+            "seconds": 0.286695
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:40:14.784949Z",
+            "finished_at": "2026-12-16T15:40:15.203217Z",
+            "seconds": 0.418268
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:40:24.546035Z",
+            "finished_at": "2026-12-16T15:40:49.267601Z",
+            "seconds": 24.721566
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "a0e154c4acd69df23a2872cfe802e99c704a55a849df127ce8cb5fcf366db53d",
+          "trace": {},
+          "classifier": {
+            "frames": 44,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.168451
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动上\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-a32a78caa1657565",
+        "digest": "sha256:019bb43cd212ea4ae172c3d87f1b4c12847cce011f0152fcca4d484ec8b82eb2",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:40:49.301154Z",
+        "finished_at": "2026-12-16T15:41:30.132325Z",
+        "seconds": 40.831171,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:40:49.306459Z",
+            "finished_at": "2026-12-16T15:40:56.923669Z",
+            "seconds": 7.61721
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:40:56.923897Z",
+            "finished_at": "2026-12-16T15:40:57.142976Z",
+            "seconds": 0.219079
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:40:57.143435Z",
+            "finished_at": "2026-12-16T15:40:57.473652Z",
+            "seconds": 0.330217
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:41:05.915108Z",
+            "finished_at": "2026-12-16T15:41:30.132171Z",
+            "seconds": 24.217063
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "a32a78caa16575654034efe076856e8f611534fea33c284fe9451cf6bbd84e36",
+          "trace": {},
+          "classifier": {
+            "frames": 37,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.186606
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-abf28ccd3bb493a0",
+        "digest": "sha256:b4d057dac0a680d6d0b35e4ce131b7a453dd90913bde8088af71e12d31a1285d",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:41:30.163692Z",
+        "finished_at": "2026-12-16T15:42:07.334234Z",
+        "seconds": 37.170542,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:41:30.168462Z",
+            "finished_at": "2026-12-16T15:41:36.364903Z",
+            "seconds": 6.196441
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:41:36.365098Z",
+            "finished_at": "2026-12-16T15:41:36.543405Z",
+            "seconds": 0.178307
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:41:36.543949Z",
+            "finished_at": "2026-12-16T15:41:36.836146Z",
+            "seconds": 0.292197
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:41:43.743832Z",
+            "finished_at": "2026-12-16T15:42:07.332446Z",
+            "seconds": 23.588614
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "abf28ccd3bb493a08f72d142a1e0fc67cf8fb4f611cde501d33dc74e06e62cf0",
+          "trace": {},
+          "classifier": {
+            "frames": 37,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.209811
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 1,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-b5a48e631e91068c",
+        "digest": "sha256:f0c62320448038765f37f89a72aacb28f339bb1d1a1046b84f9f19651490295a",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:42:07.385315Z",
+        "finished_at": "2026-12-16T15:42:49.233683Z",
+        "seconds": 41.848368,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:42:07.393706Z",
+            "finished_at": "2026-12-16T15:42:14.678365Z",
+            "seconds": 7.284659
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:42:14.678513Z",
+            "finished_at": "2026-12-16T15:42:15.040544Z",
+            "seconds": 0.362031
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:42:15.040947Z",
+            "finished_at": "2026-12-16T15:42:15.657836Z",
+            "seconds": 0.616889
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:42:23.836982Z",
+            "finished_at": "2026-12-16T15:42:49.233561Z",
+            "seconds": 25.396579
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "b5a48e631e91068cd1fdd5b5838049d9911ee3fcadc78da7dc4c997719c1ba69",
+          "trace": {},
+          "classifier": {
+            "frames": 45,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.191575
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 6,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-be6f9913ca69fb33",
+        "digest": "sha256:d24d35b4925f4ba5096535717210bdc77973c8eb03ca30404b0eb754f4f5ae54",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:42:49.298132Z",
+        "finished_at": "2026-12-16T15:43:34.714067Z",
+        "seconds": 45.415935,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:42:49.306124Z",
+            "finished_at": "2026-12-16T15:42:54.963029Z",
+            "seconds": 5.656905
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:42:54.963184Z",
+            "finished_at": "2026-12-16T15:42:55.148045Z",
+            "seconds": 0.184861
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:42:55.148436Z",
+            "finished_at": "2026-12-16T15:42:55.739465Z",
+            "seconds": 0.591029
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:43:08.406306Z",
+            "finished_at": "2026-12-16T15:43:34.713971Z",
+            "seconds": 26.307665
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "be6f9913ca69fb33ac6ee140f3911462169969466d21770b7fff8c21348f8ee5",
+          "trace": {},
+          "classifier": {
+            "frames": 46,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.054859
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动右\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 4,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-bfe51281fd56522b",
+        "digest": "sha256:c64e52aee7dd67dce17bd082e5edc99539ddb5b74aff742fbd72f42b4cb04ee7",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:43:34.759453Z",
+        "finished_at": "2026-12-16T15:44:19.912931Z",
+        "seconds": 45.153478,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:43:34.766008Z",
+            "finished_at": "2026-12-16T15:43:42.665466Z",
+            "seconds": 7.899458
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:43:42.666153Z",
+            "finished_at": "2026-12-16T15:43:42.983774Z",
+            "seconds": 0.317621
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:43:42.984522Z",
+            "finished_at": "2026-12-16T15:43:43.785696Z",
+            "seconds": 0.801174
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:43:54.374960Z",
+            "finished_at": "2026-12-16T15:44:19.912817Z",
+            "seconds": 25.537857
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "bfe51281fd56522be5e3e220cffdb0d8ca5912be6c2f50d86ac77aa745eb9ef0",
+          "trace": {},
+          "classifier": {
+            "frames": 47,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.016523
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 4,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-c030e67029552d42",
+        "digest": "sha256:a5d4fba17f09763819d63b6a349aab2d81a8d7b67cabd262baff1fc7a4ecbd5e",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:44:19.942693Z",
+        "finished_at": "2026-12-16T15:45:07.690259Z",
+        "seconds": 47.747566,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:44:19.947241Z",
+            "finished_at": "2026-12-16T15:44:26.569791Z",
+            "seconds": 6.62255
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:44:26.569958Z",
+            "finished_at": "2026-12-16T15:44:26.740872Z",
+            "seconds": 0.170914
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:44:26.741315Z",
+            "finished_at": "2026-12-16T15:44:27.045256Z",
+            "seconds": 0.303941
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:44:36.705715Z",
+            "finished_at": "2026-12-16T15:45:07.688785Z",
+            "seconds": 30.98307
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "c030e67029552d428a1938a92214a93a8979a3b7de8592d74fe39b32b3ee038f",
+          "trace": {},
+          "classifier": {
+            "frames": 36,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.09476
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d5470fbde5156178",
+        "digest": "sha256:b690fba99a88a581d8fcddaeaa1e2351ba945d613dd952a6c13809732e867802",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:45:07.755514Z",
+        "finished_at": "2026-12-16T15:45:50.672807Z",
+        "seconds": 42.917293,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:45:07.764813Z",
+            "finished_at": "2026-12-16T15:45:18.002072Z",
+            "seconds": 10.237259
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:45:18.002219Z",
+            "finished_at": "2026-12-16T15:45:18.148748Z",
+            "seconds": 0.146529
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:45:18.149465Z",
+            "finished_at": "2026-12-16T15:45:18.400415Z",
+            "seconds": 0.25095
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:45:26.470927Z",
+            "finished_at": "2026-12-16T15:45:50.669014Z",
+            "seconds": 24.198087
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d5470fbde51561787a78c796dc207b80351e1271b294f2c34740efa606fc7e55",
+          "trace": {},
+          "classifier": {
+            "frames": 38,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.225764
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"双指滑动右\",\"facts\":{\"动作\":\"双指滑动\",\"方向\":\"右\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 1,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-d9382fc103a87ade",
+        "digest": "sha256:2d8079b044eee4dfd26725fb1a6843e4db2c12974a14fabe8da04db1fcd8ee48",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:45:50.780944Z",
+        "finished_at": "2026-12-16T15:46:36.917710Z",
+        "seconds": 46.136766,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:45:50.797205Z",
+            "finished_at": "2026-12-16T15:45:57.398170Z",
+            "seconds": 6.600965
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:45:57.398385Z",
+            "finished_at": "2026-12-16T15:45:57.576058Z",
+            "seconds": 0.177673
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:45:57.576857Z",
+            "finished_at": "2026-12-16T15:45:57.840461Z",
+            "seconds": 0.263604
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:46:05.953131Z",
+            "finished_at": "2026-12-16T15:46:36.916147Z",
+            "seconds": 30.963016
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "d9382fc103a87ade11e177e081c4ef590c649be0cdc13ded438194b15cc5a323",
+          "trace": {},
+          "classifier": {
+            "frames": 36,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.042519
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动左\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"左\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 3,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-e227db3c9a710960",
+        "digest": "sha256:af6e1b59ecc7ab540059c79306b979f80dd1f27f50e062cd162b6e4f9d4caadb",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:46:37.022996Z",
+        "finished_at": "2026-12-16T15:47:23.341107Z",
+        "seconds": 46.318111,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:46:37.031590Z",
+            "finished_at": "2026-12-16T15:46:43.980639Z",
+            "seconds": 6.949049
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:46:43.980837Z",
+            "finished_at": "2026-12-16T15:46:44.136661Z",
+            "seconds": 0.155824
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:46:44.136999Z",
+            "finished_at": "2026-12-16T15:46:44.488188Z",
+            "seconds": 0.351189
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:46:52.796351Z",
+            "finished_at": "2026-12-16T15:47:23.339777Z",
+            "seconds": 30.543426
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "e227db3c9a710960dd2c3d70c1b76e046eb59feaecb64ae87f291a795866505e",
+          "trace": {},
+          "classifier": {
+            "frames": 34,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.143838
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"手掌滑动上\",\"facts\":{\"动作\":\"手掌滑动\",\"方向\":\"上\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 0,
+          "target_hit": 0,
+          "matches": 0,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 5,
+          "characters": 6,
+          "text_exact": 0
+        }
+      },
+      {
+        "name": "m2m-f16a9f8af4c1f9ab",
+        "digest": "sha256:1c8d40033a9b2532365b5172a5637018614ff06fd55959001e77a21475901744",
+        "agent": "m2m-ridge",
+        "version": "0.3.0",
+        "provider": null,
+        "model": "ridge-gesture-pooled",
+        "started_at": "2026-12-16T15:47:23.403555Z",
+        "finished_at": "2026-12-16T15:48:20.576472Z",
+        "seconds": 57.172917,
+        "phases": {
+          "environment_setup": {
+            "started_at": "2026-12-16T15:47:23.409716Z",
+            "finished_at": "2026-12-16T15:47:31.946399Z",
+            "seconds": 8.536683
+          },
+          "agent_setup": {
+            "started_at": "2026-12-16T15:47:31.946829Z",
+            "finished_at": "2026-12-16T15:47:32.601672Z",
+            "seconds": 0.654843
+          },
+          "agent_execution": {
+            "started_at": "2026-12-16T15:47:32.602557Z",
+            "finished_at": "2026-12-16T15:47:34.200412Z",
+            "seconds": 1.597855
+          },
+          "verifier": {
+            "started_at": "2026-12-16T15:47:49.421268Z",
+            "finished_at": "2026-12-16T15:48:20.574958Z",
+            "seconds": 31.15369
+          }
+        },
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null,
+        "metadata": {
+          "media_sha256": "f16a9f8af4c1f9abe82c02ecf791334d931f036bb5ca3e920413a0d61e1af288",
+          "trace": {},
+          "classifier": {
+            "frames": 54,
+            "training_clips": 12,
+            "classes": 12,
+            "features": 360,
+            "bins": 1,
+            "margin": 0.025588
+          },
+          "inference": {
+            "revision": "42af7cca79514026710f0e90944cf84cf691f868c14c86b9fc9c0c7d779a2319",
+            "runtime": "motion-ridge-1"
+          }
+        },
+        "verifier_mode": "separate",
+        "answer": "{\"text\":\"推拉靠近\",\"facts\":{\"动作\":\"推拉\",\"方向\":\"靠近\"}}",
+        "truncated": false,
+        "metrics": {
+          "valid": 1,
+          "exact": 1,
+          "target_hit": 1,
+          "matches": 2,
+          "predicted": 2,
+          "expected": 2,
+          "edits": 4,
+          "characters": 6,
+          "text_exact": 0
+        }
+      }
+    ],
+    "active": {}
+  }
+}
