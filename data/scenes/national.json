@@ -1,0 +1,60 @@
+{
+  "doi": "10.6084/m9.figshare.27261843.v3",
+  "files": {
+    "53281958": {
+      "computed_md5": "b62074e38ad79a2574c9fede9f0cb54d",
+      "download_url": "https://ndownloader.figshare.com/files/53281958",
+      "name": "gloss.csv",
+      "size": 172465
+    },
+    "53386820": {
+      "computed_md5": "b4cb49bf50a192346bcbbcb957403d71",
+      "download_url": "https://ndownloader.figshare.com/files/53386820",
+      "name": "Participant_04.zip",
+      "size": 243953553
+    },
+    "53386835": {
+      "computed_md5": "46aa348c373cb254788ab1938bd596c9",
+      "download_url": "https://ndownloader.figshare.com/files/53386835",
+      "name": "Participant_02.zip",
+      "size": 302889510
+    },
+    "53386844": {
+      "computed_md5": "ec9ddf6e7a42dc1b476d75daa4c1c6b4",
+      "download_url": "https://ndownloader.figshare.com/files/53386844",
+      "name": "Participant_01.zip",
+      "size": 320228321
+    },
+    "53386847": {
+      "computed_md5": "793ea18cd866b2942c425f5609f765ff",
+      "download_url": "https://ndownloader.figshare.com/files/53386847",
+      "name": "Participant_03.zip",
+      "size": 344613403
+    },
+    "53410574": {
+      "computed_md5": "98562558e1546d147ae7d20696e46884",
+      "download_url": "https://ndownloader.figshare.com/files/53410574",
+      "name": "Participant_03.zip",
+      "size": 1409424856
+    },
+    "53410649": {
+      "computed_md5": "9a003294e1ecb77232b1dc5599150c88",
+      "download_url": "https://ndownloader.figshare.com/files/53410649",
+      "name": "Participant_02.zip",
+      "size": 1387353023
+    },
+    "53410652": {
+      "computed_md5": "0151d2bb1c98691941fcf2cd4035951e",
+      "download_url": "https://ndownloader.figshare.com/files/53410652",
+      "name": "Participant_01.zip",
+      "size": 1872346523
+    },
+    "53410655": {
+      "computed_md5": "d91f9dc790f98990d68e479f284ecde4",
+      "download_url": "https://ndownloader.figshare.com/files/53410655",
+      "name": "Participant_04.zip",
+      "size": 1642952360
+    }
+  },
+  "gloss_csv_sha256": "b93ce81cbcf6a5cfbee166fc0b81ecd44a418a4a0e1a07853fdd5e774226fa21"
+}

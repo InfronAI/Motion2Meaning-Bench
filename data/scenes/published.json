@@ -1,0 +1,38 @@
+{
+  "csl-sparse-v1": {
+    "dev": "561e3262dbe6d32c79dbe49cf470470800c8f2ed4c51af74e8fc53524c67a8e5",
+    "test": "64e382c8f485e9d78efac8eac20a2593fe02f346b33998386990767bc5f67de3"
+  },
+  "csl-v1": {
+    "dev": "3d8c8829aabf2029f4c16caa8165d727935f105adb9173150a9171aee97e446d",
+    "test": "c2144bb8eebb0988b42d58dcc051ca2e241363931103fc6aa55e7e8e0de1a9bd"
+  },
+  "digits-v1": {
+    "dev": "dffe69473120e5e15f77f7c82c432a9f2bc4648082eaed119d260531120f78db",
+    "test": "8a400dcfc41b1a23d8e5b7368e66fd0a194dbe16322687381000a84163d5f2d8"
+  },
+  "gesture-v1": {
+    "dev": "4d05fbc3559bb2fbf7d270330d845331f352692b11e77e13a41c58f0311b9b98",
+    "test": "b8c16ab28747176e6a63670c6123f296e41083e57d2ed6687365d440016d8953"
+  },
+  "grid-v1": {
+    "dev": "9e4a944e736b0af5fcb246c7e3c923a02134d812550b01d661b8cd93a24ae159",
+    "test": "2c11f312dea04a51177bd4815508666a7c5e45a1f2c03cec731ace362aa648f9"
+  },
+  "mandarin-v1": {
+    "dev": "a1236338d401684fdd25ef87bb5abce688ec7e762a9edaaa6bcd9155515f07b9",
+    "test": "eaa23b00c21cb7097ee3ee1fb0063ae03cc8fa7b0fe2e36aeecaf61a54ae452d"
+  },
+  "syllables-v1": {
+    "dev": "2bdfdf1d8736ad1652aff4ced01924bebff959ef4541c73493e840e70331b4dc",
+    "test": "0542af7c3a692f9d8d741830b29f55adc52c97132d59a76c30bf65f4f1a2e2e0"
+  },
+  "tsl-v1": {
+    "dev": "7de5b1b3efcf09e2c2e931a1539145db17351eea7b772b5826f6ffe1325e72c0",
+    "test": "39429355ed3410a0cc09e22fdac58774a01311e3b55912f6e2c04d8556f68be4"
+  },
+  "words-v1": {
+    "dev": "46b3ead8c310f7ee55f442ecf9422621b3423547cd5125cefded5b2c43f82409",
+    "test": "6ea70eda5ae56e70443e2c1e612af33a6909d475ab13cc37a79960517839190f"
+  }
+}

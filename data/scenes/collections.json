@@ -1,0 +1,50 @@
+{
+  "csl": {
+    "change": "保留完整动作，对隔行视频去交错，缩放为 640 × 360，去除音轨和元数据并转码为 H.264。 词义取自 gloss.csv，去除义项编号。",
+    "credit": "Siyuan Jing · Leshan Normal University · 2025",
+    "license": "CC BY 4.0",
+    "link": "https://figshare.com/articles/media/NationalCSL-DP/27261843/3",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "NationalCSL-DP · Videos · v3"
+  },
+  "csl_sparse": {
+    "change": "按原序将公开抽帧图像编码为 H.264，保留 256 × 256，每幅展示 0.4 秒。 词义取自 gloss.csv，去除义项编号。",
+    "credit": "Siyuan Jing · Leshan Normal University · 2025",
+    "license": "CC BY 4.0",
+    "link": "https://figshare.com/articles/media/NationalCSL-DP/27261843/3",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "NationalCSL-DP · Pics · v3"
+  },
+  "gestures": {
+    "change": "按动作起止帧保留少量前后文，保持原方向，等比缩放，去音轨与元信息。动作标签由本项目按画面定义。",
+    "credit": "Simone Porcu、Alessandro Floris、Luigi Atzori · 2025",
+    "license": "CC BY 4.0",
+    "link": "https://zenodo.org/records/16040322",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Dataset for Dynamic Hand Gesture Recognition Systems"
+  },
+  "grid": {
+    "change": "依据词级时间对齐文件配对，截取固定的嘴部区域，去音轨、字幕和元信息后转为 H.264。",
+    "credit": "Martin Cooke、Jon Barker、Stuart Cunningham、Xu Shao · 2006",
+    "license": "CC BY 4.0",
+    "link": "https://zenodo.org/records/3625687",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "The Grid Audio-Visual Speech Corpus"
+  },
+  "mandarin": {
+    "change": "取 normal 普通话录制，固定裁剪嘴部，移除音轨、封装信息和标注并转为 H.264。",
+    "credit": "Jian Zhou · Anhui University · 2025 · v2",
+    "license": "CC BY 4.0",
+    "link": "https://zenodo.org/records/17424107",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "An Audio-Visual Whisper Database in Chinese"
+  },
+  "tsl": {
+    "change": "保留词条完整动作，按显示宽高比缩放，重新编码为无声 H.264。中文参考义取自各词条。",
+    "credit": "吳家瑜、林亞秀 · 啟妍有限公司建檔 · 國家文化記憶庫",
+    "license": "CC BY 3.0 TW +",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657959&indexCode=Culture_Media",
+    "terms": "https://creativecommons.org/licenses/by/3.0/tw/",
+    "title": "臺灣手語詞彙 · 台灣手語拾遺"
+  }
+}

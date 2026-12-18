@@ -1,0 +1,7026 @@
+{
+  "cn-01-front-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/0072.mp4",
+    "sha256": "2dbb1d65f70bc9dad9e99d26937b02654ff26b44c6856ecb7bd517f8d55da239",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "借"
+  },
+  "cn-01-front-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/0158.mp4",
+    "sha256": "b45fda177ffa6a625e324e1290573a26c59e4650a8fa85d8677731466612c457",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "下班"
+  },
+  "cn-01-front-0480": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "0480",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/0480",
+    "sha256": "802a50431af97e4ed830e10ab24c009ddc16a95b0cc39f13ac8aaf35776a0e92",
+    "signer": "01",
+    "view": "front",
+    "word": "驴"
+  },
+  "cn-01-front-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/0526",
+    "sha256": "bcc5f4ed2a48111f6675437ebab0e7082874ac4587e2f5235a16b9a921a04666",
+    "signer": "01",
+    "view": "front",
+    "word": "学生"
+  },
+  "cn-01-front-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/0575",
+    "sha256": "41aec9212ad3209d83d9d351f6117b6e03c4fa65fcdace5658e761394c9a66c4",
+    "signer": "01",
+    "view": "front",
+    "word": "火车"
+  },
+  "cn-01-front-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/0603",
+    "sha256": "9350cde611c0c3edce328599a770fd4db47e6c0a9a2c39158f1556d68716d7c1",
+    "signer": "01",
+    "view": "front",
+    "word": "来"
+  },
+  "cn-01-front-0810": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 216,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/0810.mp4",
+    "sha256": "0cef26416ccec816bc77437490a7597899f4cfe634dee8dcc8862098ec46b3a6",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "出事"
+  },
+  "cn-01-front-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1406",
+    "sha256": "9b3441a3d0551390326aae19212a60d560aa318ca38683d1b11ab0c43a87c032",
+    "signer": "01",
+    "view": "front",
+    "word": "晚上"
+  },
+  "cn-01-front-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1597",
+    "sha256": "86213628c96dcfeca054b1ded572ac247bc48f8b78f2f49f1e481900a19c59f8",
+    "signer": "01",
+    "view": "front",
+    "word": "老师"
+  },
+  "cn-01-front-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1648",
+    "sha256": "9152cadd83509aca84aea17e7c4964227d7f78e0a12bda95234579315657a5b7",
+    "signer": "01",
+    "view": "front",
+    "word": "白天"
+  },
+  "cn-01-front-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1723",
+    "sha256": "6227f093b590a74702cf4828ec10a72c9d2c1ee9dc38259c505ce05858078e4c",
+    "signer": "01",
+    "view": "front",
+    "word": "体育馆"
+  },
+  "cn-01-front-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1770",
+    "sha256": "aac2295d3caf2a0296bc7573c0ab6f6b914ed62e8b72da6df9e3ea1133aef0e3",
+    "signer": "01",
+    "view": "front",
+    "word": "今天"
+  },
+  "cn-01-front-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1834",
+    "sha256": "ec2d02b2429c0979ef855ecae2b599dfd2ba487bacf3edaf70abf0141eac3148",
+    "signer": "01",
+    "view": "front",
+    "word": "左"
+  },
+  "cn-01-front-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1870",
+    "sha256": "b7301165cbb11ed6f0b277bddfcda5fb0f0c0f403a0d815f35d3f83a05b75f5a",
+    "signer": "01",
+    "view": "front",
+    "word": "飞机"
+  },
+  "cn-01-front-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1925",
+    "sha256": "076ceb2dd9bae5db11be44657d3e284a38a3a2209721c28c5dfbf0227c5fa705",
+    "signer": "01",
+    "view": "front",
+    "word": "你"
+  },
+  "cn-01-front-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/1928",
+    "sha256": "f4a7be880ac0702a40f806489ab109691a48a8c0536ca1886b2ae30018352ec3",
+    "signer": "01",
+    "view": "front",
+    "word": "我"
+  },
+  "cn-01-front-2395": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "2395",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/2395",
+    "sha256": "14a70a9d56893ebd509c71d0362ef71e855bab6b8dd1153348054d20250fcbd2",
+    "signer": "01",
+    "view": "front",
+    "word": "晕"
+  },
+  "cn-01-front-2899": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "2899",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/2899",
+    "sha256": "ca37102bc4d1db9770e34a1e9a234a16470fa3b1a48c060c72bf5af4c1838663",
+    "signer": "01",
+    "view": "front",
+    "word": "热"
+  },
+  "cn-01-front-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/3185",
+    "sha256": "799afa67876a1a093ca875f71c3448445e15b7f3832fc8594aeb9fd56ec56b4a",
+    "signer": "01",
+    "view": "front",
+    "word": "睡觉"
+  },
+  "cn-01-front-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/3386",
+    "sha256": "64405113aeee780f8f1bd527db9827ac9e7b9421172153950ce1742424f6c7b2",
+    "signer": "01",
+    "view": "front",
+    "word": "起床"
+  },
+  "cn-01-front-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/3422",
+    "sha256": "2b46462300ac9835ac41a6e1b119c8678981b67f91586edeb464948db4d77117",
+    "signer": "01",
+    "view": "front",
+    "word": "篮球"
+  },
+  "cn-01-front-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 216,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/3614.mp4",
+    "sha256": "4f891cb62e82216c5830491cbbc47bb245bcb5755faea85b8411231dd45e0953",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "东方"
+  },
+  "cn-01-front-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/3703",
+    "sha256": "e4211ca80a928dc6f3c0520027bd0a1e946af40f8c06aa2c3ef8a062dbbe256b",
+    "signer": "01",
+    "view": "front",
+    "word": "去"
+  },
+  "cn-01-front-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/3759.mp4",
+    "sha256": "fb50363ada3f55a1eb43b90de4a3de7400e788cfc6ed196aa5329d6723e6e5dc",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "主动"
+  },
+  "cn-01-front-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/4466",
+    "sha256": "32047405f40d4c766277e43bbd6d470c447af70fc7c7c82e18f2be70f3ff4247",
+    "signer": "01",
+    "view": "front",
+    "word": "昨天"
+  },
+  "cn-01-front-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/4521",
+    "sha256": "0d3e62a3698dd14ffb4ae92c11814101735ca1867dad657d205ccd88f2ac25a3",
+    "signer": "01",
+    "view": "front",
+    "word": "右"
+  },
+  "cn-01-front-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/4663.mp4",
+    "sha256": "0f42632543ae020f2d47c9d404fb8207b295efa3457eed139f6ecee8a06416b0",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "中间"
+  },
+  "cn-01-front-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/4746.mp4",
+    "sha256": "1293f27f40963db50a58e771223e1d8a2aa33d0c969fcf008a80296edf9a49f6",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "停止"
+  },
+  "cn-01-front-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/5226.mp4",
+    "sha256": "e47326f4a3bf047f880f3400a3c3ee3f00c7264ed0693e003073be5da7b4b63e",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "写作"
+  },
+  "cn-01-front-5437": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "5437",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/5437",
+    "sha256": "c7f78777a8241a1b25fe4994c545d34422523dec78e64f43f38ebbc24b59b6a3",
+    "signer": "01",
+    "view": "front",
+    "word": "鹅"
+  },
+  "cn-01-front-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/5466",
+    "sha256": "4c3cc0fe0d2bfd198707c32b52a046f3618c86989a6d44c42aeff63c4872d71e",
+    "signer": "01",
+    "view": "front",
+    "word": "图书馆"
+  },
+  "cn-01-front-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/5470",
+    "sha256": "4334b5ac3f0f98523292eb0b4cbacf99f1466191e71c7348dd496148a33844ac",
+    "signer": "01",
+    "view": "front",
+    "word": "下"
+  },
+  "cn-01-front-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/5678",
+    "sha256": "8c10f939d6219f5327cf456e1e8916e1808e4d34348805b42c75825ea86361a7",
+    "signer": "01",
+    "view": "front",
+    "word": "上海"
+  },
+  "cn-01-front-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/6081",
+    "sha256": "5a3c64f4c9a1093c8c1fa51a32e2319f5aa2c0e6a0acef5b935c6ca7e165d3d0",
+    "signer": "01",
+    "view": "front",
+    "word": "上"
+  },
+  "cn-01-front-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/6176.mp4",
+    "sha256": "744ce957efe843c9f0b35bc9ae622a63c5528c04a7b445d7d8e5d2db04f595f1",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "丢"
+  },
+  "cn-01-front-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/6532",
+    "sha256": "807cb2bb2c47ab02b496e66e5fcaf1ab1df76d1ceafa78329f832d921495c252",
+    "signer": "01",
+    "view": "front",
+    "word": "足球"
+  },
+  "cn-01-front-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/front/6548.mp4",
+    "sha256": "9471b6a5724c417503f158a73f3390b4f16b6cb47ef03390bc0988d5dc094e65",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "公元"
+  },
+  "cn-01-front-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 11,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/front/6593",
+    "sha256": "723c3f97e036d496ad0d79f5fadc919608df8210056e5cfc7c9c5f7cd55801da",
+    "signer": "01",
+    "view": "front",
+    "word": "北京"
+  },
+  "cn-01-left-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/0072.mp4",
+    "sha256": "c7463ebafa90c5900ae57dd77b6b35caee84336a2a699713405809174a614da6",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "借"
+  },
+  "cn-01-left-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/0158.mp4",
+    "sha256": "79b811ec7d15cdf0fdd4b6673820b41c75a3cf1fa4c7bb998ec043ac6524d355",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "下班"
+  },
+  "cn-01-left-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/0526",
+    "sha256": "73dce54df497374a9e0d8fe0c70a7a5a52156454dcbadc8b6984b54311fda50a",
+    "signer": "01",
+    "view": "left",
+    "word": "学生"
+  },
+  "cn-01-left-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/0575",
+    "sha256": "21f854cd1401ffa76f309ae0d8c1128237d1f60822737e531f9b7a69e5e712a9",
+    "signer": "01",
+    "view": "left",
+    "word": "火车"
+  },
+  "cn-01-left-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/0603",
+    "sha256": "4d2c8e1f559b930c33530d1983e0d1b92ff0664bcb9cc4cb1468076a9b5b5ab9",
+    "signer": "01",
+    "view": "left",
+    "word": "来"
+  },
+  "cn-01-left-0810": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 264,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/0810.mp4",
+    "sha256": "9f47e038a7f657f29edf5979635b0f1c4af14ea0fd2c4a5a301d6d5bfcc8dc19",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "出事"
+  },
+  "cn-01-left-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1406",
+    "sha256": "39d34f26c18bed8ef9ccdf66fe7a803c1adb0ac96f7f7bf1a3e22f5486c52062",
+    "signer": "01",
+    "view": "left",
+    "word": "晚上"
+  },
+  "cn-01-left-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1597",
+    "sha256": "3591731306fcab6fc712ccd04a1d5b7e89c9aaae97e5d86152833504f51ee4c0",
+    "signer": "01",
+    "view": "left",
+    "word": "老师"
+  },
+  "cn-01-left-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1648",
+    "sha256": "11451a613e12ae03bdcb8288083c71a937b04427e95d17054b03710a91132b89",
+    "signer": "01",
+    "view": "left",
+    "word": "白天"
+  },
+  "cn-01-left-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1723",
+    "sha256": "ef585380ae8c713273e4cf94422301d3405cb4dde2e698fbf41a0896035c98f2",
+    "signer": "01",
+    "view": "left",
+    "word": "体育馆"
+  },
+  "cn-01-left-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1770",
+    "sha256": "4f18f9c4fa6827b76093a839ce8cf114c5666499fa25755fa26a7fc31a4feeb8",
+    "signer": "01",
+    "view": "left",
+    "word": "今天"
+  },
+  "cn-01-left-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1834",
+    "sha256": "81bc6e59aeec3191ba38204a9e519baa1d950154afb42d99de1bb6c6e92c3fdd",
+    "signer": "01",
+    "view": "left",
+    "word": "左"
+  },
+  "cn-01-left-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1870",
+    "sha256": "cf5420e5959a931a2e1fcc9691423b3051968b83905ec8d9b5469c413ff84314",
+    "signer": "01",
+    "view": "left",
+    "word": "飞机"
+  },
+  "cn-01-left-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1925",
+    "sha256": "11c229741dd28a68c980243bd0a2aeb3f7109f3b1b3689412f8f7862eca1e879",
+    "signer": "01",
+    "view": "left",
+    "word": "你"
+  },
+  "cn-01-left-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/1928",
+    "sha256": "3db26b0eefc2975be232e1529593866698fcbbdcc76fcc7b6dd9fcc53c8ec722",
+    "signer": "01",
+    "view": "left",
+    "word": "我"
+  },
+  "cn-01-left-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/3185",
+    "sha256": "0ba69b304de93168fede3208d2142fc4c7ec3f3acdbe665596f6ebf1ea79f648",
+    "signer": "01",
+    "view": "left",
+    "word": "睡觉"
+  },
+  "cn-01-left-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/3386",
+    "sha256": "31b74e3bbe3ddd39173dd90feb365707eaf19dddb180fc4702026d731e63baa6",
+    "signer": "01",
+    "view": "left",
+    "word": "起床"
+  },
+  "cn-01-left-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/3422",
+    "sha256": "494582a117f396e03ebd791fed379abbec62001acb62af5149a7e9c5cb329489",
+    "signer": "01",
+    "view": "left",
+    "word": "篮球"
+  },
+  "cn-01-left-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 240,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/3614.mp4",
+    "sha256": "feed18248b2bd6c3736eff3fb10cdc0b843a16d971ef6c566e78523a8766263a",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "东方"
+  },
+  "cn-01-left-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/3703",
+    "sha256": "b052ab077f5126f6cb2457c334f9d446b6927c8e58b94212b6934c81ad12958c",
+    "signer": "01",
+    "view": "left",
+    "word": "去"
+  },
+  "cn-01-left-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/3759.mp4",
+    "sha256": "d70498df4c57163cf211c5c350406e006351f91ce791974929412112335ebf5c",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "主动"
+  },
+  "cn-01-left-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/4466",
+    "sha256": "04d0cbb3c9e232b92b1343a090a6a965680fee7b175150e2fb08eba6acedd323",
+    "signer": "01",
+    "view": "left",
+    "word": "昨天"
+  },
+  "cn-01-left-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/4521",
+    "sha256": "32a7c17e64739fc2c17d7ca8485163e4123e0ad02d5ed16f88f78f03429eda43",
+    "signer": "01",
+    "view": "left",
+    "word": "右"
+  },
+  "cn-01-left-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/4663.mp4",
+    "sha256": "73853ba3069a0b5de73387da33dc599ac1a1c96e6fa99b11b445aacda8a5ba40",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "中间"
+  },
+  "cn-01-left-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/4746.mp4",
+    "sha256": "02907061afc0de2999ed2c667be7cd736b82e0414d303d16497545eb3a1c6fe7",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "停止"
+  },
+  "cn-01-left-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 216,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/5226.mp4",
+    "sha256": "99bf0d97d62c80e7552ad110e9da265499d7a1a61d20b79212955fcaf9abcb5d",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "写作"
+  },
+  "cn-01-left-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 22,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/5466",
+    "sha256": "871ba06a12a09d2e3acdde6d55d0870c3240e2b252a403856bacc8ce1aa8110d",
+    "signer": "01",
+    "view": "left",
+    "word": "图书馆"
+  },
+  "cn-01-left-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/5470",
+    "sha256": "445b21c640767b88ec0273e6b7ceb91d0d7f7d0fa10f4ec4c520ff33a77835a2",
+    "signer": "01",
+    "view": "left",
+    "word": "下"
+  },
+  "cn-01-left-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/5678",
+    "sha256": "bfdfc13e76098d3c6c27323690bb212460fdd47b77b0c5789814ca5a41e7b3c3",
+    "signer": "01",
+    "view": "left",
+    "word": "上海"
+  },
+  "cn-01-left-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/6081",
+    "sha256": "d9efdb6eb8bed0958f1d073ad001a44cfa2afe3b816e2d06094c85c37af5375b",
+    "signer": "01",
+    "view": "left",
+    "word": "上"
+  },
+  "cn-01-left-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/6176.mp4",
+    "sha256": "5451c7780866f5ab572a89895e6c8d4c31e1022c3c2b30af3f3b9914c084c268",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "丢"
+  },
+  "cn-01-left-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/6532",
+    "sha256": "b45ca7850a2962eed7758079cdd50672a2959fd62724b8bd6e54d1eac6c55d84",
+    "signer": "01",
+    "view": "left",
+    "word": "足球"
+  },
+  "cn-01-left-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386844/Participant_01/left/6548.mp4",
+    "sha256": "110fabf2ada3bd5a0a4dbe424916e00ac4d2cea3074b2a4d0e5f88787ec06ccd",
+    "signer": "01",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "公元"
+  },
+  "cn-01-left-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 13,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410652/Participant_01/left/6593",
+    "sha256": "6b8f5ed0f60ee075939b1dea36fb502029493bc035d407127dc420b3c44bebf6",
+    "signer": "01",
+    "view": "left",
+    "word": "北京"
+  },
+  "cn-02-front-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/0072.mp4",
+    "sha256": "678d7151aa9778591e7716e3d0e431fa7347920d643b5cf39019118e4dd89883",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "借"
+  },
+  "cn-02-front-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/0158.mp4",
+    "sha256": "49f97d3dea2dcc15ddfa2ff4690e5b421d90f48efb199f2a4cf6bf8caf574afb",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "下班"
+  },
+  "cn-02-front-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/0526",
+    "sha256": "dff7db0fdd693ce432e02d1143f4fa62b042967c7121ee6d672bf0ce7b7e65ee",
+    "signer": "02",
+    "view": "front",
+    "word": "学生"
+  },
+  "cn-02-front-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/0575",
+    "sha256": "b209c48a25b757b8f1ff1e46571ed5d1d32c16058add49af3b4ccef821794b68",
+    "signer": "02",
+    "view": "front",
+    "word": "火车"
+  },
+  "cn-02-front-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/0603",
+    "sha256": "38231a5cd40fb0e9c4fa732cf6043e9501e86bb693391204d9c7ebf828e62520",
+    "signer": "02",
+    "view": "front",
+    "word": "来"
+  },
+  "cn-02-front-0810": {
+    "dataset": "csl",
+    "fps": 25,
+    "frames": 109,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/0810.mp4",
+    "sha256": "af36c713ccba052ff79a8594c24a3a6adc6de417f21215b27e8637a480bf6c5d",
+    "signer": "02",
+    "source_rate": "25/1",
+    "view": "front",
+    "word": "出事"
+  },
+  "cn-02-front-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1406",
+    "sha256": "bdcb4bbb6a6c7f3352f88e6d90425fb9943700216c6931555c9aeeb5dbf147dc",
+    "signer": "02",
+    "view": "front",
+    "word": "晚上"
+  },
+  "cn-02-front-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1597",
+    "sha256": "d8126009d2af964b6c14cddb2ecd095ab3d5a7f5f6412660d0e52a931e11f2dc",
+    "signer": "02",
+    "view": "front",
+    "word": "老师"
+  },
+  "cn-02-front-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 9,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1648",
+    "sha256": "fb413cecf79c3aa841398c50f79aa1a8673ddec7ca48917c00e7ab9248ebacbd",
+    "signer": "02",
+    "view": "front",
+    "word": "白天"
+  },
+  "cn-02-front-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1723",
+    "sha256": "2da1779d0be788b77ffebed64fb4df63a810b6f43d8ce76af1e3a38e6c56b648",
+    "signer": "02",
+    "view": "front",
+    "word": "体育馆"
+  },
+  "cn-02-front-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1770",
+    "sha256": "cd7095e3211f2336ac6aa8178d1987f582797fbddc8110abedabe6c70c0015a5",
+    "signer": "02",
+    "view": "front",
+    "word": "今天"
+  },
+  "cn-02-front-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1834",
+    "sha256": "d50bf92f0a52905bc631eae4a5f06b4021007b1d109e5183e9e347dc84513648",
+    "signer": "02",
+    "view": "front",
+    "word": "左"
+  },
+  "cn-02-front-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1870",
+    "sha256": "111abad68ebf7248c6cc9ed6ac429b3a118a591d8ed3f802f1caf2113df574bc",
+    "signer": "02",
+    "view": "front",
+    "word": "飞机"
+  },
+  "cn-02-front-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1925",
+    "sha256": "c7c6aefbd786742117d2ccf2f0c9f662db4bc36e19df21b8334f919263696941",
+    "signer": "02",
+    "view": "front",
+    "word": "你"
+  },
+  "cn-02-front-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/1928",
+    "sha256": "9340fcbd5f179f1161e1b86cc2860aafa99ba26a9024df589f929d942b09643f",
+    "signer": "02",
+    "view": "front",
+    "word": "我"
+  },
+  "cn-02-front-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/3185",
+    "sha256": "77e3e3f569c56c49df50de60109236ee0508c534fd5c4150fb8480effb11578e",
+    "signer": "02",
+    "view": "front",
+    "word": "睡觉"
+  },
+  "cn-02-front-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/3386",
+    "sha256": "6bab1559503ad85299f8f47bca0cdcdeed13bc5b4d545687b8f721ebd811767e",
+    "signer": "02",
+    "view": "front",
+    "word": "起床"
+  },
+  "cn-02-front-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/3422",
+    "sha256": "e70e7fe349e08c3d0b3e0160a4115da4c0011a2a97f03128da24e8fe56858737",
+    "signer": "02",
+    "view": "front",
+    "word": "篮球"
+  },
+  "cn-02-front-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/3614.mp4",
+    "sha256": "22f92d86142ba3e1d03cf85ab98ea090d58d12a6621a8e1dd77940e896867598",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "东方"
+  },
+  "cn-02-front-3639": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3639",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/3639",
+    "sha256": "4126f45eb24f82af42b1f980b202fe50cf7b67046d60f4d25c075e1351bdb717",
+    "signer": "02",
+    "view": "front",
+    "word": "乱"
+  },
+  "cn-02-front-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/3703",
+    "sha256": "f1c81e37f07a6f9450ebd41cea2acc4c928870aaae7bd5256fe3c8ef423ea5cd",
+    "signer": "02",
+    "view": "front",
+    "word": "去"
+  },
+  "cn-02-front-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/3759.mp4",
+    "sha256": "1dc99384e0bcf43d7a731a598a087b37a59cab6f60e05c32638be6b299aab61c",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "主动"
+  },
+  "cn-02-front-3901": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3901",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/3901",
+    "sha256": "258c4216590285afc6f67bbd2c0654a6cc0b57160ff2c7f955484c91bb190ccd",
+    "signer": "02",
+    "view": "front",
+    "word": "扔"
+  },
+  "cn-02-front-4318": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4318",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/4318",
+    "sha256": "c5340977891b86eed531af4e66330a0f65b61ebbe411df79ef258b4b3954f09b",
+    "signer": "02",
+    "view": "front",
+    "word": "举"
+  },
+  "cn-02-front-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/4466",
+    "sha256": "577f4e8e83dbf73e1661fe70511467930a922ef8fcdae8a795a1dd53159ced0f",
+    "signer": "02",
+    "view": "front",
+    "word": "昨天"
+  },
+  "cn-02-front-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/4521",
+    "sha256": "936e549abe00021f7dee20bd9742a93a808fc5a71af15ddcabafbb298613ba43",
+    "signer": "02",
+    "view": "front",
+    "word": "右"
+  },
+  "cn-02-front-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/4663.mp4",
+    "sha256": "5dfe8648ffacd04b85597382aa32ce86c3d7bfa3873f4d6d63b8f0d40d3781f9",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "中间"
+  },
+  "cn-02-front-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 96,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/4746.mp4",
+    "sha256": "f35586117aaa1eab73596b0b5062b0c16325a8be69e70ce66589ac82b3db3544",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "停止"
+  },
+  "cn-02-front-4871": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4871",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/4871",
+    "sha256": "65788080187df23b8e44d98f5b6fea78601b7066851e78a2d17276ee3bd9f2ca",
+    "signer": "02",
+    "view": "front",
+    "word": "美"
+  },
+  "cn-02-front-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/5226.mp4",
+    "sha256": "fc65b4898aa06f99d9063dd59e79cee62171310f9033c7a49ea586941347848e",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "写作"
+  },
+  "cn-02-front-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/5466",
+    "sha256": "0b13c3be3cd4342122f205234e52aa5652830ba72eb7440493e3dcb513b2f080",
+    "signer": "02",
+    "view": "front",
+    "word": "图书馆"
+  },
+  "cn-02-front-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/5470",
+    "sha256": "b9dc763a34a9911f9598f248b6947a1e02500a3d45f80658749d13f23068e2f0",
+    "signer": "02",
+    "view": "front",
+    "word": "下"
+  },
+  "cn-02-front-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/5678",
+    "sha256": "25f421dc0c0cd8f282dfa60c214a3c5c0d2e0e04d9eb44ef914e80e41bb09842",
+    "signer": "02",
+    "view": "front",
+    "word": "上海"
+  },
+  "cn-02-front-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/6081",
+    "sha256": "fbfb96900987aae984034a44e14bfdda054096e349d98f1bcd1e61d2304124f7",
+    "signer": "02",
+    "view": "front",
+    "word": "上"
+  },
+  "cn-02-front-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/6176.mp4",
+    "sha256": "b62ee02bd330701f6a848fe11204f2c9f9ea134009c75a02fbe813252436b0d5",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "丢"
+  },
+  "cn-02-front-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/6532",
+    "sha256": "11bdb4f795f744664315e731a6fd139274ca311094e79475292bb875248dd2fc",
+    "signer": "02",
+    "view": "front",
+    "word": "足球"
+  },
+  "cn-02-front-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/front/6548.mp4",
+    "sha256": "09bd1ad517b03b54d4401deb02bd36831c61a1918a023258e8fafb07d0f14f19",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "公元"
+  },
+  "cn-02-front-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/front/6593",
+    "sha256": "723b237e81b773179f0d31f9281f902847719bd32900ac51173a2e4c81147b4d",
+    "signer": "02",
+    "view": "front",
+    "word": "北京"
+  },
+  "cn-02-left-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/0072.mp4",
+    "sha256": "ce787e8eeedfde8ede814083d2bb901b88a45f049bf86bb796f486baa8566a6e",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "借"
+  },
+  "cn-02-left-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/0158.mp4",
+    "sha256": "6a0e05e9d849afa3a966711b4755aa38f37e6bb1251336c8793283e8da046143",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "下班"
+  },
+  "cn-02-left-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/0526",
+    "sha256": "334a9de0176da1ed4ae5415ca3ec80009f378c86a1c95739a2e0a06fa33afb3e",
+    "signer": "02",
+    "view": "left",
+    "word": "学生"
+  },
+  "cn-02-left-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/0575",
+    "sha256": "274f6e01cacbf05790d413e2fab7ea15be2df814c303e1ff9290ae3adcd1c445",
+    "signer": "02",
+    "view": "left",
+    "word": "火车"
+  },
+  "cn-02-left-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/0603",
+    "sha256": "059dc89ce385058f257ae2f01426968773e0ecce707d43f74baae2483085e273",
+    "signer": "02",
+    "view": "left",
+    "word": "来"
+  },
+  "cn-02-left-0810": {
+    "dataset": "csl",
+    "fps": 25,
+    "frames": 109,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/0810.mp4",
+    "sha256": "1c3c95234ef2d6b7f61d80eca4fe3e0a93213a055aec2edbc76a8249fce122b6",
+    "signer": "02",
+    "source_rate": "25/1",
+    "view": "left",
+    "word": "出事"
+  },
+  "cn-02-left-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1406",
+    "sha256": "b07a73ef59e277cbb8dd52ddcc9a01ac15b28b64bae0f6678bd092642594bc4f",
+    "signer": "02",
+    "view": "left",
+    "word": "晚上"
+  },
+  "cn-02-left-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1597",
+    "sha256": "a4aab08ac21ac2e25cebcdaf2913c62b4b4ff9ff9343168040df64947d6e0980",
+    "signer": "02",
+    "view": "left",
+    "word": "老师"
+  },
+  "cn-02-left-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1648",
+    "sha256": "1327413f3bdd5643e476c489e8287fdfe859fe7a70df379974c23f49cadbccaa",
+    "signer": "02",
+    "view": "left",
+    "word": "白天"
+  },
+  "cn-02-left-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1723",
+    "sha256": "f979228ec02b3dcc1eb7d4c18cb1a3408c9518f3c21e4f67fa9fb06ff46629af",
+    "signer": "02",
+    "view": "left",
+    "word": "体育馆"
+  },
+  "cn-02-left-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1770",
+    "sha256": "ba7c7f062d84efa596d05fde85f792e5f825fe967825a3d1f31a4fe2e790c5f3",
+    "signer": "02",
+    "view": "left",
+    "word": "今天"
+  },
+  "cn-02-left-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1834",
+    "sha256": "3bd8c8124f2dd27aafbe6f48850d3f07e3fbd12fe9e698eececc57c7f0ee7753",
+    "signer": "02",
+    "view": "left",
+    "word": "左"
+  },
+  "cn-02-left-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 20,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1870",
+    "sha256": "bf5c846d2bce03aaca186234d4deefdbd156d91563c6f001dd843f11bcd3f30d",
+    "signer": "02",
+    "view": "left",
+    "word": "飞机"
+  },
+  "cn-02-left-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1925",
+    "sha256": "bcc831c0c568ae7b73f357cc09913d71b3cb1517384285ed8b6f10b064a308af",
+    "signer": "02",
+    "view": "left",
+    "word": "你"
+  },
+  "cn-02-left-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/1928",
+    "sha256": "d4f2a35f5714bab2f65527919e83fffeca0fb9d0676982e484e0570a442b436b",
+    "signer": "02",
+    "view": "left",
+    "word": "我"
+  },
+  "cn-02-left-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/3185",
+    "sha256": "67eaf37e8f460dd907239ba860da2bdfa07cc2832245ef4ea99f699e19fea4e1",
+    "signer": "02",
+    "view": "left",
+    "word": "睡觉"
+  },
+  "cn-02-left-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/3386",
+    "sha256": "fdcbfb7b09c614d1a8bf3802008c3fc8e47d2b904bbeabc4096ef4accd4f0c1f",
+    "signer": "02",
+    "view": "left",
+    "word": "起床"
+  },
+  "cn-02-left-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/3422",
+    "sha256": "f0e794bb90d17c9c49bb6146355f578f279921c1aade7288130b3975064b8f5a",
+    "signer": "02",
+    "view": "left",
+    "word": "篮球"
+  },
+  "cn-02-left-3614": {
+    "dataset": "csl",
+    "fps": 25,
+    "frames": 96,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/3614.mp4",
+    "sha256": "a54059d142b68d70b76c8af027d6469c886ea2d72610a843b13425de89aefeaf",
+    "signer": "02",
+    "source_rate": "25/1",
+    "view": "left",
+    "word": "东方"
+  },
+  "cn-02-left-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/3703",
+    "sha256": "565172cf1ed92b3e55e8bdd53a5a26e707ccdc43b67e63e58d01c6e572f70d75",
+    "signer": "02",
+    "view": "left",
+    "word": "去"
+  },
+  "cn-02-left-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/3759.mp4",
+    "sha256": "f4e5f11ee88bff1e185c3a6b012b8d5704f3a8573ab052c0362b937b501f58d1",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "主动"
+  },
+  "cn-02-left-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/4466",
+    "sha256": "00e5f2a661604ab6492917e0301a4b499939b72349ddedf306c6b092b1b40f0c",
+    "signer": "02",
+    "view": "left",
+    "word": "昨天"
+  },
+  "cn-02-left-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/4521",
+    "sha256": "14121dd82909b71e7a89f0c60a71e1ee2c899589b27c58093638f362331c9f66",
+    "signer": "02",
+    "view": "left",
+    "word": "右"
+  },
+  "cn-02-left-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/4663.mp4",
+    "sha256": "57cd6ad46bde8edeab7ce27047bea75d4a57db21466119065255924bb4c42b41",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "中间"
+  },
+  "cn-02-left-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/4746.mp4",
+    "sha256": "377b7fbb3af9d67cce787e62aff262005d7d382487b646acb673231510d68747",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "停止"
+  },
+  "cn-02-left-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/5226.mp4",
+    "sha256": "d22e66efa3e8870ad5590924506dde7d9d0a06534c486d0056c53aec02054b68",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "写作"
+  },
+  "cn-02-left-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/5466",
+    "sha256": "72cb4d8f3bc64d7cff55b19e84f8911983282dbcb7e5abab8be21b52965d33d1",
+    "signer": "02",
+    "view": "left",
+    "word": "图书馆"
+  },
+  "cn-02-left-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/5470",
+    "sha256": "7e7da44d58913c27d3ffc1bcecb9353632114006f00fdbc8e104a923919fdda3",
+    "signer": "02",
+    "view": "left",
+    "word": "下"
+  },
+  "cn-02-left-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/5678",
+    "sha256": "ff5bf04ab167ff3343c8495bf5eaef27183c7da2dae54a12b27c594529ee5bc9",
+    "signer": "02",
+    "view": "left",
+    "word": "上海"
+  },
+  "cn-02-left-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/6081",
+    "sha256": "01dd511093cb204c6df6287c630452dbeaba499292cde2ac9d54e009c7aba8e5",
+    "signer": "02",
+    "view": "left",
+    "word": "上"
+  },
+  "cn-02-left-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/6176.mp4",
+    "sha256": "5909dd5a82a03b2c74d9f81e7b27405d1402c1de0a5151d96cbeec935958d52e",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "丢"
+  },
+  "cn-02-left-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/6532",
+    "sha256": "0d85efeb8b820246799e07ee3288aac09c7dca3f5cb9e35c342497952e59601b",
+    "signer": "02",
+    "view": "left",
+    "word": "足球"
+  },
+  "cn-02-left-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386835/Participant_02/left/6548.mp4",
+    "sha256": "5ad08e2d687bb492d82f12b90ab345bfcd214b424b1fa5f805c701f72232b208",
+    "signer": "02",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "公元"
+  },
+  "cn-02-left-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410649/Participant_02/left/6593",
+    "sha256": "3c634b1a227e6883cca06c3d311fd9e277d60aa40eb8ef4b66f1d27c679b783a",
+    "signer": "02",
+    "view": "left",
+    "word": "北京"
+  },
+  "cn-03-front-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/0072.mp4",
+    "sha256": "09e232d8035ac1741f27d391cc5c235ee36aab1e31437957faae57057601e601",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "借"
+  },
+  "cn-03-front-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/0158.mp4",
+    "sha256": "485c4dbff35a390ef71c3ac9e5a16076381c3fb1271bbb013155367ce9f7c783",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "下班"
+  },
+  "cn-03-front-0464": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "0464",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/0464",
+    "sha256": "055c3c8339e6ff73b40076febb464e05e542ad2a83eed2a5dea0e5036f2451f0",
+    "signer": "03",
+    "view": "front",
+    "word": "摸"
+  },
+  "cn-03-front-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/0526",
+    "sha256": "c3a67c96d537e0fc7c41a01ffa8555c4030e54255c8bebc0330f4a1fea5afc9b",
+    "signer": "03",
+    "view": "front",
+    "word": "学生"
+  },
+  "cn-03-front-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/0575",
+    "sha256": "a7fbd48f8aa37544e96c9df936750dd9a7a5d487afa636abd4eea766462eae33",
+    "signer": "03",
+    "view": "front",
+    "word": "火车"
+  },
+  "cn-03-front-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/0603",
+    "sha256": "132123c70f1848202a49cb6c1d6628e26220b44c785f1121d9cce552fb404ac6",
+    "signer": "03",
+    "view": "front",
+    "word": "来"
+  },
+  "cn-03-front-0810": {
+    "dataset": "csl",
+    "fps": 25,
+    "frames": 96,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/0810.mp4",
+    "sha256": "4a70ec8ce9514de297060c064330f57f90cf9d67577a6322e6773d8d656de31a",
+    "signer": "03",
+    "source_rate": "25/1",
+    "view": "front",
+    "word": "出事"
+  },
+  "cn-03-front-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1406",
+    "sha256": "7e33c06594dbbcc5f7eea3089cfd1f224c2ce9c562a7a2b32e6b6926fc48430a",
+    "signer": "03",
+    "view": "front",
+    "word": "晚上"
+  },
+  "cn-03-front-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1597",
+    "sha256": "596d651e4b8374624456beaa535122449a7230e3dbbfcd74b6712e4250f9036e",
+    "signer": "03",
+    "view": "front",
+    "word": "老师"
+  },
+  "cn-03-front-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 9,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1648",
+    "sha256": "004dc4476cb3088d5fcfa3f203c512161ba6ab1708b98192ef7dd36fec658062",
+    "signer": "03",
+    "view": "front",
+    "word": "白天"
+  },
+  "cn-03-front-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1723",
+    "sha256": "bc111572eb95f3b22020c1711d058216a92c439da533f13e77634a88b220d4ee",
+    "signer": "03",
+    "view": "front",
+    "word": "体育馆"
+  },
+  "cn-03-front-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1770",
+    "sha256": "828c8c4d50f6d4355daf8ec9acfeb5f46fa922b2d0dc95b3d9083fde6b36886b",
+    "signer": "03",
+    "view": "front",
+    "word": "今天"
+  },
+  "cn-03-front-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1834",
+    "sha256": "d18d52dbb79ddd287d2e43575089b436d39c4f803ee1ffbd4096459a0e507545",
+    "signer": "03",
+    "view": "front",
+    "word": "左"
+  },
+  "cn-03-front-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1870",
+    "sha256": "f03c5a911980bd4fa1b0e2518c55ba509194f2472d8d321bdffa6030383603f0",
+    "signer": "03",
+    "view": "front",
+    "word": "飞机"
+  },
+  "cn-03-front-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1925",
+    "sha256": "38d1a93c16f857ea56efa6b33e89f99bd5cfa8968cadd6064c24a7cfdb2cc5c8",
+    "signer": "03",
+    "view": "front",
+    "word": "你"
+  },
+  "cn-03-front-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/1928",
+    "sha256": "4a32bc236732db563423ac23418adc127f6447bd091f96f2934dd66077e2f993",
+    "signer": "03",
+    "view": "front",
+    "word": "我"
+  },
+  "cn-03-front-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/3185",
+    "sha256": "4d070be397752f45c18dfc0c73098fe48e0b87c4730eeec00907cba73a7e4f69",
+    "signer": "03",
+    "view": "front",
+    "word": "睡觉"
+  },
+  "cn-03-front-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/3386",
+    "sha256": "9d1ae215a86f367bbc27053ec90aae2c54098dc34b88b832c907521e166ffccb",
+    "signer": "03",
+    "view": "front",
+    "word": "起床"
+  },
+  "cn-03-front-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/3422",
+    "sha256": "212be3099e2ab6249385cad76ad5ef0005bc994f3b0b263ede3ddb37437b4f97",
+    "signer": "03",
+    "view": "front",
+    "word": "篮球"
+  },
+  "cn-03-front-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 240,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/3614.mp4",
+    "sha256": "20d4c86400336395cb5614e367c7a5d1676ed84fc89a353903ff6df1a4687cc3",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "东方"
+  },
+  "cn-03-front-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/3703",
+    "sha256": "8b6345e0253190ce6b547a2d763c57ecaa6ce9e448e0bb999f35aff7c6b36168",
+    "signer": "03",
+    "view": "front",
+    "word": "去"
+  },
+  "cn-03-front-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/3759.mp4",
+    "sha256": "c4ee5ddc3e22d809aa564442c0f0611a65d29615502c55a58940efecc694f4cd",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "主动"
+  },
+  "cn-03-front-4404": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "4404",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/4404",
+    "sha256": "b43237347c3b531fe13e856d5a80df5ff979af3cbdaf1ff73c81932ba4ec9cea",
+    "signer": "03",
+    "view": "front",
+    "word": "木"
+  },
+  "cn-03-front-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/4466",
+    "sha256": "9d860170e4b7730f92a3e86e3f3047a2fb16a7c96676110d0782fd30f8e06bb4",
+    "signer": "03",
+    "view": "front",
+    "word": "昨天"
+  },
+  "cn-03-front-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/4521",
+    "sha256": "3beef8e4257a8a87f6643d26b966c49da64066c0ed8292eb2788abc91823dbf6",
+    "signer": "03",
+    "view": "front",
+    "word": "右"
+  },
+  "cn-03-front-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/4663.mp4",
+    "sha256": "c5dba9e1e3aa4461c3836a5ccd9c0794b51b48c6e01c1eaa04abdc73839bd130",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "中间"
+  },
+  "cn-03-front-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/4746.mp4",
+    "sha256": "cc3086aa23670746c293b8b915aafcf8bd9ece49c9651c246d3c3e1435b89658",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "停止"
+  },
+  "cn-03-front-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/5226.mp4",
+    "sha256": "ef66ca4be9fd450e7ffaf6aadcf6b182c182751c9ff6affe913434448aab5841",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "写作"
+  },
+  "cn-03-front-5316": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5316",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/5316",
+    "sha256": "c8d37c50783d5c091f3ea415d59ae99df94dc5db5c02daef9ec1cb6b77eb8eed",
+    "signer": "03",
+    "view": "front",
+    "word": "玩"
+  },
+  "cn-03-front-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/5466",
+    "sha256": "c4d9d26d3c403916a262016feb62b0a7639c153c226dc2653c28f026f5832cc7",
+    "signer": "03",
+    "view": "front",
+    "word": "图书馆"
+  },
+  "cn-03-front-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/5470",
+    "sha256": "c1ec1b43b8c8828313eb415c8f21d337a69043d6e6ae8250820aee262d3cd127",
+    "signer": "03",
+    "view": "front",
+    "word": "下"
+  },
+  "cn-03-front-5522": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5522",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/5522",
+    "sha256": "722cb0e785325c0d2a4481c895b6459caa2a58372394389492a8142409dcf030",
+    "signer": "03",
+    "view": "front",
+    "word": "银"
+  },
+  "cn-03-front-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/5678",
+    "sha256": "ed7cdd3614e5ff6e4bb1a6f7ad771366d3f47323d57d38634e556bdf09333506",
+    "signer": "03",
+    "view": "front",
+    "word": "上海"
+  },
+  "cn-03-front-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/6081",
+    "sha256": "52ce0f2a175654e3fa7783ee502a527c897693baf64b19692e22b8553a66922f",
+    "signer": "03",
+    "view": "front",
+    "word": "上"
+  },
+  "cn-03-front-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/6176.mp4",
+    "sha256": "258da2b7976c62049cc70f10281284847bca822419ed5f4274ad63785ff446c6",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "丢"
+  },
+  "cn-03-front-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/6532",
+    "sha256": "fe1a6bf77b27300bf0a64ead981e83a792aeb616430e45c816ae63c361b336c2",
+    "signer": "03",
+    "view": "front",
+    "word": "足球"
+  },
+  "cn-03-front-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/front/6548.mp4",
+    "sha256": "45b87c348ad71a3c56d2574bf33461f23e3842d735dafdf190dbc67bac2d8b46",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "公元"
+  },
+  "cn-03-front-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/front/6593",
+    "sha256": "ce544241f062a6003fe1b241b34f5ca05536683833d6a1745eb1de0d29dac1e5",
+    "signer": "03",
+    "view": "front",
+    "word": "北京"
+  },
+  "cn-03-left-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/0072.mp4",
+    "sha256": "ef6cf3d44a93f64381f3e601f4e5f25c8cd2cf1c48049d2b37cd7e56f9279ad5",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "借"
+  },
+  "cn-03-left-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/0158.mp4",
+    "sha256": "a90dd5e5cbc5e579eea332ef64d956dd0250456e9ac30124fc76e529b5e2de84",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "下班"
+  },
+  "cn-03-left-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/0526",
+    "sha256": "78f7a0ea04700b52430cd82cafe4d35a5cd4955bc67e539bee7c7725ef12d2b7",
+    "signer": "03",
+    "view": "left",
+    "word": "学生"
+  },
+  "cn-03-left-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/0575",
+    "sha256": "c843283a7119189e2fbb5d69ca7e68c36f3e797a3c425657b98951307272f61b",
+    "signer": "03",
+    "view": "left",
+    "word": "火车"
+  },
+  "cn-03-left-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 41,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/0603",
+    "sha256": "c587fcd4a517d3f7e08305a814f69b725a88fcdfc609a7ecd62bfe5b1ce0db6a",
+    "signer": "03",
+    "view": "left",
+    "word": "来"
+  },
+  "cn-03-left-0810": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/0810.mp4",
+    "sha256": "f27e24da6c4c2e51444f4447aa86b033fb25a97fb0413967b60cf5b3605818d0",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "出事"
+  },
+  "cn-03-left-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1406",
+    "sha256": "03e1ee7515cd65ace79f7d12625fd943cc3b9c88a81d05f896dee9704b02fad1",
+    "signer": "03",
+    "view": "left",
+    "word": "晚上"
+  },
+  "cn-03-left-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 41,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1597",
+    "sha256": "1128dcef1080f37e58743fa19e8060d011b0ddb33b85b8d0aec1648cf03319ee",
+    "signer": "03",
+    "view": "left",
+    "word": "老师"
+  },
+  "cn-03-left-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1648",
+    "sha256": "8629c66450745545d193a89ee5d79c707b0714dd57488d07f4e0b71ea65ecb54",
+    "signer": "03",
+    "view": "left",
+    "word": "白天"
+  },
+  "cn-03-left-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1723",
+    "sha256": "0dbb674b0fd62bb6ded3713a46b70acc34346d93245b0023f10991fce22d3434",
+    "signer": "03",
+    "view": "left",
+    "word": "体育馆"
+  },
+  "cn-03-left-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1770",
+    "sha256": "2d83dbe6f81bb18369afb27003f49620bd9b502713974c9942608dc9df68452b",
+    "signer": "03",
+    "view": "left",
+    "word": "今天"
+  },
+  "cn-03-left-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1834",
+    "sha256": "e61beadcfa17190249a540e2a8769a30fa1bd6a0f039e9b76b6c4b2e27200320",
+    "signer": "03",
+    "view": "left",
+    "word": "左"
+  },
+  "cn-03-left-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1870",
+    "sha256": "ccfec78b356773e0f6a3c1bd81af73f56f5c4c1be24a635175629c9c6ba96bd9",
+    "signer": "03",
+    "view": "left",
+    "word": "飞机"
+  },
+  "cn-03-left-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1925",
+    "sha256": "b2ddffdf7261e69f532b8740dce71216e2e03609c0772477a7ed5aa116104bdd",
+    "signer": "03",
+    "view": "left",
+    "word": "你"
+  },
+  "cn-03-left-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/1928",
+    "sha256": "2ee04e554999ba69fab28ddfd12d1b00fe1a9b6bd3e701785c12d0afc8237d37",
+    "signer": "03",
+    "view": "left",
+    "word": "我"
+  },
+  "cn-03-left-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/3185",
+    "sha256": "2fc81284e15725b2314e1b822db58b2556532882b56dc09296e2ae5b0b643b4f",
+    "signer": "03",
+    "view": "left",
+    "word": "睡觉"
+  },
+  "cn-03-left-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/3386",
+    "sha256": "bd5893d4cd31799bebf05aac369d8ecf3a54c0fa3b0811c55fb364e3b238a967",
+    "signer": "03",
+    "view": "left",
+    "word": "起床"
+  },
+  "cn-03-left-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 41,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/3422",
+    "sha256": "cba2aa71d476f5149853a4b1d64e384ba22188c541ebe46f1de0db8c47b8b889",
+    "signer": "03",
+    "view": "left",
+    "word": "篮球"
+  },
+  "cn-03-left-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 216,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/3614.mp4",
+    "sha256": "5f2c3ef2349ee63d209396d2d40f831dbef105f6812a09aa4b08aa4a1c7acd76",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "东方"
+  },
+  "cn-03-left-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/3703",
+    "sha256": "6e88738aacb31b1e68eb0ffcabaf01cf4b45451e2cda420baea0dcba46609264",
+    "signer": "03",
+    "view": "left",
+    "word": "去"
+  },
+  "cn-03-left-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/3759.mp4",
+    "sha256": "51a42f50e9bce976e2f5a4263f0d16655c05566e19a8f769e043c1cf752803a5",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "主动"
+  },
+  "cn-03-left-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/4466",
+    "sha256": "5ec309d00edf7aea746350683ac67eb7f975045126183bb4866fd747816ef33b",
+    "signer": "03",
+    "view": "left",
+    "word": "昨天"
+  },
+  "cn-03-left-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/4521",
+    "sha256": "2427e314863284792208e6ef300baddcef832ed11c939f7fb6c0d77257154c00",
+    "signer": "03",
+    "view": "left",
+    "word": "右"
+  },
+  "cn-03-left-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/4663.mp4",
+    "sha256": "651723bbeeee3a3c39cfaef0e833104dbd12493e5114b16d878a9930da8355e5",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "中间"
+  },
+  "cn-03-left-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/4746.mp4",
+    "sha256": "053ed4bff4fca8f938eb117e7e67b068448718cbf524aa3aa038b7ff94ec2234",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "停止"
+  },
+  "cn-03-left-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/5226.mp4",
+    "sha256": "7ffa72e732d895c52d9bb9e085b93527ffc1f35cb4f15fc649b580fed68c3f47",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "写作"
+  },
+  "cn-03-left-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/5466",
+    "sha256": "7f1d0e18eb3506e0ed9ba0494f2b6d78f7cc52282bd6e5cf6f04cb09066e8f61",
+    "signer": "03",
+    "view": "left",
+    "word": "图书馆"
+  },
+  "cn-03-left-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/5470",
+    "sha256": "782e63b7636df3cbe0aacf76a741e0406741c2704eccede1b8a641fdd24c7030",
+    "signer": "03",
+    "view": "left",
+    "word": "下"
+  },
+  "cn-03-left-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/5678",
+    "sha256": "86076d940fadc303e6c15372c1c36f8233729a2e39c75ec5f8288a0192ecf280",
+    "signer": "03",
+    "view": "left",
+    "word": "上海"
+  },
+  "cn-03-left-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/6081",
+    "sha256": "4f6be15d6e4b2952cd05d8fc6f6e0f1dfae3f5423f85070cd5a7c08a66a98afe",
+    "signer": "03",
+    "view": "left",
+    "word": "上"
+  },
+  "cn-03-left-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 240,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/6176.mp4",
+    "sha256": "6a67916b1dae8718c42634209c1b6fbfbc84b791ae2335082dfa4fb950367570",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "丢"
+  },
+  "cn-03-left-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/6532",
+    "sha256": "758798501f01e7c19787e0374a4690116390a97f1950c458dec29e52f9d54000",
+    "signer": "03",
+    "view": "left",
+    "word": "足球"
+  },
+  "cn-03-left-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386847/Participant_03/left/6548.mp4",
+    "sha256": "99e0c98b605f4e41999ad082feacfede8058bb5283c9d3bacb72a16115975684",
+    "signer": "03",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "公元"
+  },
+  "cn-03-left-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 14,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410574/Participant_03/left/6593",
+    "sha256": "9f5a5ab77a743c4ad178203c23968bd53c00c1165dc98c7d6e7d4300ac1a970a",
+    "signer": "03",
+    "view": "left",
+    "word": "北京"
+  },
+  "cn-04-front-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 168,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/0072.mp4",
+    "sha256": "bef3b67a071a27a877f5a7e36dd95ba6fa3e07951d373894482c48d02b82c962",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "借"
+  },
+  "cn-04-front-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/0158.mp4",
+    "sha256": "2132cf08bd3aaaf2bc2b7689e4b6e11b65df9faf693bcb8ceb8177fd07afb3b6",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "下班"
+  },
+  "cn-04-front-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/0526",
+    "sha256": "b9844af97943b5a1d0b2b845e717d0152dcd7458e4f31998bbb2a1ac423d2bf6",
+    "signer": "04",
+    "view": "front",
+    "word": "学生"
+  },
+  "cn-04-front-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/0575",
+    "sha256": "a56a2d78e17cc3d117da113d121d882d797d11ee6d0d55874d342e076e5cf303",
+    "signer": "04",
+    "view": "front",
+    "word": "火车"
+  },
+  "cn-04-front-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/0603",
+    "sha256": "3ea902d9cd9c7a60533d389a764163d2d2c2f6ced9653482f423a5435878ef97",
+    "signer": "04",
+    "view": "front",
+    "word": "来"
+  },
+  "cn-04-front-0810": {
+    "dataset": "csl",
+    "fps": 25,
+    "frames": 97,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/0810.mp4",
+    "sha256": "937aee3692c3f2f5d639fc9bc06db083d78f7c22bd5cc84f5e40c6c4567ba611",
+    "signer": "04",
+    "source_rate": "25/1",
+    "view": "front",
+    "word": "出事"
+  },
+  "cn-04-front-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1406",
+    "sha256": "6c6d229efb34a6352d3f07ece92db268f60a0ac60a064d1ecfcbe09b157407a1",
+    "signer": "04",
+    "view": "front",
+    "word": "晚上"
+  },
+  "cn-04-front-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1597",
+    "sha256": "d8a27bd2e0134ae750f4f4259c7c6876f4fda15dd7080771116181ca7ef76ca0",
+    "signer": "04",
+    "view": "front",
+    "word": "老师"
+  },
+  "cn-04-front-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 8,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1648",
+    "sha256": "9f18ac21c12f0c3097ccbf00e94db6820bb2099373141a29ddda2d877bfbcd1a",
+    "signer": "04",
+    "view": "front",
+    "word": "白天"
+  },
+  "cn-04-front-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1723",
+    "sha256": "3ee9f08e036913b40b76404887046ee821a0cc88a65a49aa783b4db69c610cb3",
+    "signer": "04",
+    "view": "front",
+    "word": "体育馆"
+  },
+  "cn-04-front-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1770",
+    "sha256": "0df128bf8a36a43c97bd2d8ee03793838e83333be8cdfa0eed7669204b8d52a8",
+    "signer": "04",
+    "view": "front",
+    "word": "今天"
+  },
+  "cn-04-front-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1834",
+    "sha256": "d4459ca131323c2aa12783fecf801ec0c7fe9fa453c4827ad30587ae6c563543",
+    "signer": "04",
+    "view": "front",
+    "word": "左"
+  },
+  "cn-04-front-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1870",
+    "sha256": "76afc63960ccebe9be9a43a0c0dea6e4040f573561bba35283060f9607ed4116",
+    "signer": "04",
+    "view": "front",
+    "word": "飞机"
+  },
+  "cn-04-front-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1925",
+    "sha256": "285828a4e1fb1fbf8ec9359fe05e4df42dbbfcc0ae5e1a0c7c5fcd0bed0702b3",
+    "signer": "04",
+    "view": "front",
+    "word": "你"
+  },
+  "cn-04-front-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/1928",
+    "sha256": "dc06c3d5f7c353ab54fe7dd96c861f358d2b7350a31736a4b74a9c65a075773b",
+    "signer": "04",
+    "view": "front",
+    "word": "我"
+  },
+  "cn-04-front-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/3185",
+    "sha256": "2b451ea7bb77ca9f8cfbda291191ede702f1a1ce4f0dc4a24f8e98616038d18f",
+    "signer": "04",
+    "view": "front",
+    "word": "睡觉"
+  },
+  "cn-04-front-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/3386",
+    "sha256": "b07e037a2bc4e6125c15c80ac1d0f69d01870633d75e4bca835eb04eb43fc9f9",
+    "signer": "04",
+    "view": "front",
+    "word": "起床"
+  },
+  "cn-04-front-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/3422",
+    "sha256": "80944f15cf2253fb73b94f9060331f448440c575fbc8c61204ce6cdc1114c653",
+    "signer": "04",
+    "view": "front",
+    "word": "篮球"
+  },
+  "cn-04-front-3487": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3487",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/3487",
+    "sha256": "61808adc13e643cb1c7c605028e91577d4612013e3e5eb16f29d7574bdb51367",
+    "signer": "04",
+    "view": "front",
+    "word": "鸟"
+  },
+  "cn-04-front-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 216,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/3614.mp4",
+    "sha256": "67f5256408d17a711050884d603fe3f17114cb504a39b3e38aa107a7f378157a",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "东方"
+  },
+  "cn-04-front-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/3703",
+    "sha256": "286f68dcc93f297ead811ecfdc20db01edf3ec8e1c40da6f2b5dd9a8ba81e46f",
+    "signer": "04",
+    "view": "front",
+    "word": "去"
+  },
+  "cn-04-front-3709": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3709",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/3709",
+    "sha256": "47fcd29cb9d5806cd17f2fbe99a15c254898c8a1e81130e5fec1031280854681",
+    "signer": "04",
+    "view": "front",
+    "word": "猫"
+  },
+  "cn-04-front-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/3759.mp4",
+    "sha256": "b3ecf965398e2edc9f12a77a01c2153e20d8ad2136281c0d5a384d30112e8b5b",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "主动"
+  },
+  "cn-04-front-4461": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4461",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/4461",
+    "sha256": "7fd9468370eefcdb6a276f399e063dc0197cae6c6151b25883bcd9f5dc7e7972",
+    "signer": "04",
+    "view": "front",
+    "word": "满"
+  },
+  "cn-04-front-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/4466",
+    "sha256": "266b7a9cb538666c123e6177572241f5dec4661b45a737c13e6e78db341583f8",
+    "signer": "04",
+    "view": "front",
+    "word": "昨天"
+  },
+  "cn-04-front-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/4521",
+    "sha256": "17cf0851cbb641900f36056a1af1f5e8f147785f1c99e43ad2ccd903bd4e6d85",
+    "signer": "04",
+    "view": "front",
+    "word": "右"
+  },
+  "cn-04-front-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/4663.mp4",
+    "sha256": "9af71d1d61e18aa50c7f7dff32678d25d1916259e10e3ca460f4ee40502f1026",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "中间"
+  },
+  "cn-04-front-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/4746.mp4",
+    "sha256": "4178029ac7cac1060b9d3b26ad2a7ef33b7d8f7f4c9d976f5ea7aaf2e17e074f",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "停止"
+  },
+  "cn-04-front-5161": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "5161",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/5161",
+    "sha256": "096cce1360c91eadb42d2acbc4da3283bbc2bf4d2fb155af2e68c1b359b35a2d",
+    "signer": "04",
+    "view": "front",
+    "word": "软"
+  },
+  "cn-04-front-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/5226.mp4",
+    "sha256": "12c205beab7041b05ee74b2cc14323d4d5a1d9c068cec978d5eb1d8933c1424c",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "写作"
+  },
+  "cn-04-front-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/5466",
+    "sha256": "226dce4a7fe03eae52b09d09da4671700a9e710e20f67a32d82a902f1b939187",
+    "signer": "04",
+    "view": "front",
+    "word": "图书馆"
+  },
+  "cn-04-front-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/5470",
+    "sha256": "f28672f31f552590a343d2fdbd1dcf09f2fcec1f0323a3d7bbc185b6221a6ba9",
+    "signer": "04",
+    "view": "front",
+    "word": "下"
+  },
+  "cn-04-front-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/5678",
+    "sha256": "3ebbddc8e563b663ba551d31d2bda904bf9f1cd7baf7df5634b1c6566284f543",
+    "signer": "04",
+    "view": "front",
+    "word": "上海"
+  },
+  "cn-04-front-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/6081",
+    "sha256": "c0f448581eb9a439cfce7783f463ab3738165c6a6b2bd2542c41ae3b84c5b679",
+    "signer": "04",
+    "view": "front",
+    "word": "上"
+  },
+  "cn-04-front-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/6176.mp4",
+    "sha256": "54ad5eebf7429d8f1f8e2a0b42147636addba4d77aa4a8a5ee49e740f1100991",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "丢"
+  },
+  "cn-04-front-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/6532",
+    "sha256": "2121e7e1641d6e9491670069e7c4fa55cb71fdd2cf94756b7074aadb166e49c2",
+    "signer": "04",
+    "view": "front",
+    "word": "足球"
+  },
+  "cn-04-front-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/front/6548.mp4",
+    "sha256": "6d9e0a41ec4eaea0462b245c0bad584ad59186762fdf319b6bcff40f16875425",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "front",
+    "word": "公元"
+  },
+  "cn-04-front-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/front/6593",
+    "sha256": "b8f7495f32c79d57822f08de93bd560e5dc5cb62aa23b4e5cb8a6ca41ec74c17",
+    "signer": "04",
+    "view": "front",
+    "word": "北京"
+  },
+  "cn-04-left-0072": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0072",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/0072.mp4",
+    "sha256": "271923a2f0ddedcac4a69e840c351486ac819312fc319f7b2a3d8249bf19c9ab",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "借"
+  },
+  "cn-04-left-0158": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "0158",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/0158.mp4",
+    "sha256": "9715152fbbd89a1d5202494ac71ffed0b9ddc23d11ea5d2a65b4e81899022ec2",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "下班"
+  },
+  "cn-04-left-0526": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "0526",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/0526",
+    "sha256": "c6b719c2740833a29ef018708f29432a2fa92589e4e0ab0bdc1823031a035b98",
+    "signer": "04",
+    "view": "left",
+    "word": "学生"
+  },
+  "cn-04-left-0575": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "0575",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/0575",
+    "sha256": "d10eda57e1a513a5195c2077ec1ea22e6abd82d7d183f3c1edc51e63b617213c",
+    "signer": "04",
+    "view": "left",
+    "word": "火车"
+  },
+  "cn-04-left-0603": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "0603",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/0603",
+    "sha256": "1cf326991524bfd50bbb94d07189b49a8534fe081f6b92cc535efcfef277cfee",
+    "signer": "04",
+    "view": "left",
+    "word": "来"
+  },
+  "cn-04-left-0810": {
+    "dataset": "csl",
+    "fps": 25,
+    "frames": 85,
+    "gloss": "0810",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/0810.mp4",
+    "sha256": "141d9368be85339bd4ca722b008eeae0ae57157a731e3caad414f473ed23139c",
+    "signer": "04",
+    "source_rate": "25/1",
+    "view": "left",
+    "word": "出事"
+  },
+  "cn-04-left-1406": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1406",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1406",
+    "sha256": "f5ddb5097e28197633fab4c3d2018333d7ea019ebfb135caaeb1dde5a08e18ad",
+    "signer": "04",
+    "view": "left",
+    "word": "晚上"
+  },
+  "cn-04-left-1597": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1597",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1597",
+    "sha256": "4d91bc5b1d1de946697c4d29da0e3b39143fbb6f6d6c37e01ecff001277cd4fc",
+    "signer": "04",
+    "view": "left",
+    "word": "老师"
+  },
+  "cn-04-left-1648": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 9,
+    "gloss": "1648",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1648",
+    "sha256": "eafc8b52e22ed875f5d55a2b4eb34e1ed1c931c5a8dde185c3e08699d3291371",
+    "signer": "04",
+    "view": "left",
+    "word": "白天"
+  },
+  "cn-04-left-1723": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1723",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1723",
+    "sha256": "2ea6ccef4b00db265c65cb0815934c0eb5266037cfadf0c12870e4f93f42d46d",
+    "signer": "04",
+    "view": "left",
+    "word": "体育馆"
+  },
+  "cn-04-left-1770": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "1770",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1770",
+    "sha256": "65d389cdacff2f63366f3c94870d888917dca3c6c71310583c3c66d18484cbfa",
+    "signer": "04",
+    "view": "left",
+    "word": "今天"
+  },
+  "cn-04-left-1834": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1834",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1834",
+    "sha256": "20050424316e7fc8e90eff69c99ddf10dac67b0801f3c647600c023028929171",
+    "signer": "04",
+    "view": "left",
+    "word": "左"
+  },
+  "cn-04-left-1870": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "1870",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1870",
+    "sha256": "5699e565a0183650ca3a3bb382a7a4dfb61f3c8aae113d80133d81c3ac152760",
+    "signer": "04",
+    "view": "left",
+    "word": "飞机"
+  },
+  "cn-04-left-1925": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "1925",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1925",
+    "sha256": "255a4a425548db72a8c839f69d5abb3e508ade5d9cf9a0170c32faa0085567cf",
+    "signer": "04",
+    "view": "left",
+    "word": "你"
+  },
+  "cn-04-left-1928": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "1928",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/1928",
+    "sha256": "198750d9fd33ac61df3f99ca4b510d437463139caf362181327a46153dfe22e6",
+    "signer": "04",
+    "view": "left",
+    "word": "我"
+  },
+  "cn-04-left-3185": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3185",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/3185",
+    "sha256": "1f354ff8f56b249a3771bf1c8769d5d42cc8256e6926fc25c668d3c4b6a8b316",
+    "signer": "04",
+    "view": "left",
+    "word": "睡觉"
+  },
+  "cn-04-left-3386": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 17,
+    "gloss": "3386",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/3386",
+    "sha256": "11a7fdcbf3ad0269d7e587c52fd7f3bb9cfa05456f9d91daec40bd8567ada927",
+    "signer": "04",
+    "view": "left",
+    "word": "起床"
+  },
+  "cn-04-left-3422": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "3422",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/3422",
+    "sha256": "34b77304bcd76c6543c1a0a094c5db6a2b2135f3d7d0fd374b5392f6405fac27",
+    "signer": "04",
+    "view": "left",
+    "word": "篮球"
+  },
+  "cn-04-left-3614": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "3614",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/3614.mp4",
+    "sha256": "a27430b30ac0e4ceb92bba374e40adaa0d87d758b095157c50b9caf688d64f54",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "东方"
+  },
+  "cn-04-left-3703": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "3703",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/3703",
+    "sha256": "bf996acf54a8638521ea7ae43cc5d4b9e651986e67b5aad1d13db7102d969b64",
+    "signer": "04",
+    "view": "left",
+    "word": "去"
+  },
+  "cn-04-left-3759": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "3759",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/3759.mp4",
+    "sha256": "ab7e464df726bf7ac12e9ede479e7315fcbe7a4c787f3d78ed15a687d2f02eb8",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "主动"
+  },
+  "cn-04-left-4466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "4466",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/4466",
+    "sha256": "764e2de6f7f9f7143924f224bb8b38e6ab0f8a5fc973b02e01d141e324ed3c21",
+    "signer": "04",
+    "view": "left",
+    "word": "昨天"
+  },
+  "cn-04-left-4521": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "4521",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/4521",
+    "sha256": "f41d0dedc12af78ea71689d2d768ba06123151d7b18bb00a3f396b638d82e1f7",
+    "signer": "04",
+    "view": "left",
+    "word": "右"
+  },
+  "cn-04-left-4663": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "4663",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/4663.mp4",
+    "sha256": "ec1f10727f4d7c51e0fa90a864b8c66b01c42ba9f1c702ceb6836dc1e1e7044c",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "中间"
+  },
+  "cn-04-left-4746": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "4746",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/4746.mp4",
+    "sha256": "9fcc34611d4fd65b62993fdc033569b79e197657cb2bada36a0443d46e1e61ca",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "停止"
+  },
+  "cn-04-left-5226": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 120,
+    "gloss": "5226",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/5226.mp4",
+    "sha256": "3ccbca1591cb7bda0ea742a017900fd23cba3be0713cdee1cc54689c07341498",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "写作"
+  },
+  "cn-04-left-5466": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5466",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/5466",
+    "sha256": "6ac3d674095dda54778b3f4e98164d7744a63e350392aa8b54ce47404d958052",
+    "signer": "04",
+    "view": "left",
+    "word": "图书馆"
+  },
+  "cn-04-left-5470": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 10,
+    "gloss": "5470",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/5470",
+    "sha256": "d795b4e0f2b32af2184cc5064f63932c94d3899d86dee6397834aef1ec4e5126",
+    "signer": "04",
+    "view": "left",
+    "word": "下"
+  },
+  "cn-04-left-5678": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "5678",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/5678",
+    "sha256": "0acaa6d627ba7676e6ec5964123fb5dfb0dfba162d167c8eed911885948a6d4a",
+    "signer": "04",
+    "view": "left",
+    "word": "上海"
+  },
+  "cn-04-left-6081": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 12,
+    "gloss": "6081",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/6081",
+    "sha256": "8ddef2c313ddf29220113cb0efe7c89d82f0477f7b2f35f687b410184469b451",
+    "signer": "04",
+    "view": "left",
+    "word": "上"
+  },
+  "cn-04-left-6176": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 192,
+    "gloss": "6176",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/6176.mp4",
+    "sha256": "0a2aa967a672848c899fa1f4177f7b86cb3b2900aced94eb3ff7a281a14723b7",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "丢"
+  },
+  "cn-04-left-6532": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 15,
+    "gloss": "6532",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/6532",
+    "sha256": "f7bed917bd6b336abc3dfa4539ba54de332288d2653ee991025228cf4e6811f1",
+    "signer": "04",
+    "view": "left",
+    "word": "足球"
+  },
+  "cn-04-left-6548": {
+    "dataset": "csl",
+    "fps": 50,
+    "frames": 144,
+    "gloss": "6548",
+    "mode": "sign",
+    "path": "national/53386820/Participant_04/left/6548.mp4",
+    "sha256": "be3977f8311183c394ac9b1f65f544bfc3767351a6058462bb923aaee77dfe73",
+    "signer": "04",
+    "source_rate": "50/1",
+    "view": "left",
+    "word": "公元"
+  },
+  "cn-04-left-6593": {
+    "dataset": "csl_sparse",
+    "fps": 2.5,
+    "frames": 11,
+    "gloss": "6593",
+    "mode": "sign",
+    "path": "national/53410655/Participant_04/left/6593",
+    "sha256": "43160291c46dd566a433ca9f2727c4e83fc818224007d1f622cd5d0ac07a4d5f",
+    "signer": "04",
+    "view": "left",
+    "word": "北京"
+  },
+  "gestures-01-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_01/User1_/User1_1.avi",
+    "sha256": "71b9bbb336f44e57a60058f56d06c61d5902d8ca0ebc9b152b8ad5d95fc2d519",
+    "source_rate": "30/1",
+    "trim": [
+      27,
+      77
+    ]
+  },
+  "gestures-01-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_01/User3_/User3_1.avi",
+    "sha256": "2b29da36e038377b1a15a44a6d539fe5c14434d279cb11a1a67b51eddd6e3b71",
+    "source_rate": "30/1",
+    "trim": [
+      45,
+      89
+    ]
+  },
+  "gestures-01-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_01/User4_/User4_1.avi",
+    "sha256": "377d903251b92762d09c289ca22e1c05f6042613e18517694f4805815a32064d",
+    "source_rate": "30/1",
+    "trim": [
+      13,
+      44
+    ]
+  },
+  "gestures-01-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_01/User9_/User9_1.avi",
+    "sha256": "70bc5d9efdada3c53f6cf2a9abd64b7e1befd66ff917fb8d0235ee6276c47d67",
+    "source_rate": "30/1",
+    "trim": [
+      0,
+      42
+    ]
+  },
+  "gestures-02-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_02/User1_/User1_1.avi",
+    "sha256": "93d55ccaba3d3a3032223a7ee7710f85f44c23fdfaeb3b9f8abe6fb37c1a12d1",
+    "source_rate": "30/1",
+    "trim": [
+      22,
+      65
+    ]
+  },
+  "gestures-02-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_02/User3_/User3_1.avi",
+    "sha256": "047a415d0dccb0c14f617186bc03f9e0b67add34311b05361346ac2c0889956a",
+    "source_rate": "30/1",
+    "trim": [
+      36,
+      72
+    ]
+  },
+  "gestures-02-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_02/User4_/User4_1.avi",
+    "sha256": "ee6dfcce4f6ec6438b26a3842e7eedfb914fef7ddd6890bc2660ba8bdf83eb4c",
+    "source_rate": "30/1",
+    "trim": [
+      14,
+      45
+    ]
+  },
+  "gestures-02-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_02/User9_/User9_1.avi",
+    "sha256": "2f0d6674adaae57c951ba6252d3beac2d1011042baa1ecf2578255938d86ff8b",
+    "source_rate": "30/1",
+    "trim": [
+      5,
+      41
+    ]
+  },
+  "gestures-03-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_03/User1_/User1_1.avi",
+    "sha256": "0482ecd164fa4901e3b16021783437feb61e6dd546fdd5d86ef3d0d66f883796",
+    "source_rate": "30/1",
+    "trim": [
+      32,
+      77
+    ]
+  },
+  "gestures-03-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_03/User3_/User3_1.avi",
+    "sha256": "fef00e0535899a61a9611f21841798f9c8683d7faeebae2ecc023275e76120c7",
+    "source_rate": "30/1",
+    "trim": [
+      10,
+      44
+    ]
+  },
+  "gestures-03-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_03/User4_/User4_1.avi",
+    "sha256": "a0f507b45b2c09ee83e2a5fe475160a8737006508c9b3b622a9a5b2ed2c08ab6",
+    "source_rate": "30/1",
+    "trim": [
+      14,
+      50
+    ]
+  },
+  "gestures-03-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_03/User9_/User9_1.avi",
+    "sha256": "8782c47b503b9b44942fa71a5f820edf78faefac7180c7f00e0e46b1a54be796",
+    "source_rate": "30/1",
+    "trim": [
+      23,
+      56
+    ]
+  },
+  "gestures-04-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_04/User1_/User1_1.avi",
+    "sha256": "4c2f184455f60d8942b17512566b33359bd56147513450a6fc2bc88b8e838fcd",
+    "source_rate": "30/1",
+    "trim": [
+      27,
+      64
+    ]
+  },
+  "gestures-04-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_04/User3_/User3_1.avi",
+    "sha256": "1f5a5db42c3fe71cdf6cc0a3251c6054b28efbf8937b877be298b253e007b4b0",
+    "source_rate": "30/1",
+    "trim": [
+      30,
+      69
+    ]
+  },
+  "gestures-04-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_04/User4_/User4_1.avi",
+    "sha256": "4e9602b4f94cf77e6b831fafe37079ec325225978a8e1133c7ad53a4a217ec3e",
+    "source_rate": "30/1",
+    "trim": [
+      17,
+      54
+    ]
+  },
+  "gestures-04-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_04/User9_/User9_1.avi",
+    "sha256": "68181cf30c992009b2a8a812c4dcf448861ba08205c5529e8bae1ca8a7196e4b",
+    "source_rate": "30/1",
+    "trim": [
+      22,
+      65
+    ]
+  },
+  "gestures-05-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_05/User1_/User1_1.avi",
+    "sha256": "be270ae0d37ea99881f8ce0ad4c8dcb68fe89c6eee4b3f6c02f02d0cfbae5463",
+    "source_rate": "30/1",
+    "trim": [
+      26,
+      66
+    ]
+  },
+  "gestures-05-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_05/User3_/User3_1.avi",
+    "sha256": "0211b19a901b198d31a31854aa22feda9cd5fd807a3aa63dea7d0597d4747b02",
+    "source_rate": "30/1",
+    "trim": [
+      10,
+      57
+    ]
+  },
+  "gestures-05-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_05/User4_/User4_1.avi",
+    "sha256": "2e054568422e41e3d7fdf721eea3329c1c3988f61bd602aef0b8535b56c4bfb2",
+    "source_rate": "30/1",
+    "trim": [
+      18,
+      54
+    ]
+  },
+  "gestures-05-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_05/User9_/User9_1.avi",
+    "sha256": "ca32501b4d6233daa8f00e0eed2cb3aa7c2a19ed351b8fc6a747113dd68ef6bf",
+    "source_rate": "30/1",
+    "trim": [
+      14,
+      52
+    ]
+  },
+  "gestures-06-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_06/User1_/User1_1.avi",
+    "sha256": "38055baabe2736f81eb77686f37d277c2fdfaaa2aaf12affcf828581ab8ebfe0",
+    "source_rate": "30/1",
+    "trim": [
+      18,
+      60
+    ]
+  },
+  "gestures-06-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_06/User3_/User3_1.avi",
+    "sha256": "86c11668f832de92b1eda839ba353231b74f317b7dec3ef73195bc4b3c630ba8",
+    "source_rate": "30/1",
+    "trim": [
+      21,
+      61
+    ]
+  },
+  "gestures-06-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_06/User4_/User4_1.avi",
+    "sha256": "8f6cc8e5b0b7f2d08e379db55ae24d5f96ad987df99ae0cb98fec55a94db5171",
+    "source_rate": "30/1",
+    "trim": [
+      10,
+      42
+    ]
+  },
+  "gestures-06-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_06/User9_/User9_1.avi",
+    "sha256": "e5e78ac5d558664788b5f64b35aa75971d56c0a7c4a7b52c8341b7859c4bba47",
+    "source_rate": "30/1",
+    "trim": [
+      10,
+      48
+    ]
+  },
+  "gestures-07-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_07/User1_/User1_1.avi",
+    "sha256": "049a13e08da2ec391e2a574dae2b733e6370af64c8ad4d772e3a81f801e7dd56",
+    "source_rate": "30/1",
+    "trim": [
+      33,
+      66
+    ]
+  },
+  "gestures-07-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_07/User3_/User3_1.avi",
+    "sha256": "18f934a6fec268c43598a33ee8ee26cd332cfa5c57d5398c303f433c4e1c9d35",
+    "source_rate": "30/1",
+    "trim": [
+      21,
+      53
+    ]
+  },
+  "gestures-07-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_07/User4_/User4_1.avi",
+    "sha256": "cbb7667cef95480bd0383850aaf5606327fa71008cc71fdbb77a57e85e2c2678",
+    "source_rate": "30/1",
+    "trim": [
+      13,
+      41
+    ]
+  },
+  "gestures-07-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_07/User9_/User9_1.avi",
+    "sha256": "7290945dbe51933b02e7f232d780c473fbd88852f6519e5db48edf7971ce894f",
+    "source_rate": "30/1",
+    "trim": [
+      10,
+      47
+    ]
+  },
+  "gestures-08-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_08/User1_/User1_1.avi",
+    "sha256": "6dde0b6ba87526daa9b2e8f7ee6a828d8bd95c3cd12c8a48fd486dffac11be60",
+    "source_rate": "30/1",
+    "trim": [
+      36,
+      74
+    ]
+  },
+  "gestures-08-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_08/User3_/User3_1.avi",
+    "sha256": "337a5e71b83119b75650bda5242b0747656293cacd063bdd7727d1b7dfb870ff",
+    "source_rate": "30/1",
+    "trim": [
+      13,
+      50
+    ]
+  },
+  "gestures-08-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_08/User4_/User4_1.avi",
+    "sha256": "8190461e05808838f9165fc4427741fdcc4223dfda718f7ff7a6dde068a44c91",
+    "source_rate": "30/1",
+    "trim": [
+      7,
+      39
+    ]
+  },
+  "gestures-08-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_08/User9_/User9_1.avi",
+    "sha256": "2a3d04c8da9067fa6b56d117e2b4ad12cee52f1cd5ca2fb853ae88f030bfda21",
+    "source_rate": "30/1",
+    "trim": [
+      11,
+      45
+    ]
+  },
+  "gestures-16-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_16/User1_/User1_1.avi",
+    "sha256": "f12535df757d763f049d6f206dda6a84c990ab2fe26d1af477e27bc142d0f488",
+    "source_rate": "30/1",
+    "trim": [
+      21,
+      69
+    ]
+  },
+  "gestures-16-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_16/User3_/User3_1.avi",
+    "sha256": "3846b7c6d6b4bad79b26002392e625f0519ff7ddec693041b58c2da066d2f5f7",
+    "source_rate": "30/1",
+    "trim": [
+      21,
+      68
+    ]
+  },
+  "gestures-16-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_16/User4_/User4_1.avi",
+    "sha256": "a3ae867fe9e10ec10dd097123c8b57240682ab288a24c545972332a7f1d210f3",
+    "source_rate": "30/1",
+    "trim": [
+      6,
+      43
+    ]
+  },
+  "gestures-16-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_16/User9_/User9_1.avi",
+    "sha256": "02b41353a5ee54a6e4cfe9caec3b523bbb29848febb6844bfbdcf0f1d9772e25",
+    "source_rate": "30/1",
+    "trim": [
+      19,
+      58
+    ]
+  },
+  "gestures-17-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_17/User1_/User1_1.avi",
+    "sha256": "713863022c9eec2ce3189a100cf5445bf4cb024fc05ab69f1b79b33efd0de36b",
+    "source_rate": "30/1",
+    "trim": [
+      29,
+      76
+    ]
+  },
+  "gestures-17-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_17/User3_/User3_1.avi",
+    "sha256": "cc29a8dfaee5b768d8a4aa23817a788f831b0d5a8ae619b9ed69df23926b40d3",
+    "source_rate": "30/1",
+    "trim": [
+      29,
+      74
+    ]
+  },
+  "gestures-17-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_17/User4_/User4_1.avi",
+    "sha256": "d073d815a6acfc0dce7f2d6a6c31489d46547f73c3abfa490a45a250ff4caf8b",
+    "source_rate": "30/1",
+    "trim": [
+      23,
+      58
+    ]
+  },
+  "gestures-17-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_17/User9_/User9_1.avi",
+    "sha256": "b80ae838e3538d22fb11d74da9f07721aaf42e4dcd49714e56afef4fe326a132",
+    "source_rate": "30/1",
+    "trim": [
+      40,
+      87
+    ]
+  },
+  "gestures-18-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_18/User1_/User1_1.avi",
+    "sha256": "404aec738225cc5f64b959e31d3ab688e99399cb8dce5f512ec458b3bca8e23d",
+    "source_rate": "30/1",
+    "trim": [
+      19,
+      66
+    ]
+  },
+  "gestures-18-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_18/User3_/User3_1.avi",
+    "sha256": "1fbb71970230f30ff0c2f3bf25065233354ba114905fdbcd49a14379fbba582a",
+    "source_rate": "30/1",
+    "trim": [
+      11,
+      58
+    ]
+  },
+  "gestures-18-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_18/User4_/User4_1.avi",
+    "sha256": "9dbe6e2fadfe9a48319a41d897482cc3e03d16688029c59b6ad086e60ccf2ce1",
+    "source_rate": "30/1",
+    "trim": [
+      22,
+      68
+    ]
+  },
+  "gestures-18-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_18/User9_/User9_1.avi",
+    "sha256": "013b60c643f59ee3feea53485c511aaa43f623140e75478e682b000e9e1a90aa",
+    "source_rate": "30/1",
+    "trim": [
+      13,
+      67
+    ]
+  },
+  "gestures-19-1": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_19/User1_/User1_1.avi",
+    "sha256": "b26f9dfa7080430ff33766d13646dd40f4150260f1224142402b3c332faec0a3",
+    "source_rate": "30/1",
+    "trim": [
+      26,
+      66
+    ]
+  },
+  "gestures-19-3": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_19/User3_/User3_1.avi",
+    "sha256": "44f3e75404bb97ab5b4dac30abaf2306d978e979ee1f9509417f748d9c40eedb",
+    "source_rate": "30/1",
+    "trim": [
+      26,
+      70
+    ]
+  },
+  "gestures-19-4": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_19/User4_/User4_1.avi",
+    "sha256": "b4dfd24a245526140ee69f153100b8fd357aee7c1327b17f8aa68edbd024545a",
+    "source_rate": "30/1",
+    "trim": [
+      11,
+      48
+    ]
+  },
+  "gestures-19-9": {
+    "dataset": "gestures",
+    "fps": 30,
+    "frames": 120,
+    "mode": "gesture",
+    "path": "16040322/clips/hand_gesture_dataset_videos/class_19/User9_/User9_1.avi",
+    "sha256": "ffe3633a87ce6a75cdffd4b672b078614fef9b698bb7956654293d613d04640f",
+    "source_rate": "30/1",
+    "trim": [
+      21,
+      62
+    ]
+  },
+  "grid-s1-bbal6n": {
+    "crop": [
+      108,
+      172,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s1/bbal6n.mpg",
+    "sha256": "0c7f36eaceda1bb64adc2877cfe3370104d9451059addc9035f7da55390e9510",
+    "source_rate": "25/1"
+  },
+  "grid-s1-lrbe7s": {
+    "crop": [
+      102,
+      166,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s1/lrbe7s.mpg",
+    "sha256": "d96e70c1f17c9348d2745592b300c6357c8d41c95f03838773e4cabf8d4daa38",
+    "source_rate": "25/1"
+  },
+  "grid-s1-pwij5a": {
+    "crop": [
+      114,
+      172,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s1/pwij5a.mpg",
+    "sha256": "edcf48c1addd14419c0e77cb8618da58529ab66df5d0f099e1d5cff9c00c275f",
+    "source_rate": "25/1"
+  },
+  "grid-s1-sgwx4p": {
+    "crop": [
+      104,
+      186,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s1/sgwx4p.mpg",
+    "sha256": "8eaa17a217e9b941d1b0d97dc0dd715f98217a0320d0531283861c7331a704c4",
+    "source_rate": "25/1"
+  },
+  "grid-s16-bbak1n": {
+    "crop": [
+      120,
+      178,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s16/bbak1n.mpg",
+    "sha256": "d90c63035cb1c8572a9f4b869bdd8325c40fb42b7c00ffd31dbb765d81a09166",
+    "source_rate": "25/1"
+  },
+  "grid-s16-bwbl9p": {
+    "crop": [
+      120,
+      158,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s16/bwbl9p.mpg",
+    "sha256": "d511d47d7c6d7204f18408c34a97d21fc2fc5c925ab36245751819c4ada99ead",
+    "source_rate": "25/1"
+  },
+  "grid-s16-lgby6s": {
+    "crop": [
+      124,
+      148,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s16/lgby6s.mpg",
+    "sha256": "168d3b88bb3179c6941ee4424686c4b3e5a1c01398fed0ca3f88d868d9de3ac4",
+    "source_rate": "25/1"
+  },
+  "grid-s16-lraj2s": {
+    "crop": [
+      122,
+      148,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s16/lraj2s.mpg",
+    "sha256": "bcfe10ba017a05fc6743b45239612f1fa4d8676f7a3e63deb1a534051de9f4c6",
+    "source_rate": "25/1"
+  },
+  "grid-s16-pgwd4a": {
+    "crop": [
+      120,
+      150,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s16/pgwd4a.mpg",
+    "sha256": "421be9bbf4d3f2930c75a76a35a508f48d11dabf1d195721dedaa862e0d02d4f",
+    "source_rate": "25/1"
+  },
+  "grid-s16-sbir7n": {
+    "crop": [
+      120,
+      174,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s16/sbir7n.mpg",
+    "sha256": "289b483d950327fc0a84eb8bb073b796ed1c44c4f980e379595ebe1aa22e4871",
+    "source_rate": "25/1"
+  },
+  "grid-s17-bbakzn": {
+    "crop": [
+      108,
+      166,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s17/bbakzn.mpg",
+    "sha256": "3a2a55e0b8fba339ad630d23ecc7d6809762cf9a02df09eaa69f9af74f09ccc8",
+    "source_rate": "25/1"
+  },
+  "grid-s17-bwbl8p": {
+    "crop": [
+      108,
+      176,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s17/bwbl8p.mpg",
+    "sha256": "d01e32af3b0c682cbf6b8393fc92aaf639145fb21bad320bb24ea3242047289e",
+    "source_rate": "25/1"
+  },
+  "grid-s17-lgby5s": {
+    "crop": [
+      106,
+      192,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s17/lgby5s.mpg",
+    "sha256": "23652b916a346b79812bd300e9c0f8b429f8552ba769fca8dc819349a49f06b6",
+    "source_rate": "25/1"
+  },
+  "grid-s17-lraj1s": {
+    "crop": [
+      104,
+      162,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s17/lraj1s.mpg",
+    "sha256": "dd1e87ef95d506febd51e30f605b9c6abd0ac9c1dfee2dedb86906d9ed01ca82",
+    "source_rate": "25/1"
+  },
+  "grid-s17-pgwd3a": {
+    "crop": [
+      104,
+      188,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s17/pgwd3a.mpg",
+    "sha256": "c6a9e6d778d832c303a3d55f72bc4e4cbd2642f641c6468d3e8c3c64c35242c2",
+    "source_rate": "25/1"
+  },
+  "grid-s17-sbir6n": {
+    "crop": [
+      132,
+      164,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s17/sbir6n.mpg",
+    "sha256": "402ae5248c72fbe9dfe16997a55dd6fdbe9fcd62e0f7166f299da50f810e559f",
+    "source_rate": "25/1"
+  },
+  "grid-s2-bbaf2s": {
+    "crop": [
+      112,
+      176,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s2/bbaf2s.mpg",
+    "sha256": "3c8a3396545486ae75473ac1aa176456bc7026fb67d3a1b34120cf98c8f7a1d0",
+    "source_rate": "25/1"
+  },
+  "grid-s2-lgbm1n": {
+    "crop": [
+      112,
+      180,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s2/lgbm1n.mpg",
+    "sha256": "bbd95cec75fe9d8b4993e2bec26482c4d2618dbb256ac30ac45603cd7a39e8ff",
+    "source_rate": "25/1"
+  },
+  "grid-s2-lwir3p": {
+    "crop": [
+      126,
+      178,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s2/lwir3p.mpg",
+    "sha256": "77fb130a99ba7c4e4637a070dad03cb16e51084645c18230173bdace4da62b76",
+    "source_rate": "25/1"
+  },
+  "grid-s2-prwx5n": {
+    "crop": [
+      122,
+      174,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s2/prwx5n.mpg",
+    "sha256": "9bc865d0bd33f464f574da3bdc5217be4e7aaffa3b9fd37b5d1567f7fabaf3b6",
+    "source_rate": "25/1"
+  },
+  "grid-s2-pwip6s": {
+    "crop": [
+      126,
+      168,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s2/pwip6s.mpg",
+    "sha256": "87a970987502e81183ac1552bb47386a37a4804f1f0646d41f8ffdd4d3c2fef3",
+    "source_rate": "25/1"
+  },
+  "grid-s2-sgbc8a": {
+    "crop": [
+      118,
+      166,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s2/sgbc8a.mpg",
+    "sha256": "ebac50673d3252a54e380d2ee0210c248da892a22f513126b8a56cc0bba0f462",
+    "source_rate": "25/1"
+  },
+  "grid-s3-bbaf1s": {
+    "crop": [
+      134,
+      166,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s3/bbaf1s.mpg",
+    "sha256": "a9461010a75e9b7db4c333e5c47655c2d8340581f0eb31c0a52ce733198d08a3",
+    "source_rate": "25/1"
+  },
+  "grid-s3-lgbmzn": {
+    "crop": [
+      126,
+      174,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s3/lgbmzn.mpg",
+    "sha256": "0b62a2a2af3786969aad7d1074545376a514a05492d10a033c320ec67cb9a2fc",
+    "source_rate": "25/1"
+  },
+  "grid-s3-lwir2p": {
+    "crop": [
+      128,
+      156,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s3/lwir2p.mpg",
+    "sha256": "f778a60eb77c71b02b0208ff6af1025c2c35faf60562d20d95b154940c88e9e8",
+    "source_rate": "25/1"
+  },
+  "grid-s3-prwx4n": {
+    "crop": [
+      128,
+      160,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s3/prwx4n.mpg",
+    "sha256": "d3928a759e25efb6318199ebf05228031be23ba7a648e45095100b8c2ccd64e7",
+    "source_rate": "25/1"
+  },
+  "grid-s3-pwip5s": {
+    "crop": [
+      138,
+      164,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s3/pwip5s.mpg",
+    "sha256": "f7c2d8a018a807811614cf857723b467097e24409bc6c869bf23fc7fe814572d",
+    "source_rate": "25/1"
+  },
+  "grid-s3-sgbc7a": {
+    "crop": [
+      134,
+      162,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s3/sgbc7a.mpg",
+    "sha256": "d839ed5d22c51fb27ec748ae888ca63d676bab050ea2a89a5ef9b60df1da7f93",
+    "source_rate": "25/1"
+  },
+  "grid-s4-bbal3n": {
+    "crop": [
+      118,
+      196,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s4/bbal3n.mpg",
+    "sha256": "12f12901948d8ce32ab8f34f9fcda11bea828fb8ed6f26de9296b6440c2c015e",
+    "source_rate": "25/1"
+  },
+  "grid-s4-lrbe4s": {
+    "crop": [
+      110,
+      180,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s4/lrbe4s.mpg",
+    "sha256": "93f9a1616f038b1779c9b66e13cb60611aca4652bf6a04624bcf4923154da2f6",
+    "source_rate": "25/1"
+  },
+  "grid-s4-pwij2a": {
+    "crop": [
+      118,
+      168,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s4/pwij2a.mpg",
+    "sha256": "7f4b87d29851b634b2d25bcc8386a5adbb1e65cb900ddf78710c73fd44a1af2b",
+    "source_rate": "25/1"
+  },
+  "grid-s4-sgwx1p": {
+    "crop": [
+      112,
+      198,
+      108,
+      72
+    ],
+    "dataset": "grid",
+    "fps": 25,
+    "frames": 75,
+    "mode": "lip",
+    "path": "3625687/clips/s4/sgwx1p.mpg",
+    "sha256": "88614af46a27075583ff60739fb796da6ebe67153caf5cf5e7d5d3fb2ccd90f7",
+    "source_rate": "25/1"
+  },
+  "mandarin-Fdx-102": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 40,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/102/102.avi",
+    "phonetic": "ju3",
+    "sha256": "52c657921a9c191f89de8757b0db52594856aa3c4cc6b47b810ee6c2136b183a",
+    "source_rate": "30/1",
+    "word": "举"
+  },
+  "mandarin-Fdx-120": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 64,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/120/120.avi",
+    "sha256": "ce67255c2c5265a4517b188313e56204baf211f224043f1bb2d6aa3d9abf2032",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-124": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 77,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/124/124.avi",
+    "sha256": "a28d5b96d0d6655b9f46a1a980492f41f2caf4b6d11eff698f4ef0ed8387f078",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-125": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 77,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/125/125.avi",
+    "sha256": "0003569d96490c36740383c3f15185693c827988197c9853f70017c80f8526c5",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-129": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 82,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/129/129.avi",
+    "sha256": "f9e0bd2717e5cab5dff76871676b9179f0c6055c3aa75be52afdd85f60015e9f",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-13": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 45,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/13/13.avi",
+    "phonetic": "miao4",
+    "sha256": "8cc6941bc34d0bb7f261619e173df6fa608f5e2a706166d6b07d7625b579ff0b",
+    "source_rate": "30/1",
+    "word": "妙"
+  },
+  "mandarin-Fdx-130": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 67,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/130/130.avi",
+    "sha256": "cf425c2c8a65b9a92c4a76617447c87c5a497f136543ca1a64e58bf1b9df49e8",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-131": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 65,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/131/131.avi",
+    "sha256": "24a06ebf9cbca410b29de9e77dc3da4c0918da3ff7f91abbd9685bdbe1803350",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-135": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 82,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/135/135.avi",
+    "sha256": "df9f0b4c4daadbc6cc5221aa2bab4cb69c9dfa7af1dc839cc6654d2f9c44e941",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-136": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 75,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/136/136.avi",
+    "sha256": "408efc2921c477dd25dd80c5b19c7c626df9d25cf301fc658cd073f608e7bcdb",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-137": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 67,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/137/137.avi",
+    "sha256": "5cb57d28458bdf023e54ac350ffbf5850680175d0ead80292855ea5a1d56fa54",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-139": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 76,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/139/139.avi",
+    "sha256": "3a3fd206331e99cf866bccd0012629bb94548e45bd54f4c1fdd302635962abbd",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-140": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 83,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/140/140.avi",
+    "sha256": "a05a06125336ef7270cf773fb04091d8a88f9c203684f0e600afa5c48f0909ca",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-141": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 74,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/141/141.avi",
+    "sha256": "4666281304573b032e5976b1bc12865096c2008e2dab3307e540151b849c15d5",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-142": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 66,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/142/142.avi",
+    "sha256": "ad5c66a811f5a59f6cd518023629b9d37bb824a784649ba62c0c7d5526820949",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-143": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 79,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/143/143.avi",
+    "sha256": "384d47afce38c48fcd0e6dac25b70c9b6ed4cadbe313fb13dfc25d2030ca81da",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-144": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 91,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/144/144.avi",
+    "sha256": "44c7d21214e914fb25501b4582380920d2f7f5910596c0de00171f4f5d47a5e1",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-149": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 71,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/149/149.avi",
+    "sha256": "9980f302e45327f30fb3709c3ec7d73c4bf8786315a3627b866e8e3f10c42908",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fdx-15": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 53,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/15/15.avi",
+    "phonetic": "mou2",
+    "sha256": "212a8c73938e0cdf2997b2318c948918e1f2be98b5ae4543f012a83bcaedeaf7",
+    "source_rate": "30/1",
+    "word": "谋"
+  },
+  "mandarin-Fdx-18": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 65,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/18/18.avi",
+    "phonetic": "meng1",
+    "sha256": "1f664ded24c34ea3aae84b9cd5d9e31b28e852b512c0355fca0091d78b3c3415",
+    "source_rate": "30/1",
+    "word": "蒙"
+  },
+  "mandarin-Fdx-19": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 39,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/19/19.avi",
+    "phonetic": "men2",
+    "sha256": "f0790537945385f8d137aafcd02177d014c80645927dc639a2267a95468186b4",
+    "source_rate": "30/1",
+    "word": "门"
+  },
+  "mandarin-Fdx-21": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 46,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/21/21.avi",
+    "phonetic": "mie4",
+    "sha256": "9e42b83c0ef4446c573078ae7714bddaeca16a12d1735af21d114b7ea27be167",
+    "source_rate": "30/1",
+    "word": "灭"
+  },
+  "mandarin-Fdx-24": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 46,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/24/24.avi",
+    "phonetic": "mu4",
+    "sha256": "29ba70d58f188292a24310dd4b55fe49dbdf5281c004c5d64cf2eb8fab77f731",
+    "source_rate": "30/1",
+    "word": "木"
+  },
+  "mandarin-Fdx-25": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 45,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/25/25.avi",
+    "phonetic": "mi1",
+    "sha256": "addf76a705bae6ed03400f7de58cdde4fc4f243e1ebbbebcbf6a5e828f6b6055",
+    "source_rate": "30/1",
+    "word": "眯"
+  },
+  "mandarin-Fdx-34": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 32,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/34/34.avi",
+    "phonetic": "nong2",
+    "sha256": "7085b96cb447bb7948a06e670607b8525030dc9d7fab81b824b2abaed09cb224",
+    "source_rate": "30/1",
+    "word": "农"
+  },
+  "mandarin-Fdx-38": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 36,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/38/38.avi",
+    "phonetic": "neng2",
+    "sha256": "4c8e4f7a448edaba2dc268627550bd859edecece11adaa09716caa8324872779",
+    "source_rate": "30/1",
+    "word": "能"
+  },
+  "mandarin-Fdx-43": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 41,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/43/43.avi",
+    "phonetic": "liu3",
+    "sha256": "4696b1505ef4907f96d46129cd9652436d0b52a3231abfd2aa6818b34dc60034",
+    "source_rate": "30/1",
+    "word": "柳"
+  },
+  "mandarin-Fdx-47": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 41,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/47/47.avi",
+    "phonetic": "li3",
+    "sha256": "229ec5b99302743149745488f6b960dbb68910aee32770b514aeb198222c8f15",
+    "source_rate": "30/1",
+    "word": "李"
+  },
+  "mandarin-Fdx-52": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 35,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/52/52.avi",
+    "phonetic": "rao4",
+    "sha256": "3a4f08a55ea1cb2d673f07676d0c68dff3d045fabde639d3fcbdeb3c7a15aef7",
+    "source_rate": "30/1",
+    "word": "绕"
+  },
+  "mandarin-Fdx-55": {
+    "crop": [
+      668,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 42,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/55/55.avi",
+    "phonetic": "rou4",
+    "sha256": "78ee7db43e6112655297ae5a75756f0c821dc8d54cc7ef91bc4a279d9443828f",
+    "source_rate": "30/1",
+    "word": "肉"
+  },
+  "mandarin-Fdx-56": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 50,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/56/56.avi",
+    "phonetic": "reng1",
+    "sha256": "ad744db33fe75a0a5283d01e1e61fd79c31e9ee8f916d0f64cd1f8820d372f6e",
+    "source_rate": "30/1",
+    "word": "扔"
+  },
+  "mandarin-Fdx-59": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 38,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/59/59.avi",
+    "phonetic": "re4",
+    "sha256": "b9993643ee60b25636c003489aa321f82a1bd1affe5a36ffd261051ec1a501ac",
+    "source_rate": "30/1",
+    "word": "热"
+  },
+  "mandarin-Fdx-71": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 44,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/71/71.avi",
+    "phonetic": "yin2",
+    "sha256": "e9b87214f55a756a9e32b46f4c264bb4610093865f368cd15473268a8b9146fc",
+    "source_rate": "30/1",
+    "word": "银"
+  },
+  "mandarin-Fdx-96": {
+    "crop": [
+      778,
+      612,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 37,
+    "mode": "lip",
+    "path": "17424107/clips/Fdx/normal/96/96.avi",
+    "phonetic": "yun1",
+    "sha256": "9798213f9aa4dbb4b09a3b83d7d5aeb1ba46683fbe200b6db3d69c3a9ebf2314",
+    "source_rate": "30/1",
+    "word": "晕"
+  },
+  "mandarin-Fhy-1": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "1",
+    "fps": 30,
+    "frames": 46,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/1/1.avi",
+    "sha256": "65ac93fd54bf5f8f85a00efeb5b693a7716be04697410870b627ba3300a7b0cf",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-10": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 34,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/10/10.avi",
+    "phonetic": "mao1",
+    "sha256": "6d16b0a38e5f415678cfc296d5343bd9c76a675d6fe4a57d9ea6ff664d2c5841",
+    "source_rate": "30/1",
+    "word": "猫"
+  },
+  "mandarin-Fhy-106": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 64,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/106/106.avi",
+    "sha256": "2c68676fbc5f1fea6ed6e0c45c2e9bb4bf145a00aad412129de9813bca778158",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-109": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 65,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/109/109.avi",
+    "sha256": "ec57494789e98aa1945dafaa319263b4c1734c69dcecc8e0d0ebf479add18b4b",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-112": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 72,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/112/112.avi",
+    "sha256": "87f4237039cc97d9aa664d8aeec548048d99841f7a3ffc5f460c30547d6678f4",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-113": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 67,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/113/113.avi",
+    "sha256": "fb0a080d0f0015487f546153fb19f14000c2830117934705211028d6d55324c3",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-114": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 66,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/114/114.avi",
+    "sha256": "3c09a314350f33887b13261cb2d10fb1d33f4d2444f826dc8d6706a625148425",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-115": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 70,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/115/115.avi",
+    "sha256": "6801570b242270acad70c91c3be17847797066d4b3d47b5a9f8703a3b2be283b",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-126": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 67,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/126/126.avi",
+    "sha256": "403be9742b47f1bc6736e97f00b195aa4a3b49d3a03f25e0186aa5740eb07df8",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-128": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 71,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/128/128.avi",
+    "sha256": "7796f823752714868a3febec3db01ab0f19ffcd5d43493ac4d4dc4ad133f87b2",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-13": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 47,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/13/13.avi",
+    "phonetic": "miao4",
+    "sha256": "34cce37c122b4ac5bf21c549c82dbbfdfa6ffd4ceb7807ff6f8e64f4edd11da4",
+    "source_rate": "30/1",
+    "word": "妙"
+  },
+  "mandarin-Fhy-15": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 34,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/15/15.avi",
+    "phonetic": "mou2",
+    "sha256": "c78f0c8df795edee4168ede0f72c45d11b42fd002b29ab659526f35d202a720b",
+    "source_rate": "30/1",
+    "word": "谋"
+  },
+  "mandarin-Fhy-18": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 30,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/18/18.avi",
+    "phonetic": "meng1",
+    "sha256": "f69f0c34c1927760c099b0a65d427280f37cd6e479035ccd5a627dd4e2d049e5",
+    "source_rate": "30/1",
+    "word": "蒙"
+  },
+  "mandarin-Fhy-19": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 35,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/19/19.avi",
+    "phonetic": "men2",
+    "sha256": "51781938d9efbafa95de8b1c967e5083489e682860efb9f3b1a48e9377aecead",
+    "source_rate": "30/1",
+    "word": "门"
+  },
+  "mandarin-Fhy-21": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 33,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/21/21.avi",
+    "phonetic": "mie4",
+    "sha256": "bc1c4704bbfb4742b69df8950ed50d8b199b0b19923404c928206e428b113b0c",
+    "source_rate": "30/1",
+    "word": "灭"
+  },
+  "mandarin-Fhy-25": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 37,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/25/25.avi",
+    "phonetic": "mi1",
+    "sha256": "8d40e449c6e3e4e937155f4e15ba417ace86d73406c3553a133ae43ac2f2701a",
+    "source_rate": "30/1",
+    "word": "眯"
+  },
+  "mandarin-Fhy-31": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 41,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/31/31.avi",
+    "phonetic": "niao3",
+    "sha256": "faf720c8ac9b37c154c80a952dc8944784b687f4d0312fe6d90a241d64b20745",
+    "source_rate": "30/1",
+    "word": "鸟"
+  },
+  "mandarin-Fhy-34": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 45,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/34/34.avi",
+    "phonetic": "nong2",
+    "sha256": "ff8e825387157d36261aa52a6742d67fa1be628edf67b6e1a58e297d8adc761f",
+    "source_rate": "30/1",
+    "word": "农"
+  },
+  "mandarin-Fhy-38": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 46,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/38/38.avi",
+    "phonetic": "neng2",
+    "sha256": "6614d51a14f4da7a135f8cd1f294c69b63ffe4a8b14c9b09699f61d713df36ea",
+    "source_rate": "30/1",
+    "word": "能"
+  },
+  "mandarin-Fhy-43": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 56,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/43/43.avi",
+    "phonetic": "liu3",
+    "sha256": "2b5855a22058f0c58e7a80102c0169de237b411c1ac74687729806356b5c34d6",
+    "source_rate": "30/1",
+    "word": "柳"
+  },
+  "mandarin-Fhy-47": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 48,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/47/47.avi",
+    "phonetic": "li3",
+    "sha256": "54b125622eb533756826a11be5e7d7d6daae3f89d82130d79d237fc7e8c615ee",
+    "source_rate": "30/1",
+    "word": "李"
+  },
+  "mandarin-Fhy-5": {
+    "crop": [
+      702,
+      624,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "5",
+    "fps": 30,
+    "frames": 36,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/5/5.avi",
+    "sha256": "6cc5f59d0df18a2a0ee80165cbaae303062b43658fc5ebc046a21666049c3aa3",
+    "source_rate": "30/1"
+  },
+  "mandarin-Fhy-52": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 44,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/52/52.avi",
+    "phonetic": "rao4",
+    "sha256": "78641b7e44c92552e62d9fb9b9161caaf855dce95068d973889c7aa5b0e5d093",
+    "source_rate": "30/1",
+    "word": "绕"
+  },
+  "mandarin-Fhy-55": {
+    "crop": [
+      702,
+      718,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 37,
+    "mode": "lip",
+    "path": "17424107/clips/Fhy/normal/55/55.avi",
+    "phonetic": "rou4",
+    "sha256": "5a07aa405ccf526d2f5241838552d1d3e5ea4d11ae4f6e0eb11b00e3f1d7832e",
+    "source_rate": "30/1",
+    "word": "肉"
+  },
+  "mandarin-Mccy-101": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 32,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/101/101.avi",
+    "phonetic": "lv2",
+    "sha256": "ca1b4da200cc98f6bb808eac699364cad4f1ce22285dc94b648605b2b307bf23",
+    "source_rate": "30/1",
+    "word": "驴"
+  },
+  "mandarin-Mccy-120": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 61,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/120/120.avi",
+    "sha256": "384ee25ea5890e33d8274ce9c1fe54d0bb5fb6c1fb38c42fe7a6c3af83f4f885",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-124": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 66,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/124/124.avi",
+    "sha256": "7e1c6b10c01f089b6b897762e5b53c0f7f58ed3fe54bb0bb7f5c4abfe4deba0c",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-125": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 72,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/125/125.avi",
+    "sha256": "c20201aef40a309f3f43488c0f2e616ea567e0bbf2bd706fbf59ee77ee98d4c5",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-129": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 63,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/129/129.avi",
+    "sha256": "eacab8b42ac2b0267b11cacc378189c58e99e1efa9ad8932d470a26768827555",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-13": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 28,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/13/13.avi",
+    "phonetic": "miao4",
+    "sha256": "6dcb642640461158756280d6958a6804b30d398b43348a72fe55603663a30757",
+    "source_rate": "30/1",
+    "word": "妙"
+  },
+  "mandarin-Mccy-130": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 74,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/130/130.avi",
+    "sha256": "328502badad097a70ace21b0fb2a2821ceee8ed06b6302d33128d2faec367717",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-131": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 62,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/131/131.avi",
+    "sha256": "e613017af87781027d207e1c520211555d17d72525b1ae0db033d7f4e01aa7da",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-135": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 73,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/135/135.avi",
+    "sha256": "ca3c1ff484db5edcfc09cb66561afc879a571da9073b45be0471c7c9d44b1b86",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-136": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 68,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/136/136.avi",
+    "sha256": "98014d36e9325272b6a0291a109ea91962616823441309210919a661730cb224",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-137": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 72,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/137/137.avi",
+    "sha256": "96664e2a10a2100238ed19ae8f67f97b1cdddb76498d0d2211481b11f836475d",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-139": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 79,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/139/139.avi",
+    "sha256": "6bd74e5083a5d27a387efeb14c0a891b5e1546b5fa24af52f16eb2924ea90e39",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-14": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 39,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/14/14.avi",
+    "phonetic": "mo1",
+    "sha256": "b6ad549685d63bf8d3cd3c9cec2f5fa531e556bdac3fa2e428d0d81d490afcd7",
+    "source_rate": "30/1",
+    "word": "摸"
+  },
+  "mandarin-Mccy-140": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 71,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/140/140.avi",
+    "sha256": "9ade97d552aaec46384464141b8eb69582d36490175e31616e763e96c9ad5fa3",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-141": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 66,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/141/141.avi",
+    "sha256": "11321dd828cc9dbf8ee2b1433f61db4167c1efa328287e8a28518bd3188f9fa8",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-142": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 76,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/142/142.avi",
+    "sha256": "0706336e1687ad4cfe78b25689c5428f677f195bde046dfe706dd7270d0ecd36",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-143": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 64,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/143/143.avi",
+    "sha256": "22d5233071253bf699afa145c8dcec7ed4eb17a32b69d74896ce9b14c2b4b5ba",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-144": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 72,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/144/144.avi",
+    "sha256": "6193181e8b46705c3d2fccb9eb07fcadf52e36ee7ba3da5d7c15f30ac8bdd656",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-149": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 72,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/149/149.avi",
+    "sha256": "c677092888df5c945261933c92b3b582c6a97ce8b28918bf2bc60741ad52f50a",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-15": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 32,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/15/15.avi",
+    "phonetic": "mou2",
+    "sha256": "dc79d9b92a0f5959569aa199461b67bf67740751b4bd14bac1915d3ddf036cd3",
+    "source_rate": "30/1",
+    "word": "谋"
+  },
+  "mandarin-Mccy-18": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 36,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/18/18.avi",
+    "phonetic": "meng1",
+    "sha256": "31803b8f66af64a8693c05615ef0e59d345488ea55d5786c65620b07b1574aee",
+    "source_rate": "30/1",
+    "word": "蒙"
+  },
+  "mandarin-Mccy-19": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 30,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/19/19.avi",
+    "phonetic": "men2",
+    "sha256": "b6b0133926ea9d38bb9c2288a67c817063a8c6fbec5c5274a143bec3214be461",
+    "source_rate": "30/1",
+    "word": "门"
+  },
+  "mandarin-Mccy-2": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "2",
+    "fps": 30,
+    "frames": 28,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/2/2.avi",
+    "sha256": "3661aa5300a9618b08caa634b04b85ee8fbddf93ad73320e842932b60a5b13da",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-20": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 30,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/20/20.avi",
+    "phonetic": "mei3",
+    "sha256": "c3cd42aa1c40b4035d6829b64cf743bfd0e951cc7146b5932beec5776603efff",
+    "source_rate": "30/1",
+    "word": "美"
+  },
+  "mandarin-Mccy-21": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 35,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/21/21.avi",
+    "phonetic": "mie4",
+    "sha256": "84b174cce53d73cb0ff0137a572854c454584bb1e2750ad9204616dde846a1d8",
+    "source_rate": "30/1",
+    "word": "灭"
+  },
+  "mandarin-Mccy-25": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 38,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/25/25.avi",
+    "phonetic": "mi1",
+    "sha256": "7370d519e5588b05ccc561374ccfff95a0e8029241ac0f7c196ceb5568bce216",
+    "source_rate": "30/1",
+    "word": "眯"
+  },
+  "mandarin-Mccy-34": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 46,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/34/34.avi",
+    "phonetic": "nong2",
+    "sha256": "d516341e6547a6d696d504d9a375d81f836f0be6d118236a9116c4c65e0a91fa",
+    "source_rate": "30/1",
+    "word": "农"
+  },
+  "mandarin-Mccy-38": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 32,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/38/38.avi",
+    "phonetic": "neng2",
+    "sha256": "6cfd7ec32e5b77a2354e07ca3cd9c66928ecfbaa388d45b4d1bfa7ba655ee70d",
+    "source_rate": "30/1",
+    "word": "能"
+  },
+  "mandarin-Mccy-4": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "4",
+    "fps": 30,
+    "frames": 43,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/4/4.avi",
+    "sha256": "0a74c02c7bf387e30a5edbdc31f9b2024df9208ffc9bd8ad969ed65038fef215",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-43": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 34,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/43/43.avi",
+    "phonetic": "liu3",
+    "sha256": "7f57cc277b9daf62617e4d5640099cb3a1f14b0622b2f2568236c46a92423758",
+    "source_rate": "30/1",
+    "word": "柳"
+  },
+  "mandarin-Mccy-44": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 30,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/44/44.avi",
+    "phonetic": "luan4",
+    "sha256": "3d391bc3aa1740e4c9f2486825f23ad4e335d1508bdcd6c3db212355540d0a20",
+    "source_rate": "30/1",
+    "word": "乱"
+  },
+  "mandarin-Mccy-47": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 29,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/47/47.avi",
+    "phonetic": "li3",
+    "sha256": "e6182641e006128a5a3fc34be401d72fd765e973a1b4ca2d07d147e2f29127b1",
+    "source_rate": "30/1",
+    "word": "李"
+  },
+  "mandarin-Mccy-52": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 33,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/52/52.avi",
+    "phonetic": "rao4",
+    "sha256": "b6c3e5728d2637f7c15daabbe0f7c4dd2f5466005bb278039756d8354f9c5360",
+    "source_rate": "30/1",
+    "word": "绕"
+  },
+  "mandarin-Mccy-55": {
+    "crop": [
+      756,
+      546,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 32,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/55/55.avi",
+    "phonetic": "rou4",
+    "sha256": "9161f215e8377fa6d5665b06cbf4bd15c5b36a63bf48b4b66a0ad0c9e9732af7",
+    "source_rate": "30/1",
+    "word": "肉"
+  },
+  "mandarin-Mccy-6": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "6",
+    "fps": 30,
+    "frames": 48,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/6/6.avi",
+    "sha256": "609e9f1d1ad8baa6412255da1ff10e2508f2fb42b9bcb17fabf9a4282fe4c10f",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-7": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "7",
+    "fps": 30,
+    "frames": 39,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/7/7.avi",
+    "sha256": "ac7206eafdb5e59338781de281b5587c0b18def03907b472aa13adc2e5efbeb7",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-79": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 35,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/79/79.avi",
+    "phonetic": "e2",
+    "sha256": "68df6e45cb09f294eb32059c7ed5e42ce95198ccf343de9cae1d43680d42ee22",
+    "source_rate": "30/1",
+    "word": "鹅"
+  },
+  "mandarin-Mccy-8": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "8",
+    "fps": 30,
+    "frames": 36,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/8/8.avi",
+    "sha256": "98ebe3553491a34930174765bc462600756a21274c4eed7d6b1d68dec2e7f6d1",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-9": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "digit": "9",
+    "fps": 30,
+    "frames": 43,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/9/9.avi",
+    "sha256": "fcd1b250e5f89f3bcdd7a9702583d46942c92a8dcc2e1175c29ec36d9d1f7668",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mccy-90": {
+    "crop": [
+      764,
+      548,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 32,
+    "mode": "lip",
+    "path": "17424107/clips/Mccy/normal/90/90.avi",
+    "phonetic": "wan2",
+    "sha256": "01c64da03b8d056b3724f0f2b1c5f16ec98c924086ffb64ac0c13ada27e6a0c0",
+    "source_rate": "30/1",
+    "word": "玩"
+  },
+  "mandarin-Mdyf-106": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 87,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/106/106.avi",
+    "sha256": "3a5266ef77bc21584fc4816b32ef44c814016ec8339cd23a91bb3ac9dc5035a5",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-109": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 76,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/109/109.avi",
+    "sha256": "5147c165e4973cff6b219dc85bddac0ab976e44203e83ec7354ac2db176e2179",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-112": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 77,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/112/112.avi",
+    "sha256": "8f5dbb34ca5982a006f8da7154eac4c3a997bf12bb40c2eb26fbb1b86e331f60",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-113": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 77,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/113/113.avi",
+    "sha256": "1bd141a69681bb83c6bc2ed59674d1371b6d61ae17552e4d9f870568275e47c0",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-114": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 83,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/114/114.avi",
+    "sha256": "caf3255ee5ac50528e2153f281c7b0e9ad18dee62da7049c2768fa24a3b59507",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-115": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 76,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/115/115.avi",
+    "sha256": "834c6fe238a49d601b49cd2ca29713b0a8e1970494db5f809eaf0c96caae552b",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-12": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 64,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/12/12.avi",
+    "phonetic": "man3",
+    "sha256": "51e9eadac0cac6a93a7536261140b1529fbd860ec1c14a8a523c14610a42ffda",
+    "source_rate": "30/1",
+    "word": "满"
+  },
+  "mandarin-Mdyf-126": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 73,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/126/126.avi",
+    "sha256": "e01622c9f3c8630741ebc775814a0195214dc69f2e0e4879b9c3aeba6e34d848",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-128": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 81,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/128/128.avi",
+    "sha256": "2eaf7e187517fe9f1e409eb9e4449684b5fbe23249423cc4035201c32d7ea544",
+    "source_rate": "30/1"
+  },
+  "mandarin-Mdyf-13": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 55,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/13/13.avi",
+    "phonetic": "miao4",
+    "sha256": "9ca63eaf9daabe5fa4b77f2cd796138ab3a46478cafe411c2ca9cbd511e44d76",
+    "source_rate": "30/1",
+    "word": "妙"
+  },
+  "mandarin-Mdyf-15": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 55,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/15/15.avi",
+    "phonetic": "mou2",
+    "sha256": "5f7b7f9cf93d0c13aab6e2d35bd597b824241d7f994e4df8d28a35a694e8fc42",
+    "source_rate": "30/1",
+    "word": "谋"
+  },
+  "mandarin-Mdyf-18": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 63,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/18/18.avi",
+    "phonetic": "meng1",
+    "sha256": "1dee1a040158425c29df740b88d3f062f446791a94639abd5505ccd85dd0d615",
+    "source_rate": "30/1",
+    "word": "蒙"
+  },
+  "mandarin-Mdyf-19": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 59,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/19/19.avi",
+    "phonetic": "men2",
+    "sha256": "2fc0e14b8184b1806129935ad0143e2ab61303e687299eb38d9429ba4aa0564c",
+    "source_rate": "30/1",
+    "word": "门"
+  },
+  "mandarin-Mdyf-21": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 61,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/21/21.avi",
+    "phonetic": "mie4",
+    "sha256": "d66b892e1cce2c61f0bf9e61287fffaafb133d0fe33b73978355d6c9f812365b",
+    "source_rate": "30/1",
+    "word": "灭"
+  },
+  "mandarin-Mdyf-25": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 58,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/25/25.avi",
+    "phonetic": "mi1",
+    "sha256": "de2d3ea5dd7e7cf6c175fab45a3a2203ec6b1548b19f81e6f387a75c10f0b84d",
+    "source_rate": "30/1",
+    "word": "眯"
+  },
+  "mandarin-Mdyf-34": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 51,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/34/34.avi",
+    "phonetic": "nong2",
+    "sha256": "74370ad98e338d7b3a26c02916aaee4257662c3dffb7bbc30df65af37e7e9449",
+    "source_rate": "30/1",
+    "word": "农"
+  },
+  "mandarin-Mdyf-38": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 52,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/38/38.avi",
+    "phonetic": "neng2",
+    "sha256": "1e9850c685fd914b65c5686bce39820e2e97c23ae129c88ff467289b68530d1d",
+    "source_rate": "30/1",
+    "word": "能"
+  },
+  "mandarin-Mdyf-43": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 47,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/43/43.avi",
+    "phonetic": "liu3",
+    "sha256": "1cbcba9010066ec1f8d09f236abdddf2f132f850606a3ba8147ec39098ba5694",
+    "source_rate": "30/1",
+    "word": "柳"
+  },
+  "mandarin-Mdyf-47": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 53,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/47/47.avi",
+    "phonetic": "li3",
+    "sha256": "28732fe76aa2adc178676ebdc65d4918e618c2592106f6e8bc1fc931c84e4502",
+    "source_rate": "30/1",
+    "word": "李"
+  },
+  "mandarin-Mdyf-52": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 52,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/52/52.avi",
+    "phonetic": "rao4",
+    "sha256": "6165094bf3f83d47c32184b124406983744e270d65951f965da62c653012e346",
+    "source_rate": "30/1",
+    "word": "绕"
+  },
+  "mandarin-Mdyf-55": {
+    "crop": [
+      710,
+      652,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 47,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/55/55.avi",
+    "phonetic": "rou4",
+    "sha256": "387e38e2b81b0540362660a2386235600264d2cd3fd108dbfc938285c2e17885",
+    "source_rate": "30/1",
+    "word": "肉"
+  },
+  "mandarin-Mdyf-65": {
+    "crop": [
+      736,
+      608,
+      480,
+      320
+    ],
+    "dataset": "mandarin",
+    "fps": 30,
+    "frames": 52,
+    "mode": "lip",
+    "path": "17424107/clips/Mdyf/normal/65/65.avi",
+    "phonetic": "ruan3",
+    "sha256": "5d33f7d253e8ee996974b92207bba955b5b7037000cbfb30d0ed7c9fcb086dfa",
+    "source_rate": "30/1",
+    "word": "软"
+  },
+  "tsl-657689": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 65,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657689&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657689.mp4",
+    "sha256": "559548585a0bb8d1bd08570b4017c188b06322c2ec2de4e1454a49a6839785ff",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--台北"
+  },
+  "tsl-657831": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 67,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657831&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657831.mp4",
+    "sha256": "c524b4823d3e167d3729228992c3ad9501747ee3c7e93cf9d780d30d8bada6ae",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--離開；驅趕"
+  },
+  "tsl-657833": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 89,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657833&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657833.mp4",
+    "sha256": "e8e466b97c416504a4d65f72540b771be34fb170d103f67e4a2e54eae6844a82",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--兩年"
+  },
+  "tsl-657834": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 59,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657834&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657834.mp4",
+    "sha256": "edba75cf483baec95815d9ce291205eea62e4edd15ce1969333add3ee5817fc5",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--宣布"
+  },
+  "tsl-657837": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 69,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657837&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657837.mp4",
+    "sha256": "0f98ae849ba7008abba851950e64383be5971b7fadda2555583d4e2d422dc801",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--台南"
+  },
+  "tsl-657840": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 80,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657840&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657840.mp4",
+    "sha256": "9c8d6e8d2722d6bde89369a9eb6fa97efbf833304feb2ecdab279347710ac6bb",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--跑"
+  },
+  "tsl-657841": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 77,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657841&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657841.mp4",
+    "sha256": "1c68ca36961f194ff5c11504642ae7ecadc19ee7f8d35caba63202267b94fed2",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--十"
+  },
+  "tsl-657919": {
+    "dataset": "tsl",
+    "digit": "6",
+    "fps": 30,
+    "frames": 74,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657919&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657919.mp4",
+    "sha256": "a2e33c51129bff1d478c6f9ba94660ae20e1dffeb6954e02e3c6723f6482bc6d",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--六；6"
+  },
+  "tsl-657956": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 84,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657956&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657956.mp4",
+    "sha256": "04ed75c581d7525329c38737fa436fa99b14a788ae6cc2d47dd544c1a7e9d64b",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--大學"
+  },
+  "tsl-657957": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 103,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657957&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657957.mp4",
+    "sha256": "f72297ff1e3a42be15f11ec630550a4a418d68566124ece03d9b866934e95d27",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--博士；博"
+  },
+  "tsl-657959": {
+    "dataset": "tsl",
+    "digit": "5",
+    "fps": 30,
+    "frames": 91,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=657959&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/657959.mp4",
+    "sha256": "a3b27a9eea8b019fe665ae7c715fdb1f979333fc636919052b02c3747a3bec80",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--五；5"
+  },
+  "tsl-658004": {
+    "dataset": "tsl",
+    "digit": "8",
+    "fps": 30,
+    "frames": 79,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658004&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658004.mp4",
+    "sha256": "38e45bfbe63747f66ea605ae3dd9b586658f3a9548c2af3235734539b62ae0fe",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--八；8"
+  },
+  "tsl-658013": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 62,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658013&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658013.mp4",
+    "sha256": "0c53d33f48b763c8bd27b2b12ad4b4809aff654d9000cd53534036874c565ab8",
+    "source_rate": "1860000/62051",
+    "title": "臺灣手語詞彙--介紹"
+  },
+  "tsl-658042": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 79,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658042&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658042.mp4",
+    "sha256": "c54d4225e8093f784ab12c5064f2a4770fee9207f73ea4b5cf8e73dbd379a2a3",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--喝"
+  },
+  "tsl-658053": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 61,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658053&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658053.mp4",
+    "sha256": "a40b51bd003e6873fd90a2e41cd73f8a6da8b43205106ebcf7b1c65cb06f691e",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--看"
+  },
+  "tsl-658057": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 76,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658057&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658057.mp4",
+    "sha256": "9510f01778c7ba0fa77df7f4dd82d90fef95204a2ae336368de2d82cc379ec11",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--以後；未來；將來"
+  },
+  "tsl-658066": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 62,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658066&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658066.mp4",
+    "sha256": "8a17a1ccbb33c554b32a5a7c123962852d8d5259a6887bd7585a26cae6388a95",
+    "source_rate": "1860000/62051",
+    "title": "臺灣手語詞彙--你"
+  },
+  "tsl-658068": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 75,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658068&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658068.mp4",
+    "sha256": "00638a1fafa97365011b422fc89956b2db41fd3db2dd394b17d7317e302e9237",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--來"
+  },
+  "tsl-658069": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 61,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658069&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658069.mp4",
+    "sha256": "6a9e89639008e8b0928e918087450582e4ef38181972af2e664045e01899c179",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--拍手"
+  },
+  "tsl-658070": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 74,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658070&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658070.mp4",
+    "sha256": "dc178bd6b4ff49b4a39080534c9ecb9f6f8f5eeee27907c8e8ae1d125363919e",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--打電話"
+  },
+  "tsl-658071": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 67,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658071&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658071.mp4",
+    "sha256": "1746ae62acb7a0e6528ba09282b4b773ca083c22680afd38e8dd4e5b16bcfcce",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--等等；稍後；等一下"
+  },
+  "tsl-658073": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 81,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658073&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658073.mp4",
+    "sha256": "62ef108aa297d26f69d6b1e9bf1ae02ee51e9f780e0de3325609d8060516edf7",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--快樂；開心；高興"
+  },
+  "tsl-658075": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 73,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658075&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658075.mp4",
+    "sha256": "afb379b15ece2d664c1a4569d669870e9f6e26c4f9c73dbd14f1a353b6df9cbe",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--想；思考"
+  },
+  "tsl-658079": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 77,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658079&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658079.mp4",
+    "sha256": "59b6fd84ef415cb1741539df565b3f9ae817dde5e30bcbaffcc60eb284e37397",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--以前；曾經；過去"
+  },
+  "tsl-658080": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 76,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658080&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658080.mp4",
+    "sha256": "ea0a772e28f8da74542d77ac426dba355cf78ce7e5ee410d822c36f62c8562af",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--二十；廿；20"
+  },
+  "tsl-658081": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 79,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658081&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658081.mp4",
+    "sha256": "7e72bb4cf1c557d12ed6c20c92fe1a379ee7df4b6b2ac8dc86e60a3afef15546",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--朋友"
+  },
+  "tsl-658082": {
+    "dataset": "tsl",
+    "digit": "7",
+    "fps": 30,
+    "frames": 91,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658082&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658082.mp4",
+    "sha256": "37eed5522527aa09541c0c09c89bcfc11238a0909b5069021db5d96e5816d575",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--七；7"
+  },
+  "tsl-658083": {
+    "dataset": "tsl",
+    "digit": "9",
+    "fps": 30,
+    "frames": 73,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658083&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658083.mp4",
+    "sha256": "4467937ff4782f6a461f095f0c234decf020ce5cccde1607c9c47e1d5781d7f4",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--九；9"
+  },
+  "tsl-658085": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 83,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658085&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658085.mp4",
+    "sha256": "a93833c35479d6a1ff545d0682c1a6fc40a988a51e4b4b7f1609ecdfb321a0dd",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--七十；70"
+  },
+  "tsl-658086": {
+    "dataset": "tsl",
+    "digit": "4",
+    "fps": 30,
+    "frames": 92,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658086&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658086.mp4",
+    "sha256": "b7fef4ec9680e88b183daa0676ca9283a410959bb26500fd4fdd03d96ee8a1b0",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--四；4"
+  },
+  "tsl-658087": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 77,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658087&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658087.mp4",
+    "sha256": "bb4af1e8c25b929b15277eedbabbe0d57d1ede84963557bb3f7d9e1b2f2aa709",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--八十；80"
+  },
+  "tsl-658089": {
+    "dataset": "tsl",
+    "digit": "1",
+    "fps": 30,
+    "frames": 61,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658089&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658089.mp4",
+    "sha256": "978c39c126e2df42bcbf0833a06d4d3d65cb7433b723c9fb89304b8083fe5fce",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--一；1"
+  },
+  "tsl-658090": {
+    "dataset": "tsl",
+    "digit": "2",
+    "fps": 30,
+    "frames": 62,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658090&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658090.mp4",
+    "sha256": "e6175dab6243669ed17133b18bb71d43ef3452c7a64671d953e59003c9b79fc5",
+    "source_rate": "1860000/62051",
+    "title": "臺灣手語詞彙--二；2"
+  },
+  "tsl-658092": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 59,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658092&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658092.mp4",
+    "sha256": "121085fcb91cf0fc44607395e33d5fdb57044009936f6961d387d4f87e83ad7d",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--自己"
+  },
+  "tsl-658094": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 88,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658094&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658094.mp4",
+    "sha256": "7e765ea02c58fd9a68cd027288862636883398258ce1ab3c37e40809c8e50c0e",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--生病"
+  },
+  "tsl-658097": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 69,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658097&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658097.mp4",
+    "sha256": "4b0ff5ee97c5bed209ecee3c2de079bd66b12f7aa2a91468f77ceb75cb570f0a",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--懂；知道；了解；認識"
+  },
+  "tsl-658098": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 73,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658098&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658098.mp4",
+    "sha256": "d6b82547a67e7683d5bf33e99f613c536c486875787a3ad573718b66ee29dbd1",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--聽"
+  },
+  "tsl-658106": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 70,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658106&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658106.mp4",
+    "sha256": "1a94038bca251b5cd113190a318ccd85ae9826252c0df75cd7a25dd490cbd5e5",
+    "source_rate": "700000/23353",
+    "title": "臺灣手語詞彙--我"
+  },
+  "tsl-658192": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 66,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658192&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658192.mp4",
+    "sha256": "2b5793a5d297b1d392eb38523a270ce8717a5cf94a2b3715df3583fc8067f2bc",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--三年"
+  },
+  "tsl-658193": {
+    "dataset": "tsl",
+    "fps": 30,
+    "frames": 82,
+    "link": "https://tcmb.culture.tw/zh-tw/detail?id=658193&indexCode=Culture_Media",
+    "mode": "sign",
+    "path": "tsl/658193.mp4",
+    "sha256": "2f7a056615f3bf3f5822701537eec8bd616c8953ddc1bd5c543d24355d412b2f",
+    "source_rate": "30000/1001",
+    "title": "臺灣手語詞彙--吃飯"
+  }
+}
