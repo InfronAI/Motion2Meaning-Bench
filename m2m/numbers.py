@@ -1,5 +1,6 @@
 """Separate, private continuous number study. No single-digit footage or splicing."""
 
+from .grade import KEYS, LANG
 import hashlib
 import json
 import random
@@ -16,26 +17,26 @@ PROFILE = "continuous-digits-v1"
 DIMENSIONS = ("order", "substitution")
 LENGTHS = (3, 4)
 SIZES = {"dev": 2, "test": 6}
-RULES = {"slots": ["号码"]}
-CHINESE = str.maketrans("0123456789", "零一二三四五六七八九")
+RULES = {"slots": [KEYS["number"]]}
+CHINESE = str.maketrans("0123456789", LANG["digits"])
 
 
 def instruction(mode):
     task = {
-        "lip": "观察普通话口型，读出说话人连续说出的号码。",
-        "write": "观察真人无墨迹书写时的笔杆和手部动作，读出连续书写的中文数字。",
-        "sign": "观察台湾手语（TSL），读出连续表达的号码。",
+        "lip": "Lip-read the continuous Mandarin number.",
+        "write": "Read the continuous Chinese number from the hand and pen motion in this inkless writing clip.",
+        "sign": "Read the continuous number in Taiwan Sign Language.",
     }[mode]
     return (
-        task + "按顺序保留每一位，包括开头的零及重复位。text 逐位写成连续中文数字。"
-        "facts 只填「号码」，值为阿拉伯数字串，不加空格或其他字符。",
-        '{"text":"三零","facts":{"号码":"30"}}',
+        task + " Preserve leading zeros and repeated digits. Write consecutive Chinese numerals in text. "
+        "Use only number in facts. Write Arabic digits in order without spaces or separators.",
+        "digit",
     )
 
 
 def _public():
     return {
-        item["facts"]["号码"]
+        item["facts"][KEYS["number"]]
         for pair in load(ROOT / "data/scenes/tasks-digits.jsonl")
         for item in pair["variants"]
     }
@@ -52,7 +53,7 @@ def validate_index(rows):
     """A missing whole pair or take must not quietly shrink a private denominator."""
     groups = {}
     for row in rows:
-        number = row["facts"].get("号码")
+        number = row["facts"].get(KEYS["number"])
         if (
             row.get("rules") != RULES
             or not isinstance(number, str)
@@ -110,10 +111,10 @@ def _items(pairs):
                     "side": side,
                     "split": split,
                     "dimension": dim,
-                    "target": "号码",
+                    "target": KEYS["number"],
                     "takes": 2,
                     "text": number.translate(CHINESE),
-                    "facts": {"号码": number},
+                    "facts": {KEYS["number"]: number},
                     "profile": PROFILE,
                     "rules": RULES,
                 }
@@ -127,16 +128,16 @@ def _cue_pages(items):
     """Create separate offline prompts without disclosing other roles or pair labels."""
     instructions = {
         "lip": (
-            "普通话口型",
-            "按平时读号码的方式逐位连读，正常发音，不夸张口型。画面保持正面，嘴部清晰可见。",
+            "Mandarin lip reading",
+            "Read the number continuously, digit by digit. Face the camera. Speak naturally with your mouth clearly visible.",
         ),
         "write": (
-            "真人无墨迹书写",
-            "用无墨笔在空白纸面从左到右连续写出下方汉字，拍到笔尖和手部。不要留下可见字迹。",
+            "Inkless handwriting",
+            "Write the characters below from left to right on blank paper with an inkless pen. Keep your hand and pen tip visible and leave no marks.",
         ),
         "sign": (
-            "台湾手语（TSL）",
-            "依照本次与台湾手语使用者确认的自然表达方式，连续打出整个号码。面部、双手和上身须完整入镜。",
+            "Taiwan Sign Language (TSL)",
+            "Sign the full number continuously as agreed with a Taiwan Sign Language user. Keep your face, hands and upper body in frame.",
         ),
     }
     template = Path(__file__).with_name("templates") / "cues.html"
@@ -145,7 +146,7 @@ def _cue_pages(items):
         if row.get("profile") != PROFILE:
             raise ValueError("Expected continuous number cues")
         cards[row["actor"]].append(
-            {"clip": row["clip"], "number": row["facts"]["号码"], "word": row["text"]}
+            {"clip": row["clip"], "number": row["facts"][KEYS["number"]], "word": row["text"]}
         )
     template_text = template.read_text(encoding="utf-8")
     for role, cues in cards.items():

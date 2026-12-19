@@ -35,12 +35,12 @@ class FollowUpTest(unittest.TestCase):
         def row(*cells):
             expected.append("| " + " | ".join(cells) + " |")
 
-        modes = {"lip": "口型", "sign": "手语"}
+        modes = {"lip": "Lip reading", "sign": "Sign language"}
         for study, scope, title in (
-            ("primary", "shared", "十类，共有 5 字"),
-            ("primary", "without_e", "十类，只在计分时去掉饿"),
-            ("drop_word", "shared", "九类，重训后共有 4 字"),
-            ("primary", "all", "十类，本路全部可用字"),
+            ("primary", "shared", "Ten classes, five shared characters"),
+            ("primary", "without_e", "Ten classes, exclude e4 at scoring only"),
+            ("drop_word", "shared", "Nine classes, four shared characters after retraining"),
+            ("primary", "all", "Ten classes, all available characters in this modality"),
         ):
             for mode, label in modes.items():
                 methods = single[study][mode][scope]["methods"]
@@ -51,21 +51,21 @@ class FollowUpTest(unittest.TestCase):
                     f"{fmt(a['prior']['both'])} → {fmt(b['prior']['both'])} / {b['prior']['n']}",
                     f"{fmt(a['both'])} → {fmt(b['both'])} / {b['n']}",
                     fmt(b["delta_pp"], True),
-                    " 至 ".join(fmt(v, True) for v in b["fit_range_pp"]),
+                    " to ".join(fmt(v, True) for v in b["fit_range_pp"]),
                 )
 
         names = {
-            "original": "原条件",
-            "balanced": "等量混合",
-            "duplicate": "双份原条件",
-            "combined": "完整混合",
-            "changed": "仅新条件",
+            "original": "Original",
+            "balanced": "Balanced mix",
+            "duplicate": "Original twice",
+            "combined": "Full mix",
+            "changed": "Changed only",
         }
         for mode, label in modes.items():
             for method, name in names.items():
                 r = single["primary"][mode]["shared"]["methods"][method]
                 row(
-                    label + name,
+                    label + " · " + name,
                     *(fmt(r[key]) for key in ("original", "changed", "both", "neither")),
                     " / ".join(fmt(r[key]) for key in ("kept", "gained", "lost")),
                 )

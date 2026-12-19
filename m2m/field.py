@@ -1,5 +1,6 @@
 """Local-only field kits and hash-bound review of continuous human recordings."""
 
+from .grade import KEYS
 import csv
 import hashlib
 import io
@@ -33,9 +34,9 @@ TEMPLATES = Path(__file__).with_name("templates")
 FORM = "m2m-field-1"
 EXTENSIONS = {".mp4", ".mov", ".webm"}
 GUIDES = {
-    "lip": ("普通话口型", "正对镜头，嘴部清晰可见，以平时的语速连续说完，不夸张口型。"),
-    "write": ("真人无墨迹书写", "用无墨笔在白纸上连续书写。纸面不留字迹，手部和笔杆保持在画面内。"),
-    "sign": ("手语", "按熟练使用者确认的自然表达方式完成。保持面部、双手和上身完整入镜。"),
+    "lip": ("Mandarin lip reading", "Face the camera with your mouth visible. Speak naturally in one take without exaggerating lip movements."),
+    "write": ("Inkless handwriting", "Write continuously on white paper with an inkless pen. Leave no marks. Keep your hand and the pen in frame. "),
+    "sign": ("Sign language", "Sign naturally as agreed with a fluent signer. Keep your face, hands and upper body in frame. "),
 }
 
 
@@ -82,11 +83,11 @@ def _page(name, data):
 def _directions(mode, number):
     title, guide = GUIDES[mode]
     if mode == "sign":
-        title = "台湾手语" if number else "自然中国手语"
+        title = "Taiwan Sign Language" if number else "Natural Chinese Sign Language"
     if mode == "write":
-        guide += "拍到笔尖和运动范围。" if number else "按方案遮挡笔尖和接触点。"
+        guide += "Show the pen tip and its entire range of motion." if number else "Cover the pen tip and contact point as instructed."
     if number:
-        guide += "从左到右逐位表达完整号码，保留首零和重复位。"
+        guide += " Give every digit in order from left to right, including leading zeros and repeats."
     return title, guide
 
 
@@ -128,7 +129,7 @@ def field_kit(plan, output, *, split="dev", pairs=PAIRS, verify=False):
             continue
         cue = {"clip": row["clip"], "text": row["text"]}
         if number:
-            cue["digits"] = row["facts"]["号码"]
+            cue["digits"] = row["facts"][KEYS["number"]]
         roles[row["actor"]].append(cue)
     pages, review_items, guide = {}, [], []
     for role, cues in sorted(roles.items()):

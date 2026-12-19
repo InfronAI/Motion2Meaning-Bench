@@ -3,7 +3,11 @@
 import json
 from collections import Counter
 
-from .grade import MAX_BYTES, SLOTS, canonical, characters, distance, score
+from .grade import KEYS, VOCAB, MAX_BYTES, SLOTS, canonical, characters, distance, score
+
+
+RIGHT = VOCAB["gestures"]["direction"]["right"]
+LEFT = VOCAB["gestures"]["direction"]["left"]
 
 
 class JSONObject(dict):
@@ -79,7 +83,7 @@ def analyze(row, trial):
         info["failure"] = "text"
     elif not isinstance(facts, dict):
         info["failure"] = "facts"
-    elif keys := sorted(facts.keys() - set(row.get("rules", {}).get("slots", SLOTS))):
+    elif keys := sorted(({KEYS[k] for k in facts} if facts.keys() <= KEYS.keys() else facts.keys()) - set(row.get("rules", {}).get("slots", SLOTS))):
         info["failure"] = "unknown_keys"
         info["unknown_keys"] = keys
     elif not trial["metrics"]["valid"]:
@@ -216,7 +220,7 @@ def target_pattern(rows, pair):
 
     def target(row, facts):
         norm = canonical(facts, row.get("rules"))
-        value = norm.get(field, "0" if field == "否定" else None)
+        value = norm.get(field, "0" if field == KEYS["negated"] else None)
         return aliases.get(value, value)
 
     reference = [target(r, r["facts"]) for r in rows]
@@ -290,7 +294,7 @@ def gesture_example(original, mirrored):
             or left_control(prompts[0]) != prompts[1]
         ):
             raise ValueError("Gesture control changed the task, image, model settings or prompt")
-        first, second = (t.get("facts", {}).get("方向") for t in (a, b))
+        first, second = (t.get("facts", {}).get(KEYS["direction"]) for t in (a, b))
         if not (a["metrics"]["valid"] and b["metrics"]["valid"]):
             change = "invalid"
         elif not first or not second:
@@ -298,14 +302,14 @@ def gesture_example(original, mirrored):
         elif first == second:
             change = "same"
         else:
-            change = {("右", "左"): "right_to_left", ("左", "右"): "left_to_right"}.get(
+            change = {(RIGHT, LEFT): "right_to_left", (LEFT, RIGHT): "left_to_right"}.get(
                 (first, second), "other"
             )
         counts[change] += 1
         rows.append(
             {
                 "name": a["name"],
-                "reference": a["reference"]["方向"],
+                "reference": a["reference"][KEYS["direction"]],
                 "original": first,
                 "mirrored": second,
                 "change": change,

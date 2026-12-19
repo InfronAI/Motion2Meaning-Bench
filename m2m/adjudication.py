@@ -13,19 +13,19 @@ from .report import digest_of
 
 FORM = "m2m-adjudication-1"
 REASONS = {
-    "readable": "复看后可辨",
-    "ambiguity": "动作差异难辨",
-    "variation": "语言变体或异译",
-    "visibility": "遮挡、取景或画面",
-    "performance": "录制偏离要求",
-    "reference": "提示或参考待核对",
-    "unclear": "需进一步判断",
+    "readable": "Readable on review",
+    "ambiguity": "Motion is ambiguous",
+    "variation": "Language variant or alternative translation",
+    "visibility": "Occlusion, framing or image quality",
+    "performance": "Recording deviates from instructions",
+    "reference": "Check prompt or reference",
+    "unclear": "Further review needed",
 }
 ACTIONS = {
-    "keep": "保留，记录本次分歧",
-    "repeat": "建议重拍并重新盲读",
-    "revise": "建议下一版修订题目或规则",
-    "consult": "请相应语言使用者复核",
+    "keep": "Keep and document the disagreement",
+    "repeat": "Record again and repeat blind reading",
+    "revise": "Revise the task or scoring rules in the next version",
+    "consult": "Ask a fluent user to review",
 }
 TEMPLATES = Path(__file__).with_name("templates")
 PAGE = "adjudicate.html"

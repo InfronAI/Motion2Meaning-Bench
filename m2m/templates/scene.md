@@ -1,17 +1,14 @@
-# 见意 · 无声视频理解
+# Motion2Meaning · Silent video understanding
 
 {task}
 
-只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。
+Use only this clip. Do not look up the dataset, labels, references or other examples.
+Return one UTF-8 JSON object with exactly two fields. Write the full transcription, translation or description in `text` (at most 512 characters). In `facts`, give one string value per required field (at most 64 characters each). Omit unstated information, reasoning, code fences and alternatives.
 
-格式示例（与本题视频无关）
+Use `/app/response-{example}.json` for an unrelated format example and any fixed vocabulary.
 
-```json
-{example}
-```
+All normalized facts must match. Extra, missing or incorrect facts receive zero credit. Transcription errors are measured separately where applicable.
 
-整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。
+## File delivery
 
-## 文件交付
-
-视频位于 `/app/input.mp4`。可用 Python、Pillow 和 FFmpeg 离线分析。将唯一答案写入 `/app/output/answer.json`，不超过 16 KiB。
+Analyze `/app/input.mp4` offline with Python, Pillow or FFmpeg. Write one answer to `/app/output/answer.json` (at most 16 KiB).

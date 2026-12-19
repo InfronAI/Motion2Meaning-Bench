@@ -1,164 +1,164 @@
 # Motion2Meaning WebUI
 
-这是评测与数据复核界面，包含题面、参考答案和模型提交。请在评测方机器上使用，避免将页面、试验目录、答案或题目索引提供给参评 Agent。
+Use the WebUI on the evaluation machine to inspect clips, questions, reference answers and model submissions. Keep the interface, experiment directories, answers and task index inaccessible to the agent under evaluation.
 
-## 等帧对照与新词复验
+## Frame-by-frame alignment and novel character verification
 
-[等帧对照](http://127.0.0.1:8765/#/data/matched)对应 `matched.html`。先选分集、任务、表达方式和模型，再换输入。正序与乱序预览来自已核验的 16 帧 RGB，拖动可对照采样位置与原片帧号。白输入保留尺寸。上方主指标只随分集变化，下面的单题、整对与首次分歧计数会随筛选变化。报数选择合成笔杆可看统一画布、实心矩形和白图的追加实验。展开原始记录能看到各分支分数、输入摘要和是否提供了共同前缀。[计分与复算](video.md)
+Open the [matched-frame comparison](http://127.0.0.1:8765/#/data/matched) or `matched.html`. Choose a split, task, modality and model, then switch inputs. Drag through the 16 verified RGB frames in forward or shuffled order to compare sample positions with source frame numbers. White inputs retain the original dimensions. Only the split affects the headline metric. Filters update individual hits, complete pairs and first divergences. Select synthetic pen digits to inspect the shared canvas, solid rectangle and white controls. Expand a record for branch scores, input digests and any supplied prefix. See [scoring and reproduction](video.md).
 
-[新词复验](http://127.0.0.1:8765/#/data/newwords)对应 `newwords.html`。选择一个留出人员与字，联播两条件。选择等量混合时可逐一查看不同训练人员分配。页面把本次训练的逐类分数、所有留出折的平均命中、等帧重训与测试乱序、两种标注处理方式分别列出。切到[另组复验](../reports/holdout.md)可固定训练人员，选择共同的测试字与新的测试人员。分数表保留全部候选。在两路共用的计分范围内，点击一个字还可查看它对四项全对的贡献。[来源与实验设计](newwords.md)
+Open the [new vocabulary study](http://127.0.0.1:8765/#/data/newwords) or `newwords.html`. Select a held-out participant and character to play both conditions together. With equal-size mixing, inspect each training assignment. The page separates class scores, mean hits across folds, matched-frame retraining, test-time shuffling and the two annotation policies. In the [replication](../reports/holdout.md), fix the training group and select shared characters and new participants. The table retains all candidates. Select a shared character to see its contribution to success on all four inputs. See [sources and design](newwords.md).
 
 ```bash
 .venv/bin/python -m m2m offline build/matched.html --family tasks-words --family tasks-digits --open-matched
 .venv/bin/python -m m2m offline build/newwords.html --family tasks-words --open-newwords
 ```
 
-本机在线查看等帧页和构建该离线文件需要 FFmpeg。首次打开要重建公开输入并核对记录，之后缓存检查结果。生成好的 HTML 已包含所需媒体，可在浏览器断网打开。上述入口要求对应公开任务的两个完整分集，不读取现场采集目录。采集、验收、盲读与争议复核使用[单独的私有页面](field.md)。
+Local viewing and frame page construction require FFmpeg. On first open, rebuild public input and verify records; subsequent opens check cached results. Generated HTML includes required media and can be opened in browser offline. These entry requirements correspond to two full splits of the public tasks, without reading on-site collection directories. Data collection, acceptance, blind reading, and dispute reconciliation use [dedicated private pages](field.md).
 
-## 三路诊断
+## Triplet diagnosis
 
-从[数据概览](http://127.0.0.1:8765/#/data)打开[三路诊断实验](http://127.0.0.1:8765/#/data/probes)，或直接打开 v0.4 的 `core.html`。该页只读取公开的认词和报数，绿色行标出每个模型的工具图约束条件。比较白图可检查固定输出。展开二选一可看交换选项次序后的结果。选择一题后可切到同一消息的其他表达、同一表达的另一侧，对照原片和工具图，预览重复中间帧、乱序和白图。表格保留逐题原文。这里展示答案，不用于盲读。
+From [Data Overview](http://127.0.0.1:8765/#/data) open [Three-Modal Diagnosis Experiment](http://127.0.0.1:8765/#/data/probes), or directly open v0.4 of `core.html`. This page only reads public word recognition and number reporting, with green rows indicating each model's tool diagram constraints. Comparing white diagrams can verify fixed outputs. Expanding the one-vs-one option allows viewing results after reordering the exchange options. After selecting a task, you can switch to other expressions of the same message, or to the other side of the same expression, and compare against the original clip and tool diagram to preview repeated intermediate frames, out-of-order sequences, and white diagrams. The table retains the original text per task. Here, answers are displayed and are not used for blind reading.
 
 ```bash
 .venv/bin/python -m m2m offline build/core.html --family tasks-words --family tasks-digits --open-probes
 ```
 
-完整作业的详情还会按无序事实对给出成对全对率的聚类区间，标识重复片段造成的跨对依赖，并在三路核心题上列出六题全对和整对重排诊断。只有一个合格系统的列表标作基线。解释与局限见[协议](protocol.md#交叉正确性)。
+Cluster intervals with paired accuracy, identify cross-pair dependencies from repeated segments, and list six full-correct and full-reordering diagnostics on the three core tasks. The baseline is marked for a single qualified system. Interpretations and limitations see [Protocol](protocol.md#cross-correctness).
 
-## 同词换人
+## Same word, different person
 
-从数据概览进入[同词换人](http://127.0.0.1:8765/#/data/transfer)或打开 `transfer.html`。同一组人和几何变换分别回答 A、B，每个词下面表示三路命中数。切换“同人换条件”，可在“画面对照”中选择同一词的原片与新片，观察普通发音与耳语、均匀与变速、正面与侧面。方法表按当前样本和候选重算展示。联合计数和实际人次见[实验说明](transfer.md)。仅同时打开公开认词的开发集、测试集和发布快照时显示，私有采集页面不会加载它。
+From data overview enter [Same Word, Different Speaker](http://127.0.0.1:8765/#/data/transfer) or open `transfer.html`. The same speakers and geometric transformations respond to A and B, with three-way hit counts shown below each word. Toggle "same speaker, changed condition" to select the original and new clips of the same word in "Frame-by-Frame Comparison", observing normal speech vs. whisper, uniform vs. variable speed, front vs. side view. The method table recalculates based on current samples and candidates. Joint counts and actual participant numbers see [Experiment Instructions](transfer.md) Shown only when publicly available development split, test split, and release snapshot are opened simultaneously; private collection pages will not load it.
 
 ```bash
 .venv/bin/python -m m2m offline build/transfer.html --family tasks-words --open-transfer
 ```
 
-## 启动
+## Start
 
-从项目根目录执行。需要 Python 3.12 和 [主说明](../README.md)中的依赖。在浏览器打开 [127.0.0.1:8765](http://127.0.0.1:8765/)。
+Run from the project root directory. Requires Python 3.12 and dependencies from [main instructions](../README.md). Open the browser to [127.0.0.1:8765](http://127.0.0.1:8765/).
 
 ```bash
 uv sync --locked --python 3.12
 .venv/bin/python -m m2m web
 ```
 
-服务器只监听本机，默认读取公开的 11 个任务集、`jobs/` 和 `reports/runs/`。不依赖 Node、外部字体或 CDN。浏览已发布版本不需要 Docker 或模型服务。使用支持 H.264 的浏览器。按 Ctrl+C 结束，或加 `--port 8766` 指定其他端口。文中的本地链接基于默认端口和当前发布的题目。
+Server listens only to localhost by default, reading the 11 public task sets, `jobs/`, and `reports/runs/`. No dependency on Node, external fonts, or CDN. Browsing released versions does not require Docker or model services. Use a browser with H.264 support. Press Ctrl+C to exit, or add `--port 8766` to specify another port. Local links in the text are based on the default port and the currently released tasks.
 
-| 入口 | 可做的事 |
+| entry | What can be done |
 | --- | --- |
-| [评测场景](http://127.0.0.1:8765/#/scenes) | 换一个词或号码，联播口型、笔杆、手语。按模态浏览视频，试答一道题。 |
-| [任务浏览](http://127.0.0.1:8765/#/tasks) | 搜索消息、短编号、事实或视频摘要，选择场景和分集，逐帧看视频，核对题面、来源、Harbor 配置和历次提交。 |
-| [实验记录](http://127.0.0.1:8765/#/runs) | 查看并行时间线、模型输入、原始输出、字段差异、三路及双视角组合，定位单题。 |
-| [排行榜](http://127.0.0.1:8765/#/board/all) | 跨场景查看不同方法，点击任务集进入分榜，切换指标、展开分组、对比实验、导出 CSV。 |
-| [数据概览](http://127.0.0.1:8765/#/data) | 区分真实录制、抽帧、拼接与合成，检查分集、帧数、对照类型及另行试采的进度。 |
+| [Evaluation scenario](http://127.0.0.1:8765/#/scenes) | Try a different word or number, lip, pen, sign. Browse videos by modality, answer one question. |
+| [Task browsing](http://127.0.0.1:8765/#/tasks) | Search messages, short codes, facts, or video summaries; select scene and episode; watch frame by frame; verify question, source, Harbor config, and past submissions. |
+| [Experiment log](http://127.0.0.1:8765/#/runs) | Review parallel timelines, model inputs, raw outputs, field differences, triple and dual-view combinations to isolate individual items. |
+| [Ranking](http://127.0.0.1:8765/#/board/all) | View across scenarios, click task set to view rankings, switch metrics, expand groups, compare experiments, export CSV. |
+| [Data Overview](http://127.0.0.1:8765/#/data) | Distinguish real recordings, frame-extracted, spliced, and synthesized content; verify split assignments, frame counts, reference types, and alternate sampling progress. |
 
-## 从视频开始
+## From video start
 
-- **同一个词怎么表达？** 打开[三路认词](http://127.0.0.1:8765/#/scenes?demo=m2m-98e0a3a1fd1477be)，点播放看「鹅」的三种表达。切换到三路报数，选择两位或三位的号码，观察调序。可隐藏笔迹叠层，查看 Native 收到的原画面。点任一视频上方的标题进入单题。
-- **手语动作变了，还是机位变了？** 打开[国家通用手语「借」](http://127.0.0.1:8765/#/tasks/m2m-f6cd1575e8610db6)的“同步对照”。先看 A/B，再切“双视角”，最后切“不同手语者”。双视角固定手语者和词，跨人对照固定机位和词。还可以看[有序图片「今天」](http://127.0.0.1:8765/#/tasks/m2m-8ec49e8ed5033cca)或[台湾手语「吃饭」](http://127.0.0.1:8765/#/tasks/m2m-99b04403a1c01f58)。
-- **能分出来吗？** 选择[普通话口型辨音](http://127.0.0.1:8765/#/tasks/m2m-95a307d1b173c3d6)的「李／柳」，比较两位说话人的录制。也可直接打开[隐藏答案的操作手势题](http://127.0.0.1:8765/#/tasks/m2m-415a27f5950a0bcd?blind=1)判断方向。按观看者视角作答。
-- **自己试一题**　从评测场景右上角选择“试答一题”。本地随机抽一组公开 A/B，播放其中一条，作答后揭晓并提供任务入口。可限定场景。计数保留到关闭本次窗口。二选一练习的提示和难度与正式题不同，结果不进入 Harbor 或排行榜。
+- **How to express the same word?** Open [Three-Modal Recognition](http://127.0.0.1:8765/#/scenes?demo=m2m-98e0a3a1fd1477be), and click play to view the three expressions of "ge". Switch to three-modal number reporting, select a two- or three-digit number, and observe the reordering. You can hide the stroke overlay to view the original frame as received by Native. Click the title of any video to enter a single task.
+- **Did the hand gestures change, or was the camera position different?** Open the "synchronized comparison" of [Chinese National Sign Language «jì»](http://127.0.0.1:8765/#/tasks/m2m-f6cd1575e8610db6). First examine A/B, then switch to "dual view," and finally to "different signers." In the dual view, the signer and vocabulary remain constant, enabling cross-participant comparison with fixed camera position and vocabulary. You may also view [ordered images «jīntiān»](http://127.0.0.1:8765/#/tasks/m2m-8ec49e8ed5033cca) or [Taiwan Sign Language «chīfàn»](http://127.0.0.1:8765/#/tasks/m2m-99b04403a1c01f58).
+- **Can you tell the difference?** Select [Pinyin Lip-Reading Task](http://127.0.0.1:8765/#/tasks/m2m-95a307d1b173c3d6) to distinguish between "Li" and "Liu," comparing recordings from the two speakers. Alternatively, directly open [Hidden Answer Gestural Task](http://127.0.0.1:8765/#/tasks/m2m-415a27f5950a0bcd?blind=1) to determine the direction. Answer from the observer's perspective.
+- **Try a Sample**   Click "Try a Question" in the top-right corner of the evaluation scene. A random public A/B pair is selected locally; one video is played, you answer, and the result is revealed with task access. Scene can be restricted. Count retained until window is closed. Practice prompts and difficulty differ from official questions; results do not enter Harbor or leaderboard.
 
-![三路演示和场景导航](screens/scenes.png)
+![Three modalities and scene navigation](screens/scenes.png)
 
-*场景入口截图拍摄于作业运行期间。各场景完成的实验数以[归档报告](../reports/README.md)为准。*
+*Scene entry screenshot was taken during job execution. The number of experiments completed in each scene is based on the [archival report](../reports/README.md).)*
 
-![单题浏览与来源说明](screens/tasks.png)
+![Task browser and source information](screens/tasks.png)
 
-## 从排行榜到具体视频
+## From leaderboard to individual videos
 
-在[全部场景](http://127.0.0.1:8765/#/board/all?split=test&metric=accuracy)中选择“单题全对率”或“成对全对率”。点结果进入对应实验，点任务集看该分集的独立榜单。改为“三路全对率”时只保留三路场景，改为“双视角全对率”时只保留两组国家通用手语。开发和测试分开，运行中的条目只显示进度。导出包含每个独立实验，名次按分集和赛道分别计算。
+In [all scenarios](http://127.0.0.1:8765/#/board/all?split=test&metric=accuracy), select "Single Task Accuracy" or "Pairwise Accuracy". Click the result to enter the corresponding experiment, and click the task set to view the independent leaderboard for that subset. When changed to "Three-Modalities Accuracy", only the three-modalities scenarios are retained; when changed to "Dual-View Accuracy", only the two sets of Chinese National Sign Language are retained. Development and testing are separated; running entries display only progress. Export includes each individual experiment, with rankings calculated separately by subset and track.
 
-1. 在[国家通用手语测试集](http://127.0.0.1:8765/#/board?suite=c2144bb8eebb&track=all&metric=pair)看 Native、Agent 和开发集监督的各项结果。打开分组下拉框，分别选拍摄角度、手语者，点某个色块看该组样本。双视角全对要求两个机位同时正确，无法再按机位拆分。例如[按手语者看双视角结果](http://127.0.0.1:8765/#/board?suite=c2144bb8eebb&track=all&metric=two_view&breakdown=by_signer)，整段汇总模型对手语者 03 有 2/10 个词在两机位都答对。点 20% 会筛出这位手语者的[20 次提交](http://127.0.0.1:8765/#/runs/ridge-csl-pooled-test/m2m-9721e7d82caab5fc?scope=by_signer%2F03)。
-2. 在[三路报数实验](http://127.0.0.1:8765/#/runs/qwen3vl-digits-native-test)中展开联合记录，选任一号码，可进入单独的视频和模型提交。三路分别作答后再按消息对应。
-3. 查看[手势原片实验](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-native-test)和[16 帧拼图实验](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-test)的“字段与格式诊断”。分别筛选方向错误与动作错误，再看实际图像及提交。格式错误单列，防止把 JSON 结构问题误解为某个动作识别错误。
+1. View the supervised results for Native, Agent, and development sets in the [National Chinese Sign Language Test Set](http://127.0.0.1:8765/#/board?suite=c2144bb8eebb&track=all&metric=pair). Open the group dropdown menu, select camera angle and signer, then click on a color block to view samples from that group. For the dual-view correct requirement, both camera views must be correct simultaneously, and cannot be split by camera. For example, in [dual-view results by signer](http://127.0.0.1:8765/#/board?suite=c2144bb8eebb&track=all&metric=two_view&breakdown=by_signer), the overall model achieves correct responses for 2 out of 10 words for signer 03 across both camera views. Clicking 20% filters out the 20 submissions from this signer's [20 submissions](http://127.0.0.1:8765/#/runs/ridge-csl-pooled-test/m2m-9721e7d82caab5fc?scope=by_signer%2F03).
+2. In the [Three-Modalities Number Reporting Experiment](http://127.0.0.1:8765/#/runs/qwen3vl-digits-native-test), conduct joint recording, select one number, and proceed to submit individual video and model outputs. After responding in the three modalities, align the responses according to the corresponding messages.
+3. Review the "Field and Format Diagnosis" of [Hand Gesture Original Clip Experiment](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-native-test) and [16 Frame Puzzle Experiment](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-test). Filter for cases with directional errors and action errors, then examine the actual images and submitted results. List format errors separately to prevent misinterpreting JSON structure issues as specific action recognition errors.
 
-[跨场景榜单](http://127.0.0.1:8765/#/board/all?split=test&metric=accuracy)支持按指标切换。只想看手语时，可切到[双视角全对率](http://127.0.0.1:8765/#/board/all?split=test&metric=two_view)，点击成绩后展开“双视角联合复盘”，逐行查看同一人同一词的正面及左侧结果。
+[Cross-scenario Benchmark](http://127.0.0.1:8765/#/board/all?split=test&metric=accuracy) supports switching by metric. When focusing only on sign language, switch to [Dual Viewpoint Accuracy](http://127.0.0.1:8765/#/board/all?split=test&metric=two_view). After clicking the score, expand the "Dual Viewpoint Joint Review" to view, line by line, the positive and left-side results for the same person signing the same word.
 
-## 从榜单复查一条错误
+## Recheck a mistake in the leaderboard
 
-1. 打开[标准书写测试集](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=all&metric=pair)。Agent 赛道中，`qwen3vl-examples-test` 的转录全对率为 100%，成对全对率为 7/18。
-2. 点击“变化类型分解”中的时间色块。单题列表只显示这组 [6 条试验](http://127.0.0.1:8765/#/runs/qwen3vl-examples-test/m2m-39ecdeff88dc3e3a?scope=by_dimension%2Ftime)。可以再按“事实错误”筛选。
-3. 展开“字段与格式诊断”。例如点击[地点多填的 8 条](http://127.0.0.1:8765/#/runs/qwen3vl-examples-test/m2m-53ea70cb8b617b4a?filter=field%2F%E5%9C%B0%E7%82%B9%2Fextra)，查看哪一个字段多报、哪个值错了。诊断数字覆盖本次作业，点击后会清除先前的样本分组限制。只有格式有效且保留了提交的题目会进入字段统计。一题可能有多个错误。
-4. 点开“原始提交”和“模型提示词”。如果本次请求的图像、提示词能与记录中的 SHA-256 匹配，界面会展示对应内容。缺少匹配文件时只显示可核验的信息。执行时长和 token 数在“运行环境与消耗”附近。
-5. 点“回看任务”，在“最小差异对”处选择“同步对照”。切到“同题不同版本”可以比较标准与等时渲染。返回“同题实验”可查看另一个 Agent 对该视频的回答。复制链接会保留任务或当前试验及筛选条件。
+1. Open [Standard Writing Test Set](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=all&metric=pair). In the Agent track, `qwen3vl-examples-test` achieves 100% transcription accuracy for individual clips and 7/18 accuracy for paired clips.
+2. Click the time color block in "Change Type Decomposition". The list of individual tasks displays only this set of [6 experiments](http://127.0.0.1:8765/#/runs/qwen3vl-examples-test/m2m-39ecdeff88dc3e3a?scope=by_dimension%2Ftime). You can further filter by "Factual Errors".
+3. Expand the "Field and Format Diagnosis". For example, click [8 entries with incorrect location](http://127.0.0.1:8765/#/runs/qwen3vl-examples-test/m2m-53ea70cb8b617b4a?filter=field%2F%E5%9C%B0%E7%82%B9%2Fextra) to identify which field has duplicate reports and which value is incorrect. The diagnosis applies to all numeric entries in this assignment; after clicking, previous sample grouping restrictions will be cleared. Only entries with valid formats that retain the submitted tasks will be included in field statistics. A single task may contain multiple errors.
+4. Open "Original Submission" and "Model Prompt". If the image and prompt of this request match the recorded SHA-256, the interface displays the corresponding content. When no matching files are available, only verifiable information is shown. Execution time and token count are near "Runtime and Consumption".
+5. Click "Review Task", select "Synchronized Comparison" at "Minimum Difference Pairs". Switch to "Same Topic, Different Versions" to compare standard and time-aligned rendering. Return to "Same Topic Experiment" to view another Agent's response to the video. Copying the link preserves the task or current experiment and filtering conditions.
 
-在“排行榜”里也可直接点“对比实验”。选择左、右两次运行，筛选只在其中一侧全对的样本，再点参考消息，便能并排看两份原始提交和归一化字段。切换 A 侧和 B 侧可检查错误是否随关键事实一起变化。复制对比链接能保留左右实验、筛选和当前样本。例如[比较 T04-B](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=agent&left=qwen3vl-examples-test&right=qwen3vl-matched-examples-test&filter=left&task=m2m-17974714bc451e18)。
+In the "Ranking" section, click "Comparison Experiment". Select the left and right runs, filter samples that are correct on one side only, then click Reference Message to view the original submissions and normalized fields side by side. Switch between A side and B side to check if errors change with key facts. Copy the comparison link preserves the left-right experiments, filters, and current sample. For example [compare T04-B](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=agent&left=qwen3vl-examples-test&right=qwen3vl-matched-examples-test&filter=left&task=m2m-17974714bc451e18).
 
-如果服务记录了输出预算，可以筛选[输出达到上限的三路报数作答](http://127.0.0.1:8765/#/runs/qwen3vl-digits-board-test/m2m-0e5f5a1ee34b792b?filter=output-limit)。条件是有记录的输出 token 数恰好等于配置上限。仍按提交内容独立判分。达到这个数值本身不说明答案一定残缺。
+If service records output budget, it is possible to filter [three-modal output reporting at the upper limit](http://127.0.0.1:8765/#/runs/qwen3vl-digits-board-test/m2m-0e5f5a1ee34b792b?filter=output-limit). The condition is that the recorded number of output tokens exactly matches the configured upper limit. Scoring remains independent of the submitted content. Reaching this value does not necessarily indicate that the answer is incomplete.
 
-### 逐词检查手语和唇读结果
+### Word-level check of sign and lip reading results
 
-在九组新增任务的完整模型实验中，展开“按参考词义复盘”。标题会随考察的字段变成“按参考方向复盘”“按参考号码复盘”等。每行把同一参考值的不同人、机位或表达方式汇总在一起，给出目标字段命中、误答、漏填和格式无效四种结果。常见误答列出最多三种归一化取值。点击参考值查看全部相关试验，点击数字只看对应结果。
+In the full-model experiments for nine new tasks, conduct "retrospective by reference meaning". The title adapts to "retrospective by reference direction", "retrospective by reference number", etc. Each row groups different people, camera views, or expression styles under the same reference value, showing four outcomes: target field match, incorrect answers, missed fills, and invalid format. List up to three normalized values for common incorrect responses. Click the reference value to view all related trials; click a number to see only its results.
 
-也可按回答反查。以[普通话口型辨音的原片实验](http://127.0.0.1:8765/#/runs/qwen3vl-syllables-native-test)为例。点击表格上方的「妙」，即可看到[全部 19 份填了「妙」的回答](http://127.0.0.1:8765/#/runs/qwen3vl-syllables-native-test/m2m-fd36d2417254a736?filter=answer%2F%E5%A6%99)，包括两次命中。点击「门」行的常见误答「妙」，会同时限定参考和回答，只保留[两位说话人说「门」却被识别成「妙」的记录](http://127.0.0.1:8765/#/runs/qwen3vl-syllables-native-test/m2m-d00bb5ddb3a1f1f1?filter=answer%2F%E5%A6%99&scope=by_target%2F%E9%97%A8)。上方最多显示五种回答，其余可在“试验筛选”中选择。格式错误和漏填不会作为回答计数。
+Answers can also be reverse-checked. For example, using [Pilot Experiment on Mandarin Lip-Reading Phoneme Recognition](http://127.0.0.1:8765/#/runs/qwen3vl-syllables-native-test). Clicking "Miao" at the top of the table reveals [All 19 Responses Marking 'Miao'](http://127.0.0.1:8765/#/runs/qwen3vl-syllables-native-test/m2m-fd36d2417254a736?filter=answer%2F%E5%A6%99), including two instances of correct matches. Clicking on "Miao" as a common incorrect response under the "Men" row will simultaneously restrict both reference and response data, retaining only records where [two speakers said 'Men' but were misrecognized as 'Miao'](http://127.0.0.1:8765/#/runs/qwen3vl-syllables-native-test/m2m-d00bb5ddb3a1f1f1?filter=answer%2F%E5%A6%99&scope=by_target%2F%E9%97%A8). Up to five responses are displayed above; others can be selected in the "Experiment Filtering" section. Format errors and missing entries will not be counted as responses.
 
-例如[「鹅」的两次误答](http://127.0.0.1:8765/#/runs/qwen3vl-words-native-test/m2m-98e0a3a1fd1477be?filter=field%2F%E8%AF%8D%E4%B9%89%2Fwrong&scope=by_target%2F%E9%B9%85)只包含格式有效、词义错误的提交。切换到配对的「驴」会解除与另一个词不相容的筛选。目标字段的命中不保证所有事实都正确。
+For example, [two incorrect responses for "ge"](http://127.0.0.1:8765/#/runs/qwen3vl-words-native-test/m2m-98e0a3a1fd1477be?filter=field%2F%E8%AF%8D%E4%B9%89%2Fwrong&scope=by_target%2F%E9%B9%85) includes only submissions that are format-valid but semantically erroneous. Switching to the paired "lu" removes the filter incompatible with the other word. A match in the target field does not guarantee the correctness of all factual details.
 
-### 追查两次给出同一个答案的情况
+### Trace cases with identical answers across two trials
 
-在[操作手势测试记录](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-test)展开“A/B 作答分析”。点[两题同答](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-test/m2m-8e494d7772fb23e4?filter=pattern%2Fsame)会同时筛出每对的两份回答。点“查看 B 侧提交”跳到另一题，“两题同答”的筛选会保留。目标值相同指两次提交中被考察的字段取值相同。动作名、描述和整题结果仍可能有差异。
+[Operation gesture test record](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-test) Expand "A/B Answer Analysis". Click [Same Answer](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-test/m2m-8e494d7772fb23e4?filter=pattern%2Fsame) Will filter out both responses for each pair. Click "View B Submission" to navigate to the next question. The "same answer" filter will be retained. Target value match means the values of the examined fields are identical in both submissions. Action name, description, and overall result may still differ.
 
-在[操作手势开发集](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-dev)展开“格式示例对照”。同一题的两列分别使用写着「右」和「左」的示例。两次模型输入核验通过后才能看到这张表。点任一方向可查看对应的拼图、提示词和提交。改动示例的作业只用于对照。
+In the [Operation Gesture Development Set](http://127.0.0.1:8765/#/runs/qwen3vl-gesture-board-dev), expand "Format Example Comparison". The two columns for the same task use example instances labeled "Right" and "Left", respectively. The table can only be viewed after both models pass input validation. Clicking either direction allows viewing the corresponding puzzle, prompt, and submission. Modifications to the examples are solely for comparison purposes.
 
-标准书写的分榜和单题时间线截图保留在[书写专项](../reports/writing.md#书写分榜与单题复盘)中。
+The leaderboard and individual task timeline screenshots for standard handwriting are retained in [Handwriting Specialization](../reports/writing.md#writing-leaderboard-and-individual-question-review).
 
-例如[手语词「中间」的两份提交](http://127.0.0.1:8765/#/board?suite=c2144bb8eebb&track=supervised&left=ridge-csl-pooled-test&right=ridge-csl-temporal-test&filter=right&task=m2m-456e0bf9a9b526e3)。只汇总整段动作的分类器把它认成「主动」。分时段统计后识别为「中间」。切到 A 侧看「东方」，可以检查这对词是否一起识别正确。
+For example, [two submissions of the sign language word "middle"](http://127.0.0.1:8765/#/board?suite=c2144bb8eebb&track=supervised&left=ridge-csl-pooled-test&right=ridge-csl-temporal-test&filter=right&task=m2m-456e0bf9a9b526e3). The classifier only aggregates the entire action segment and classifies it as "active." After segmenting and analyzing by time intervals, it is identified as "middle." Switching to the A side to observe "east" allows verification whether this pair of signs is correctly recognized together.
 
-![同一条消息在两次运行中的原始回答与逐字段对照](screens/compare.png)
+![Compare responses field by field](screens/compare.png)
 
-## 看懂播放器
+## Understand player
 
-- 单题中的书写轨迹由 MP4 像素提取。切回“原始视频”可看没有累计笔迹的画面。口型、手语和操作手势只播放自身视频。手语抽帧的显示时长按每幅 0.4 秒设定。
-- “按秒”用最长视频作时钟，短片播放完保留末帧。步进按最高帧率，25 fps 与 50 fps 的视频会每两步对齐一帧。两个帧数不同的片段可能等时，例如[这一对](http://127.0.0.1:8765/#/tasks/m2m-85ded629d9395708)均为 3.84 秒。
-- “按进度”让各片按相同时间比例播放，按帧数最多的一路步进。它方便比较长短不同的手势、口型和书写，不保证语义事件同时发生。每路帧号按原片计算。浏览器可能有少量解码误差，暂停后统一定位。
-- 本地导入的真人视频若缺少帧信息，可按秒播放。变帧率素材的帧号按平均帧率近似估算。
-- 单片播放支持空格暂停与恢复、左右方向键逐帧移动、0.25× 到 4× 调速。按 `/` 聚焦目录搜索，按 Esc 关闭弹窗。移动端用“目录”展开侧栏。眼睛按钮仅隐藏当前任务的参考信息，不能当作保密机制。
-- 在隐藏状态复制的[任务链接](http://127.0.0.1:8765/#/tasks/m2m-3422d47c54a19202?blind=1)会保留 `blind=1`，打开时先显示原片。链接仅在接收方拥有同一套数据并启动本机服务时可用。
+- Writing trajectories in a question are extracted from MP4 pixels. Switching to "original video" shows frames without accumulated pen traces. Lip, sign, and gesture videos play only their own footage. Hand gesture frame display duration is set to 0.4 seconds per frame.
+- "Per second" uses the longest video as a clock; after a short clip finishes, the last frame is retained. Advancement proceeds at the highest frame rate, so videos at 25 fps and 50 fps align every two steps. Clips with different frame counts may have equal durations, for example, [this pair](http://127.0.0.1:8765/#/tasks/m2m-85ded629d9395708) both lasting 3.84 seconds.
+- "Progress-based" plays each clip at the same time proportion, advancing frame by frame according to the clip with the highest frame count. It facilitates comparison of gestures, lip-reading, and inkless writing of varying durations, without guaranteeing that semantic events occur simultaneously. Frame numbers for each modality are calculated based on the original clip. Browsers may have minor decoding errors, and after pausing, all clips will be synchronized to a common position.
+- Local real-world video imports without frame data can be played by second. Frame numbers for variable-frame-rate material are approximated by average frame rate.
+- Single-frame playback supports space to pause/resume, left/right arrow to navigate frame by frame, 0.25× to 4× speed adjustment. Press `/` for directory search, Esc to close popup. On mobile, use "Directory" to expand sidebar. Eye button only hides current task's reference info and is not a confidentiality mechanism.
+- Copying a [task link](http://127.0.0.1:8765/#/tasks/m2m-3422d47c54a19202?blind=1) in blind mode preserves `blind=1` and opens the original clip first. Recipients need the same data and a running local server.
 
-![双片同步对照](screens/sync.png)
+![Synchronized playback](screens/sync.png)
 
-## 实时数据、快照与导出
+## Real-time data, snapshots, export
 
-页面可见时约每 8 秒更新本地作业。运行状态由 Harbor 的任务锁、试验结果、提交与验证文件推断。并行时间线按已结束试验的实际时间排列，横向重叠代表并发。进度条按题目排列，可以逐个点击。阶段间的留白包含未单独计时的等待或环境清理。手动刷新还会重新读取任务索引和摘要。没有结束时间的中断作业可能仍显示为进行中，需查本地 Harbor 日志。
+Updates locally every 8 seconds when page is visible. Run status inferred from Harbor task lock, experiment results, submission, and validation files. Parallel timelines ordered by actual end times of completed experiments, with horizontal overlaps indicating concurrency. Progress bar ordered by question; clickable individually. Gaps between phases include waiting or environment cleanup not individually timed. Manual refresh reloads task index and summary. Interrupted jobs without end times may still show as running; check local Harbor logs.
 
 ```bash
-# 只看指定分集和本地作业，也可以重复传入 --suite
+# Only view specified episodes and local assignments, can also reinput --suite
 .venv/bin/python -m m2m web --suite tasks/test --jobs jobs --no-snapshots
 
-# 导出已结束的公开题库作业
+# Export completed public quiz bank assignment
 .venv/bin/python -m m2m archive my-test-job --output build/review
 
-# 用已发布快照重算，排除本机新增的实验
+# Recompute using published snapshots, excluding experiments added locally
 mkdir -p build
 .venv/bin/python -m m2m leaderboard --published > build/leaderboard.json
 
-# 将九个新增场景的实测表格导出为 Markdown
+# Export the measured tables for nine new scenarios as Markdown
 .venv/bin/python -m m2m tables > build/test-tables.md
 .venv/bin/python -m m2m tables --split dev > build/dev-tables.md
 
-# 生成含 720 道公开题与归档实验的单文件版，附加的同词换人研究另用 --open-transfer
+# Generate a single-file version with 720 public questions and archived experiments, additional cross-speaker studies handled separately --open-transfer
 .venv/bin/python -m m2m offline build/Motion2Meaning.html
 
-# 只带 16 个词的三种表达，共 48 题
+# Three expressions with only 16 words, total 48 items
 .venv/bin/python -m m2m offline build/three-ways.html --family tasks-words
 
-# 只带普通话短句和台湾手语，共 80 题
+# Only Mandarin short sentences and Taiwan Sign Language, 80 items
 .venv/bin/python -m m2m offline build/lip-and-tsl.html --family tasks-lip --family tasks-sign
 
-# 只看国家通用手语原片、抽帧和隔空手势，共 320 题
+# Only Chinese National Sign Language original videos, frame extraction, and touchless gestures, totaling 320 items
 .venv/bin/python -m m2m offline build/sign-and-gesture.html --family tasks-csl --family tasks-csl-sparse --family tasks-gesture
 ```
 
-大文件不方便传输时，可重复传入 `--family`，任务集名见[任务清单](../README.md#可直接运行的-720-题)。每个任务集保留 dev、test 两个完整分集及其归档实验，重复指定只打包一次。按场景导出的版本不带长句采集计划。
+When large files are difficult to transmit, they can be retransmitted via `--family`. Task set names are listed in [Task List](../README.md#task-inventory). Each task set retains two complete subsets: dev and test, along with archived experiments; repeated specifications are bundled only once. Versions exported by scenario do not include the long-sentence data collection plan.
 
-网页的“导出 JSON”供人工复核，含当前实验详情。“导出 CSV”使用当前榜单版本、分集、赛道和排序指标，分数为 0 到 1 的比例，CER 可以超过 1。未报告费用留空。命令行 `archive` 另外生成能复算的归档，默认写入 `reports/runs/`。本地同名作业优先显示，避免与同名快照重复计数。建议给自己的复现实验使用新名称。
+Export JSON for manual verification with current experiment details. Export CSV with current leaderboard version, splits, tracks, and ranking metrics (scores 0 to 1, CER may exceed 1); leave cost field blank if not reported. Command-line `archive` generates reproducible archive, defaulting to `reports/runs/`. Local job with same name takes precedence to avoid duplicate counting of snapshots. Recommend using a new name for your own replication experiments.
 
-离线 HTML 可直接双击，不读本机 `jobs/`、采集目录或未归档实验，也不支持自动刷新。请在发布前核查公开快照中的回答内容。只在本机查看采集进度时使用 [采集指南](collection.md) 的 `--plan` 与 `--recordings`。若主动通过 `--suite` 加载已打包的真人任务，界面会显示这些题目的视频和答案。
+Open the offline HTML by double-clicking it. It does not refresh or read local `jobs/`, recording folders or unarchived experiments. Review answers in public snapshots before distribution. For local progress checks, use `--plan` and `--recordings` as described in the [collection guide](collection.md). Loading packaged human recordings via `--suite` exposes those videos and answers in the interface.
 
-### 可选的离线浏览器验收
+### Optional offline browser acceptance
 
-[原页面测试](../tests/browser.cjs)和[新实验页测试](../tests/labs.cjs)使用本机 Chrome 打开七份实际交付的 HTML。测试页面禁用网络，逐项检查播放、对照弹窗、筛选、抽帧、训练分配、跨页链接与窄屏。[采集页测试](../tests/field.cjs)只用临时目录和模拟摄像头，不需要真人数据。先按[发布说明](../README.md#复算与发布)生成文件。验收用的 Node.js 依赖与 Python 运行环境相互独立，普通浏览不需要安装。
+[Original Page Test](../tests/browser.cjs) and [New Experiment Page Test](../tests/labs.cjs) use the local Chrome browser to open seven actual delivered HTML files. The test pages disable network access, and individually verify playback, side-by-side popups, filtering, frame extraction, training assignment, cross-page links, and narrow-screen functionality. [Data Collection Page Test](../tests/field.cjs) uses only a temporary directory and a simulated camera, requiring no human data. First, generate files according to the [Release Notes](../README.md#reproduce-the-reports). The Node.js dependencies and Python runtime environment used for acceptance testing are independent of each other; regular browsing does not require installation.
 
 ```bash
 npm install --prefix build/browser-tools --no-save playwright@1.62.1
@@ -167,14 +167,14 @@ NODE_PATH="$PWD/build/browser-tools/node_modules" node tests/labs.cjs build/v0.5
 NODE_PATH="$PWD/build/browser-tools/node_modules" node tests/field.cjs
 ```
 
-本机服务启动后也可用同一脚本核验两个新页面。将上述 `tests/labs.cjs` 的最后一个参数换为 `http://127.0.0.1:8765` 即可。本机等帧页先核对 36 份归档文件的合并摘要，再按调用记录重算分数。打开样本时才解码原片并核验 16 帧 RGB。发布前的 `scripts/verify_video.py` 仍逐段重建全部输入，逐条比对页面使用的记录。
+After local service startup, the same script can verify two new pages. Replace the last parameter of `tests/labs.cjs` with `http://127.0.0.1:8765`. The local frame page first checks 36 archived files' merged summaries, then recalculates scores based on call records. RGB decoding and verification of 16 frames occurs only when samples are opened. Before release, `scripts/verify_video.py` still reconstructs all inputs segment by segment and compares page records one by one.
 
-## 只用时长的对照
+## Time-only reference
 
-[数据概览](http://127.0.0.1:8765/#/data)显示四组跨人识别任务的时长对照。开发集片段中可能有多个答案与某一测试片段的时长同样接近，表中列出这种并列的测试题数。只看时长一栏使用并列答案等概率选择时的期望值。它与均匀猜测一起用于数据审计，不参与模型排名。算法见[评测协议](protocol.md#视频时长对照)。
+[Data Overview](http://127.0.0.1:8765/#/data) shows a comparison of duration for four groups of cross-person identification tasks. In the development set clips, multiple answers may have durations equally close to a particular test clip's duration, with the table listing the number of such tied test questions. The expected value based solely on the duration column, using equal probability for tied answers, is used for data auditing alongside uniform guessing and does not participate in model ranking. The algorithm is described in [Evaluation Protocol](protocol.md#video-duration-alignment).
 
-## 排名审查
+## Ranking audit
 
-榜单只纳入同一任务版本、完整分集、单次采样、无重试、独立验证、能从保留提交复算的模型实验。Native 还核对每题一次原片请求与视频摘要。开发集监督核对训练集、算法与分类器指纹及输入信息。控制组、当前仍在运行的作业、部分运行和异常分别注明原因。模型回答格式无效会记零分，仍计入完整作业的分母。摘要不符、跨分集混跑或存在重复试验的记录会在顶部提示并跳过。
+Ranking includes only experiments with the same task version, complete episodes, single sampling, no retries, independent validation, and calculable results from retained submissions. Native verifies each question's original video request and video summary. Development split supervises training set, algorithm, and classifier fingerprints plus input information. Control group, currently running tasks, partial runs, and anomalies are annotated with reasons. Invalid response formats score zero and are included in total assignment denominator. Summary mismatches, cross-episode runs, or duplicate experiments trigger top-level warnings and are skipped.
 
-“对比实验”按消息、模态、轮次和 A/B 侧对齐。跨版本对比只允许参考文字及事实都相同的合成题集。跨赛道允许诊断，但名次互相独立。详见[评测协议](protocol.md)与[实际运行报告](../reports/README.md)。
+"Contrast experiment" is aligned by message, modality, round, and A/B side. Cross-version comparison is allowed only for synthetic task sets with identical reference texts and facts. Cross-track comparison permits diagnosis, but rankings are independent. See [Evaluation Protocol](protocol.md) and [Actual Run Report](../reports/README.md).

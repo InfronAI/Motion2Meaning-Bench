@@ -1,5 +1,6 @@
 """Reconstruct the fixed-canvas controls, audit their linkage and count paired changes."""
 
+from m2m.grade import KEYS
 import json
 from collections import Counter
 from contextlib import ExitStack
@@ -62,7 +63,7 @@ def analyze(split, streams, earlier, cache):
     clips = {}
     widths = {}
     prompts = set()
-    for req, _, _, row, box in canvas.design(split):
+    for req, _, _, row, box in canvas.design(split, archived=True):
         kind, name = req["condition"], req["name"]
         prompts.add(req["prompt_sha256"])
         widths[name] = (box[2] - box[0], len(row["text"]))
@@ -81,7 +82,7 @@ def analyze(split, streams, earlier, cache):
                 differences[model].update({k: item[k] != old[k] for k in REPLAY})
             scored = video.grade(row, kind, item["raw"])
             prediction = scored["prediction"]
-            if not scored["valid"] or scored["exact"] != int(prediction == row["facts"]["号码"]):
+            if not scored["valid"] or scored["exact"] != int(prediction == row["facts"][KEYS["number"]]):
                 raise ValueError("Strict canvas grading differs from direct comparison")
             scored.update(ties=ties, **{k: item[k] for k in receipts.USAGE})
             tables[model][kind].append(scored)

@@ -1,16 +1,16 @@
-# 看过换条件失败后的训练对照
+# Training across recording conditions
 
-2026-12-18。已知[条件复验](conditions-protocol.md)的 16 类分路处理在新条件下三路全对为 0/800，也已知[等弧长笔迹实验](ink-protocol.md)可以解决这里的合成变速问题。在新增人像条件的训练或打分之前写下这一对照。目标是区分测试时的对齐问题和训练中缺少同类条件的问题。测试片和部分分析决定均已公开，这是一项事后干预，不能算第三次独立验证。
+2026-12-18. Known [condition recheck](conditions-protocol.md) 16-category routing under new conditions: 0/800 for three-way full match, also known [equal arc-length stroke experiment](ink-protocol.md) Can address the synthesis speed-variation issue here. Prior to adding portrait conditions in training or scoring, establish this counterpoint. Goal is to distinguish alignment issues at test time from the absence of similar conditions during training. Test clips and partial analyses are already public—this is a post-hoc intervention and does not count as a third independent validation.
 
-## 保持不变
+## Keep unchanged
 
-使用平衡组 192 段原条件和对应 192 段新条件，不换人、不加词、不看测试预测来选择新超参数。训练只可用首轮人员和 P1 至 P4。首轮 4 人补同编号 whisper，5 位手语者补同词 left，保留原有嘴部固定框、标签与所有有效记录，预计 64 和 80 段。检查带调拼音或词条。若逐条记录与词表冲突则隔离，列出有效训练数，不更改测试集。分类器从像素读取单条视频，不看另一版本。
+Use balanced group of 192 original and 192 new conditions, no new speakers, no new words, no test predictions to select new hyperparameters. Training uses only first-round speakers and P1 to P4. First-round 4 speakers add same-numbered whisper, 5 signers add same-word left. Retain original mouth bounding boxes, labels, and all valid records, target 64 and 80 segments. Check with tonal pinyin orentry. If per-record conflicts with lexicon, isolate; list valid training count, no change to test set. Classifier reads single video frame-by-frame from pixels, no access to other version.
 
-## 比较
+## Comparison
 
-1. 保留首轮 208 段的原模型和分数。
-2. 只换笔杆分类器，使用逐笔等弧长内积。笔画数不同的类排在所有有同笔画数模板的类之后，最高分并列不给分。口型与手语完全复用原分数。
-3. 在第 2 项上增加人像条件训练。原发音和耳语合并拟合一个相同设置的口型模型。两个手语机位合并拟合一个无序运动模型。推理时不提供条件标签，分别重测原、新两批。这个条件同时增加了训练示例量。
-4. 在第 2 项上允许推理时已知口型条件或手语机位。原录制用原分数，耳语只用首轮人员的耳语模板，侧面手语只在首轮人员的侧面训练。与第 3 项相比，需要额外提供条件类别。不能把这一项作为自动识别的结果。两种笔杆速度统一用等弧长法。
+1. Keep the original model and score of the first 208 segments.
+2. Only swap pen classifier using arc-length-based inner product. Classes with different stroke counts are ranked after all classes with the same stroke count; tied highest scores do not receive bonus. Lip and sign movements share original scores.
+3. Add face condition training in item 2. Fuse spoken and whispered conditions into a single lip model under the same setup. Fuse two sign language camera views into a single unordered motion model. During inference, do not provide condition labels; reevaluate the original and new batches separately. This condition also increases the number of training examples.
+4. Allow reasoning with known lip or sign camera conditions in item 2. Original recording uses original scores; whisper uses only the first speaker's whisper template; lateral sign uses only the first speaker's lateral training. Compared to item 3, additional condition categories are required. This item cannot be used as an automatic recognition result. Both pen speeds use equal arc length method.
 
-主指标为同一人对同一词在两种条件下均正确的单路数与三路联合数，另列原条件、新条件与两次完整 A/B 均对。全词表 16 类，采用同样的 50 种人员组合。报告所有预列方法，无事后择优汇总。除新增训练和等弧长算法外不调整模板提取、裁剪、正则化、阈值或计分。所有结果限制在本语料和合成器，仍需新人员和独立新内容验证。
+Primary metric is the number of single and triple-path correct predictions for the same word under two conditions by the same signer, additionally reporting original condition, new condition, and full A/B matching. 16-word classes, using the same 50 signer combinations. Report all pre-defined methods without post-hoc selection. Except for new training and equal-arc algorithms, no adjustments to template extraction, cropping, normalization, thresholding, or scoring. All results are limited to the existing corpus and synthesizer and require validation with new signers and independent new content.

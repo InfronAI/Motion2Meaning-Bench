@@ -1,0 +1,135 @@
+{
+  "syllables-v1": {
+    "text": "雨",
+    "facts": {
+      "meaning": "雨"
+    }
+  },
+  "mandarin-v1": {
+    "text": "妈妈清洗衣服",
+    "facts": {
+      "action": "清洗"
+    }
+  },
+  "tsl-v1": {
+    "text": "图书馆",
+    "facts": {
+      "meaning": "图书馆"
+    }
+  },
+  "gesture-v1": {
+    "text": "双指向画面右侧滑动",
+    "facts": {
+      "action": "双指滑动",
+      "direction": "右"
+    }
+  },
+  "grid-v1": {
+    "text": "move yellow to w one today",
+    "facts": {
+      "action": "move",
+      "color": "yellow",
+      "letter": "w",
+      "digit": "1"
+    }
+  },
+  "word": {
+    "text": "雨",
+    "facts": {
+      "meaning": "雨"
+    }
+  },
+  "digit": {
+    "text": "三零",
+    "facts": {
+      "number": "30"
+    }
+  },
+  "csl": {
+    "text": "自行车",
+    "facts": {
+      "meaning": "自行车"
+    }
+  },
+  "message": {
+    "text": "请取八支铅笔",
+    "facts": {
+      "event": "取",
+      "object": "铅笔",
+      "quantity": "8",
+      "unit": "支"
+    }
+  },
+  "gesture-left": {
+    "text": "双指向画面左侧滑动",
+    "facts": {
+      "action": "双指滑动",
+      "direction": "左"
+    }
+  },
+  "trace": [
+    {
+      "text": "拿七支铅笔",
+      "facts": {
+        "event": "拿",
+        "quantity": "7",
+        "unit": "支",
+        "object": "铅笔"
+      }
+    },
+    {
+      "text": "复印三十页",
+      "facts": {
+        "event": "复印",
+        "quantity": "30",
+        "unit": "页"
+      }
+    },
+    {
+      "text": "在南门排队",
+      "facts": {
+        "event": "排队",
+        "direction": "南",
+        "place": "门"
+      }
+    },
+    {
+      "text": "去车站接人",
+      "facts": {
+        "event": "接人",
+        "place": "车站"
+      }
+    },
+    {
+      "text": "请别动相机",
+      "facts": {
+        "event": "动",
+        "object": "相机",
+        "negated": "1"
+      }
+    },
+    {
+      "text": "请拿书包",
+      "facts": {
+        "event": "拿",
+        "object": "书包"
+      }
+    },
+    {
+      "text": "晚上九点休息",
+      "facts": {
+        "event": "休息",
+        "time": "21:00"
+      }
+    },
+    {
+      "text": "把周日早上九点的课程改到早上十点",
+      "facts": {
+        "event": "上课",
+        "weekday": "7",
+        "previous_time": "09:00",
+        "time": "10:00"
+      }
+    }
+  ]
+}

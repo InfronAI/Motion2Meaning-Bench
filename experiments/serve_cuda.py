@@ -232,7 +232,7 @@ def main():
         inputs, tokens, frames = preprocess(
             processor,
             args.check_input,
-            "读出这段内容。",
+            "Read the content aloud.",
             args.fps,
             args.max_frames,
             args.video_backend,

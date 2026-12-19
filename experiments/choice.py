@@ -11,6 +11,7 @@ from pathlib import Path
 
 from experiments.core_probe import requests, sha
 from experiments.serve_mlx import MODEL, REVISION, prepare, verify_weights
+from m2m.provenance import records
 from m2m.catalog import ROOT, read_index
 from m2m.grade import _unique
 
@@ -18,7 +19,7 @@ CONDITIONS = ("board", "blank", "shuffle")
 ORDERS = ("ascending", "descending")
 
 
-def design(split, tmp):
+def design(split, tmp, *, archived=False):
     """Give both sides of a pair precisely the same two prompts, independently."""
     cases = {}
     bank = defaultdict(set)
@@ -26,7 +27,7 @@ def design(split, tmp):
         for row in read_index(ROOT / f"tasks-{family}" / split):
             cases[row["name"]] = row
             bank[family, row["pair"]].add(row["text"])
-    for req, path, prompt in requests(split, tmp):
+    for req, path, prompt in requests(split, tmp, archived=archived):
         c = req["condition"].removesuffix("-json")
         if c not in CONDITIONS:
             continue
@@ -38,7 +39,9 @@ def design(split, tmp):
         for order in ORDERS:
             x, y = options if order == ORDERS[0] else reversed(options)
             query = (
-                f"{prefix}\n\n请选择与图片对应的内容。\nA. {x}\nB. {y}\n只回答一个大写字母 A 或 B。"
+                records("control-evidence.json")["choice"].format(prefix=prefix, x=x, y=y)
+                if archived else
+                f"{prefix}\n\nWhich option matches the image?\nA. {x}\nB. {y}\nReply with A or B only."
             )
             record = dict(
                 req, condition=c, order=order, choices=[x, y], prompt_sha256=sha(query.encode())
@@ -177,7 +180,7 @@ def evaluate(split, path):
     pair_prompts = {}
     token_ids = set()
     with tempfile.TemporaryDirectory() as tmp, path.open(encoding="utf-8") as stream:
-        for request, _, prompt, case in design(split, Path(tmp)):
+        for request, _, prompt, case in design(split, Path(tmp), archived=True):
             raw = next(stream, None)
             if raw is None:
                 raise ValueError("Missing two-option call")

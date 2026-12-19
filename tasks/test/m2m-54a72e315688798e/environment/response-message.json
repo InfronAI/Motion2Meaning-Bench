@@ -1,0 +1,11 @@
+{
+  "example": {
+    "text": "请取八支铅笔",
+    "facts": {
+      "event": "取",
+      "object": "铅笔",
+      "quantity": "8",
+      "unit": "支"
+    }
+  }
+}

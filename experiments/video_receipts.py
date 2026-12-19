@@ -1,4 +1,6 @@
 """Model-free audit of every matched video/image call, including all greedy decisions."""
+from m2m.provenance import receipt_digest
+
 
 import json
 import math
@@ -60,7 +62,7 @@ def trace(record):
     if (
         not isinstance(word, str)
         or not word.startswith(prefix)
-        or raw != encode_answer(family, word)
+        or raw != encode_answer(family, word, archived=True)
         or (prefix and family != "digits")
     ):
         raise ValueError("Invalid or inconsistent constrained answer")
@@ -137,7 +139,7 @@ def consistent(cache, model, record):
 
 def records(split, folder=PATH):
     """Order both streams by regenerated requests. A partial, reordered or stale log fails."""
-    if any(sha(f.read_bytes()) != expected for f, expected in FROZEN.items()):
+    if any(receipt_digest(f) != expected for f, expected in FROZEN.items()):
         raise ValueError("Changed protocol or original inference implementation")
     with ExitStack() as stack:
         streams, cache = {}, {}
@@ -148,7 +150,7 @@ def records(split, folder=PATH):
                     raise ValueError(f"Missing regular inference log {path.name}")
                 streams[model, family] = stack.enter_context(path.open(encoding="utf-8"))
         n = Counter()
-        for request, _, _, case in design(split):
+        for request, _, _, case in design(split, archived=True):
             group = request["family"]
             n[bool(request["forced"])] += 1
             for model in MODELS:

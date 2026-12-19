@@ -42,14 +42,14 @@ export function practice(root, data, { text, icon, fmtFamily }) {
     stopped = false;
   const families = [...new Set(pairs.map((p) => p.s.family))];
   root.innerHTML = `<div class="practice">
-  <header><label class="select"><select aria-label="选择练习场景"><option value="">全部公开场景</option>${families.map((f) => `<option value="${text(f)}">${text(fmtFamily(f))}</option>`).join('')}</select>${icon('chevron-down')}</label>
+  <header><label class="select"><select aria-label="Select practice scenario"><option value="">All public scenes</option>${families.map((f) => `<option value="${text(f)}">${text(fmtFamily(f))}</option>`).join('')}</select>${icon('chevron-down')}</label>
   <span class="tiny" data-total></span></header>
   <div data-exercise></div>
-  <p class="tiny">二选一仅供练习，正式任务独立作答。练习结果留在当前窗口，关闭即清空。</p></div>`;
+  <p class="tiny">One-out-of-two for practice only; official task to be answered independently. Practice results stay in this window and are cleared upon closing..</p></div>`;
   const picker = root.querySelector('select');
   const area = root.querySelector('[data-exercise]');
   const total = root.querySelector('[data-total]');
-  const progress = () => (total.textContent = answered ? `本轮答对 ${correct} / ${answered}` : '仅本地练习');
+  const progress = () => (total.textContent = answered ? `Correct this round ${correct} / ${answered}` : 'Local practice');
   function reset() {
     const video = area.querySelector('video');
     if (!video) return;
@@ -62,7 +62,7 @@ export function practice(root, data, { text, icon, fmtFamily }) {
     progress();
     const choice = drawPractice(pairs, picker.value, seen);
     if (!choice) {
-      area.textContent = '当前没有可练习的公开对照题。';
+      area.textContent = 'No public benchmark available for practice.';
       return;
     }
     const { task, options, s } = choice;
@@ -71,14 +71,14 @@ export function practice(root, data, { text, icon, fmtFamily }) {
       s.coverage === 'all' ? modeLabel(task) : null,
       task.view ? viewLabel(task.view) : null,
       task.stimulus === 'frames' && task.view ? null : stimulus(task),
-      task.split === 'dev' ? '开发集' : '测试集',
+      task.split === 'dev' ? 'Development' : 'Test',
     ];
     area.innerHTML = `<div class="practice-meta">${meta.filter(Boolean).map(text).join(' · ')}</div>
-    <video controls playsinline muted aria-label="本题无声视频" preload="auto" src="${media('/media/' + task.name)}"></video>
-    <div class="practice-ask">这段动作表达了什么？</div>
+    <video controls playsinline muted aria-label="Silent video in this question" preload="auto" src="${media('/media/' + task.name)}"></video>
+    <div class="practice-ask">What does this action express??</div>
     <div class="practice-options">${options.map((item, i) => `<button type="button" data-answer="${i}"><b>${i + 1}</b><span>${text(item.text)}</span></button>`).join('')}</div>
     <div class="practice-feedback" role="status" aria-live="polite"></div>
-    <footer><span></span><button type="button" class="button" data-next>换一题 ${icon('chevron-right')}</button></footer>`;
+    <footer><span></span><button type="button" class="button" data-next>Another question ${icon('chevron-right')}</button></footer>`;
     const video = area.querySelector('video');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduced) video.play().catch(() => {});
@@ -98,12 +98,12 @@ export function practice(root, data, { text, icon, fmtFamily }) {
           else if (index === i) btn.classList.add('wrong-choice');
         });
         const feedback = area.querySelector('.practice-feedback');
-        feedback.innerHTML = `<strong>${hit ? '答对了' : '正确答案是「' + text(task.text) + '」'}</strong>
+        feedback.innerHTML = `<strong>${hit ? 'Correct' : 'The correct answer is“' + text(task.text) + '”'}</strong>
           ${task.target ? ' · ' + text(task.target) + ' ' + text(task.facts[task.target]) : ''}`;
         area.querySelector('footer span').innerHTML =
-          `<a class="link" href="#/tasks/${task.name}">查看任务与对照 ${icon('arrow-up-right')}</a>`;
+          `<a class="link" href="#/tasks/${task.name}">View task and reference ${icon('arrow-up-right')}</a>`;
         advance.classList.add('primary');
-        advance.innerHTML = '下一题 ' + icon('chevron-right');
+        advance.innerHTML = 'Next question ' + icon('chevron-right');
         advance.focus({ preventScroll: true });
       });
     }

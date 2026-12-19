@@ -1,100 +1,100 @@
-# 换十个字以后，换条件训练是否仍有用
+# Does training across conditions help with ten new characters?
 
-[协议与修订](../experiments/newwords-protocol.md) · [复算与来源](../docs/newwords.md) · [全部分数](newwords-scores.jsonl) · [汇总](newwords.json) · [事后追查](word-diagnosis.json)
+[Protocol and amendments](../experiments/newwords-protocol.md) · [Recalculation and Source](../docs/newwords.md) · [All scores](newwords-scores.jsonl) · [Summary](newwords.json) · [Post-hoc investigation](word-diagnosis.json)
 
-每段只识别一个字。训练时所有字都见过，测试人的全部录像都留出。比较同一人同一字换条件前后能否都认对。每次留一都是独立拟合，多个折会重复使用数据。这里的组合、训练分配和预测次数不可当成独立样本。
+Each clip contains one character. Training includes every character but excludes every recording by the test participant. We check whether the same person and character are recognized under both conditions. Each fold fits a separate model. Folds reuse observations, so combinations, training assignments and predictions are dependent.
 
-原条件为普通发音、正面手语和匀速采样。新条件为耳语、左侧手语和局部变速。笔杆为六组渲染参数，始终只在其他参数的原条件上训练。人数栏包含这些渲染。手语词表标的是单字词条，口型可能对应同音字。所有结果只描述这套封闭词表。
+The original conditions are normal speech, frontal signs and uniform sampling. The changed conditions are whispers, left-side views and locally varied speed. The six pen renderings count as participants. Each pen model trains only on other renderings under the original condition. Signs represent single-character entries, while speech can have homophones. Results apply only to this closed vocabulary.
 
-双份原条件重复相同样本。完整混合加入同一批训练人的另一条件。等量混合让每位训练者只贡献一个条件，尽量各半。每种分配分别判分后取平均，小数为期望计数，表格最多保留三位。并列和无匹配按每次预测计数，其余列以同人同字为单位。
+The duplicate baseline repeats the same examples. The full mix adds the other condition for each training participant. The balanced mix uses one condition per participant with as even a split as possible. Each assignment is scored separately, then averaged. Fractional counts are expectations rounded to three decimal places. Ties and missing matches count predictions. Other columns count person-character combinations.
 
-## 主分析，去掉标注不完整的说话人
+## Main analysis, remove speakers with incomplete annotations
 
-10 个字，口型 5 组、手语 6 组、合成笔杆 6 组，共 340 段。每个留出主体有 6 种口型、20 种手语的等量训练分配。
+10 A character, Lip reading 5 groups, Sign language 6 groups, Synthetic pen 6 groups, Total 340 Segment. each has a development split, a test split, pair accuracy, signer, speaker, character, pen shaft, frame, blind reading, reference answer, contact sheet 6 Lip reading, 20 Equal-quantity training allocation for sign language.
 
-| 表达 | 训练或对照 | 主体 × 字 | 原条件对 | 新条件对 | 两次都对 | 两次均错 | 并列次 | 无匹配次 |
+| Modality | Training or reference | Subject × character | Original hits | New hits | Both correct | Both wrong | Ties | No match |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 口型 | 原条件 | 50 | 17 | 22 | 9 | 20 | 0 | 0 |
-| 口型 | 等量混合 | 50 | 18.333 | 23.667 | 13.167 | 21.167 | 0 | 0 |
-| 口型 | 双份原条件 | 50 | 18 | 22 | 10 | 20 | 0 | 0 |
-| 口型 | 完整混合 | 50 | 21 | 24 | 16 | 21 | 0 | 0 |
-| 口型 | 仅新条件 | 50 | 15 | 20 | 10 | 25 | 0 | 0 |
-| 手语 | 原条件 | 60 | 43 | 15 | 13 | 15 | 0 | 0 |
-| 手语 | 等量混合 | 60 | 34.2 | 24.75 | 14.95 | 16 | 0 | 0 |
-| 手语 | 双份原条件 | 60 | 44 | 13 | 12 | 15 | 0 | 0 |
-| 手语 | 完整混合 | 60 | 37 | 29 | 18 | 12 | 0 | 0 |
-| 手语 | 仅新条件 | 60 | 9 | 30 | 4 | 25 | 0 | 0 |
-| 合成笔杆 | 逐笔等弧长 | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
-| 合成笔杆 | 仅看笔画数 | 60 | 24 | 24 | 24 | 36 | 72 | 0 |
+| Lip reading | Original | 50 | 17 | 22 | 9 | 20 | 0 | 0 |
+| Lip reading | Balanced mix | 50 | 18.333 | 23.667 | 13.167 | 21.167 | 0 | 0 |
+| Lip reading | Original twice | 50 | 18 | 22 | 10 | 20 | 0 | 0 |
+| Lip reading | Full mix | 50 | 21 | 24 | 16 | 21 | 0 | 0 |
+| Lip reading | Changed only | 50 | 15 | 20 | 10 | 25 | 0 | 0 |
+| Sign language | Original | 60 | 43 | 15 | 13 | 15 | 0 | 0 |
+| Sign language | Balanced mix | 60 | 34.2 | 24.75 | 14.95 | 16 | 0 | 0 |
+| Sign language | Original twice | 60 | 44 | 13 | 12 | 15 | 0 | 0 |
+| Sign language | Full mix | 60 | 37 | 29 | 18 | 12 | 0 | 0 |
+| Sign language | Changed only | 60 | 9 | 30 | 4 | 25 | 0 | 0 |
+| Synthetic pen | Equal arc length | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
+| Synthetic pen | Stroke count only | 60 | 24 | 24 | 24 | 36 | 72 | 0 |
 
-### 两次都对相对于原条件训练的变化
+### Changes in recognition under both conditions relative to original training
 
-范围是在固定预测上分别剔除一人或一字，再计算比例差。它衡量少数人和字对计数的影响，不能用作置信区间。
+Ranges show changes in rates when one participant or character is removed at a time with predictions fixed. These are sensitivity checks, not confidence intervals.
 
-| 表达 | 与原训练比 | 保留 | 新增 | 失去 | 变化百分点 | 去掉一人 | 去掉一字 |
+| Modality | Vs. original training | Retain | Gained | Lost | Change (pp) | Omit one person | Omit one character |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 口型 | 等量混合 | 7 | 6.167 | 2 | 8.333 | 5.833 至 11.667 | 6.296 至 10.37 |
-| 口型 | 完整混合 | 8 | 8 | 1 | 14 | 7.5 至 17.5 | 11.111 至 17.778 |
-| 手语 | 等量混合 | 6.8 | 8.15 | 6.2 | 3.25 | -1.2 至 6.4 | 0 至 6.204 |
-| 手语 | 完整混合 | 8 | 10 | 5 | 8.333 | 4 至 14 | 3.704 至 12.963 |
+| Lip reading | Balanced mix | 7 | 6.167 | 2 | 8.333 | 5.833 to 11.667 | 6.296 to 10.37 |
+| Lip reading | Full mix | 8 | 8 | 1 | 14 | 7.5 to 17.5 | 11.111 to 17.778 |
+| Sign language | Balanced mix | 6.8 | 8.15 | 6.2 | 3.25 | -1.2 to 6.4 | 0 to 6.204 |
+| Sign language | Full mix | 8 | 10 | 5 | 8.333 | 4 to 14 | 3.704 to 12.963 |
 
-### 保持三路交集
+### Maintain three-way intersection
 
-两字组合包含全部无序两字组合。要求每一路的同一主体和同一训练分配认对两个字。“两字两次三路对”共需 12 项正确。这里没有按照语义维度设计最小对。
+The two-character analysis includes every unordered pair. Both characters must be correct for the same participant and training allocation in each modality. Both characters across both conditions and all three modalities require 12 correct predictions. These pairs were not designed as semantic minimal pairs.
 
-| 口型与手语训练 | 单字组合 | 原三路对 | 新三路对 | 两次三路对 | 两字组合 | 两字两次三路对 |
+| Lip and Sign Language Training | Character combinations | Original three-way pair | Three-path pair | Two times three routes pair | Two-character combination | Two chars, two times, three modalities |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 原条件 | 1800 | 564 | 210 | 66 | 8100 | 12 |
-| 等量混合 | 1800 | 433.35 | 364.65 | 142.05 | 8100 | 47.55 |
-| 双份原条件 | 1800 | 570 | 174 | 78 | 8100 | 6 |
-| 完整混合 | 1800 | 552 | 438 | 222 | 8100 | 120 |
-| 仅新条件 | 1800 | 84 | 390 | 12 | 8100 | 0 |
+| Original | 1800 | 564 | 210 | 66 | 8100 | 12 |
+| Balanced mix | 1800 | 433.35 | 364.65 | 142.05 | 8100 | 47.55 |
+| Original twice | 1800 | 570 | 174 | 78 | 8100 | 6 |
+| Full mix | 1800 | 552 | 438 | 222 | 8100 | 120 |
+| Changed only | 1800 | 84 | 390 | 12 | 8100 | 0 |
 
-## 敏感性，所有人均保留，三路一起去掉“饿”
+## Sensitivity analysis retaining every participant and excluding e4 from all three modalities
 
-9 个字，口型 6 组、手语 6 组、合成笔杆 6 组，共 324 段。每个留出主体有 20 种口型、20 种手语的等量训练分配。
+9 A character, Lip reading 6 groups, Sign language 6 groups, Synthetic pen 6 groups, Total 324 Segment. each has a development split, a test split, pair accuracy, signer, speaker, character, pen shaft, frame, blind reading, reference answer, contact sheet 20 Lip reading, 20 Equal-quantity training allocation for sign language.
 
-| 表达 | 训练或对照 | 主体 × 字 | 原条件对 | 新条件对 | 两次都对 | 两次均错 | 并列次 | 无匹配次 |
+| Modality | Training or reference | Subject × character | Original hits | New hits | Both correct | Both wrong | Ties | No match |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 口型 | 原条件 | 54 | 21 | 27 | 16 | 22 | 0 | 0 |
-| 口型 | 等量混合 | 54 | 22.15 | 26.45 | 15.65 | 21.05 | 0 | 0 |
-| 口型 | 双份原条件 | 54 | 22 | 28 | 16 | 20 | 0 | 0 |
-| 口型 | 完整混合 | 54 | 26 | 27 | 18 | 19 | 0 | 0 |
-| 口型 | 仅新条件 | 54 | 22 | 29 | 14 | 17 | 0 | 0 |
-| 手语 | 原条件 | 54 | 39 | 13 | 10 | 12 | 0 | 0 |
-| 手语 | 等量混合 | 54 | 30.6 | 20.95 | 12.9 | 15.35 | 0 | 0 |
-| 手语 | 双份原条件 | 54 | 39 | 12 | 10 | 13 | 0 | 0 |
-| 手语 | 完整混合 | 54 | 35 | 24 | 15 | 10 | 0 | 0 |
-| 手语 | 仅新条件 | 54 | 9 | 30 | 6 | 21 | 0 | 0 |
-| 合成笔杆 | 逐笔等弧长 | 54 | 54 | 54 | 54 | 0 | 0 | 0 |
-| 合成笔杆 | 仅看笔画数 | 54 | 18 | 18 | 18 | 36 | 72 | 0 |
+| Lip reading | Original | 54 | 21 | 27 | 16 | 22 | 0 | 0 |
+| Lip reading | Balanced mix | 54 | 22.15 | 26.45 | 15.65 | 21.05 | 0 | 0 |
+| Lip reading | Original twice | 54 | 22 | 28 | 16 | 20 | 0 | 0 |
+| Lip reading | Full mix | 54 | 26 | 27 | 18 | 19 | 0 | 0 |
+| Lip reading | Changed only | 54 | 22 | 29 | 14 | 17 | 0 | 0 |
+| Sign language | Original | 54 | 39 | 13 | 10 | 12 | 0 | 0 |
+| Sign language | Balanced mix | 54 | 30.6 | 20.95 | 12.9 | 15.35 | 0 | 0 |
+| Sign language | Original twice | 54 | 39 | 12 | 10 | 13 | 0 | 0 |
+| Sign language | Full mix | 54 | 35 | 24 | 15 | 10 | 0 | 0 |
+| Sign language | Changed only | 54 | 9 | 30 | 6 | 21 | 0 | 0 |
+| Synthetic pen | Equal arc length | 54 | 54 | 54 | 54 | 0 | 0 | 0 |
+| Synthetic pen | Stroke count only | 54 | 18 | 18 | 18 | 36 | 72 | 0 |
 
-### 两次都对相对于原条件训练的变化
+### Changes in recognition under both conditions relative to original training
 
-范围是在固定预测上分别剔除一人或一字，再计算比例差。它衡量少数人和字对计数的影响，不能用作置信区间。
+Ranges show changes in rates when one participant or character is removed at a time with predictions fixed. These are sensitivity checks, not confidence intervals.
 
-| 表达 | 与原训练比 | 保留 | 新增 | 失去 | 变化百分点 | 去掉一人 | 去掉一字 |
+| Modality | Vs. original training | Retain | Gained | Lost | Change (pp) | Omit one person | Omit one character |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 口型 | 等量混合 | 11.6 | 4.05 | 4.4 | -0.648 | -2.111 至 0.778 | -4.167 至 0.729 |
-| 口型 | 完整混合 | 15 | 3 | 1 | 3.704 | 2.222 至 4.444 | 2.083 至 6.25 |
-| 手语 | 等量混合 | 4.65 | 8.25 | 5.35 | 5.37 | 1.222 至 8.222 | 2.917 至 8.333 |
-| 手语 | 完整混合 | 5 | 10 | 5 | 9.259 | 2.222 至 13.333 | 6.25 至 14.583 |
+| Lip reading | Balanced mix | 11.6 | 4.05 | 4.4 | -0.648 | -2.111 to 0.778 | -4.167 to 0.729 |
+| Lip reading | Full mix | 15 | 3 | 1 | 3.704 | 2.222 to 4.444 | 2.083 to 6.25 |
+| Sign language | Balanced mix | 4.65 | 8.25 | 5.35 | 5.37 | 1.222 to 8.222 | 2.917 to 8.333 |
+| Sign language | Full mix | 5 | 10 | 5 | 9.259 | 2.222 to 13.333 | 6.25 to 14.583 |
 
-### 保持三路交集
+### Maintain three-way intersection
 
-两字组合包含全部无序两字组合。要求每一路的同一主体和同一训练分配认对两个字。“两字两次三路对”共需 12 项正确。这里没有按照语义维度设计最小对。
+The two-character analysis includes every unordered pair. Both characters must be correct for the same participant and training allocation in each modality. Both characters across both conditions and all three modalities require 12 correct predictions. These pairs were not designed as semantic minimal pairs.
 
-| 口型与手语训练 | 单字组合 | 原三路对 | 新三路对 | 两次三路对 | 两字组合 | 两字两次三路对 |
+| Lip and Sign Language Training | Character combinations | Original three-way pair | Three-path pair | Two times three routes pair | Two-character combination | Two chars, two times, three modalities |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 原条件 | 1944 | 642 | 240 | 120 | 7776 | 12 |
-| 等量混合 | 1944 | 515.25 | 415.71 | 177.615 | 7776 | 53.745 |
-| 双份原条件 | 1944 | 642 | 252 | 132 | 7776 | 12 |
-| 完整混合 | 1944 | 714 | 480 | 228 | 7776 | 84 |
-| 仅新条件 | 1944 | 114 | 648 | 30 | 7776 | 0 |
+| Original | 1944 | 642 | 240 | 120 | 7776 | 12 |
+| Balanced mix | 1944 | 515.25 | 415.71 | 177.615 | 7776 | 53.745 |
+| Original twice | 1944 | 642 | 252 | 132 | 7776 | 12 |
+| Full mix | 1944 | 714 | 480 | 228 | 7776 | 84 |
+| Changed only | 1944 | 114 | 648 | 30 | 7776 | 0 |
 
-## 完整混合的主分析落在哪些字
+## Which characters benefit from the full mix?
 
-| 字 | 口型两次对 | 手语两次对 | 笔杆两次对 | 共同组合 |
+| characters | Lip reading correct twice | Sign correct twice | Pen correct twice | Joint hits |
 | --- | ---: | ---: | ---: | ---: |
 | 也 | 1 | 0 | 6 | 0 |
 | 嫩 | 0 | 1 | 6 | 0 |
@@ -107,25 +107,25 @@
 | 门 | 2 | 0 | 6 | 0 |
 | 饿 | 1 | 5 | 6 | 30 |
 
-有两字共同命中的组合及次数为“我、撸” 12、“我、耳” 36、“我、饿” 24、“撸、耳” 12、“撸、肉” 12、“撸、饿” 12、“耳、肉” 6、“肉、饿” 6。其余组合为零。
+Two-character co-occurrence pairs and their frequencies“我、撸” 12、“我、耳” 36、“我、饿” 24、“撸、耳” 12、“撸、肉” 12、“撸、饿” 12、“耳、肉” 6、“肉、饿” 6.All others zero.
 
-## 为什么口型的等量混合变化不稳定
+## Why do equal-mix variations of lip movements lack stability?
 
-这是看到两组结果以后做的[补充分析](../experiments/word-diagnosis.md)。前五人相同，新增人员为 Fwml。先缩小计分范围，再改变候选、训练词表和训练人员。后三步分别是对九字重训的人员替换、增加训练者和纳入新增人员的留出测试。不能把观察到的变化归结为任何个人的能力。
+This [follow-up](../experiments/word-diagnosis.md) was designed after inspecting both sets of results. The first five participants are unchanged. Fwml is new. The analysis first restricts scoring, then varies candidates, training vocabulary and training participants. The last three steps replace participants in nine-character retraining, add a training participant and include the new participant in held-out testing. Changes cannot establish any individual’s ability.
 
-| 配置 | 测试组合 | 原训练两次对 | 等量混合两次对 | 变化百分点 |
+| Configuration | Test combination | Original training, both correct | Balanced training, both correct | Change (pp) |
 | --- | ---: | ---: | ---: | ---: |
-| 5 人，10 字 | 50 | 9 | 13.167 | 8.333 |
-| 去掉“饿”的评测项 | 45 | 9 | 12.333 | 7.407 |
-| 同时屏蔽“饿”的分数 | 45 | 10 | 13.5 | 7.778 |
-| 用 9 字重新训练 | 45 | 12 | 13.833 | 4.074 |
-| 保持 4 人训练，轮换其中 1 人 | 45 | 12.5 | 12.25 | -0.556 |
-| 原 4 人加上第 5 位训练者 | 45 | 13 | 13.35 | 0.778 |
-| 再纳入第 6 人的留一结果 | 54 | 16 | 15.65 | -0.648 |
+| Five participants, ten characters | 50 | 9 | 13.167 | 8.333 |
+| Exclude e4 from scoring | 45 | 9 | 12.333 | 7.407 |
+| Also mask the e4 score | 45 | 10 | 13.5 | 7.778 |
+| Retrain with 9-character input | 45 | 12 | 13.833 | 4.074 |
+| 4-person training, rotate one participant | 45 | 12.5 | 12.25 | -0.556 |
+| Add a fifth training participant | 45 | 13 | 13.35 | 0.778 |
+| Include the sixth held-out participant | 54 | 16 | 15.65 | -0.648 |
 
-### 逐一去掉一个训练与评测字，再重训
+### Remove one character from training and evaluation split, then retrain
 
-| 去掉 | 测试组合 | 原训练两次对 | 等量混合两次对 | 变化百分点 |
+| Remove | Test combination | Original training, both correct | Balanced training, both correct | Change (pp) |
 | --- | ---: | ---: | ---: | ---: |
 | 也 | 45 | 9 | 12.5 | 7.778 |
 | 嫩 | 45 | 11 | 14.167 | 7.037 |
@@ -138,4 +138,4 @@
 | 门 | 45 | 7 | 10.5 | 7.778 |
 | 饿 | 45 | 12 | 13.833 | 4.074 |
 
-替换人员的每项明细见[补充结果](word-diagnosis.json)，包含各自 36 个组合的分母。对照使用的每一列候选分数见[补充原始分数](word-diagnosis-scores.jsonl)。
+The [follow-up results](word-diagnosis.json) give denominators for all 36 combinations per replacement. The [raw scores](word-diagnosis-scores.jsonl) include each candidate score used in the comparison.

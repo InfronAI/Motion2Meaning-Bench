@@ -51,29 +51,29 @@ export function monitorMarkup(items, { icon, caption }) {
       <div class="screen">
         <video muted playsinline preload="auto" src="${media('/media/' + t.name)}" aria-label="${t.name}"></video>
         <canvas width="1280" height="720" hidden aria-hidden="true"></canvas>
-        <button data-sync="toggle" aria-label="同步播放或暂停" class="video-hit"></button>
+        <button data-sync="toggle" aria-label="Sync play or pause" class="video-hit"></button>
       </div>
       <div class="monitor-time mono"></div>
     </figure>`,
       )
       .join('')}</div>
     <div class="sync-controls">
-      <input type="range" id="sync-range" min="0" max="1" step="any" value="0" aria-label="同步播放位置" disabled>
+      <input type="range" id="sync-range" min="0" max="1" step="any" value="0" aria-label="Synchronized playback position" disabled>
       <div class="controls">
-        ${button('toggle', 'play', '同步播放')}${button('reset', 'rotate-ccw', '回到开头')}
+        ${button('toggle', 'play', 'Synchronized playback')}${button('reset', 'rotate-ccw', 'Go to start')}
         <output class="mono"></output><span class="spacer"></span>
-        ${button('prev', 'step-back', frameStep ? '同时退一帧' : '后退 0.1 秒')}
-        ${button('next', 'step-forward', frameStep ? '同时进一帧' : '前进 0.1 秒')}
-        <label class="speed"><select aria-label="同步播放速度">${[0.25, 0.5, 1, 1.5, 2, 4].map((x) => `<option value="${x}">${x}×</option>`).join('')}</select>${icon('chevron-down')}</label>
-        ${synthetic ? `<button data-sync="trace" class="button" aria-pressed="false" disabled>${icon('pen-line')}轨迹</button>` : ''}
+        ${button('prev', 'step-back', frameStep ? 'Step both back one frame' : 'Retreat by 0.1s')}
+        ${button('next', 'step-forward', frameStep ? 'Advance both by one frame' : 'Advance by 0.1s')}
+        <label class="speed"><select aria-label="Synchronized playback speed">${[0.25, 0.5, 1, 1.5, 2, 4].map((x) => `<option value="${x}">${x}×</option>`).join('')}</select>${icon('chevron-down')}</label>
+        ${synthetic ? `<button data-sync="trace" class="button" aria-pressed="false" disabled>${icon('pen-line')} Trajectory</button>` : ''}
       </div>
     </div>
     <div class="sync-footer">
-      <div class="segmented sync-alignment" role="group" aria-label="对齐方式">
-        <button data-sync="absolute" aria-pressed="true">按秒</button>
-        <button data-sync="relative" aria-pressed="false">按进度</button>
+      <div class="segmented sync-alignment" role="group" aria-label="Alignment mode">
+        <button data-sync="absolute" aria-pressed="true">Elapsed time</button>
+        <button data-sync="relative" aria-pressed="false">Relative progress</button>
       </div>
-      <div class="tiny sync-note" role="status">正在读取视频…</div>
+      <div class="tiny sync-note" role="status">Reading video…</div>
     </div>
   </section>`;
 }
@@ -122,24 +122,24 @@ export function attachMonitor(root, items, prefs, icon) {
       $('[data-sync="' + key + '"]').setAttribute('aria-pressed', String((key === 'relative') === relative));
     }
     const explain = relative
-      ? '各段按相同比例播放，动作不一定逐帧对齐。'
-      : '按原片时间同步，短片播完后保留最后一帧。';
-    status.textContent = explain + (noTrace ? '轨迹不可用。' : trace ? '轨迹由像素复原。' : '');
+      ? 'Clips advance by relative duration. Frames may differ. '
+      : 'Synchronize to original video timeline, retain last frame after short clip ends.';
+    status.textContent = explain + (noTrace ? ' Pen trace unavailable.' : trace ? ' Pen traces are reconstructed from video frames.' : '');
     if (!master) return;
     grid = stepGrid(
       clips.map((c) => ({ ...c.item, duration: c.movie.duration })),
       master.duration,
       relative,
     );
-    const basis = grid?.together ? '同时' : relative ? '按帧数最多的视频' : '按最高帧率';
+    const basis = grid?.together ? 'At the same time' : relative ? 'Most frames video' : 'At highest frame rate';
     for (const [key, step] of [
-      ['prev', '退'],
-      ['next', '进'],
+      ['prev', 'retreat'],
+      ['next', 'in'],
     ]) {
       const el = $('[data-sync="' + key + '"]');
       el.setAttribute(
         'aria-label',
-        (el.title = grid ? basis + step + '一帧' : (key === 'prev' ? '后退' : '前进') + ' 0.1 秒'),
+        (el.title = grid ? basis + step + 'A frame' : (key === 'prev' ? 'Retract' : 'Forward') + ' 0.1 s'),
       );
     }
   }
@@ -167,7 +167,7 @@ export function attachMonitor(root, items, prefs, icon) {
       const n = Math.min(frames - 1, Math.floor(movie.currentTime * rate + 0.0001));
       const label =
         (fps
-          ? '第 ' + (n + 1) + ' / ' + frames + ' 帧' + (item.view && clips.length === 3 ? '\n' : ' · ')
+          ? 'Frame ' + (n + 1) + ' / ' + frames + (item.view && clips.length === 3 ? '\n' : ' · ')
           : '') +
         movie.currentTime.toFixed(2) +
         ' / ' +
@@ -193,7 +193,7 @@ export function attachMonitor(root, items, prefs, icon) {
     cancelAnimationFrame(tick);
     for (const { movie } of clips) movie.pause();
     toggle.innerHTML = icon('play');
-    toggle.setAttribute('aria-label', (toggle.title = '同步播放'));
+    toggle.setAttribute('aria-label', (toggle.title = 'Synchronized playback'));
     if (master && !broken) seek(master.currentTime);
   }
   function playPause() {
@@ -206,13 +206,13 @@ export function attachMonitor(root, items, prefs, icon) {
     preview = false;
     playing = true;
     toggle.innerHTML = icon('pause');
-    toggle.setAttribute('aria-label', (toggle.title = '同步暂停'));
+    toggle.setAttribute('aria-label', (toggle.title = 'Synchronize pause'));
     for (const { movie, stepped } of clips) {
       if (!stepped && movie.currentTime < movie.duration)
         movie.play().catch((err) => {
           if (!events.signal.aborted && err.name !== 'AbortError') {
             pause();
-            status.textContent = '视频播放中断，请点击播放重试。';
+            status.textContent = 'Video playback interrupted, please click play to retry.';
           }
         });
     }
@@ -268,7 +268,7 @@ export function attachMonitor(root, items, prefs, icon) {
       () => {
         broken = true;
         pause();
-        status.textContent = '有视频无法载入，请检查本地文件。';
+        status.textContent = 'Video cannot be loaded, please check local file.';
       },
       opts,
     );

@@ -9,18 +9,18 @@ from m2m.catalog import MODES, ROOT
 
 REPORT = ROOT / "reports/transfer.md"
 METHODS = {
-    "temporal": "时间金字塔",
-    "pooled": "无序运动",
-    "shuffle": "时间金字塔 · 乱序",
-    "middle": "重复中帧",
-    "duration": "仅帧数",
-    "extended_temporal": "扩大训练 · 时间金字塔",
-    "extended_pooled": "扩大训练 · 无序运动",
-    "specialized": "分路处理",
-    "specialized_shuffle": "分路处理 · 乱序",
-    "arc_only": "只改笔杆",
-    "mixed": "两种条件合训",
-    "routed": "已知条件分开训练",
+    "temporal": "Time pyramid",
+    "pooled": "Disordered motion",
+    "shuffle": "Time Pyramid · Random Order",
+    "middle": "Repeat mid-frame",
+    "duration": "Number of frames",
+    "extended_temporal": "Expand training · Time pyramid",
+    "extended_pooled": "Expand training · unstructured motion",
+    "specialized": "Split handling",
+    "specialized_shuffle": "Split handling · shuffled",
+    "arc_only": "Only pen shaft",
+    "mixed": "Two-condition co-training",
+    "routed": "Known conditions trained separately",
 }
 
 
@@ -34,7 +34,7 @@ def summary(results):
             pairs.append(fraction(v, "exact_pairs", "pairs"))
         rows.append([METHODS[k], *single, *pairs, fraction(value["three"]), fraction(value["six"])])
     return table(
-        ["方法", "口型", "笔杆", "手语", "口型成对", "笔杆成对", "手语成对", "三路", "六项"], rows
+        ["Method", "Lip reading", "Pen", "Sign language", "Lip pairs", "Pen pairs", "Sign pairs", "All three", "All six"], rows
     )
 
 
@@ -50,8 +50,8 @@ def actors(results):
                 row += [fraction(item), fraction(item, "exact_pairs", "pairs")]
             rows.append(row)
     return table(
-        ["表达", "组别", "原单题", "原成对"]
-        + (["扩大单题", "扩大成对", "分路单题", "分路成对"] if extended else []),
+        ["Modality", "Group", "Original question", "Original pair"]
+        + (["Expand question item", "Expand into pairs", "Branching item", "Development split"] if extended else []),
         rows,
     )
 
@@ -72,7 +72,7 @@ def changes(samples, mode):
         for group in sorted(groups):
             retained = [d for d, r in zip(delta, trials, strict=True) if r[field] != group]
             differences.append(100 * sum(retained) / len(retained))
-        return f"{min(differences):+.1f} 到 {max(differences):+.1f}"
+        return f"{min(differences):+.1f} to {max(differences):+.1f}"
 
     return [
         LABELS[mode],
@@ -95,16 +95,16 @@ def content(value):
             hist = a["distribution"]
             results.append(
                 [
-                    "三路" if metric == "three" else "六项",
+                    "All three" if metric == "three" else "All six",
                     LABELS[mode],
                     observed,
                     sum(hist.values()),
                     f"{a['expected']:g}",
                     f"{a['delta']:+g}",
-                    "常数" if a["p_two_sided"] is None else f"{a['p_two_sided']:g}",
+                    "Constant" if a["p_two_sided"] is None else f"{a['p_two_sided']:g}",
                 ]
             )
-    return table(["指标", "移动", "观察值", "置换数", "均值", "差值", "双侧 p"], results)
+    return table(["Metrics", "Mobile", "Observation", "Replacement number", "Mean", "Difference", "Bilateral p"], results)
 
 
 def by_content(value):
@@ -112,7 +112,7 @@ def by_content(value):
     pairs = value["six"]["by_content"]
     n = len(value["combinations"])
     return table(
-        ["A", "三路 A", "B", "三路 B", "六项"],
+        ["A", "All three A", "B", "All three B", "All six"],
         [
             [a, f"{triples[a]}/{n}", b, f"{triples[b]}/{n}", f"{hits}/{n}"]
             for (a, b), hits in pairs.items()
@@ -126,37 +126,37 @@ def ablations(data):
         loc, trim, band = key.split("-")
         rows.append(
             [
-                "自动" if loc == "located" else "居中",
-                "裁去静止段" if trim == "trim" else "全段",
+                "Automatic" if loc == "located" else "Centered",
+                "Trim static segments" if trim == "trim" else "Entire sequence",
                 band,
                 f"{result['balanced']}/80",
                 f"{result['sensitivity']}/84",
                 f"{result['all']}/95",
             ]
         )
-    return table(["窗口", "时间范围", "规整带宽", "平衡", "减一对", "所有有效口型"], rows)
+    return table(["Window", "Time range", "Regular bandwidth", "Balance", "Minus a pair", "All valid lip shapes"], rows)
 
 
 def paired_views(changed):
     output = [
-        "## 同词同人，换呈现条件",
+        "## Same words and people under different conditions",
         (
-            "[事先写下的比较方案](../experiments/conditions-protocol.md) · "
-            "[逐类分数](conditions-scores.jsonl) · [逐词、逐人和组合结果](conditions.json)。"
-            "每一行比较同一模型在相同人员与词上的两组输入。耳语为另一次录制，侧面手语来自另一机位，"
-            "变速笔杆只改采样点的停留时间。单项总分相同并不代表读对了相同的词。"
+            "[Planned comparison](../experiments/conditions-protocol.md) · "
+            "[Per-class scores](conditions-scores.jsonl) · [Word-level, speaker-level, and combined results](conditions.json). "
+            "Compare each row against the same model on the same signer and word across two input sets. Whisper is from a separate recording; side-hand is from a different camera view., "
+            "Variable pen shaft only modifies the dwell time at sampling points. Same total score does not imply correct reading of the same word."
         ),
     ]
     cases = {
-        "original": "原条件",
-        "lip": "只换耳语",
-        "write": "只换变速",
-        "sign": "只换侧面",
-        "changed": "三路均换",
-        "both": "两条件都对",
+        "original": "Original",
+        "lip": "Swap whisper",
+        "write": "Only swap speed",
+        "sign": "Only swap side",
+        "changed": "All three modalities swapped",
+        "both": "Both conditions are correct",
     }
-    for scope, label in (("full", "固定 16 选 1"), ("options", "配对二选一")):
-        output.extend([f"### {label}，改变后的单次结果", summary(changed["results"][scope])])
+    for scope, label in (("full", "Fixed 16-select 1"), ("options", "Paired choice")):
+        output.extend([f"### {label}, Single predictions after the change", summary(changed["results"][scope])])
         rows, scores = [], []
         for k, change in changed["changes"][scope].items():
             for m, v in change["by_mode"].items():
@@ -180,25 +180,25 @@ def paired_views(changed):
                 )
         output.extend(
             [
-                f"### {label}，逐条配对",
-                "同样错是两次均输出同一错误词，计入都错。两次成对要求一对词在两个条件下的四次单路判断均正确。",
+                f"### {label}, Matched clips",
+                "Identical wrong answers count among cases where both attempts failed. Paired success across both conditions requires four correct decisions in the same modality.",
                 table(
                     [
-                        "方法",
-                        "表达",
-                        "原",
-                        "新",
-                        "都对",
-                        "失去",
-                        "新增",
-                        "都错",
-                        "同样错",
-                        "两次成对",
+                        "Method",
+                        "Modality",
+                        "Original",
+                        "Changed",
+                        "Both correct",
+                        "Lost",
+                        "Gained",
+                        "All wrong",
+                        "Same error",
+                        "Pairs correct twice",
                     ],
                     rows,
                 ),
-                "“两条件都对”要求两套条件都通过。同一组合对一个词需要六次正确，完整一对词需要十二次正确。",
-                table(["方法", "条件", "三路均对", "A/B 各路均对"], scores),
+                "Both conditions must pass. Each combination requires six correct predictions per word and twelve per pair.",
+                table(["Method", "Condition", "All three correct", "A/B All modalities correct"], scores),
             ]
         )
     return output
@@ -233,21 +233,19 @@ def intervention(changed, adapted):
             ]
         )
     return [
-        "## 事后改进，保持测试片与人员不变",
+        "## Post-hoc improvement, keep test split and participants unchanged",
         (
-            "[干预方案](../experiments/adaptation-protocol.md) · [补训样本](../data/adaptation/index.jsonl) · "
-            "[新增预测](adaptation-scores.jsonl) · [完整结果](adaptation.json) · [书写方法](ink.md)。"
-            "以下比较在看过上方结果后实施。固定 16 类，测试原条件与变体各 192 段。"
-            "第一行方法沿用原分数，其余三种均使用相同的逐笔等弧长识别。"
+            "[Intervention plan](../experiments/adaptation-protocol.md) · [Retraining samples](../data/adaptation/index.jsonl) · "
+            "[New prediction](adaptation-scores.jsonl) · [Complete results](adaptation.json) · [Writing method](ink.md). "
+            "Compare after reviewing the above results. Fix 16 classes, test original conditions and variants with 192 segments each. "
+            "First row method retains original score; other three use identical arc-length per-character recognition."
         ),
         (
-            "只改笔杆保留另外两路的原模型。两种条件合训增加首轮人员的耳语与侧面手语，不给条件标签。"
-            "分开训练针对普通发音、耳语、正面、侧面各训练对应的分类器，推理需要事先知道是哪种条件。"
-            "两次成对要求同一人对两个词在两个条件下都正确。"
+            "Changing only the pen model leaves the other models fixed. Joint training adds whispers and side views from the first group without condition labels. Separate classifiers for speech, whispers, frontal signs and side views require knowing the condition at inference. Both words must be correct under both conditions for the same participant."
         ),
-        table(["方法", "表达", "原", "新", "都对", "两次成对", "同样错"], rows),
-        table(["方法", "三路原", "三路新", "三路都对", "成对原", "成对新", "成对都对"], joint),
-        "同一组两次三路都对需通过 6 项，两次成对都对需通过 12 项。每个词仍只有 50 组人员组合，重复使用同一批片段。",
+        table(["Method", "Modality", "Original", "Changed", "Both correct", "Pairs correct twice", "Same error"], rows),
+        table(["Method", "Original joint hits", "New joint hits", "Both joint hits", "Original pair hits", "New pair hits", "Pairs correct twice"], joint),
+        "Each group needs six correct decisions per word across both conditions and twelve for a pair. The 50 combinations per word reuse the same clips.",
     ]
 
 
@@ -256,39 +254,36 @@ def render(initial, extra, ablation, changed, adapted):
     chosen = selection["scores"][selection["selected"]]
     samples = replication.trials()
     data = [
-        "# 同词换人，逐项复算",
+        "# The same words across participants and conditions",
         (
-            "由 `python -m experiments.transfer_tables` 生成。"
-            "见[方法与重放](../docs/transfer.md)、[首轮方案](../experiments/transfer-protocol.md)、"
-            "[人员复验方案及评分前修订](../experiments/replication-protocol.md)。"
-            "公开监督诊断，词表已知。独立内容只有 8 对，笔杆为合成变换，结果不入榜。"
+            "Generated by `python -m experiments.transfer_tables`. "
+            "[Methods and replay](../docs/transfer.md), [First round proposal](../experiments/transfer-protocol.md), "
+            "[Replication plan and scoring amendments](../experiments/replication-protocol.md)."
+            " This supervised diagnostic uses a known vocabulary with eight independent content pairs and synthetic pen transformations. It is unranked."
         ),
         (
-            "[首轮逐类分数](transfer-scores.jsonl) · [首轮汇总](transfer.json) · "
-            "[复验逐类分数](replication-scores.jsonl) · [复验汇总](replication.json) · "
-            "[口型选型](lip-selection.json) · [事后消融](lip-ablation.json)"
+            "[First-round scores by category](transfer-scores.jsonl) · [First-round summary](transfer.json) · "
+            "[Replication scores by class](replication-scores.jsonl) · [Replication summary](replication.json) · "
+            "[Lip-reading model selection](lip-selection.json) · [Post-hoc ablation](lip-ablation.json)"
         ),
         (
-            "首轮以每路每词两条开发样本训练。复验的前五行继续使用原模型。扩大训练与分路处理只使用首轮全部数据训练。"
-            "成对要求同一来源的 A、B 均命中。三路要求一条消息在三种表达均命中。六项要求同一组人和笔杆变换同时通过 A 和 B。"
-            "联合计数遍历所有组合，重复使用了单条视频。分母不代表独立试验次数。分数并列最高时不给分。"
-            "二选一只在评分时保留正确词与同对另一词，用于诊断已给候选时的辨别能力。"
+            "Initial training uses two development examples per word and modality. The first five replication rows reuse the original models. Expanded training and modality-specific processing use all initial data only. Pair accuracy requires both A and B from one source. Three-way success requires all modalities for a message. Six-way success requires A and B for the same combination of people and pen rendering."
         ),
     ]
     for title, item in [
-        ("首轮测试", initial),
-        ("新人员复验，词表完整者", extra["balanced"]),
-        ("敏感性分析，全部人员去掉鹅和驴", extra["sensitivity"]),
+        ("First round test", initial),
+        ("New participants with complete vocabularies", extra["balanced"]),
+        ("Sensitivity analysis excluding goose and donkey for every participant", extra["sensitivity"]),
     ]:
         results = item["results"]
         data.extend(
             [
-                f"## {title}（{item['test']} 段）",
-                "### 每组单独计数，固定 16 选 1",
+                f"## {title} ({item['test']} clips)",
+                "### Count per group, fixed 16-select 1",
                 actors(results["full"]),
-                "### 固定 16 选 1",
+                "### Fixed 16-select 1",
                 summary(results["full"]),
-                "### 配对二选一",
+                "### Paired choice",
                 summary(results["options"]),
             ]
         )
@@ -296,14 +291,12 @@ def render(initial, extra, ablation, changed, adapted):
             group, _ = replication.cohort(samples, sensitivity=item is extra["sensitivity"])
             data.extend(
                 [
-                    "### 同训练量下的变化，固定 16 选 1",
+                    "### Changes under same training volume, fixed 16-select 1",
                     (
-                        "从扩大训练的时间金字塔到分路处理。最后三个差值栏以百分点计。"
-                        "分别剔除一个人或一种笔杆变换、一个完整内容对，保持其余预测不变，报告最小和最大增益。"
-                        "这些是描述性的删除诊断，不能作为置信区间。"
+                        "The final three columns show percentage-point changes from the expanded temporal pyramid to modality-specific processing. Remove one participant, pen transformation or content pair at a time while holding other predictions fixed. The minimum and maximum gains describe sensitivity to exclusions and are not confidence intervals."
                     ),
                     table(
-                        ["表达", "都对", "失去", "新增", "都错", "全量差", "留一来源", "留一对"],
+                        ["Modality", "Both correct", "Lost", "Gained", "All wrong", "Full diff", "Source copy", "Leave a pair"],
                         [changes(group, m) for m in MODES],
                     ),
                 ]
@@ -312,26 +305,23 @@ def render(initial, extra, ablation, changed, adapted):
     all_lip = extra["verified_lip"]
     data.extend(
         [
-            "## 综合命中集中在哪些词",
-            "新人员平衡复验，分路处理，16 选 1。每个分母是人员组合数。",
+            "## Which words have concentrated matches?",
+            "Balanced replication with new participants and modality-specific processing. Each prediction chooses one of 16 words. Denominators count participant combinations.",
             by_content(study),
             (
-                "在同一语义维度内置换一条表达的完整 A/B 对，保留两侧和全部人员，固定另两路。"
-                "双侧概率按离条件均值至少同样远的排列比例计算。常数表示所有排列都一样。"
-                "这是词条难度在不同表达间是否对应的诊断，不能证明模型共享表征。"
+                "Permute intact A/B pairs within the same semantic dimension in one modality. Preserve both sides and all participants, and hold the other two modalities fixed. The two-sided probability is the fraction of permutations at least as far from the conditional mean. A constant result means all permutations agree. This tests correspondence in word difficulty across modalities and cannot prove shared representations."
             ),
             content(study),
-            "## 口型处理的选型和事后分析",
+            "## Selection and post-analysis of lip-reading processing",
             (
-                f"首轮 {selection['n']} 段口型按说话人留一验证，{len(selection['scores'])} 个设置中"
-                f"选出 `{selection['selected']}`，命中 {chosen['full']}/{selection['n']}。"
-                f"复验 {all_lip['n']} 段有效口型全部保留时，扩大训练的时间金字塔命中"
-                f" {all_lip['full']['extended_temporal']} 段，分路处理命中 {all_lip['full']['specialized']} 段。"
-                "其中一条缺少另一侧，不补全缺测。"
+                f"First round {selection['n']} Lip sync by speaker with one verification, {len(selection['scores'])} In this setting"
+                f"Select `{selection['selected']}`, Hit {chosen['full']}/{selection['n']}."
+                f"Recheck {all_lip['n']} When all effective lip movements are retained, expand training time pyramid hits"
+                f" {all_lip['full']['extended_temporal']} Segment, routing handling hit {all_lip['full']['specialized']} clips. "
+                "One side missing, no completion for missing measurements."
             ),
             (
-                "以下八项在看过复验结果后计算，均保持 16 类。带宽 0 表示逐点对齐。"
-                "正式复验使用自动窗口、裁去静止段、带宽 4，未用事后最高值替换。"
+                "These eight post hoc comparisons retain all 16 classes. A bandwidth of zero aligns samples point by point. The formal replication uses an automatic window, trims stationary frames and keeps bandwidth 4 even if another setting scored higher."
             ),
             ablations(ablation),
         ]

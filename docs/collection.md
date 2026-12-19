@@ -1,45 +1,45 @@
-# 300 段中文消息的真人试采与复核
+# 300 real-world video segments with human annotation and verification
 
-公开三路盲读和 384 段连续报数的私有流程在[另一份操作指南](studies.md)。
+Public three-way blind reading and 384-segment continuous number reporting private pipeline in [another operating guide](studies.md).
 
-这里单独规划把 48 条长消息分别拍成普通话、真人无墨迹书写和自然手语。v0.3 中可直接使用的唇读、手语词条、操作手势与三路小任务见[场景说明](scenes.md)。本计划的 300 条记录仍待拍摄和审核，未计入公开题量。
+Here, we separately plan to film each of the 48 long messages in Mandarin, live inkless writing, and natural sign language. The lip-reading, sign language lexicons, operational gestures, and three-modality sub-tasks available directly in v0.3 are described in [Scene Description](scenes.md). The 300 records in this plan remain to be filmed and reviewed and are not included in the publicly available task count.
 
-[拍摄表](../data/pilot/review.csv)每行是一段待录视频。表内只有计划和空白审核字段。请在 `private/` 下生成工作副本，原片和填好的表不进公开仓库。
+[Shot List](../data/pilot/review.csv) Each row represents a segment of video to be recorded. The table contains only the planned and blank review fields. Generate a work copy under `private/`. The original footage and completed table will not be uploaded to the public repository.
 
-**v0.5 增加逐段拍摄、独立解读、验收回执、画面复看和整句盲读。** 推荐按[离线操作单](field.md)执行。下面的 `pack` 为已有 MP4 和 CSV 的兼容入口。新流程可从开发的 84 段开始验收，再决定是否启用测试，用 `--message-suite` 检验完整事实的多数意见。
+**v0.5 adds segment-by-segment filming, independent interpretation, acceptance certification, video replay, and full-sentence blind reading.** It is recommended to follow the [Offline Operation Form](field.md). The following `pack` serves as an existing entry point compatible with MP4 and CSV files. The new workflow can begin with acceptance of the 84-segment development phase, and then determine whether to activate testing, using `--message-suite` to verify the majority consensus on complete factual content.
 
-## 怎样分配 300 段
+## How to allocate 300 segments
 
-每个变化类型 4 对题，1 对开发、3 对测试。每对的 A、B 保持其余事实不变。例如“打印十二份”和“打印二十份”只改数量。本版用独立的题目和人员划分来降低跨集记忆。
+Each change type consists of 4 pairs of tasks: 1 pilot pair and 3 test pairs. For each pair, A and B maintain all other facts unchanged. For example, "print twelve copies" and "print twenty copies" differ only in quantity. This version uses separate tasks and participants to reduce cross-set memory.
 
-| 范围 | 题目 | 每路参与安排 | 每路视频 | 三路视频 |
+| Scope | Question | Per stream assignment | video stream | three-view video |
 | --- | --- | --- | ---: | ---: |
-| 开发 | 6 对 | 2 人各录 12 条，第 3 人再录 q01、t01 共 4 条 | 28 | 84 |
-| 测试 | 18 对 | 另 2 人各录 36 条 | 72 | 216 |
+| Dev | 6 pairs | 2 speakers record 12 clips each, 3rd speaker records q01, t01 together for 4 clips | 28 | 84 |
+| Test | 18 pairs | 2 people each record 36 clips | 72 | 216 |
 
-这是本项目对原设计总量的具体分配。额外的 12 段都放在开发集，测试集每类恰有 36 段。每路分别分配参与者，三路间不要求同一个人。每位参与者使用一个跨模态稳定的匿名代码，禁止在两个集合间重复出现。试采规模有限，不宜据此宣称对人群或方言有广泛代表性。
+This is the specific allocation of the original design total volume. The additional 12 segments are placed in the development set, with exactly 36 segments per category in the test set. Participants are assigned separately per modality; no requirement exists for the same individual across the three modalities. Each participant uses a cross-modal stable anonymous code, and no participant is repeated across the two sets. Due to limited sampling scale, we cannot claim broad representativeness of the population or dialects based on this data.
 
-## 拍摄步骤
+## Shot taking steps
 
-1. 运行 `.venv/bin/python -m m2m plan private/plan`。目录中的 `messages.jsonl` 是逐条参考答案，`schedule.jsonl` 给出完整配对和角色，`review.csv` 按角色排列并打乱提示顺序。书写优先时可以只生成 `--mode write`。已有审核表不会被覆盖。
-2. 事先和参与者说明视频用途、可见的面部与手部信息、存储期限、撤回方式、谁可访问以及是否会传给外部推理服务。将同意记录与身份映射分开保管。参与者主动同意后才录制，仅按已同意的范围使用。使用虚构日常消息。
-3. 按 `actor` 安排人选。同一角色全程由同一人完成。同模态同 split 的不同角色使用不同人。为每行填写 `participant`，仅用 1 至 48 位英文字母、数字、连字符或下划线，大小写视为相同。
-4. 逐条提示参与者，提示卡、手机和屏幕不能入镜。尽可能保持配对双方的机位、光照、背景、衣着和设备一致，两条独立自然完成。保留少量起止静止帧，避免手势开始或收尾被截断。禁止逐字拼接。建议 1080p、30 或 60 fps、固定机位。尽量从源头关闭麦克风。
-5. 将每段视频命名为 `recordings/<clip>.mp4`，其中 `clip` 是表格里的 16 位字符串。录制失误时重录，不在画面内展示正确答案。
+1. Run `.venv/bin/python -m m2m plan private/plan`. The `messages.jsonl` file in the directory contains turn-by-turn reference answers, `schedule.jsonl` provides full pairings and roles, and `review.csv` is organized by role with prompts in random order. When prioritizing writing, only generate `--mode write`. Existing review sheets will not be overwritten.
+2. Explain video purpose, visible facial and hand information, data retention period, withdrawal method, access rights, and external inference service usage to participants. Separate consent records from identity mapping. Record only after active participant consent, and use only within agreed scope. Use fictional daily messages.
+3. Assign participants by `actor`. The same actor performs the entire role. Different actors in the same modality and split are performed by different people. Fill in `participant` for each row. Only use 1 to 48 characters consisting of letters, digits, hyphens, or underscores. Case is ignored.
+4. Provide step-by-step prompts; exclude prompt cards, phones, and screens from the frame. Maintain consistent camera angle, lighting, background, clothing, and equipment for both participants. Record natural, independent performances. Retain a few static start/end frames to avoid cutting off gesture onset or offset. Do not concatenate words. Recommend 1080p, 30 or 60 fps, fixed camera. Turn off microphones at source.
+5. Name each video as `recordings/<clip>.mp4`, where `clip` is the 16-digit string from the table. Retake if recording error occurs; do not show correct answers in the frame.
 
-| 模态 | 观察区域 | 需要复核 |
+| modality | observation region | need to verify |
 | --- | --- | --- |
-| lip | 正脸及完整口型 | 普通话自然语速，口部清晰。避免字幕、反射提词或故意夸张发音。 |
-| write | 无墨笔的握持部、笔杆、手腕及运动范围 | 白纸不留墨迹。用挡板或裁切隐藏笔尖及接触点，检查纸面压痕和反光。完整连续书写，不提示字数。 |
-| sign | 双手、面部、上身和完整手势空间 | 由聋人手语使用者参与设计和审核，用自然中国手语表达含义。允许不同语序，检查数字、时间和非手部否定标记，保留合理的自然口型。 |
+| lip | Frontal and complete lip movements | Spoken at natural Chinese pace, with clear lip movements. Avoid subtitles, reflection cues, or exaggerated pronunciation. |
+| write | grip, pen, wrist, motion range | Blank paper, no ink traces. Use a barrier or trim to hide the pen tip and contact point; inspect paper for pressure marks and reflections. Write continuously and fully, withoutprompting character count. |
+| sign | hands, face, upper body, and full gesture space | Designed and reviewed by Deaf sign language users, expressing meaning in natural Chinese sign language. Allows varied word order, checks for numbers, time, and non-hand negation markers, retains natural lip movements. |
 
-## 审核与打包
+## Review and packaging
 
-每段独立复核后按实际情况填写三列。三列均为 `yes` 才会打包。
+After independent verification of each segment, fill in the three columns based on actual circumstances. The three columns will be bundled only if `yes`.
 
-- `consent` 表示已确认参与者同意本次使用。
-- `visual_ok` 表示逐段检查过文字、笔迹、笔尖、画面完整度等视觉条件。
-- `meaning_ok` 表示复核者独立解读后核对关键事实与提示一致。手语请由熟练使用者负责。表达含糊、漏掉原时间、混淆方位或否定时重新采集。
+- `consent` indicates participants have agreed to the usage.
+- `visual_ok` indicates per-segment verification of visual conditions such as text, handwriting, pen tip, and image completeness.
+- `meaning_ok` indicates the reviewer independently verifies that key facts align with the prompt. Sign language must be interpreted by proficient users. Ambiguous, missing time, confused spatial details, or negation require re-recording.
 
 ```bash
 .venv/bin/python -m m2m pack private/pilot \
@@ -48,29 +48,29 @@
 .venv/bin/python -m m2m check private/pilot/test
 ```
 
-`pack` 与 `plan` 使用相同的 `--mode` 和 `--pairs`。程序按清单核对文件、跨人隔离和复核记录。随后仅转码第一路普通视频，移除音轨、软字幕、章节及来源元数据，生成 H.264 MP4。成片要求短边至少 320 像素、平均帧率至少 20 fps、有多帧、无额外流。完全相同的成片不能复用。失败时不会发布半套数据，目标目录必须是新目录。
+`pack` and `plan` use the same `--mode` and `--pairs`. The script validates files, enforces inter-speaker isolation, and reviews records. Then it transcodes only the first regular video stream, removes audio, soft subtitles, chapter markers, and source metadata, outputting H.264 MP4. Output must have at least 320 pixels on the shorter side, at least 20 fps average, multiple frames, no extra streams. Identical outputs cannot be reused. On failure, no partial data is released; the target directory must be new.
 
-程序无法判断烧录字幕、笔尖遮挡、手语自然程度、人物真实身份或同意的有效性。打包后需复查成片，并妥善保护任务、作业日志和原始数据。正式评测前用独立人员做盲测，记录分歧与重录原因，冻结版本后再测模型。
+The system cannot determine the validity of subtitle burning, pen obstruction, naturalness of sign language, identity of the person, or their consent. After packaging, the video clips must be reviewed again, and the task logs, assignments, and original data must be properly preserved. Before formal evaluation, a separate evaluator must conduct a blind test, recording disagreements and reasons for retakes; only after freezing the version should the model be evaluated.
 
-## 扩充题库
+## Expand the dataset
 
-每个 JSONL 记录描述一对题。以下是一组可直接用于真人试采的新例子。
+Each JSONL record describes a pair of items. Here is a set of examples directly usable for human annotation.
 
 ```json
 {"id":"q05","split":"dev","dimension":"quantity","template":"摆好{}把椅子","variants":[["八","8"],["十","10"]],"facts":{"事项":"摆好","对象":"椅子","单位":"把"},"takes":2}
 ```
 
-`template` 中一个占位符表示唯一可变化的短语。`variants` 依次给出 A、B 的表面文字与标准值。`facts` 只写公共事实。`quantity/time/direction/negation/correction/location` 对应的目标键见[目录实现](../m2m/catalog.py)。更正题还需在公共事实中写“原时间”。`takes` 为每路参与人数，默认 2。更换题库后须生成新的工作表，并检查测试消息未出现在公开集或开发集。
+`template` A placeholder denotes a unique variable phrase. `variants` Successively provide the surface texts and standard values for A and B. `facts` Only record shared facts. `quantity/time/direction/negation/correction/location` Corresponding target key see [Directory Implementation](../m2m/catalog.py). Corrected tasks must also include "original time" in the shared facts. `takes` Specify the number of participants per modality, defaulting to 2. After replacing the question bank, generate a new worksheet and verify that test messages do not appear in the public or development sets.
 
-## 查看现场进度
+## Check site progress
 
-在仓库根目录运行以下任一命令，使用 `plan` 生成的目录与本地录像目录。
+Run one of the following commands from the warehouse root directory, using the directory generated by `plan` and the local video directory.
 
 ```bash
 .venv/bin/python -m m2m progress private/plan --recordings recordings
 .venv/bin/python -m m2m web --plan private/plan --recordings recordings
 ```
 
-[数据概览](http://127.0.0.1:8765/#/data) 默认只列出公开计划数。启用本地进度后按模态和分集汇总非空文件数、参与者代码填写情况、各项复核与已就绪数。该入口只输出计数和冲突类型，不读取录像画面，也不展示参与者代号、文件名或目录。存在匿名身份或角色冲突时不标记为可打包。就绪数检查文件存在性与复核字段，画面编码、帧率和重复视频仍在 `pack` 阶段核对。
+[Data Overview](http://127.0.0.1:8765/#/data) Default only lists public plan count. After local progress is enabled, aggregate non-empty file counts, participant code completion, and review/readiness by modality and split. This entry outputs only counts and conflict types, does not read video frames, nor displays participant IDs, filenames, or directory paths. Does not mark as packable if anonymous identity or role conflicts exist. Readiness checks file existence and review fields; video encoding, frame rate, and duplicate videos are verified during the `pack` stage.
 
-完成打包后可在本地用 `.venv/bin/python -m m2m web --suite private/pilot --no-snapshots` 检查真人任务。此时会向本机评测界面提供成片、题面和答案。不要将该服务转发或公开。
+After packaging, you can locally check live tasks with `.venv/bin/python -m m2m web --suite private/pilot --no-snapshots`. This will provide the local evaluation interface with full videos, questions, and answers. Do not forward or make this service public.

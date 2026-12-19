@@ -1,133 +1,133 @@
-# 评测协议 v0.3
+# Evaluation protocol v0.3
 
-## 单题只看一次独立输入
+## One question, one independent input
 
-每个 Harbor 任务对应一段无声 MP4，目录名是成片 SHA-256 的前 16 位加 `m2m-` 前缀。任务端只提供本题说明和 `/app/input.mp4`。评测端的 `index.jsonl` 保存完整摘要、版本、分集、轮次、对照关系和答案。模型不能读取索引、参考解、验证文件、其他题目、WebUI 或外部题库。不同视频各自独立推理，不跨题保留聊天历史、人员模板或答案缓存。监督赛道可以共享指定开发集训练出的冻结参数。
+Each Harbor task contains one silent MP4. Its directory name starts with `m2m-` followed by the first 16 hexadecimal characters of the video's SHA-256 digest. The model sees an English instruction, `/app/input.mp4` and a public response guide in `/app/response-*.json`. The guide contains a formatting example and any fixed vocabulary for that task type. The evaluator keeps the split, pair, take and reference answers in `index.jsonl`. Models must process clips independently, without access to the index, references, verifier, other tasks, WebUI or external databases. Do not reuse conversation history, speaker templates or cached answers. The supervised track allows frozen parameters trained on the designated development split.
 
-[新增任务的题面](../m2m/templates/scene.md)按场景给出语言、具体问题和可用字段。[场景定义](../m2m/scenes.py)中，三路认词向每一题公开同一个 16 词词表，口型辨音给出固定 12 字及其拼音，操作手势给出动作及方向集合，其他词条不列 A/B 候选。WebUI 的二选一练习仅供体验。原有[中文消息题面](../m2m/templates/instruction.md)用于标准书写、等时书写与另行采集的真人消息。
+The [scene prompt](../m2m/templates/scene.md) specifies the language, question and output fields. The [scene definitions](../m2m/scenes.py) use a shared vocabulary of 16 words across three modalities, 12 candidates with pinyin for Mandarin syllables and fixed action and direction lists for gestures. Other tasks do not disclose the A/B alternatives. Binary choices in the WebUI are for practice only. Standard writing, duration-matched writing and human recordings of Chinese messages use the [message prompt](../m2m/templates/instruction.md). Keep Chinese transcriptions and required literal values in Chinese, as shown below.
 
-输出文件为 `/app/output/answer.json`，UTF-8，至多 16 KiB。顶层仅有 `text` 与 `facts`，拒绝重复键、围栏、无内容的文本及不支持的字段。`text` 最多 512 字符，填写转录、翻译或动作描述。`facts` 为题面定义的对象，各值按题面用字符串填写，标准化后每项最多 64 字符。评分器兼容整数值，含前导零的号码必须用字符串，不能直接数值化。
+Output file at `/app/output/answer.json`, UTF-8, at most 16 KiB. Top-level contains only `text` and `facts`. No duplicate keys, empty text, or unsupported fields. `text` at most 512 characters, filled with transcription, translation, or action description. `facts` are objects as defined in the question, each value a string, standardized, up to 64 characters. Scorer supports integers; numeric values with leading zeros must be strings and not directly converted to numbers.
 
-| 输入 | 输出示例 | 额外统计 |
+| Input | output example | Additional statistics |
 | --- | --- | --- |
-| 三路认词 | `{"text":"猫","facts":{"词义":"猫"}}` | 同一词三路全对 |
-| 三路报数 | `{"text":"一五一","facts":{"号码":"151"}}` | 同一号码三路全对 |
-| 普通话口型辨音 | `{"text":"李","facts":{"词义":"李"}}` | 12 个候选字，跨说话人 |
-| 普通话唇读 | `{"text":"孙英开飞机","facts":{"动作":"开"}}` | 转录错误率 |
-| 英语口令 | `{"text":"bin blue at l six now","facts":{"动作":"bin","颜色":"blue","字母":"l","数字":"6"}}` | 数字命中率及转录错误率 |
-| 手语词条 | `{"text":"今天","facts":{"词义":"今天"}}` | 有机位信息时计算双视角全对 |
-| 操作手势 | `{"text":"双指向右滑动","facts":{"动作":"双指滑动","方向":"右"}}` | 方向命中率 |
-| 中文消息 | `{"text":"把周三下午三点的会议改到下午五点","facts":{"事项":"开会","星期":"3","原时间":"15:00","时间":"17:00"}}` | 时间命中率，书写另计转录 |
+| Words | `{"text":"猫","facts":{"meaning":"猫"}}` | All three modalities correct |
+| Digits | `{"text":"一五一","facts":{"number":"151"}}` | All three modalities correct |
+| Mandarin syllables | `{"text":"李","facts":{"meaning":"李"}}` | 12 candidates across speakers |
+| Mandarin sentences | `{"text":"孙英开飞机","facts":{"action":"开"}}` | Transcription error rate |
+| English commands | `{"text":"bin blue at l six now","facts":{"action":"bin","color":"blue","letter":"l","digit":"6"}}` | Digit accuracy and transcription error rate |
+| Isolated signs | `{"text":"今天","facts":{"meaning":"今天"}}` | Both views correct when available |
+| Touchless gestures | `{"text":"双指向右滑动","facts":{"action":"双指滑动","direction":"右"}}` | Direction accuracy |
+| Chinese messages | `{"text":"把周三下午三点的会议改到下午五点","facts":{"event":"开会","weekday":"3","previous_time":"15:00","time":"17:00"}}` | Time accuracy and transcription for writing |
 
-## A/B、三路与双视角
+## A/B, three-view, dual perspective
 
-一对 A/B 的配对依据由场景规定。[场景说明](scenes.md)逐项列出了说话人、机位、词表、目标字段与可能变化的其他信息。中文消息严格改变一项标准化事实，英语口令只替换数字词。普通话短句可能同时更改主语、动词和宾语，手语常用词采用语义对照。不能将全部 360 对都解释为只改变一个因素的视觉实验。
+The pairing criteria for A/B pairs are specified by the scenario. [Scene Description](scenes.md) lists item by item the speaker, camera setup, vocabulary list, target field, and other potentially varying information. The Chinese message strictly alters one standardized fact, while the English command replaces only the numeric word. A Mandarin sentence may simultaneously modify the subject, verb, and object, and hand signs commonly use semantic correspondence. It is not feasible to interpret all 360 pairs as visual experiments altering only one factor.
 
-以原片国家通用手语为例，手语者 04 正面表达的「借」与「丢」算一组 A/B。手语者 04 从正面和左侧观察的「借」算一组双视角。两类指标在此分集的分母相同，样本组合不同。三路认词中「猫」的口型、笔杆和手语构成另一种组合。组合均由评测端对独立预测汇总，模型没有同时看到多个视频。
+Example: Chinese National Sign Language, signer 04, front-facing "borrow" vs. "throw" as A/B pair; front and left views of "borrow" by signer 04 as dual perspective. Both metrics share the same denominator but differ in sample pairing. In three-stream recognition, the lip, pen, and sign components for "cat" form another combination. All combinations are aggregated at evaluation end with models not seeing multiple videos simultaneously.
 
-`take` 是组内重复观察的轮次。在双视角题中 1 为正面、2 为左侧，人员由 `signer` 标识。普通话短句和操作手势中它区分同组重复录制。各场景中相同轮次编号未必是同一人。
+`take` is the round of within-group repeated observation. In the two-view task, 1 corresponds to the front view and 2 to the left view, with personnel identified by `signer`. It distinguishes repeated recordings of the same group in both Mandarin short sentences and operational gestures. The same round number across scenes does not necessarily refer to the same individual.
 
-清单中每个分集的 `pairs` 按 `pair + take + mode` 统计可评分的 A/B 对，`pair_ids` 统计不同内容编号。三路认词测试集有 6 个内容编号，每组有 3 种表达，故有 18 对。两个机位使用不同的 `take`。开发和测试各自计算，所有分集共 360 个评分对。
+Each subset in the list is counted as `pairs`, with `pair + take + mode` statistics on the number of scorable A/B pairs, and `pair_ids` on the number of distinct content identifiers. The three-modalities recognition test set contains 6 content identifiers, each with 3 expressions, resulting in 18 pairs. The two camera views use different `take`. Development and testing are computed separately, yielding a total of 360 scoring pairs across all subsets.
 
-## 合成书写及实验变体
+## Synthetic handwriting and experimental variants
 
-[标准版](../tasks)和[等时版](../tasks-controlled)共享 48 条参考消息、分集与评分器，各自的 48 段视频分别构成 Harbor 任务。单个版本只有书写模态，`three_way` 留空。公开榜单按版本和分集的完整内容摘要分开统计。同一句话的第二个渲染不能当作独立的第二条语言样本。
+[Standard version](../tasks) and [Synchronized version](../tasks-controlled) share 48 reference messages, split into segments and evaluated by the scorer; each version's 48 video clips constitute the Harbor task. Each version contains only the writing modality, `three_way` left blank. The public leaderboard counts statistics separately by version and segment. The second rendering of the same sentence cannot be treated as an independent second language sample.
 
-- 标准版 `standard` 按原始逐笔轨迹生成 640 × 360、30 fps 的视频。24 对中有 21 对的时长不同。
-- 等时版 `matched-v1` 先取 A、B 原始轨迹的最大帧数，再向上取到整秒。两条轨迹均匀重采样到该长度，相同落笔状态间插值，状态切换处取最近的原始点。每对共用由配对编号确定的位置、缩放、倾斜和轻微纵向偏移。24 对均有相同组内时长。渲染同时改变了运动速度和几何参数，无法将差值解释成时长的单一因果效应。
-- [像素审计](../m2m/audit.py)逐帧比较原始渲染路径与从压缩视频独立估计的接触点，记录落笔帧、笔画数和位置误差。`python -m m2m audit tasks-controlled/test` 可在有 FFmpeg、ffprobe 的环境中复核。静态网页使用按视频 SHA-256 索引的缓存，坐标保留到 0.1 像素。重新制作素材后需重跑审计和 `scripts/cache_points.py`。
-- 两个实验变体在独立目录生成。`--kinematic` 生成无标记书写 `kinematic-v1`，再加 `--controlled` 生成等时无标记书写 `kinematic-matched-v1`。笔端始终为灰白色。[笔影工具](../m2m/kinematics.py)从灰度帧估计笔杆轮廓并比较纸面两处亮度。工具、网页和复播程序根据变体选择算法。手工调用时另有实验参数 `--adaptive`，对灰度及镜像方向做校准。两个变体及[扰动实验](../experiments/README.md#无标记书写的像素对照)均不在 720 题内。
-- 时间差归零不排除其他线索。公开题库只有 18 个测试对，每类 3 对。一对的变化可使总体成对全对率相差约 5.6 个百分点，使某一类相差约 33.3 个百分点。应同时给出分子和分母，避免把这项小规模实验解读为稳定的模型能力排序。
+- Standard version `standard` generates 640 × 360, 30 fps video from original stroke-by-stroke trajectories. Of 24 pairs, 21 have different durations.
+- Duration-matched version `matched-v1` takes the maximum number of frames from raw trajectories A and B, then rounds up to the nearest whole second. Both trajectories are uniformly resampled to this length, with interpolation within identical stroke states and the nearest original point at state transitions. Each pair shares a common position, scale, tilt, and minor longitudinal offset. All 24 pairs have identical intra-group durations. Rendering alters both motion speed and geometric parameters, preventing the difference from being attributed to a single causal effect of duration.
+- [Pixel Audit](../m2m/audit.py) Perform frame-by-frame comparison between the original rendering path and independently estimated contact points derived from compressed video, recording stroke frames, number of strokes, and positional errors. `python -m m2m audit tasks-controlled/test` Can be verified in environments equipped with FFmpeg and ffprobe. The static web page uses a cache indexed by video SHA-256 hashes, with coordinates retained to 0.1 pixels. After re-creating the materials, the audit and `scripts/cache_points.py` must be rerun.
+- Two experimental variants are generated in separate directories. `--kinematic` generates unmarked writing `kinematic-v1`, then adds `--controlled` to generate isochronal unmarked writing `kinematic-matched-v1`. The pen tip remains gray-white. [Pen-shadow tool](../m2m/kinematics.py) estimates pen rod contours from grayscale frames and compares brightness at two locations on the paper. Tools, webpages, and replay programs select algorithms based on the variant. Additional experimental parameters `--adaptive` are manually invoked for calibration of grayscale and mirror directions. Neither of the two variants nor the [disturbance experiment](../experiments/README.md#pixel-ground-truth-for-unmarked-writing) is included in the 720 tasks.
+- Zero in on time lag without excluding other clues. Public dataset contains only 18 test pairs, 3 per category. A single pair change can shift overall pair accuracy by about 5.6 percentage points and category-level accuracy by about 33.3 percentage points. Both numerator and denominator should be provided to avoid misinterpreting this small-scale experiment as a stable model capability ranking.
 
-## 计分
+## Scoring
 
-Harbor 在独立容器中运行 `/tests/test.sh`，从 Agent 导入 `/app/output/answer.json`。验证器写 `/logs/verifier/reward.txt` 和 `/logs/verifier/metrics.json`。奖励只取 0 或 1。Harbor 作业均值只能回答单题表现，论文或榜单应以 `python -m m2m report` 的配对结果为主。
+Harbor runs `/tests/test.sh` in a container, imports `/app/output/answer.json` from Agent. Verifier writes to `/logs/verifier/reward.txt` and `/logs/verifier/metrics.json`. Reward is either 0 or 1. Harbor job average evaluates only per-question performance; papers or rankings should be based on the paired results from `python -m m2m report`.
 
-| 指标 | 定义 |
+| metrics | Definition |
 | --- | --- |
-| **成对全对率** `pair.accuracy` | 按 `pair, take, mode` 分组，A、B 的全部事实均正确才计 1。每组权重相同。 |
-| 单题正确率 `accuracy` | JSON 有效且标准化后的事实集合与参考完全相同。多报和漏报同样影响结果。 |
-| 三路同时正确率 `three_way.accuracy` | 按 `pair, side, take` 分组，同一信息的 lip、write、sign 三段均正确才计 1。无三路时为 null。 |
-| 双视角全对率 `two_view.accuracy` | 按 `pair, side, signer` 分组，同一手语者、同一词的 front、left 两段均正确才计 1，仅在两组双视角题中给出。 |
-| 目标字段命中率 `target_accuracy` | 答案有效且命中指定值。中文消息还要求保留「事项」，肯定句默认未否定。 |
-| 事实 `fact_f1` | 全部键值对的 micro F1。分子是正确键值对数的两倍，分母为预测数加参考数。 |
-| `cer` 与 `text_accuracy` | 只在 lip、write 子集计算。字符编辑距离之和除以参考总字数，以及整段转录完全相同的比例。CER 可大于 1。 |
+| **Pair accuracy** `pair.accuracy` | Group by `pair, take, mode`. Count 1 only if all facts for A and B are correct. Equal weight per group. |
+| `accuracy` | The answer must be valid and match every normalized fact. Extra or missing facts count as errors. |
+| `three_way.accuracy` | Group by `pair, side, take`. The lip, writing and sign clips for the same message must all be correct. |
+| `two_view.accuracy` | Group by `pair, side, signer`. Both front and left views of the same signer and word must be correct. |
+| `target_accuracy` | The answer must be valid and match the target field. Chinese messages must include the event. Affirmative messages default to no negation. |
+| `fact_f1` | Micro F1 equals twice the number of correct key-value pairs divided by the total number of predicted and reference pairs. |
+| `cer` vs `text_accuracy` | Compute only on lip and write subsets. CER is the sum of character edit distances divided by reference total characters, and the proportion of fully identical transcriptions. CER can exceed 1. |
 
-词条采用评测前冻结的别名表，号码按位转换并保留重复。中文消息的六类变化为数量、时间、方向、否定、更正后的时间和地点，更正题须保留原时间与最终时间。归一化兼容全半角、空白、常用数量和星期写法、时刻、方向、肯定省略及少量同义词。转录只做 NFKC、大小写、空白与标点处理，因而「十二」和「12」可在事实层一致、在转录层不同。
+Use frozen alias table from evaluation phase, convert digit-by-digit and preserve duplicates. Six types of Chinese message variations: quantity, time, direction, negation, corrected time, and location; corrected items must retain original and final times. Normalize to support full/semi-angle, spaces, common numerals, weekday forms, times, directions, omission of affirmation, and minor synonyms. Transcription only applies NFKC, case, space, and punctuation processing, so "twelve" and "12" align factually but differ in transcription.
 
-主奖励取决于 `facts`，`text` 必须有效，但不检查两者语义是否自洽。固定词典可能漏掉合理译法，手语翻译质量和表达自然度需要人工评价。修改规则、别名或参考答案后应更换版本并重评。参见[新增场景评分器](../m2m/grade.py)和[原有任务冻结评分器](../m2m/templates/tests/grade_v2.py)。
+The main reward depends on `facts`, `text` must be valid, but semantic consistency between the two is not checked. A fixed dictionary may miss reasonable translations, and the quality and naturalness of sign language translation require manual evaluation. After modifying rules, aliases, or reference answers, a new version must be released and re-evaluated. See [Scoring Module for New Scenarios](../m2m/grade.py) and [Scoring Module for Original Task Freezing](../m2m/templates/tests/grade_v2.py).
 
-## 辅助诊断
+## Additional diagnostics
 
-任务原始成绩完全由验证器决定。`diagnostics` 供分析使用，无法改变奖励。`text_only_exact` 与 `text_only_cer` 只检查唇读与书写的唯一有效 `text`，忽略 `facts` 格式问题，把转录误差与 JSON 结构错误解耦；`fenced_recoverable_valid` 与 `fenced_recoverable_exact` 另行统计仅剥离外层 Markdown 代码围栏后可恢复的提交数。格式不合格时正式成绩仍按零分与全删计分。`confidence_intervals` 给出成对全对率与单题正确率的 95% 精确 Clopper-Pearson、Wilson 及按目录 pair ID 聚类的 Bootstrap 置信区间，`python -m m2m compare <left> <right>` 提供配对双侧精确 McNemar 检验与差值 Bootstrap 区间。
+Task scores are fully determined by the validator. `diagnostics` are for analysis and do not affect rewards. `text_only_exact` and `text_only_cer` evaluate only the valid `text` for lip reading and writing, ignoring `facts` formatting issues; they decouple transcription errors from JSON structure errors. `fenced_recoverable_valid` and `fenced_recoverable_exact` separately count submissions recoverable after stripping outer Markdown code fences. Official scores remain zero and fully deleted for format violations. `confidence_intervals` provide 95% exact Clopper-Pearon, Wilson, and bootstrap confidence intervals for pair accuracy and per-item correctness, grouped by directory pair ID. `python -m m2m compare <left> <right>` performs paired two-sided exact McNemar test and difference bootstrap intervals.
 
-`fact_fields` 比较格式有效且可复算的提交，使用与验证器相同的归一化逻辑。对于参考或提交中出现的每个字段，分别统计相同、漏填、多填和取值错误。双方均无该字段时跳过。`format_failures` 独立记录缺失提交、重复键、超出词表和其他结构问题。各项均可从实验页筛选查看。
+`fact_fields` compares submissions for valid and computable formats using the same normalization logic as the validator. For each field present in either the reference or submission, separately counts exact matches, missing, extra, and value errors. Skips when neither the reference nor submission contains the field. `format_failures` independently records missing submissions, duplicate keys, out-of-vocabulary entries, and other structural issues. All can be filtered and viewed on the experiment page.
 
-### A/B 作答分析
+### A/B Answer Analysis
 
-`report.diagnostics.contrasts` 以 `pair + take + mode` 为单位，每对只计一次。`outcomes` 先列出缺少提交或运行异常的对 (`unavailable`)，再列至少一题格式无效的对 (`invalid`)。剩下的分为两题全对、仅 A 全对、仅 B 全对、两题都错。六项之和是该分集全部对数。成对全对率仍用全部对数作分母。
+`report.diagnostics.contrasts` by `pair + take + mode`, counted once per pair. `outcomes` first lists pairs with missing submissions or runtime errors (`unavailable`), then pairs with at least one invalid entry (`invalid`). The remainder is split into: both correct, A only correct, B only correct, and both incorrect. The sum of the six categories equals the total number of pairs in the subset. The pair accuracy remains based on the total number of pairs.
 
-`target_patterns` 单独分析两题格式均有效的对。归一化时合并这对题给出的同义词映射。缺失的否定字段按既有规则视为未否定，其他目标字段缺失的对计入 `absent`，不进入 `comparable_targets`。可比较的对分为目标值相同 (`same`)、正好答反 (`swapped`)、两个目标值都正确 (`correct_order`) 和其他 (`other`)。例如两次都能区分「左／右」，但把双指滑动当成手掌滑动，方向可以都对，整题仍可能都错。此项诊断不改变单题判分。
+`target_patterns` Analyze each pair of tasks individually, treating only those pairs with valid formats. During normalization, merge the synonym mappings provided by each pair. For missing negative fields, treat them as "not negated" according to existing rules; pairs with missing target fields are recorded in `absent` and are not passed to `comparable_targets`. Comparable pairs are categorized as: identical target values (`same`), exact opposite responses (`swapped`), both target values correct (`correct_order`), and others (`other`). For example, if both can distinguish "left/right" but misidentify double-finger swiping as palm swiping, and both correctly determine direction, the entire task may still be marked as incorrect. This diagnosis does not alter individual task scoring.
 
-## 核心对照
+## Core reference
 
-`python -m m2m sanity --suite tasks-words/test` 在 36 题上模拟把每组的 A 答案也交给 B。单题得到 18/36，三路得到 6/12，成对全对为 0/18。改用 `tasks-csl/dev` 则有 10/20 题命中、5/10 组双视角全对、0/10 对 A/B 全对。没有读视频，也可能有一半单题与联合题正确。这是分开报告成对结果的原因。
+`python -m m2m sanity --suite tasks-words/test` on 36 questions simulates passing each group's A answer to B. Single-question accuracy: 18/36, three-way: 6/12, perfect pair: 0/18. Using `tasks-csl/dev` yields 10/20 hits, 5/10 groups with full dual-view accuracy, 0/10 pairs with A/B full agreement. No video reading, yet half of single and joint questions may be correct. This explains separate reporting of pair results.
 
-不带 `--suite` 时，`sanity` 在 300 条待采集计划记录上做同样模拟，得到单题 150/300、三路 50/100、成对 0/150。上述控制均未调用模型。Oracle 直接复制参考解，另用于逐题验证 Harbor 的真实封装与验证流程。
+Without `--suite`, `sanity` performs identical simulation on 300 pending collection plan records, yielding 150/300 per question, 50/100 for three modalities, and 0/150 for paired cases. No model calls are made in these controls. Oracle directly copies the reference answer and is additionally used for per-question validation of Harbor's real packaging and verification workflow.
 
-在操作手势开发集还有一个[格式示例对照](../experiments/README.md#格式示例对照)。评测方固定视频、拼图和模型设置，只将格式示例中的两个「右」换成「左」，再按任务一一比较回答。这次对照在看到原始结果后设计，仅作诊断。它与视频内容不同的 A/B 配对分开统计。
+There is also a [format example comparison](../experiments/README.md#example-format-control) in the operation gesture development set. The evaluator fixes the video, puzzle, and model settings, replaces the two "right" instances in the format example with "left," and then compares responses one task at a time. This comparison is designed after viewing the original results and serves only for diagnostic purposes. The A/B pairings differing in video content are separately counted.
 
-### 视频时长对照
+### Video duration alignment
 
-[清单](../reports/inventory.json)中的 `duration_controls` 只使用开发集与测试集类别相同、参与者分开的四个任务集。使用审计得到的实际帧数除以帧率，得到每题秒数。给定测试片长，从同任务集开发集中选取时长绝对差最小的所有样本，再按完整参考事实去重。若有 k 个不同答案并列且包含正确答案，该题的期望得分为 1/k，否则为 0。逐题求均值，与在全部类别中均匀抽取一项的期望单题全对率比较。两路手语机位没有额外权重，手势的类别同时包含动作和方向。开发集和测试集没有共同词表的任务不做此项对照。
+[list](../reports/inventory.json) The `duration_controls` use four task sets with identical task categories between development and test splits, and separated participants. The actual frame count from audit is divided by frame rate to obtain duration in seconds. For a given test clip length, select all samples from the development set of the same task with absolute duration difference minimized, then deduplicate based on complete reference. If k distinct answers tie and include the correct one, the expected score is 1/k; otherwise, 0. Compute the mean per question and compare it to the expected all-correct rate when one task is uniformly sampled across all categories. Two-handed sign camera views have no additional weighting; gesture categories include both action and direction. Task sets without shared vocabulary between development and test sets are excluded from this comparison.
 
-这是对时长与标签关联的描述。样本少、类别重复且机位相关，本检查不检验统计显著性，也无法确定具体模型是否使用了时长。抽帧手语的片长只反映采样图片数量。结果不进入模型排行榜。
+This describes the association between duration and labels. With limited samples, repeated categories, and camera-specific correlations, this check does not evaluate statistical significance and cannot determine whether a specific model has utilized duration information. The clip length in frame-based sign language only reflects the number of sampled images. Results are not included in the model leaderboard.
 
-## 报告与可比性
+## Reports and comparability
 
-- 一个作业只含一个模型版本、一个 split、一次采样。重复试验使用新的作业名，逐次报告，不挑最高分。模型、Agent、环境和版本信息随作业保留。
-- `report` 按索引计算分母，核对任务内容摘要和 Harbor 奖励。未运行、异常、缺失或无效答案的单题得分为零，转录按全部删除计。缺失和异常时 `complete=false`，不可作为完整榜单成绩。报告中的 `valid` 是格式合格数，空答案可以完成试验但格式不合格。
-- 同时报总体、分模态、分变化类型和分参与角色结果。严格比较只用同版完整测试集。三路联合率按同轮的三段视频计算，不跨轮拼接最优答案。
-- Native 原片一次请求，Agent 可用工具和反复分析，Supervised 用开发集有标签样本训练，三者分榜。监督基线只在同词表跨人的普通话口型辨音、国家通用手语、手语抽帧、操作手势上报告 test。它们在模型训练前知道类别，不能与开放生成当作同条件比较。监督结果核验训练集指纹、冻结分类器和每题媒体摘要。见[复现说明](../experiments/README.md)。
-- 每题默认 300 秒、2 CPU、2048 MB，独立验证另计 60 秒。以 `agent_execution` 的实测时长为准。Oracle、Nop、模拟模型和改写格式示例的对照归入 `control`。
-- `agent_seconds_mean` 是可计时试验的均值。`cost_usd_observed` 仅累加 Harbor 获得的费用，并用 `priced_trials` 给出覆盖数。未报告的 API、外部模型和硬件费用需另行披露。若覆盖不足，不按费用排序。
-- 正式评测在受控主机运行。不得向参评系统提供仓库、主机文件、参考答案、题目索引或同组其他视频。自定义 Harbor Agent 在主机上运行，须由评测方审核。公开材料、另行采集的私有材料、同一材料的不同呈现版本分别报告。
+- A task includes one model version, one split, and one sampling. Repeat experiments use a new task name, report results sequentially, and do not select the highest score. Model, Agent, environment, and version information are retained per task.
+- `report` Calculate the denominator based on indexing, verify the task content summary and Harbor rewards. Each individual question scores zero if not run, abnormal, missing, or invalid, and transcription is counted as fully deleted. When missing or abnormal, `complete=false`; such cases cannot be considered valid for the complete leaderboard score. The `valid` in the report refers to the number of format-compliant entries; blank answers may complete the experiment but are format-ineligible.
+- Report overall, per-modality, per-change-type, and per-participant results. Strictly compare using the same version of the full test set. Three-way joint accuracy computed from three segments per round, without across-round answer fusion.
+- Native: one request per original clip, Agent with tool access and repeated analysis; Supervised: trained on labeled development set samples; ranked separately. Supervised baseline reports test results only on Mandarin lip-reading (same lexicon, different speakers), national hand gesture, hand gesture frame extraction, and operation gestures. Models know class labels prior to training and are not compared under open generation conditions. Supervised results verified via training set fingerprint, frozen classifier, and per-question media summary. See [Replication Guidelines](../experiments/README.md).
+- Default per question: 300 seconds, 2 CPUs, 2048 MB. Independent validation adds 60 seconds. Execution time measured by `agent_execution`. Oracle, Nop, simulated models, and formatting examples grouped under `control`.
+- `agent_seconds_mean` is the mean of timed trials. `cost_usd_observed` only accumulates fees paid to Harbor and is given coverage by `priced_trials`. Fees for unreported APIs, external models, and hardware must be disclosed separately. If coverage is insufficient, sorting by cost is not applied.
+- Formal evaluation runs on controlled host. No repository, host files, reference answers, question indices, or other videos from the same group may be provided to the evaluated systems. Custom Harbor Agent runs on the host and must be reviewed by the evaluation team. Public materials, privately collected materials, and different presentations of the same material are reported separately.
 
-## v0.4 的附加诊断
+## Additional diagnostics for v0.4
 
-这些输出不改写验证器、历史奖励或排名。在完整作业上运行以下命令。公开的 Native 与 Agent 分轨。命令允许跨赛道比较相同题目，差异同时包含输入和方法变化。
+These outputs do not modify the validator, historical rewards, or rankings. Run the following command on the full assignment. Public native and agent tracks are provided. The command enables cross-track comparison for the same task, with differences encompassing both input and method variations.
 
 ```bash
 .venv/bin/python -m m2m analyze qwen3vl-words-board-test --published
 .venv/bin/python -m m2m compare ridge-csl-sparse-pooled-test ridge-csl-sparse-temporal-test --published
 ```
 
-### 统计单元
+### Statistics unit
 
-- `analyze` 的 `content_interval` 先标准化两侧的全部参考事实，忽略 A/B 方向，用相同的无序事实对聚类。不同 ID 的同内容表演、机位和三种表达整组重抽，聚类内沿用原有计分权重。默认有放回抽样 2,000 次，种子 0，取 95% 百分位区间。若所有组的成功比例相同，区间会退化为一点，不能断言没有不确定性。
-- `compare` 在原有单题及成对双侧精确 McNemar 外，附上 `by_fact_contrast`。以相同聚类为单位，右减左的所有差值一起变号。用整数计数卷积枚举双侧尾部，同时给出整组重采样的差值区间。没有非零组时不报告变号检验的 p 值。配对交换假设还需结合人员与素材依赖判断。McNemar 的双侧尾部用二项系数整数累加，先截到 1，再用六位小数表示，恰好居中时向偶数舍入。命令行中的 0.0 可能是极小值舍入的结果。
-- 三路任务的 `compare` 另给 `all_cells`，每个内容对只产生一个二元结果。公开认词、报数的 A/B 各有三种表达，要求六题均对。私有连续号码再要求每种表达的两位录制者都通过，共十二题。`analyze` 和网页的 `crossed.paired_takes` 在该试采中分开列出两组与其交集，分母见[试采判读](studies.md#试采的决策)。多种统计共享同一批输入，报告前应预先指定主要结局。
-- `source_linkage` 进一步把引用同一段实拍源片的事实对传递相连。报数测试集 12 个事实对只形成一个连通分量，无法估计分量间变化，故 `by_source_component` 为空。连通分量数不是有效样本量，片段 ID 也不能检测近似画面、身份或预训练重合。
-- 同一分集内的统计没有控制跨分集参与者、语言、训练强度与摄像机差异。多个指标为探索性报告，没有多重比较校正。
+- `analyze` performs `content_interval` to standardize all reference facts on both sides, ignoring A/B direction, and clusters using the same unordered facts. Perform full resampling of content, camera, and three expression modalities for different IDs with identical content, and retain original scoring weights within clusters. Default sampling is with replacement for 2,000 iterations, seed 0, and the 95% percentile interval is taken. If all groups have identical success rates, the interval collapses to a single point, and no uncertainty can be asserted.
+- `compare` beyond original single and paired bilateral exact McNemar, add `by_fact_contrast`. Within the same cluster, invert all left-minus-right differences. Enumerate bilateral tails via integer-count convolution, and provide the resampled difference interval for the full group. Report no p-value for zero-group differences. Pairwise exchange assumption requires additional evaluation of speaker and material dependence. Bilateral tails of McNemar use integer summation of binomial coefficients, truncated to 1, then expressed to six decimal places, rounded to even at exact midpoint. A 0.0 in command line may result from rounding of a minimal value.
+- The three-modal task assigns `compare` another `all_cells`; each content pair produces a single binary result. For public word recognition and number reporting, both A and B have three expressions, requiring correct performance on all six items. For private consecutive numbers, each expression requires both recorders to pass, totaling twelve items. `analyze` and the web page's `crossed.paired_takes` are separately listed in two groups with their intersection, with denominators as specified in [Sampling Interpretation](studies.md#decision-for-trial-mining). Multiple statistics share the same input batch, and prior designation of the primary outcome must be made before reporting.
+- `source_linkage` further links factual pairs derived from the same real-world video source. The 12 factual pairs in the reporting test set form a single connected component, making inter-component variation unestimable, so `by_source_component` is empty. The number of connected components is not a valid sample size, and fragment IDs cannot detect near-duplicate scenes, identities, or pre-training overlaps.
+- Statistics within the same set do not control for cross-set participants, language, training intensity, or camera differences. Multiple metrics are reported as exploratory findings without multiple comparison correction.
 
-### 交叉正确性
+### Cross correctness
 
-`crossed` 用于三路认词、三路报数和连续报数。每个单元须有一对消息、同一轮次的口型、书写、手语共六题。相同轮次只用于配组，允许不同表达由不同人员完成。每条消息用三位 0/1 记录各路是否全对，顺序见 `mode_order`。三份回答都可解析的条数与最低单路全对条数取小，得到三路全对的上界。这个上界未必能达到。`six_of_six` 要求同一对 A/B 的三种表达全部正确。
+`crossed` used in three-way word recognition, three-way digit, and sequential counting. Each unit consists of one message and six tasks—same lip, writing, and sign language expressions per round. Same round only for pairing; different expressions may be performed by different signers. Each message is recorded as a 3-bit 0/1 vector indicating whether all three modalities are correct, in order per `mode_order`. The count of fully aligned triplets is capped at the minimum of the total number of fully correct triplets and the lowest per-route correct count, representing an upper bound for three-way agreement. This upper bound may not be achieved. `six_of_six` requires all three expressions (A/B) to be correct.
 
-为检查同内容配组在固定单路成绩下能增加多少三路命中，按变化类型、两侧号码位数和轮次集合分层。固定两路，另一整路的 A/B 与所有录制轮次一起移动，保留 A/B 方位和各路成对命中。分别对三路做条件重排。每层至多 16 对，按位掩码动态规划统计所有带标签排列的三路命中数分布，再在层间卷积。观察值、条件期望、差与双侧尾概率一起报告。尾部含与观察值距期望同样远的点。没有可交换对或分布恒定时，p 值为空。当前数据没有测量难度，层内未必可交换，共享源片会使这个假设更弱。不能用重排结果推断共享语义表征。
+To evaluate how many three-modalities hits can be increased under content-matched pairing while keeping the fixed single-modality performance constant, stratify by change type, number of digits per side, and round collection. Fix two modalities, and move the third modality's A/B pair along with all recorded rounds, preserving A/B orientation and paired hits across modalities. Perform conditional reordering separately for each three-modality setup. Each stratum contains at most 16 pairs; use dynamic programming with bitmasks to compute the distribution of labeled three-modality hits, then convolve across strata. Report observed values, conditional expectations, differences, and two-sided tail probabilities. The tail includes points equidistant from the observed value as the expectation. When no exchangeable pairs exist or the distribution is stationary, the p-value is empty. Current data lacks difficulty measurement, and intra-stratum exchangeability is not guaranteed; shared source clips further weaken this assumption. Reordering results cannot be used to infer shared semantic representations.
 
-[附加推理](../experiments/README.md#三路诊断的复算与重跑)另用已公开的输入和模型。严格回答、只答内容、答案约束及提供两个候选的条件须独立解读。后三类不写入 Harbor 作业快照。
+[Additional reasoning](../experiments/README.md#recompute-and-rerun-with-three-way-diagnosis) Instead use publicly available inputs and models. Answer strictly, provide only content, and ensure answer constraints are met; the two candidate conditions must be independently interpreted. The last three categories are not recorded in the Harbor job snapshot.
 
-### 请求证据
+### Request evidence
 
-v0.4 的内置生成适配器对成功作答保存 `metadata.calls`。单轮必须恰好一条，多轮最多三条，工具代码、执行状态、观察文字和新增图片按轮记录摘要。HTTP 请求计算规范化 JSON 的 SHA-256，不含请求头。CLI 对提示、模型和结构要求计算摘要，媒体另计。单轮回答摘要按提交的字符串复核。对话中间回答和程序只保留摘要，不能由此重放，也无法证明服务内部是否重试、CLI 实际读文件次数或第三方是否执行了声明的约束。
+The v0.4 built-in generator adapter saves `metadata.calls` for correct responses. Each round must have exactly one entry, with up to three for multi-round interactions. Tool code, execution status, observed text, and new images are recorded per turn as summaries. HTTP request payloads are hashed using SHA-256 of the normalized JSON, excluding headers. CLI prompts, models, and structures are hashed separately; media is handled independently. Each round's response summary is validated against the submitted string. Intermediate responses and program states are retained only as summaries and cannot be replayed; they do not prove internal retries, CLI file read counts, or third-party enforcement of declared constraints.
 
-新旧归档均检查同一作业的模型、采样与适配器一致性。有帧数声明时不能超出上限。新版声明视频预算时须附采样帧数。历史快照缺少的逐轮记录不补写。计费覆盖不全的多轮提交不将局部费用当作总价。采样与工具不一致的作业只适合做系统级比较。
+Both new and old archives verify model, sampling, and adapter consistency for the same job. When frame count is declared, it must not exceed the upper limit. The new version of video budget declarations must include the sampled frame count. Missing round-by-round records in historical snapshots will not be supplemented. Partial billing coverage in multi-round submissions does not count local costs as the total price. Jobs with inconsistent sampling and tools are only suitable for system-level comparisons.
 
-## 排行榜与复算
+## Ranking and recalculation
 
-`python -m m2m leaderboard` 和 WebUI 读取相同数据。分集指纹 `cohort` 绑定索引中的配对、模态、轮次、文本和事实，以及 Harbor 每题的包摘要。每次作业核对锁文件、每题的任务摘要、Harbor 奖励、验证指标和保留的 `answer.json`。同一次实验中模型、Agent、版本、可用的模型修订及推理引擎必须一致。
+`python -m m2m leaderboard` and WebUI read the same data. Distributed fingerprint `cohort` binds indices containing paired, modality, round, text, and fact, as well as Harbor's package summary per task. Each job checks the lock file, task summary per task, Harbor rewards, validation metrics, and retains `answer.json`. Across the same experiment, the model, Agent, version, available model revisions, and inference engine must remain consistent.
 
-正式排序要求作业结束、每题恰好一次、完整覆盖、无试验错误或重试、验证环境独立、模型标识明确、保留的提交可复算。Native 还须有一次原片请求并能匹配输入视频摘要。格式不合格的提交可以进入分母，不能获得奖励。Oracle、Nop 和模拟模型均标成控制组。未入榜原因随作业提供。无法验证摘要或结构的记录归入读取问题。重复运行单独列出，按成对全对率从高到低采用并列名次，如 1、1、3。界面切换字符错误率时改用升序。
+Formal ranking requirements: job completion, exactly one attempt per question, complete coverage, no experimental errors or retries, independent verification environment, clear model identification, and submitted results that are reproducible. For Native submissions, one original clip request must be provided and matched against the input video summary. Submissions with formatting deficiencies may be included in the denominator but will not receive rewards. Oracle, Nop, and simulation models are all designated as control groups. Reasons for not being listed are provided with each assignment. Records unable to verify the summary or structure are categorized under reading issues. Duplicate runs are listed separately and ranked by paired full-match rate in descending order, with ties assigned equal ranks, e.g., 1, 1, 3. When evaluating interface transition character error rate, sorting is applied in ascending order.
 
-`reports/runs/` 的每份快照保留规范化的实验记录、原始提交及内容指纹。加载时重算逐题分数和聚合指标，模型请求图与提示词只有核对摘要后才展示。摘要可用于发现意外修改，不能证明实验发布者的身份或输入来源。正式评测仍需保留原始作业、受控运行环境与独立复核记录。
+Each snapshot in `reports/runs/` preserves normalized experiment logs, original submissions, and content fingerprints. Scores and aggregated metrics are recomputed upon loading; model request graphs and prompts are displayed only after summary verification. The summary can detect unexpected changes but does not verify the identity of the experiment submitter or the source of input. Official evaluation must retain original assignments, controlled runtime environments, and independent audit records.

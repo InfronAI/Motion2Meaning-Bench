@@ -9,3 +9,4 @@ RUN --mount=type=cache,target=/wheels,id=m2m-video,sharing=locked \
 WORKDIR /app
 RUN mkdir -p /app/output && touch /app/output/answer.json
 COPY input.mp4 /app/input.mp4
+COPY response-mandarin-v1.json /app/response-mandarin-v1.json

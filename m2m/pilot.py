@@ -1,5 +1,6 @@
 """Private continuous pilot checks. Keep subject IDs, responses and target strings local."""
 
+from .grade import KEYS
 import csv
 import json
 from collections import Counter, defaultdict
@@ -38,7 +39,7 @@ def number_errors(rows, votes):
     cells = defaultdict(dict)
     labels = {}
     for name, r in rows.items():
-        labels[r["pair"], r["side"]] = r["facts"]["号码"]
+        labels[r["pair"], r["side"]] = r["facts"][KEYS["number"]]
         readings = [x for x, _ in votes[name]]
         tally = Counter(x for x in readings if x is not None)
         answer = next((v for v, n in tally.items() if n >= 2), None)

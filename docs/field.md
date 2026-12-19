@@ -1,22 +1,22 @@
-# 试采操作单
+# Pilot recording checklist
 
-这是一条离线工作流。启动浏览器页面不上传素材，不向读者发送邀请。组织者需要线下确认语言资格、自愿参与、保存期限、撤回方式、可访问者和用途。不得将身份表、同意材料、下载目录、私有页面或其视频加入公开仓库。录制许可、内部评阅、对外分发和向第三方模型提交需分别确认范围。
+This is an offline workflow. Launch browser page without uploading materials or sending invitations to readers. Organizers must verify language eligibility, voluntary participation, retention period, withdrawal options, accessible parties, and purposes offline. Do not publish identity lists, consent documents, download directories, private pages, or video content in public repositories. Separate approvals are required for recording licenses, internal review, external distribution, and submission to third-party models.
 
-## 先选择工作
+## Select workspace
 
-| 研究 | 交给拍摄者 | 交给读者 | 首先要回答的问题 |
+| study | to the filmer | to the reader | What's the first question to answer? |
 | --- | --- | --- | --- |
-| 核心题测试 | 使用已有 108 段，无需拍摄 | 18 包，共 324 次判断 | 人能否辨认同一内容，能否区分 A、B |
-| 连续号码开发 | 6 个角色，96 段 | 18 包，共 288 次 | 首零、重复、换位是否能被不同组读者区分 |
-| 连续号码测试 | 另 6 个角色，288 段 | 18 包，共 864 次 | 经开发验证的现象能否保留 |
-| 长消息开发 | 9 个角色，84 段 | 27 包，共 252 次 | 目标字段可辨时，完整事实能否一起读出 |
-| 长消息测试 | 另 6 个角色，216 段 | 18 包，共 648 次 | 在独立内容与人员上复验 |
+| Core test | 108 segments available, no filming needed | 18 packages, total 324 judgments | Can a signer recognize the same content? Can a signer distinguish A from B? |
+| consecutive number development | 6 actors, 96 clips | 18 packages, total 288 trials | Can zero-initial, repetition, and transposition be distinguished by different reader groups? |
+| consecutive number test | another 6 actors, 288 clips | 18 packages, total 864 trials | Can developed-verified phenomena be retained |
+| long message development | 9 actors, 84 segments | 27 packages, total 252 trials | Can the complete fact be read out when the target field is identifiable? |
+| long message test | another 6 actors, 216 clips | 18 packages, total 648 times | independent content and personnel validation |
 
-表里是计划量。未获准或未回收的材料没有成绩。公开的实验页含答案，不能发给盲读者。下列命令在仓库根目录执行，使用 Python 3.12 的锁定环境，验收还需要 FFmpeg 与 ffprobe。已有目录不重新初始化。
+The table shows planned quantities. Materials not approved or recovered have no score. Public experiment pages include answers and cannot be given to blind readers. Execute the following commands from the warehouse root directory using a locked Python 3.12 environment; validation requires FFmpeg and ffprobe. Existing directories are not reinitialized.
 
-## 1. 从已有公开题开始
+## 1. Start with existing public tasks
 
-新研究只执行一次前两行。已有分工表时只执行第三行刷新状态。读者只拿指派给自己的一个 HTML。组织者保管 `panel.html`、`coordinator.json`、`roster.csv` 和 `responses/`。
+New study runs only the first two lines. When a schedule exists, runs only the third line to refresh status. Reader receives only the HTML assigned to them. Organizer retains `panel.html`, `coordinator.json`, `roster.csv`, and `responses/`.
 
 ```bash
 .venv/bin/python -m m2m blind private/core-test --split test
@@ -24,18 +24,18 @@
 .venv/bin/python -m m2m panel private/core-test --desk
 ```
 
-**发包前选定阅读顺序。** 上面使用独立乱序。如果希望同一对的三份页面覆盖两种先后，且尽量减少同对相邻，可用下方命令建立单独的研究。后续把核心题目录统一换为 `private/core-test-spaced`。两种排法都只需 18 份包、324 次判断。只发其中一套，不能合并答卷或根据回收成绩重新排题。已有研究请保留原目录、分工和页面。
+**Determine reading order before assignment. Use independent randomization above. For a study where each pair's three pages cover two sequences with minimal adjacent pairs, use the command below to create a separate study. Subsequently, rename the core test directory to `private/core-test-spaced`. Both arrangements require only 18 packages and 324 judgments. Only one set is distributed; no merging of responses or reordering based on returned results is allowed. Existing studies must retain original directories, assignments, and page order.**
 
 ```bash
 .venv/bin/python -m m2m blind private/core-test-spaced --split test --space-pairs
 .venv/bin/python -m m2m panel private/core-test-spaced --init --desk
 ```
 
-工作台展开“阅读顺序”，逐路核对同对相邻、只隔一段和三份同侧在前的次数。随机间隔时，每包至少 12 段就至少隔两段，6 至 10 段至少隔一段。更短的包保留随机间隔的全部可能。4 段强行不相邻会直接暴露配对。其他长度的限制也会让位置更容易猜，详见[阅读顺序检查](../reports/reading-order.md)。包内顺序由发放页和分工摘要绑定。这个选项也适用于连续号码或长消息的 `blind` 命令，和号码内容的 `--balanced` 分开选择。
+Expand workbench with "reading order": verify adjacent, one-segment apart, and three-side-ahead counts for each pair. With random spacing, each bundle must have at least 12 segments spaced by at least two segments, and 6–10 segments must have at least one segment in between. Shorter bundles retain all possible random spacing. Bundles of 4 segments must not be adjacent—any such pairing will be exposed. Other length constraints also make positioning easier to guess, see [Reading Order Check](../reports/reading-order.md) Order inside package is bound to distribution page and task summary. This option also applies to continuous numbers or long messages with the `blind` command, separately selected from number content's `--balanced`.
 
-- 在组织者页面下载并核对分工表，保存为同目录的 `roster.csv`。刷新页面不会自动写回浏览器里的编辑。首列为研究标识。读者代号须以字母或数字开头，后续可含短横线与下划线，最长 48 位。保持同一人员跨角色代号稳定。内部代号避免姓名、联系方式和单位。
-- 对每一行实际核实 `qualified`、`unexposed`、`independent`、`consent` 后填写 `yes`。同一任务族内的不同模态、录次和阅读包不能交给同一代号，大小写视为相同。认词和报数词表分开，允许一人具备两项资格。手语认词为国家通用手语，报数为台湾手语。请相应的熟练使用者及聋人社群参与审核。
-- **建议在分工完成、尚未发包时先保存分工摘要。** 第一条命令单独执行，会生成一次性的 `assignment.json`。其中包含研究标识、每份发放页面与分工表的 SHA-256，如当时核验了采集包，还会包括对应验收摘要。把命令输出中 `assignment.sha256` 的值另存到独立的保管位置，下面用环境变量 `M2M_ASSIGNMENT` 引用。原表的编码、行尾和顺序也参与核对，冻结后请勿重新导出覆盖。
+- Download and verify the assignment sheet on the Organizer page, save as `roster.csv` in the same directory. Page refresh does not automatically sync edits back to the browser. First column is study ID. Reader IDs must start with a letter or digit, may include hyphens and underscores, up to 48 characters. Maintain consistent IDs across roles for the same individual. Internal IDs should avoid names, contact information, and institution.
+- Verify `qualified`, `unexposed`, `independent`, `consent` row by row and mark `yes` if all conditions are met. No single signer may be assigned to multiple modalities, recording sessions, or reading packages within the same task family. Case sensitivity is ignored. Separate word lists for sign and number recognition; one person may hold both qualifications. Sign vocabulary follows Chinese National Sign Language; number vocabulary follows Taiwan Sign Language. Review by proficient users and members of the Deaf community.
+- **Suggest saving the assignment summary before division is complete and before assignment is issued.** The first command, when executed alone, generates a one-time `assignment.json`. It contains the study ID, SHA-256 hashes of each distributed page and the assignment sheet; if package verification was performed, it also includes the corresponding verification summary. Save the value of `assignment.sha256` from the command output to a separate, secure location and reference it via the environment variable `M2M_ASSIGNMENT`. The original table's encoding, line endings, and order are also verified; do not re-export or overwrite after freezing.
 
 ```bash
 .venv/bin/python -m m2m panel private/core-test --freeze --desk
@@ -43,15 +43,15 @@
 .venv/bin/python -m m2m panel private/core-test --assignment "${M2M_ASSIGNMENT:?}" --desk --adjudicate
 ```
 
-原样收取页面导出的 JSON，按到达批次放入新目录。只将尚未导入的回执放入 `--inbox` 指定目录。所有 JSON 都通过结构、随机编号、重复项、完整作答和取值校验后才导入，不移动源件、不覆盖旧件。本批任一回执的资格、同意、独立性、未见题或代号等分工检查有问题时，整批不写入。其他批待分配的阅读包不影响本批。请保留可核对的原始分工和回执，不能通过事后改派代号把不合格的阅读结果算进去。重复执行同一批会报错。需核对状态时去掉 `--inbox`。
+Export JSON pages as-is and place them in a new directory by batch arrival. Only unimported receipts are placed in the `--inbox` directory. All JSON is imported only after structural, random ID, duplicate, complete response, and value validation; source files are not moved or overwritten. If any receipt in the batch fails qualification, consent, independence, missing questions, or ID assignment checks, the entire batch is rejected. Pending reading packages from other batches do not affect this batch. Retain original assignments and receipts for verification; do not retroactively reassign IDs to invalidate reading results. Repeated execution of the same batch will trigger an error. Remove `--inbox` when status verification is needed.
 
-**分工核对的边界。** 保存分工摘要是可选步骤。已有回执的研究不能追补发包前记录，沿用原流程时省略 `--freeze` 和 `--assignment`。存在 `assignment.json` 时每次自动核对本地文件，额外传入 `--assignment` 才能检测该文件被删除或与整套材料一同替换。摘要不能证明真实发包时间或身份。有人撤回时优先遵照同意约定处理材料，停止使用原分工统计。若需换人，另立研究，记录原因，重新检查未见题资格，避免将两轮回执混算。
+**Boundary of assignment verification.** Saving assignment summary is optional. Existing studies cannot retroactively retrieve pre-assignment records; when continuing original workflow, omit `--freeze` and `--assignment`. If `assignment.json` exists, it is automatically verified against local file each time; to detect deletion or replacement alongside materials, pass `--assignment`. Summary cannot verify actual assignment time or identity. When a participant withdraws, prioritize handling according to prior agreement; stop using original assignment statistics. If changing personnel, initiate a new study, document reasons, and recheck eligibility for unseen items to avoid double-counting.
 
-分工有冲突或回收不齐时只提供状态。全部就绪后打开更新后的 `panel.html`。每段 3 人，至少两人给出同一个可读值才算多数。弃答计入准确率分母。Fleiss κ 只统计三人均作答的片段，同时列出分母。没有可用样本或期望一致率为 1 时不报 κ。按模态列出多数读者与各系统同题及整对的四种交集。模型只取独立回答，严禁把前缀取证计入正确数。旧输入与等帧输入的处理不同，详见[等帧对照](video.md)。
+Conflicts or incomplete recollections: report only status. Open updated `panel.html` after all ready. 3 annotators per segment; majority value requires at least two annotators to agree. Unanswered entries count in accuracy denominator. Fleiss κ only for segments with three annotator responses; list denominator. Report κ only if samples available and expected agreement is not 1. By modality, list majority annotator and system intersections for same-task and full pair. Model counts only independent responses; prefix evidence not counted toward correctness. Different handling for original and frame-aligned inputs; see [Frame-aligned Comparison](video.md).
 
-## 2. 生成独立的拍摄和审核页面
+## 2. Generate separate capture and review pages
 
-使用已有计划时跳过第一行。连续号码先用 `number-audit` 核对提示卡和首零、换位覆盖。不要因为看到测试目标或分数而重抽。将原始计划摘要单独保存。`field-kit` 默认只带开发素材，生成时只能写入新目录。已经生成的页面可直接用最后一行只读检查。
+Skip the first line when using existing plans. Verify consecutive numbers with `number-audit` against prompt cards and leading zeros, and handle transposition coverage. Do not redraw due to seeing test targets or scores. Save the original plan summary separately. `field-kit` defaults to development materials only and can only write to new directories. Existing pages can be directly checked in read-only mode using the last line.
 
 ```bash
 .venv/bin/python -m m2m number-plan private/numbers
@@ -60,17 +60,17 @@
 .venv/bin/python -m m2m field-kit private/numbers private/numbers-dev --split dev --verify
 ```
 
-发放前用生成时的同一版本执行 `--verify`。它从原计划重新计算本分集的全部页面，逐个比较内容和文件名，拒绝多余、遗漏、替换或链接的页面。核对 `verified` 为真，`pages_sha256` 与生成时另存的摘要相同。长消息用 `private/messages private/messages-dev`。提示卡上的目标属于私有材料。
+Run `--verify` with the same version used during generation. It recomputes all pages of this subset from the original plan, comparing content and filenames page by page, rejecting extra, missing, replaced, or linked pages. Verify `verified` is true and `pages_sha256` matches the digest saved during generation. Long messages use `private/messages private/messages-dev`. The target on the prompt card is classified as private material.
 
-若采用[按难例分层的方案](studies.md#另一种选择按难例分层)，在新计划首次生成时指定 `--balanced`。全文的 `private/numbers` 和 `private/numbers-*` 对应改为 `private/numbers-balanced` 和 `private/numbers-balanced-*`。原有计划继续沿用原路径。两套数据分开保管。
+If a [layered-by-difficult-examples approach](studies.md#another-option-stratify-by-hard-examples) is adopted, specify `--balanced` at the initial generation of the new plan. Change the full text's `private/numbers` and `private/numbers-*` to `private/numbers-balanced` and `private/numbers-balanced-*` respectively. The original plan continues to follow its original path. The two datasets are kept separately.
 
-1. 组织者打开 `private/numbers-dev/index.html`，分配 `record/` 内单个角色文件。只有复核人员接触 `review.html`。拍摄者确认同意后可主动启用摄像头，倒计时后录制，逐条回放和下载。页面不请求麦克风。页面被隐藏时会停止摄像头，未下载的内容可能丢失。无法从本地文件启用摄像头时，可将页面作提示卡，用单独设备录制。
-2. 一镜完成整条目标，提示、声音、字幕和编号均不能成为线索。使用至少 20 帧/秒、短边至少 320 像素的素材，建议 30 帧/秒以上。预览估计只供提醒。将选定的单个原片命名为 16 位编号，保留实际的 `.mp4`、`.mov` 或 `.webm` 后缀。不要保留浏览器自动添加的重名尾缀。每个分集的原片单独放一个目录，按下方示例命名。
-3. 在 `review.html` 中载入原片，先独立解读，再揭示参考。检查同意、画面、含义三项。每个角色只对应一人，录次间换人，分集间换人。确认后下载 `review-dev.json`。审核结果逐条绑定原片 SHA-256 和计划，重拍后重新审核。允许分批导出不重叠的记录，后续重复传入 `--decisions`。
+1. Organizers open `private/numbers-dev/index.html` and assign individual role files from `record/`. Only reviewers access `review.html`. Capturers can manually enable camera upon consent, record with countdown, and replay/download frame by frame. The page does not request microphone. Camera stops when page is hidden; unsaved content may be lost. If camera cannot be enabled from local file, the page can be used as a prompt card and recorded on a separate device.
+2. One-shot completion of the target; cues, audio, subtitles, and numbering must not be used as hints. Material must have at least 20 fps and a short side of at least 320 pixels; recommended 30 fps or higher. Preview is for estimation only. Name the selected original clip with a 16-digit number, retaining the original `.mp4`, `.mov`, or `.webm` extension. Do not retain browser-generated duplicate suffixes. Place each episode's original clip in a separate directory, named as shown in the example below.
+3. Load original clip in `review.html`, interpret independently, then reveal reference. Verify agreement, visual, and meaning. Each role maps to one signer; different signer between recordings, different signer between episodes. After confirmation, download `review-dev.json`. Bind review results individually to original clip SHA-256 and plan. Retake and re-review upon revision. Export records in batches without overlap; reimport later via `--decisions`.
 
-## 3. 验收素材，逐帧复核异常
+## 3. Check incoming recordings and inspect flagged frames
 
-第一条命令只做检查。第二条要求开发集全部通过三项审核，写入一个新目录。先确认原片被批准后才会从文件副本解码，不访问被拒片段的画面。原始目录不做修改。输出为去音轨与额外元数据的 H.264 任务、复核表和 `receipt.json`，不复制原始文件。回执关联原片、规范化视频、显示时间戳、预览、审核表与排期。将命令输出的 `receipt_sha256` 保存在独立位置，以下示例中用环境变量 `M2M_RECEIPT` 表示该值。
+First command: only verify.   Second command: pass all three reviews on development split, write to new directory. Decode only from file copies after original clip is approved; never access frames from rejected segments. Original directory remains unchanged. Output: H.264 task, review log, and `receipt.json` with audio and metadata stripped; no original files copied. Receipt links to original clip, normalized video, timestamps, preview, review log, and schedule. Store `receipt_sha256` in separate location; represented by environment variable `M2M_RECEIPT` in the example.
 
 ```bash
 .venv/bin/python -m m2m intake private/numbers --recordings private/numbers-raw-dev --decisions private/review-dev.json
@@ -79,13 +79,13 @@
 .venv/bin/python -m m2m verify-intake private/numbers private/numbers-intake --expected "${M2M_RECEIPT:?}" --recordings private/numbers-raw-dev --decisions private/review-dev.json
 ```
 
-- 不带原片时重算已封装材料的一致性。带原片与审核时还会重做转码并核对摘要。不同 FFmpeg 或编码器版本可能输出不同字节，复核时保留原环境。未提供外部摘要只能检查内部一致性，不能证明来源或授权。
-- 复核页必须放在验收目录之外，默认只显示开发集。可在视频中查看低运动、亮度异常、相同预览、异常帧差和长间隔。时间标记来自帧的实际显示时间。自动提示只供复查，不能证明一镜到底，也不自动剔除材料。参见[公开接缝压力测试](../reports/screen.md)。
-- 相邻帧间隔达到 250 毫秒时提示。平均速度低于 20 帧/秒或时间戳不递增时拒绝转码。逐帧比较源片与规范化视频，时间差容许 24 微秒。浏览器预览参考 [requestVideoFrameCallback](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback)，转码使用 [FFmpeg 的直通帧率与时间基准选项](https://www.ffmpeg.org/ffmpeg.html)。核对时仍要查看动作完整度、自然度、遮挡、字幕与切镜。
+- Rerun consistency check for sealed materials without original clips. With original clips and review, re-encode and verify digests. Different FFmpeg or encoder versions may produce different byte outputs; verification retains original environment. External digests unavailable limit validation to internal consistency and cannot verify source or authorization.
+- Recheck page must be outside acceptance directory; defaults to showing only development split. Review video for low motion, abnormal brightness, identical previews, frame differences, and long gaps. Time stamps come from actual frame display time. Auto hints are for review only and do not prove continuous viewing or automatically exclude materials. See [Public Seam Pressure Test](../reports/screen.md).
+- Trigger a warning when the interval between adjacent frames reaches 250 milliseconds. Reject transcoding if the average frame rate is below 20 frames/second or if timestamps are not monotonically increasing. Perform frame-by-frame comparison between the source clip and the normalized video, allowing a time difference of 24 microseconds. Browser preview references [requestVideoFrameCallback](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback), while transcoding uses [FFmpeg's pass-through frame rate and timebase options](https://www.ffmpeg.org/ffmpeg.html). During verification, still inspect action completeness, naturalness, occlusion, subtitles, and scene transitions.
 
-## 4. 分发新材料、收件与争议复看
+## 4. Distribute recordings, collect responses and review disagreements
 
-通过现场复核后，才为对应分集创建盲读包。始终使用同一个工作目录、排期和独立保存的回执摘要。`--audit-plan` 还会排查录制与阅读代号重叠。此排查依赖组织者跨角色一致地使用代号，不能识别同一人改用别名。命令中的 `private/numbers-incoming-01` 是一批新回执所在的本机目录。
+After on-site verification, blind reading packages are created for corresponding segments. The same working directory and scheduling are always used, with independent saved summary receipts. `--audit-plan` Additionally, overlaps between recording and reading identifiers are investigated. This investigation relies on organizers consistently using identifiers across roles and cannot detect cases where the same individual switches to an alternate alias. The `private/numbers-incoming-01` in the command refers to the local directory containing a batch of new receipts.
 
 ```bash
 .venv/bin/python -m m2m blind private/numbers-read --split dev --number-suite private/numbers-intake/suite/dev
@@ -94,21 +94,21 @@
 .venv/bin/python -m m2m panel private/numbers-read --number-suite private/numbers-intake/suite/dev --audit-plan private/numbers --expected "${M2M_RECEIPT:?}" --desk --adjudicate
 ```
 
-发包与收件按第 1 节操作。上面的命令展示未冻结的用法。如需保存分工摘要，在分工完成后将初始化命令里的 `--init` 换为 `--freeze` 单独执行一次，其后每条核验命令都加上该研究的 `--assignment` 和对应值，始终保留同一组 `--audit-plan` 与 `--expected`。每个研究和分集独立保管摘要。长消息同理。
+Bidding and receipt follow the procedures in Section 1. The command above demonstrates the unfrozen usage. To save the assignment summary, after completion of the assignment, replace `--init` in the initialization command with `--freeze` and execute it once; thereafter, each verification command shall include the `--assignment` and corresponding value of the study, always retaining the same set of `--audit-plan` and `--expected`. Each study and subset shall independently maintain its summary. The same applies to long messages.
 
-**开发盲读收齐时**，把输出中的 `panel_sha256` 独立保存，下文用 `M2M_DEV_PANEL` 引用。只有全部回执、分工与资格检查均通过才有此项。它绑定实际页面、每个随机题号的顺序、分工表和原始答卷，也包括当时使用的验收和分工摘要。它与发包前的 `assignment.sha256`、验收时的 `receipt_sha256` 用途不同。它不对事后意见、人员真实身份或作答过程作证明。
+**On development blind reading completion**, save the `panel_sha256` output independently and reference it as `M2M_DEV_PANEL`. This step is only valid if all acknowledgments, assignments, and eligibility checks pass. It binds to the actual page, sequence of each random item, assignment sheet, and original response, including the validation and assignment summary used at the time. Its purpose differs from the pre-assignment `assignment.sha256` and the on-verification `receipt_sha256`. It does not serve as evidence for post-hoc opinions, participant identities, or response processes.
 
-新号码每路有两位表达者，分配给不同读者组。分析中分开看首零、重复、相邻重复、位数、替换和换位。检查两组是否都能读对同一号、是否重复认成同一错误值。分母与[试采决策](studies.md#试采的决策)一致。分组有重叠，不横向求和。
+New number has two expressers per route, assigned to different reader groups. Analysis splits by leading zero, repetition, adjacent repetition, digit count, substitution, and transposition. Check if both groups can correctly read the same number, and whether any errors are misread as the same value. Denominator vs. [trial decision](studies.md#decision-for-trial-mining) Consistent. Groups overlap, no horizontal summation.
 
-**检查同一批人能否读对两侧。** 工作台按每路和录次列出 0 至 3 人整对读对的分布。若两个视频各有两票正确，却只有一人同时读对，两个片段都在待查任务中标记。查看[两种计分口径](studies.md)与对应的模型命中后，仍需结合原片判断歧义来自哪里。此项不改变原有逐题多数结果。
+**Check if the same person can read both sides correctly.** Workbench lists 0 to 3 pairs of correct readings per stream and recording. If each video has two correct votes but only one person reads both correctly, mark both clips for review. See [two scoring methods](studies.md) Still requires cross-reference with original video to determine source of ambiguity. Does not alter original per-question majority result.
 
-**检查先后差异。** 收齐后核对每路各录次的先列、后列命中数。对同一片段分别在先列、后列都有判断时，工作台才纳入可比片段，分母同时列出。读者能回看、跳题，系统不知道实际的观看顺序。差异只供复查。
+**Check temporal differences.** After collection, verify the hit counts for each recording session in the first and second sequences. Only include segments where judgments are made in both the first and second sequence; list both as denominators. Readers can replay and navigate freely; the system does not know the actual viewing order. Differences are for review only.
 
-**复看不改分。** `--adjudicate` 在分工与回执均齐全后生成本地 `adjudicate.html`，列出非全票正确、存在备注或有画面提示的题。先独立复看片段，再比较同对其他侧和录次，必要时显示参考。页面不含模型答案、读者代号或备注原文。选择可能原因与建议处理方式，按“记录本项”后导出意见。可以分次复核。再次执行同一命令并追加 `--decisions private/已下载的意见.json`，可核验并恢复意见。意见与本次分工、实际回执、问题清单和已使用的验收摘要绑定。保留每次下载的原文件。复核意见不会重写原题、答案、成绩，也不会自动删除片段。
+**Review without altering scores.** `--adjudicate` After both assignment and acknowledgment are complete, generate a local `adjudicate.html`, listing questions with non-unanimous correct responses, existing annotations, or visual prompts. First, independently review the video clips, then compare the paired clips against the other side and recording version; display reference material if needed. The page does not include model answers, reader identifiers, or original annotations. Select possible causes and recommended actions, then click "record item" to export the feedback. Review can be performed in multiple sessions. Re-executing the same command and appending `--decisions private/downloaded-decisions.json` allows verification and restoration of feedback. The review feedback is linked to the current assignment, actual acknowledgment, issue list, and previously used verification summary. Original files downloaded are retained. Review feedback does not rewrite original questions, answers, or scores, and does not automatically delete any clips.
 
-## 5. 什么时候进入测试和长消息
+## 5. Decide when to test and record longer messages
 
-优先看独立盲读、不可辨率、两位表达者的差异和错误是否集中在特定位置。若读者也常混淆，先复核素材和表达规则，另开版本，保留原失败。开发结束后再决定是否启用测试。使用原计划，测试录制者不得出现在开发集。以下为获准启动测试后才使用的命令。
+Prioritize blind reading, indistinguishability, differences between two expressers, and error localization. If readers frequently confuse, verify materials and expression rules; create a new version, retain original failures. After development, decide whether to enable testing. Use original plan: test recorders must not appear in the development set. The following commands are for use only after testing is authorized.
 
 ```bash
 .venv/bin/python -m m2m field-kit private/numbers private/numbers-test --split test
@@ -121,9 +121,9 @@
   --screen private/numbers-test-screen.html --split test
 ```
 
-完整包使用新的外部摘要。`--dev-expected` 另填最初开发包的回执摘要，合并和复查时都会只用开发条目重建旧回执。它核对原片、规范化视频、人员代号、审核字段、排期和画面检查，忽略后来因测试集加入才出现的跨集预览匹配。若不一致，保留原件，检查授权变更、重拍或编码环境等原因。未传此选项时只检查当前包。
+Uses new external summary. `--dev-expected` also provides the original development package's receipt summary, which is used to reconstruct the old receipt using only development entries during merge and reconciliation. It verifies original clips, normalized videos, speaker IDs, review fields, scheduling, and frame checks, ignoring cross-set preview matches introduced due to test set additions. If inconsistent, retains the original and investigates authorization changes, retakes, or encoding environment differences. Without this option, only checks the current package.
 
-盲读换成新目录。保留旧开发回执与开发包供逐条核对。测试不沿用开发人员，也不据测试分数挑选版本。录制前就应核对两阶段人员安排。下面的可选联查适用于已用 `--audit-plan` 复核开发盲读并保留完成摘要的研究。
+Replace blind reading with a new directory. Retain the original development acknowledgment and development package for item-by-item verification. Testing will not reuse development personnel, nor will versions be selected based on test scores. Personnel assignments for both stages should be verified prior to recording. The following optional cross-checking applies to studies that have undergone `--audit-plan` verification of blind reading and retained completion summaries.
 
 ```bash
 .venv/bin/python -m m2m blind private/numbers-test-read --split test --number-suite private/numbers-full/suite/test
@@ -132,9 +132,9 @@
   --expected "${M2M_FULL_RECEIPT:?}" --dev-panel private/numbers-read "${M2M_DEV_PANEL:?}" --init --desk
 ```
 
-此后核对、冻结与收件都保留同一组 `--dev-panel` 参数，只在第一次使用 `--init`。系统从合并包重建开发回执，重查开发页面、分工和答卷。开发读者出现在录制表时，整项联查停止。测试阅读包沿用开发读者时，标出该包的冲突并阻止相应收件。若测试分工在联查下冻结，省去联查参数也无法通过。读者代号不写入页面或结果。未启用联查时，`--audit-plan` 仍检查当前读者和录制者，但不会读取另一个阶段的盲读记录。代号不同的同一人仍需组织者辨认。
+Thereafter, verification, freezing, and receipt all retain the same set of `--dev-panel` parameters, with `--init` applied only on the first use. The system reconstructs the development acknowledgment from the merged package and rechecks the development page, responsibilities, and answer sheets. When a development reader appears in the recording log, the full cross-checking process is halted. When a test reading package uses the same development reader, a conflict is flagged and the corresponding receipt is blocked. If the test assignment is frozen during cross-checking, even omitting the cross-check parameters will still fail. Reader identifiers are not written to pages or results. When cross-checking is disabled, `--audit-plan` still verifies the current reader and recorder, but does not retrieve the blind-reading records from the subsequent stage. Readers with different identifiers but representing the same individual still require recognition by the organizer.
 
-长消息的[人员安排与语义规则](collection.md)独立。用 `plan` 创建长消息计划，也可以沿用现有计划。与号码原片、审核、验收及盲读文件分开保存。
+[Personnel Assignment and Semantic Rules](collection.md) Independent. Use `plan` to create a long message plan, or reuse an existing one. Store original clips, review, approval, and blind reading files separately.
 
 ```bash
 .venv/bin/python -m m2m plan private/messages
@@ -145,9 +145,9 @@
 .venv/bin/python -m m2m panel private/messages-read --message-suite private/messages-intake/suite/dev --audit-plan private/messages --expected "${M2M_MESSAGE_RECEIPT:?}" --init --desk
 ```
 
-长消息读者需要填写理解到的整句、事项和明确的肯定或否定，补充实际看出的其他事实，或整条弃答。至少两人提交同一组规范化事实才形成多数。逐字段投票可能拼出无人回答过的句子，因此只把目标字段读对单列为诊断。文字转录只比较普通话口型与书写。自然手语允许不同语序，不按逐字一致打分。自定题库时各步都传同一份 `--pairs`。
+Long message readers must provide a complete sentence, key points, and clear affirmative or negative responses, supplemented by additional observed facts, or full rejection. A majority is formed only when at least two submissions agree on normalized facts. Field-by-field voting may reconstruct sentences never previously answered, so diagnosis relies only on correct target field reading. Transcription comparison is limited to Mandarin lip movements and handwriting. Natural sign language allows variable word order and is not scored for word-by-word accuracy. When using a custom corpus, all steps receive the same `--pairs`.
 
-## 仅演练流程
+## Rehearse the workflow
 
 ```bash
 .venv/bin/python -m unittest tests.test_field tests.test_panel tests.test_screen tests.test_pilot tests.test_message_reading tests.test_reading_order -v
@@ -155,4 +155,4 @@
 .venv/bin/python -m tests.rehearse --balanced --space-pairs
 ```
 
-后两条分别演练默认方案和两项新选项的组合。每次用临时色卡走遍 684 个采集位置，生成并核验 2,052 次模拟判断。会重新解码多次，耗时较长。脚本不接受研究路径，临时输出随测试结束清除。浏览器验收另见[界面指南](webui.md#可选的离线浏览器验收)。机械演练不能验证人是否理解说明、手语是否自然、授权真实性或模型能否完成新任务。
+Last two: demonstrate default setup and combined new options. Each iteration traverses 684 acquisition positions with temporary color cards, generating and validating 2,052 simulated judgments. Re-decoding performed multiple times, time-consuming. Script does not accept research paths; temporary outputs are deleted upon test completion. Browser acceptance see [Interface Guide](webui.md#optional-offline-browser-acceptance) Mechanical rehearsal cannot verify human understanding of instructions, naturalness of sign language, authenticity of authorization, or a model's ability to perform novel tasks.

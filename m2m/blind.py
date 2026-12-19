@@ -22,7 +22,7 @@ from .scenes import WORD_BANK
 
 FAMILIES = ("words", "digits")
 TEMPLATE = Path(__file__).with_name("templates") / "blind.html"
-LABELS = {"lip": "普通话口型", "write": "无墨迹书写", "sign": "手语"}
+LABELS = {"lip": "Mandarin lip reading", "write": "Inkless writing", "sign": "Sign language"}
 CODE = re.compile(r"[a-f0-9]{32}")
 
 
@@ -81,7 +81,7 @@ def _page(packet, cases, split, media_suite=None):
     title = LABELS[mode]
     if family == "messages":
         if mode == "sign":
-            title = "自然中国手语"
+            title = "Natural Chinese Sign Language"
         data = {"items": items, "packet": packet["id"]}
         return (
             TEMPLATE.with_name("message-reader.html")
@@ -91,12 +91,12 @@ def _page(packet, cases, split, media_suite=None):
             .replace("@@DATA@@", json.dumps(data, ensure_ascii=False).replace("<", r"\u003c"))
         )
     if mode == "sign":
-        title = "国家通用手语 · 抽帧" if family == "words" else "台湾手语 · 数字"
+        title = "Chinese National Sign Language · Sparse frames" if family == "words" else "Taiwan Sign Language · Digits"
     if family == "continuous":
-        credit = "连续报数试采 · 仅限获准参加本轮独立复核的人员观看，请勿转发或截图。"
+        credit = "Continuous numbers pilot · For authorized independent reviewers only. Do not share or take screenshots."
     elif mode == "write":
-        title += " · 橙色落笔，灰色抬笔"
-        credit = "合成笔杆 · hanzi-writer-data 2.0.1 / Make Me a Hanzi · Arphic Public License"
+        title += " · Orange means pen down, gray means pen up"
+        credit = "Synthetic pen · hanzi-writer-data 2.0.1 / Make Me a Hanzi · Arphic Public License"
     else:
         sources = _load(ROOT / "data/scenes/collections.json")
         key = "mandarin" if mode == "lip" else ("tsl" if family == "digits" else "csl_sparse")
@@ -105,7 +105,7 @@ def _page(packet, cases, split, media_suite=None):
         # Never identify an individual dictionary entry in the reader's packet.
         credit += " " + ("https://tcmb.culture.tw/" if key == "tsl" else source["link"])
         if family == "digits":
-            credit += " 多位号码逐位拼接。"
+            credit += " Multi-digit numbers concatenate individual clips."
     payload = {
         "packet": packet["id"],
         "items": items,

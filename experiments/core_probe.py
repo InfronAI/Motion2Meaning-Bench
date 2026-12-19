@@ -1,5 +1,6 @@
 """Offline diagnostic only. The MLX worker receives one unnamed input and its public prompt."""
 
+from m2m.grade import KEYS, LANG
 import argparse
 import hashlib
 import itertools
@@ -13,25 +14,28 @@ from pathlib import Path
 from PIL import Image
 
 from experiments.serve_mlx import MODEL, REVISION, prepare, verify_weights
+from m2m.provenance import archived_prompt, records
 from m2m.catalog import ROOT, read_index
 from m2m.prompts import board_prompt, model_prompt
 from m2m.scenes import WORD_BANK
 from m2m.storyboard import COLUMNS, COUNT, GUTTER, TILE
 
-CHINESE = "零一二三四五六七八九"
+CHINESE = LANG["digits"]
 ARABIC = "0123456789"
 CONDITIONS = ("board-json", "board-text", "blank-json", "middle-json", "shuffle-json", "video-json")
 
 
-def encode_answer(family, text):
+def encode_answer(family, text, *, archived=False):
+    """Use the original field names only when checking archived responses."""
+    keys = KEYS if archived else {"meaning": "meaning", "number": "number"}
     if family == "words":
         if text not in WORD_BANK:
             return ""
-        facts = {"词义": text}
+        facts = {keys["meaning"]: text}
     elif family == "digits":
         if not 1 <= len(text) <= 4 or any(c not in CHINESE for c in text):
             return ""
-        facts = {"号码": text.translate(str.maketrans(CHINESE, ARABIC))}
+        facts = {keys["number"]: text.translate(str.maketrans(CHINESE, ARABIC))}
     else:
         raise ValueError(family)
     return json.dumps({"text": text, "facts": facts}, ensure_ascii=False, separators=(",", ":"))
@@ -114,7 +118,7 @@ def transform(source, condition, output):
     image.save(output, format="PNG", compress_level=0)
 
 
-def requests(split, tmp):
+def requests(split, tmp, *, archived=False):
     for family in ("words", "digits"):
         suite = ROOT / f"tasks-{family}" / split
         archive = ROOT / "reports/runs" / f"qwen3vl-{family}-board-{split}.json"
@@ -126,13 +130,16 @@ def requests(split, tmp):
             directory = suite / name
             base = model_prompt((directory / "instruction.md").read_text())
             board = board_prompt(base)
+            if archived:
+                base = archived_prompt(name, "native")
+                board = archived_prompt(name, "board")
             digest = trials[name]["media_sha256"]
             image = ROOT / "reports/inputs" / (digest + ".png")
             video = directory / "environment/input.mp4"
             if (
                 sha(image.read_bytes()) != digest
                 or sha(video.read_bytes()) != case["sha256"]
-                or sha(board.encode()) != trials[name]["prompt_sha256"]
+                or sha(archived_prompt(name, "board").encode()) != trials[name]["prompt_sha256"]
             ):
                 raise ValueError(f"Source mismatch for {name}")
             for condition in CONDITIONS:
@@ -145,13 +152,15 @@ def requests(split, tmp):
                 elif condition.startswith("board-"):
                     path.write_bytes(image.read_bytes())
                     if condition == "board-text":
-                        ending = (
-                            "只输出词表中的一个字。"
-                            if family == "words"
-                            else "只输出连续中文数字。"
-                        )
-                        prompt = board.split("text 填" if family == "words" else "text 逐位")[0]
-                        prompt += ending + "不要解释，不要标点，不要其他字符。"
+                        if archived:
+                            prompt = records("control-evidence.json")[sha(board.encode())]
+                        else:
+                            ending = ("one character from the vocabulary" if family == "words"
+                                      else "consecutive Chinese digits")
+                            prompt = board.split("Write the character in text.")[0].split(
+                                "Write consecutive Chinese numerals in text."
+                            )[0]
+                            prompt += f"Return only {ending}. Omit explanations and punctuation."
                 elif case["mode"] == "write" and condition != "blank-json":
                     continue  # Reconstructed traces have no temporal tiles.
                 else:

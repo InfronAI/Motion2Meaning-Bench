@@ -1,23 +1,23 @@
-# 冻结十字识别器后，换一组从未参与拟合的人
+# After freezing the ten-character classifier, swap in a new group of participants not involved in the fitting
 
-2026 年 12 月 18 日。这个追加设计已知[第一批十字结果](../reports/newwords.md)、等帧和重排分析。在提取本批语料成员、检查标注或查看识别结果前写下，无第三方预注册。原实验不改，不择优重试，不计入正式评测。
+December 18, 2026. The additional design is known [First batch ten-character results](../reports/newwords.md), matched frames, and reordering analysis. Before extracting members of this batch of corpus, checking annotations, or reviewing recognition results, write down the details; no third-party pre-registration. The original experiment remains unchanged, no optimization retries, and is not included in the formal evaluation.
 
-**问题。** 把十字研究里训练样本数相同、部分训练者改用另一条件时的两次命中率，和全用原条件训练时比较。换到训练组以外的四位说话人和四位手语者，改善方向能否在两路和缩小词表后都保留？这八人曾经用于其他任务或早期训练，口型裁剪沿用旧参数。这里独立的是相对于这批十字模型的人和样本，不能当成第一次接触系统的独立第三方。没有新的真人盲读或自行实拍。
+**Question.** Compare the hit rates from two sessions—when the same number of training samples are used in the Cross-Task study, and some training participants switch to an alternative condition—with the case where all participants are trained under the original condition. Can the improvement direction be retained when evaluated on four additional speaking speakers and four additional sign language speakers, both under two modalities and with a reduced vocabulary list? These eight individuals were previously used in other tasks or early training, and lip-reading cropping continues to use the old parameters. Here, the evaluation is relative to this specific Cross-Task model and dataset, and thus cannot be considered an independent third-party evaluation with first-time exposure to the system. There are no new human blind lip-reading trials or self-shot recordings.
 
-## 先选人和字，再看标注
+## Select signer and character, then view annotations
 
-用同一[来源目录](transfer_sources.json)里剩余四位 Fdx、Fhy、Mccy、Mdyf 和手语 01–04。各取普通与耳语、正面与左侧。对照[原题来源](../data/scenes/assets.json)按路径排除已使用过同一人同一字的任一条件的词条，整路删除该字。口型排除门、柳、李、肉。手语排除我。每路四人测试完全相同的字。目录和原片的摘要都要核对。
+Use the same [source directory](transfer_sources.json) with the remaining four Fdx, Fhy, Mccy, Mdyf and sign language 01–04. For each, use ordinary and whispered speech, front and left views. Compare against [original task source](../data/scenes/assets.json) by path to eliminate any term that has been previously used with the same person and the same character under any condition, and remove the character from all three modalities. Exclude lip-reading candidates: door, willow, Li, meat. Exclude hand signs: "I". Four participants per modality test the exact same character. Verify both the directory and original clip summaries.
 
-- **主要计分集**取两路余下的交集，也、嫩、撸、耳、饿。各 4 人 × 5 字 × 2 条件，共 80 段。主要指标为同人同字两条件均正确的变化百分点，每路分母 20。两路分别报告。
-- **扩展计分集**每路使用全部无复用目标。口型另有我，共 6 字。手语另有门、柳、李、肉，共 9 字。总计 120 段，包含主要计分集。只扩大报告范围，模型解码时并不知道本批只测哪些字。
-- 拼音声调与主目录须一致，只剥离首尾空白。若出现缺件、冲突或摘要重复，保留记录，按该路整字剔除，交集同步重算。不能在看到识别结果后根据难度排除。
-- 不补合成书写，不据新组结果重新挑选算法。一个目标的普通和耳语为两次发音，手语两个角度可能属于同一次动作。片段中不含声音，不向识别器给人员、条件或候选子集。
+- **Main Scoring Set**: Intersection of remaining two tracks: also, nuan, lü, er, e. 4 speakers × 5 characters × 2 conditions = 80 segments. Primary metric: percentage change in correct co-occurrence of same speaker and same character under both conditions. Denominator 20 per track. Report separately.
+- **Extended scoring set** Each stream uses all non-redundant targets. Lip reading: 6 characters. Sign language: Men, Liu, Li, Rou, 9 characters. Total: 120 segments, including main scoring set. Only expanded reporting scope; during decoding, the model is unaware of which characters are being tested in this batch.
+- Pinyin tone and main directory must be consistent; only strip leading and trailing whitespaces. If items are missing, conflicts, or summaries are duplicated, retain the records and remove entire words based on the route, then recalculate the intersection synchronously. No exclusion based on difficulty should be made after observing the recognition results.
+- No synthetic handwriting synthesis. No reselection of algorithms based on new group results. A single target's normal and whisper are two utterances; hand gesture from two angles may belong to the same action. Audio-free segments; no person, condition, or candidate subset provided to the recognizer.
 
-## 每种训练分配不变
+## Training split unchanged
 
-保持[十字训练设计](newwords-protocol.md)、[拟合与解码](newwords_models.py)和全部旧训练片不变。按每一折的训练摘要重建口型和手语模型，先逐候选复核其原留一测试分数，再让该模型独立评估这批新样本。旧分数文件 SHA-256 为 `741578309515b89a69c6df85369691342067475c2f6e974514cc967e994ffdde`。不得将本批片段、其他人的同字示范或分布统计加入训练。原始与改变条件盲测使用同一个模型。
+Maintain [ten-character training design](newwords-protocol.md), [fitting and decoding](newwords_models.py), and all previous training clips unchanged. Reconstruct lip-reading and Chinese National Sign Language models according to each fold's training summary, first individually verifying their original one-leave-out test scores, then having the model independently evaluate this new set of samples. The SHA-256 hash of the original scores file is `741578309515b89a69c6df85369691342067475c2f6e974514cc967e994ffdde`. Do not include any clips from this batch, demonstrations of the same character by other individuals, or distribution statistics in the training. Both baseline and altered condition blind tests use the same model.
 
-1. 主分析保持十类，口型每模型取原五人中的四人，手语每模型取原六人中的五人。等量混合遍历原有分配。与先前同一训练人员的全原条件基线逐个比较。另列双份原条件、完整混合和仅改变条件。
-2. 敏感性分析用原九类识别器，去掉“饿”，保留原六位说话人。计分时各路也去掉“饿”。对同一批其余目标再报十类识别器结果，拆开新增人员及重训与仅缩小计分范围的影响。
-3. 每条记录只准唯一最高命中。对同人同字，先在同一折、同一训练分配内对两次结果取交集，再对训练分配和省去的训练人等权平均。另列按人、按字、保留、新增、失去、原和新条件各自的命中，以及每一组训练选择的变化范围。不能让两个模型各答对一次就算两次都对。以原留一分数做相同目标字的描述性对照，原人群重复出现在其他拟合中。配对评估有重叠，模型数、分配数和片段数均不可充当独立样本量。
-4. 如果两路任一在主要计分集或九类复验的变化不大于零，则不能声称改善方向在两个条件和人群中都保持。即使同向，也只作描述，不能据此断言普遍有效。
+1. The main analysis retains ten categories; for lip reading, four out of the original five participants are selected per model, and for Chinese National Sign Language, five out of the original six participants are selected per model. An equal-quantity mixed traversal of the original allocations is performed. Each baseline condition with the same training participants as before is compared individually. Additionally, separate cases of the original conditions (doubled), full mixing, and only changed conditions are listed.
+2. Sensitivity analysis using the original nine-class recognizer, remove "starving", retain original six speakers. Scoring also omits "starving". Report ten-class recognizer results for remaining targets from the same batch, split to examine impact of new participants and retraining versus only narrowing scoring scope.
+3. Each record is allowed only one highest match. For the same person and same character, first take the intersection of two results within the same fold and the same training assignment, then perform a weighted average across training assignments and excluded training persons. Additionally, list the matches under separate conditions: by person, by character, retained, newly added, lost, original, and new, as well as the range of variation for each training selection group. It must not be counted as two correct matches if two models each get one correct answer. Use the original retained score as a descriptive benchmark for the same target character, with the original population appearing repeatedly in other fits. Pairwise evaluations with overlap do not allow model count, assignment count, or clip count to serve as independent sample sizes.
+4. If either pathway shows no change in the primary scoring set or across nine categories, an improvement direction cannot be claimed to hold across both conditions and populations. Even if directional, it remains descriptive and not conclusive for general validity.

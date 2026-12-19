@@ -61,7 +61,7 @@ class PenTests(unittest.TestCase):
             self.assertEqual(
                 stylus_tool((path / r["name"] / "instruction.md").read_text()), "trace.py"
             )
-        self.assertIsNone(stylus_tool("真人无墨迹书写"))
+        self.assertIsNone(stylus_tool("Human inkless writing"))
         meta = {"media_sha256": "a" * 64, "image_requests": 1}
         new = public_metadata(dict(meta, stylus_tool="kinematics.py"))
         _, methods = collect(

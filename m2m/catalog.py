@@ -1,5 +1,6 @@
 """Private message catalog and recording schedule. These files stay outside containers."""
 
+from .grade import KEYS
 import csv
 import hashlib
 import json
@@ -17,12 +18,12 @@ MODES = ("lip", "write", "sign")
 MATCHED_PROFILES = ("matched-v1", "kinematic-matched-v1")
 KINEMATIC_PROFILES = ("kinematic-v1", "kinematic-matched-v1")
 TARGETS = {
-    "quantity": "数量",
-    "time": "时间",
-    "direction": "方向",
-    "negation": "否定",
-    "correction": "时间",
-    "location": "地点",
+    "quantity": KEYS["quantity"],
+    "time": KEYS["time"],
+    "direction": KEYS["direction"],
+    "negation": KEYS["negated"],
+    "correction": KEYS["time"],
+    "location": KEYS["place"],
 }
 CHECKS = ("consent", "visual_ok", "meaning_ok")
 
@@ -56,11 +57,11 @@ def messages(source=PAIRS):
         target = TARGETS[dim]
         common = pair["facts"]
         if (
-            "事项" not in common
+            KEYS["event"] not in common
             or target in common
             or pair["template"].count("{}") != 1
             or len(pair["variants"]) != 2
-            or ("原时间" in common) != (dim == "correction")
+            or (KEYS["previous_time"] in common) != (dim == "correction")
         ):
             raise ValueError(f"{pid}: malformed contrast")
         variants = []
@@ -71,7 +72,7 @@ def messages(source=PAIRS):
             if not characters(text) or characters(text) in texts:
                 raise ValueError(f"{pid}: empty or repeated message")
             texts.add(characters(text))
-            if dim == "correction" and normalized["时间"] == normalized["原时间"]:
+            if dim == "correction" and normalized[KEYS["time"]] == normalized[KEYS["previous_time"]]:
                 raise ValueError(f"{pid}: time did not change")
             variants.append(normalized)
             result.append(
@@ -253,7 +254,7 @@ def read_index(suite):
         verify_catalog(rows)
         targets = SCENES[profile]["targets"]
     elif profiles == {PROFILE} and source == "human" and coverage == "all":
-        targets = dict.fromkeys(DIMENSIONS, "号码")
+        targets = dict.fromkeys(DIMENSIONS, KEYS["number"])
         validate_index(rows)
     elif profiles != {"standard"} and not (
         len(profiles) == 1

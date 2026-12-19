@@ -6,7 +6,7 @@ export const delta = (x) => (x > 0 ? '+' : '') + concise(x);
 export const menu = (values) => Object.fromEntries(values.map((v) => [v, v]));
 export const hit = (right, label) => `<span class="xfer-result ${right ? 'good' : 'miss'}">${label}</span>`;
 export function strip(metrics) {
-  return `<section class="panel xfer-metrics" aria-label="全组结果">${metrics.map(([label, n, total]) =>
+  return `<section class="panel xfer-metrics" aria-label="Overall results">${metrics.map(([label, n, total]) =>
     `<div><small>${label}</small><div><b>${concise(n)} / ${total}</b><span>${(100 * n / total).toFixed(1)}%</span></div>
       <progress aria-label="${label}" value="${n}" max="${total}"></progress></div>`).join('')}</section>`;
 }
@@ -19,11 +19,11 @@ export function openLab(main, params, helpers, route, title, choose, draw) {
   const root = document.createElement('div');
   root.className = 'board xfer study ' + route;
   main.replaceChildren(root);
-  root.innerHTML = '<div class="loading">正在核对输入和逐条结果…</div>';
+  root.innerHTML = '<div class="loading">Verifying input and results individually…</div>';
   const controller = new AbortController();
   const opts = { signal: controller.signal };
   let data, stop;
-  const back = '<a class="button" href="#/data">数据概览</a>';
+  const back = '<a class="button" href="#/data">Data</a>';
   function render() {
     const model = choose(data, params);
     const { state } = model;
@@ -36,7 +36,7 @@ export function openLab(main, params, helpers, route, title, choose, draw) {
     stop?.();
     const { body, attach } = draw(model, { select, text, icon });
     root.innerHTML = `<div class="page-title">
-      <div><h1>${title}</h1><span class="tag neutral">补充实验 · 不入榜</span></div>
+      <div><h1>${title}</h1><span class="tag neutral">Supplementary experiment · Not ranked</span></div>
       <div class="actions">${back}</div></div>${body}`;
     stop = attach?.(root);
   }
@@ -65,7 +65,7 @@ export function openLab(main, params, helpers, route, title, choose, draw) {
     render();
   }).catch(() => {
     if (!controller.signal.aborted) {
-      root.innerHTML = '<div class="notice warn" role="alert">实验材料或记录未通过核对。' + back + '</div>';
+      root.innerHTML = '<div class="notice warn" role="alert">Experimental materials or records not verified.' + back + '</div>';
     }
   });
   return () => { controller.abort(); stop?.(); };

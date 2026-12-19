@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en-US">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data:; base-uri 'none'; form-action 'none'">
-<title>见意 · 独立盲读</title>
+<title>Motion2Meaning · Blind reading</title>
 <style>
 *{box-sizing:border-box}
 body{margin:auto;padding:24px;max-width:850px;font:16px/1.6 system-ui,sans-serif;background:#f4f6f4;color:#18362d}
@@ -19,23 +19,23 @@ button[aria-pressed=true],.primary{background:#086247;color:white;border-color:#
 input{width:100%;margin:6px 0 12px}#unknown{margin:10px 0}#status{color:#974c11}
 @media(max-width:600px){body{padding:12px}main{padding:12px}#words{grid-template-columns:repeat(4,1fr)}button{padding:7px 10px}}
 </style>
-<header><h1>@@TITLE@@</h1><small>见意　/　独立盲读</small></header>
-<p>请独立观看当前视频，可暂停或重播。请勿查阅题库或与他人讨论。看不清时可选“无法辨认”。答完后下载结果交给组织者，页面不会上传数据。</p>
+<header><h1>@@TITLE@@</h1><small>Motion2Meaning / Blind reading</small></header>
+<p>Watch the video independently, pause or replay as needed. Do not consult a question bank or discuss with others. If unclear, select ”unrecognizable”. After answering, download results and submit to the organizer. The page will not upload data.</p>
 <div class="row"><strong id="position"></strong><span id="count" aria-live="polite"></span></div>
-<progress id="progress" aria-label="已答题数"></progress>
+<progress id="progress" aria-label="Number of answered questions"></progress>
 <main>
-<video id="clip" controls playsinline muted preload="auto" aria-label="当前无声视频"></video>
+<video id="clip" controls playsinline muted preload="auto" aria-label="Silent video currently"></video>
 <h2 id="question"></h2>
 <div id="words"></div>
-<input id="number" inputmode="numeric" maxlength="64" autocomplete="off" placeholder="按顺序填写数字，保留 0 和重复位" aria-label="数字串">
-<button id="unknown" aria-pressed="false">无法辨认</button>
-<div><label for="note">补充说明（可选）</label><small>　可记录其他译法或不清楚之处，请勿填写个人信息</small></div>
+<input id="number" inputmode="numeric" maxlength="64" autocomplete="off" placeholder="Fill in numbers in order, keep 0 and duplicate digits" aria-label="Number sequence">
+<button id="unknown" aria-pressed="false">Unrecognizable</button>
+<div><label for="note">Additional notes (optional)</label><small> Other translations or unclear points please note, do not provide personal information</small></div>
 <input id="note" maxlength="200" autocomplete="off">
-<nav><button id="prev">上一段</button><button id="next" class="primary">下一段</button></nav>
+<nav><button id="prev">Previous clip</button><button id="next" class="primary">Next clip</button></nav>
 </main>
 <div id="status" role="status"></div>
-<div class="row"><small>刷新或关闭将清空未下载的作答。</small><button id="save" class="primary" disabled>下载结果</button></div>
-<footer><p>素材与改动　@@CREDIT@@</p></footer>
+<div class="row"><small>Refresh or close will clear unsaved responses.</small><button id="save" class="primary" disabled>Download result</button></div>
+<footer><p>Materials and edits @@CREDIT@@</p></footer>
 <script>
 'use strict';
 const {items, bank, packet} = @@DATA@@;
@@ -44,7 +44,7 @@ const answers = items.map(() => ({value: undefined, note: ''}));
 let i = 0, dirty = false;
 const valid = v => v === null || (bank.length ? bank.includes(v) : typeof v === 'string' && /^[0-9]{1,64}$/.test(v));
 const missing = () => answers.findIndex(a => !valid(a.value));
-el('question').textContent = bank.length ? '选择一个最符合视频的字' : '用阿拉伯数字写出号码';
+el('question').textContent = bank.length ? 'Choose the most appropriate character for the video' : '1234567890';
 el('number').hidden = !!bank.length;
 for (const word of bank) {
   const button = document.createElement('button');
@@ -54,16 +54,16 @@ for (const word of bank) {
 }
 function update() {
   const n = answers.filter(a => valid(a.value)).length;
-  el('count').textContent = '已答 ' + n + ' / ' + items.length;
+  el('count').textContent = 'Answered ' + n + ' / ' + items.length;
   el('progress').max = items.length;
   el('progress').value = n;
   el('save').disabled = n !== items.length;
   el('next').disabled = i === items.length - 1 && missing() < 0;
-  el('next').textContent = i === items.length - 1 ? '定位未答题' : '下一段';
+  el('next').textContent = i === items.length - 1 ? 'Find unanswered clips' : 'Next clip';
   for (const b of el('words').children) b.setAttribute('aria-pressed', b.textContent === answers[i].value);
   el('unknown').setAttribute('aria-pressed', answers[i].value === null);
-  el('status').textContent = n === items.length ? '已全部作答，请下载结果。' :
-    answers[i].value && !valid(answers[i].value) ? '请输入连续的 0 到 9 数字。' : '';
+  el('status').textContent = n === items.length ? 'All answered, please download results.' :
+    answers[i].value && !valid(answers[i].value) ? 'Enter continuous digits from 0 to 9.' : '';
 }
 function choose(v) {
   dirty = true;
@@ -74,7 +74,7 @@ function choose(v) {
 function show(index) {
   i = index;
   el('clip').src = 'data:video/mp4;base64,' + items[i].mp4;
-  el('position').textContent = '第 ' + (i + 1) + ' 段';
+  el('position').textContent = 'No. ' + (i + 1) + ' clips';
   el('note').value = answers[i].note;
   el('number').value = answers[i].value ?? '';
   el('prev').disabled = i === 0;
@@ -94,7 +94,7 @@ el('save').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
   dirty = false;
-  el('status').textContent = '请确认下载成功，再关闭此页。';
+  el('status').textContent = 'Confirm download completed, then close this page.';
 };
 window.onbeforeunload = e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } };
 show(0);

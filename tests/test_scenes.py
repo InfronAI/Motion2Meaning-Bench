@@ -48,7 +48,7 @@ class SceneCatalogTest(unittest.TestCase):
         def clip(word, frames, fps):
             return {"facts": {"词义": word}, "frames": frames, "fps": fps}
 
-        # Two views of 猫 are both 2s long, and the other label is 4s long.
+        # Two views of the cat character are both 2s long, and the other label is 4s long.
         dev = [clip("猫", 50, 25), clip("猫", 100, 50), clip("鸟", 10, 2.5)]
         test = [clip("猫", 15, 5), clip("鸟", 200, 50)]
         d = duration_control(dev, test)
@@ -132,7 +132,7 @@ class SceneCatalogTest(unittest.TestCase):
                 expected = task_files(row)
                 self.assertEqual(
                     {p.name for p in (folder / "environment").iterdir()},
-                    {"Dockerfile", "input.mp4"},
+                    {"Dockerfile", "input.mp4", next(k.split("/")[1] for k in expected if k.startswith("environment/response-"))},
                 )
                 for file, value in expected.items():
                     self.assertEqual((folder / file).read_text(), value)
@@ -194,11 +194,11 @@ class SceneCatalogTest(unittest.TestCase):
                 self.assertEqual(uses_trace(prompt), row["mode"] == "write")
                 result = board_prompt(prompt)
                 if row["mode"] == "write":
-                    self.assertIn("书写轨迹", result)
-                    self.assertEqual("中文数字" in result, family == "tasks-digits")
-                    self.assertNotIn("16 个等间隔", result)
+                    self.assertIn("pen trace", result)
+                    self.assertEqual("Chinese digits" in result, family == "tasks-digits")
+                    self.assertNotIn("16 equally spaced", result)
                 else:
-                    self.assertIn("16 个等间隔", result)
+                    self.assertIn("16 equally spaced", result)
 
     def test_mandarin_rhymes_are_paired_by_speaker_and_hold_out_test_people(self):
         from m2m.scenes import SYLLABLE_BANK, validate_syllables
@@ -241,7 +241,7 @@ class SceneCatalogTest(unittest.TestCase):
             )
             self.assertEqual(len({(r["pair"], r["side"], r["split"]) for r in subset}), 1)
             for row in subset:
-                self.assertIn("、".join(WORD_BANK), task_files(row)["instruction.md"])
+                self.assertEqual(json.loads(task_files(row)["environment/response-word.json"])["vocabulary"], list(WORD_BANK))
                 self.assertEqual(row["facts"], {"词义": word})
                 for key in row["clips"]:
                     self.assertEqual(original[key]["word"], word)

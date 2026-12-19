@@ -1,4 +1,6 @@
 """Rebuild the exact frame sequences, images and prompts for shared-input diagnostics."""
+from m2m.provenance import receipt_digest, archived_prompt
+
 
 import hashlib
 import json
@@ -70,12 +72,14 @@ def frames(path, media):
     return [selected[k] for k in times]
 
 
-def stimuli(folder, row, media, trial):
+def stimuli(folder, row, media, trial, *, archived=False):
     directory = folder / row["name"]
     path = directory / "environment/input.mp4"
     if sha(path.read_bytes()) != row["sha256"] or media["sha256"] != row["sha256"]:
         raise ValueError("Original video changed")
     prompt = model_prompt((directory / "instruction.md").read_text())
+    if archived:
+        prompt = archived_prompt(row["name"], "native")
     order = frame_indices(media["frames"])
     data = frames(path, media)
     shape = [COUNT, media["height"], media["width"], 3]
@@ -95,8 +99,9 @@ def stimuli(folder, row, media, trial):
         )
     image_id = trial["media_sha256"]
     image = ROOT / "reports/inputs" / (image_id + ".png")
-    prompt = board_prompt(prompt)
-    if sha(image.read_bytes()) != image_id or sha(prompt.encode()) != trial["prompt_sha256"]:
+    original = archived_prompt(row["name"], "board")
+    prompt = original if archived else board_prompt(prompt)
+    if sha(image.read_bytes()) != image_id or sha(original.encode()) != trial["prompt_sha256"]:
         raise ValueError("Different tool input or instruction")
     with Image.open(image) as source:
         pixels = source.convert("RGB")
@@ -114,7 +119,7 @@ def shared_prefix(left, right):
     raise ValueError("The two sides need different texts")
 
 
-def design(split):
+def design(split, *, archived=False):
     if split not in SIZES:
         raise ValueError("Unknown split")
     for family in FAMILIES:
@@ -133,7 +138,7 @@ def design(split):
         for row in rows:
             name = row["name"]
             for condition, rgb, shape, indices, prompt in stimuli(
-                folder, row, media[name], trials[name]
+                folder, row, media[name], trials[name], archived=archived
             ):
                 base = {
                     "family": family,

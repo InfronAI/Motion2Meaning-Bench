@@ -1,269 +1,269 @@
-# 等帧输入下的两系统对照
+# Two-system comparison under equal-frame input
 
-[预案](../experiments/video-protocol.md) · [首字补充](../experiments/initial-protocol.md) · [并列补充](../experiments/video-checks.md) · [复算](../docs/video.md) · [结构化结果](video-summary.json) · [逐次日志](video/)
+[Study plan](../experiments/video-protocol.md) · [First-character analysis](../experiments/initial-protocol.md) · [Tie analysis](../experiments/video-checks.md) · [Recompute](../docs/video.md) · [Structured results](video-summary.json) · [Sequential log](video/)
 
-两套四位量化模型独立接收相同的 16 帧或同一工具图。每次强制 JSON 结构，允许所有 16 个词或 1 至 4 位数字串。共 1,440 次自主识别与 360 次独立前缀取证。不计入正式榜单。主结果只有测试集正序 A/B。其余均为诊断，开发与测试分开。
+Two four-bit models independently receive the same 16 frames or tool image. Constrained JSON decoding permits all 16 words or sequences of one to four digits. The study includes 1,440 independent recognition calls and 360 prefix probes. Only ordered test pairs form the primary comparison. All other comparisons are diagnostic. Development and test results remain separate and outside the leaderboard.
 
-## 测试集
+## Test
 
-正序原帧的 A/B 严格全对，Qwen 为 **0/54**，Gemma 为 **0/54**。Gemma 减 Qwen 为 +0.00 个百分点。两者都过 0 对，仅 Qwen 过 0 对，仅 Gemma 过 0 对。
+Original frame in order A/B Strictly correct, Qwen is **0/54**, Gemma is **0/54**.Gemma minus Qwen is +0.00 Percentage points.Both passed 0 Yes only Qwen over 0 pairs, Only Gemma over 0 pairs.
 
-| 同时交换两系统结果的单位 | 组数 | 差值非零组 | 双侧精确 p |
+| Unit of mutual exchange between two systems | Number of groups | Non-zero difference group | Bilateral precision p |
 | --- | ---: | ---: | ---: |
-| 同一内容 | 18 | 0 | 无分辨力 |
-| 再并入共用原片的内容 | 7 | 0 | 无分辨力 |
+| Same content | 18 | 0 | No discriminative power |
+| Integrate shared original clip content | 7 | 0 | No discriminative power |
 
-每一内容对含三种表达。交换检验以组为单位。共享来源的合并只考虑有记录的共同片段，不能消除同人依赖。没有差值时不做显著性判断。此时重采样会得到退化区间，不能证明两系统等效。
+Each content pair has three modalities. Permutation tests use groups. Merging shared sources accounts only for documented clip reuse. Dependencies between clips from one person remain. When the difference is zero, resampling gives a degenerate interval. We draw no significance conclusion or claim of equivalence.
 
-### 自主识别与首次分歧位置的取证
+### Free decoding and the first divergent decision
 
-前两列命中仅用自主回答。不同回答数合并认词和报数统计。右侧四列都给了分析者候选对，有共同前缀时还为模型另行强制该前缀。按两段之间的分差判对应，正向内含两段各自都严格倾向正确字的情况。这些计数无法代替完整识别。
+The first two columns use unassisted responses. Distinct outputs combine words and numbers. For the last four columns the analyst knows the candidate pair. When the candidates share a prefix, a separate probe forces that prefix. Assignment uses the difference between clip margins. Positive assignments include cases where both clips individually favor the correct character. These counts do not measure full recognition.
 
-| 系统 | 输入 | 单题 | A/B | 不同回答 | 正向 | 反向 | 平局 | 各自都对 |
+| System | Input | Item | A/B | Different answers | Correct assignment | Reversed | Tie | Both individually correct |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 2/108 | 0/54 | 14 | 31 | 17 | 6 | 3 |
-| Qwen3-VL-2B | 乱序 | 3/108 | 0/54 | 15 | 31 | 15 | 8 | 5 |
-| Qwen3-VL-2B | 白视频 | 3/108 | 0/54 | 4 | 0 | 0 | 54 | 0 |
-| Qwen3-VL-2B | 工具图 | 38/108 | 17/54 | 38 | 39 | 10 | 5 | 18 |
-| Qwen3-VL-2B | 白图 | 3/108 | 0/54 | 6 | 6 | 6 | 42 | 0 |
-| Gemma 4 E2B | 正序 | 1/108 | 0/54 | 9 | 21 | 32 | 1 | 2 |
-| Gemma 4 E2B | 乱序 | 3/108 | 0/54 | 8 | 25 | 26 | 3 | 2 |
-| Gemma 4 E2B | 白视频 | 3/108 | 0/54 | 4 | 0 | 0 | 54 | 0 |
-| Gemma 4 E2B | 工具图 | 25/108 | 7/54 | 36 | 35 | 13 | 6 | 16 |
-| Gemma 4 E2B | 白图 | 3/108 | 0/54 | 4 | 5 | 6 | 43 | 0 |
+| Qwen3-VL-2B | Original order | 2/108 | 0/54 | 14 | 31 | 17 | 6 | 3 |
+| Qwen3-VL-2B | Shuffled | 3/108 | 0/54 | 15 | 31 | 15 | 8 | 5 |
+| Qwen3-VL-2B | White video | 3/108 | 0/54 | 4 | 0 | 0 | 54 | 0 |
+| Qwen3-VL-2B | Tool image | 38/108 | 17/54 | 38 | 39 | 10 | 5 | 18 |
+| Qwen3-VL-2B | White image | 3/108 | 0/54 | 6 | 6 | 6 | 42 | 0 |
+| Gemma 4 E2B | Original order | 1/108 | 0/54 | 9 | 21 | 32 | 1 | 2 |
+| Gemma 4 E2B | Shuffled | 3/108 | 0/54 | 8 | 25 | 26 | 3 | 2 |
+| Gemma 4 E2B | White video | 3/108 | 0/54 | 4 | 0 | 0 | 54 | 0 |
+| Gemma 4 E2B | Tool image | 25/108 | 7/54 | 36 | 35 | 13 | 6 | 16 |
+| Gemma 4 E2B | White image | 3/108 | 0/54 | 4 | 5 | 6 | 43 | 0 |
 
-### 分路与交集
+### Individual and joint results
 
-三路指同一内容同一侧全部严格正确。六项还要求另一侧全部正确。口型为普通话，笔杆为合成。手语在认词里是国家通用手语，在报数里是台湾手语。多位号码来自拼接或合成。
+Three-way success requires the same side of a content pair to be strictly correct across modalities. Six-way success requires both sides. Speech is Mandarin and pen motion is synthetic. Words use Chinese National Sign Language and digits use Taiwan Sign Language. Longer sequences use concatenated recordings or synthetic motion.
 
-| 系统 | 输入 | 题型 | 口型 | 合成笔杆 | 手语 | A/B | 三路 | 六项 |
+| System | Input | Task type | Lip reading | Synthetic pen | Sign language | A/B | All three | All six |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 认词 | 0/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Qwen3-VL-2B | 正序 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
-| Qwen3-VL-2B | 乱序 | 认词 | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Qwen3-VL-2B | 乱序 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
-| Qwen3-VL-2B | 白视频 | 认词 | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Qwen3-VL-2B | 白视频 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
-| Qwen3-VL-2B | 工具图 | 认词 | 1/12 | 12/12 | 1/12 | 6/18 | 0/12 | 0/6 |
-| Qwen3-VL-2B | 工具图 | 报数 | 0/24 | 23/24 | 1/24 | 11/36 | 0/24 | 0/12 |
-| Qwen3-VL-2B | 白图 | 认词 | 1/12 | 0/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Qwen3-VL-2B | 白图 | 报数 | 0/24 | 0/24 | 1/24 | 0/36 | 0/24 | 0/12 |
-| Gemma 4 E2B | 正序 | 认词 | 0/12 | 1/12 | 0/12 | 0/18 | 0/12 | 0/6 |
-| Gemma 4 E2B | 正序 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
-| Gemma 4 E2B | 乱序 | 认词 | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Gemma 4 E2B | 乱序 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
-| Gemma 4 E2B | 白视频 | 认词 | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Gemma 4 E2B | 白视频 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
-| Gemma 4 E2B | 工具图 | 认词 | 1/12 | 10/12 | 1/12 | 4/18 | 0/12 | 0/6 |
-| Gemma 4 E2B | 工具图 | 报数 | 0/24 | 13/24 | 0/24 | 3/36 | 0/24 | 0/12 |
-| Gemma 4 E2B | 白图 | 认词 | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
-| Gemma 4 E2B | 白图 | 报数 | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Qwen3-VL-2B | Original order | Words | 0/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Qwen3-VL-2B | Original order | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Qwen3-VL-2B | Shuffled | Words | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Qwen3-VL-2B | Shuffled | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Qwen3-VL-2B | White video | Words | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Qwen3-VL-2B | White video | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Qwen3-VL-2B | Tool image | Words | 1/12 | 12/12 | 1/12 | 6/18 | 0/12 | 0/6 |
+| Qwen3-VL-2B | Tool image | Digits | 0/24 | 23/24 | 1/24 | 11/36 | 0/24 | 0/12 |
+| Qwen3-VL-2B | White image | Words | 1/12 | 0/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Qwen3-VL-2B | White image | Digits | 0/24 | 0/24 | 1/24 | 0/36 | 0/24 | 0/12 |
+| Gemma 4 E2B | Original order | Words | 0/12 | 1/12 | 0/12 | 0/18 | 0/12 | 0/6 |
+| Gemma 4 E2B | Original order | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Gemma 4 E2B | Shuffled | Words | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Gemma 4 E2B | Shuffled | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Gemma 4 E2B | White video | Words | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Gemma 4 E2B | White video | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
+| Gemma 4 E2B | Tool image | Words | 1/12 | 10/12 | 1/12 | 4/18 | 0/12 | 0/6 |
+| Gemma 4 E2B | Tool image | Digits | 0/24 | 13/24 | 0/24 | 3/36 | 0/24 | 0/12 |
+| Gemma 4 E2B | White image | Words | 1/12 | 1/12 | 1/12 | 0/18 | 0/12 | 0/6 |
+| Gemma 4 E2B | White image | Digits | 0/24 | 0/24 | 0/24 | 0/36 | 0/24 | 0/12 |
 
-### 同一题切换输入
+### Changing the input for the same task
 
-| 系统 | 变化 | 同答 | 单题保持 | 丢失 | 新增 | 整对保持 | 丢失 | 新增 |
+| System | Change | Identical answers | Item retention | Lost | Gained | Keep the pair | Lost | Gained |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 → 乱序 | 65 | 2 | 0 | 1 | 0 | 0 | 0 |
-| Qwen3-VL-2B | 正序 → 白视频 | 36 | 1 | 1 | 2 | 0 | 0 | 0 |
-| Qwen3-VL-2B | 工具图 → 白图 | 38 | 3 | 35 | 0 | 0 | 17 | 0 |
-| Qwen3-VL-2B | 正序 → 工具图 | 16 | 1 | 1 | 37 | 0 | 0 | 17 |
-| Gemma 4 E2B | 正序 → 乱序 | 79 | 1 | 0 | 2 | 0 | 0 | 0 |
-| Gemma 4 E2B | 正序 → 白视频 | 12 | 1 | 0 | 2 | 0 | 0 | 0 |
-| Gemma 4 E2B | 工具图 → 白图 | 72 | 2 | 23 | 1 | 0 | 7 | 0 |
-| Gemma 4 E2B | 正序 → 工具图 | 12 | 0 | 1 | 25 | 0 | 0 | 7 |
+| Qwen3-VL-2B | Original order → Shuffled | 65 | 2 | 0 | 1 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Original order → White video | 36 | 1 | 1 | 2 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Tool image → White image | 38 | 3 | 35 | 0 | 0 | 17 | 0 |
+| Qwen3-VL-2B | Original order → Tool image | 16 | 1 | 1 | 37 | 0 | 0 | 17 |
+| Gemma 4 E2B | Original order → Shuffled | 79 | 1 | 0 | 2 | 0 | 0 | 0 |
+| Gemma 4 E2B | Original order → White video | 12 | 1 | 0 | 2 | 0 | 0 | 0 |
+| Gemma 4 E2B | Tool image → White image | 72 | 2 | 23 | 1 | 0 | 7 | 0 |
+| Gemma 4 E2B | Original order → Tool image | 12 | 0 | 1 | 25 | 0 | 0 | 7 |
 
-### 并列有多大影响
+### How ties affect accuracy
 
-以下三数依次为无并列的正确数、实际正确数、在首次错误处仍可能走对的上界。未观察替代路径的后续决策。右侧把自主解码的每条错误按第一处偏离分为四类。
+The three counts show correct answers without ties, observed correct answers and the upper bound if the correct path remained possible at the first error. Later decisions on alternative paths were not observed. The right side classifies free decoding errors by the first divergence.
 
-| 系统 | 输入 | 单题下限 / 实际 / 上限 | 整对下限 / 实际 / 上限 | 首字错 | 后续字错 | 提前结束 | 过长 |
+| System | Input | Per-question lower / actual / upper | Lower bound / actual / upper bound | First character error | Subsequent character errors | End early | Too long |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 2 / 2 / 3 | 0 / 0 / 0 | 105 | 0 | 1 | 0 |
-| Qwen3-VL-2B | 乱序 | 3 / 3 / 3 | 0 / 0 / 0 | 104 | 1 | 0 | 0 |
-| Qwen3-VL-2B | 白视频 | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
-| Qwen3-VL-2B | 工具图 | 38 / 38 / 38 | 17 / 17 / 17 | 66 | 0 | 3 | 1 |
-| Qwen3-VL-2B | 白图 | 2 / 3 / 5 | 0 / 0 / 0 | 98 | 3 | 3 | 1 |
-| Gemma 4 E2B | 正序 | 1 / 1 / 1 | 0 / 0 / 0 | 107 | 0 | 0 | 0 |
-| Gemma 4 E2B | 乱序 | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
-| Gemma 4 E2B | 白视频 | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
-| Gemma 4 E2B | 工具图 | 25 / 25 / 25 | 7 / 7 / 7 | 75 | 6 | 1 | 1 |
-| Gemma 4 E2B | 白图 | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Original order | 2 / 2 / 3 | 0 / 0 / 0 | 105 | 0 | 1 | 0 |
+| Qwen3-VL-2B | Shuffled | 3 / 3 / 3 | 0 / 0 / 0 | 104 | 1 | 0 | 0 |
+| Qwen3-VL-2B | White video | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Tool image | 38 / 38 / 38 | 17 / 17 / 17 | 66 | 0 | 3 | 1 |
+| Qwen3-VL-2B | White image | 2 / 3 / 5 | 0 / 0 / 0 | 98 | 3 | 3 | 1 |
+| Gemma 4 E2B | Original order | 1 / 1 / 1 | 0 / 0 / 0 | 107 | 0 | 0 | 0 |
+| Gemma 4 E2B | Shuffled | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
+| Gemma 4 E2B | White video | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
+| Gemma 4 E2B | Tool image | 25 / 25 / 25 | 7 / 7 / 7 | 75 | 6 | 1 | 1 |
+| Gemma 4 E2B | White image | 3 / 3 / 3 | 0 / 0 / 0 | 105 | 0 | 0 | 0 |
 
-### 调用预算与核对
+### Call budget and verification
 
-决策数与其中的并列数仅统计自主解码的分支。三种令牌总数包含前缀取证。视觉令牌为提示的一部分，模型处理器不同，不能按相同帧数推定计算量相同。
+Decision and tie counts cover free decoding only. All three token totals include prefix probes. Visual tokens form part of the prompt. Different processors can require different computational budgets even for identical frame counts.
 
-| 系统 | 输入 | 自主调用 | 前缀调用 | 并列 | 决策数 | 视觉 | 提示 | 生成 |
+| System | Input | Free calls | Prefix probes | Tie | Decisions | Visual | Prompt | Output |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 108 | 24 | 14 | 277 | 178624 | 222928 | 1888 |
-| Qwen3-VL-2B | 乱序 | 108 | 24 | 14 | 270 | 178624 | 222928 | 1880 |
-| Qwen3-VL-2B | 白视频 | 108 | 24 | 0 | 228 | 178624 | 222928 | 1780 |
-| Qwen3-VL-2B | 工具图 | 108 | 24 | 2 | 239 | 66281 | 109157 | 1798 |
-| Qwen3-VL-2B | 白图 | 108 | 24 | 14 | 228 | 66281 | 109157 | 1784 |
-| Gemma 4 E2B | 正序 | 108 | 24 | 3 | 220 | 133248 | 188012 | 1748 |
-| Gemma 4 E2B | 乱序 | 108 | 24 | 1 | 224 | 133248 | 188012 | 1746 |
-| Gemma 4 E2B | 白视频 | 108 | 24 | 0 | 300 | 133248 | 188012 | 2000 |
-| Gemma 4 E2B | 工具图 | 108 | 24 | 1 | 304 | 34965 | 77861 | 2038 |
-| Gemma 4 E2B | 白图 | 108 | 24 | 0 | 324 | 34965 | 77861 | 2052 |
+| Qwen3-VL-2B | Original order | 108 | 24 | 14 | 277 | 178624 | 222928 | 1888 |
+| Qwen3-VL-2B | Shuffled | 108 | 24 | 14 | 270 | 178624 | 222928 | 1880 |
+| Qwen3-VL-2B | White video | 108 | 24 | 0 | 228 | 178624 | 222928 | 1780 |
+| Qwen3-VL-2B | Tool image | 108 | 24 | 2 | 239 | 66281 | 109157 | 1798 |
+| Qwen3-VL-2B | White image | 108 | 24 | 14 | 228 | 66281 | 109157 | 1784 |
+| Gemma 4 E2B | Original order | 108 | 24 | 3 | 220 | 133248 | 188012 | 1748 |
+| Gemma 4 E2B | Shuffled | 108 | 24 | 1 | 224 | 133248 | 188012 | 1746 |
+| Gemma 4 E2B | White video | 108 | 24 | 0 | 300 | 133248 | 188012 | 2000 |
+| Gemma 4 E2B | Tool image | 108 | 24 | 1 | 304 | 34965 | 77861 | 2038 |
+| Gemma 4 E2B | White image | 108 | 24 | 0 | 324 | 34965 | 77861 | 2052 |
 
-相同输入按相同模型、形状、RGB、题面及前缀分组，每组与首条比较。相同前缀路径只比较自主解码已经走到指定前缀的调用及其另行取证的后续分支。
+Group identical inputs by model, shape, RGB values, instructions and prefix. Compare each call with the first in its group. Prefix comparisons use only calls that independently reached the specified prefix and the subsequent branches from the separate probe.
 
-| 系统 | 核对 | 比较次数 | 回答不同 | 候选分数不同 |
+| System | Verify | Number of comparisons | Different responses | Different candidate scores |
 | --- | --- | ---: | ---: | ---: |
-| Qwen3-VL-2B | 相同输入 | 193 | 0 | 0 |
-| Qwen3-VL-2B | 相同前缀路径 | 16 | 0 | 0 |
-| Gemma 4 E2B | 相同输入 | 193 | 0 | 0 |
-| Gemma 4 E2B | 相同前缀路径 | 7 | 0 | 0 |
+| Qwen3-VL-2B | Same input | 193 | 0 | 0 |
+| Qwen3-VL-2B | Same prefix path | 16 | 0 | 0 |
+| Gemma 4 E2B | Same input | 193 | 0 | 0 |
+| Gemma 4 E2B | Same prefix path | 7 | 0 | 0 |
 
-### 补充分析，首字的完整候选集
+### All first-character candidates
 
-只看自主第一步。校正为每个字的分数减去同尺寸白输入的分数。并列第一都判错。号码只看首位。并列和胜率分别给出原值、校正值。胜率按真值与其余所有字逐个比较，平分记半。整对仅纳入首字不同的 A/B，两列命中后附该分母。
+Consider only the first unassisted decision. Subtract each character’s score on a blank input of the same size. Ties for first count as errors. Numbers contribute only their first digit. The table reports raw and adjusted ties and win rates. Compare the correct character to every alternative, counting a tie as half a win. Paired counts include only A/B pairs with distinct initial characters and show their denominator after the two hit counts.
 
-| 系统 | 输入 | 题型 | 段数 | 原对 | 校正对 | 新增 | 丢失 | 并列 | 原整对 / 校正整对 / 对数 | 胜率 |
+| System | Input | Task type | Clip count | Raw hits | Adjusted hits | Gained | Lost | Tie | Original pairs / corrected pairs / log pairs | Win rate |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 认词 | 36 | 2 | 4 | 4 | 2 | 1 / 1 | 0 / 0 / 18 | 0.532 / 0.549 |
-| Qwen3-VL-2B | 正序 | 报数 | 72 | 1 | 7 | 6 | 0 | 10 / 1 | 0 / 0 / 24 | 0.344 / 0.515 |
-| Qwen3-VL-2B | 乱序 | 认词 | 36 | 3 | 3 | 3 | 3 | 0 / 0 | 0 / 0 / 18 | 0.534 / 0.568 |
-| Qwen3-VL-2B | 乱序 | 报数 | 72 | 1 | 7 | 6 | 0 | 10 / 0 | 0 / 0 / 24 | 0.353 / 0.537 |
-| Qwen3-VL-2B | 工具图 | 认词 | 36 | 14 | 14 | 2 | 2 | 0 / 0 | 6 / 6 / 18 | 0.677 / 0.721 |
-| Qwen3-VL-2B | 工具图 | 报数 | 72 | 28 | 30 | 6 | 4 | 0 / 3 | 8 / 8 / 24 | 0.628 / 0.711 |
-| Gemma 4 E2B | 正序 | 认词 | 36 | 1 | 4 | 4 | 1 | 0 / 0 | 0 / 0 / 18 | 0.484 / 0.423 |
-| Gemma 4 E2B | 正序 | 报数 | 72 | 0 | 4 | 4 | 0 | 1 / 0 | 0 / 0 / 24 | 0.298 / 0.546 |
-| Gemma 4 E2B | 乱序 | 认词 | 36 | 3 | 4 | 3 | 2 | 0 / 0 | 0 / 0 / 18 | 0.493 / 0.427 |
-| Gemma 4 E2B | 乱序 | 报数 | 72 | 0 | 4 | 4 | 0 | 0 / 0 | 0 / 0 / 24 | 0.259 / 0.535 |
-| Gemma 4 E2B | 工具图 | 认词 | 36 | 12 | 11 | 0 | 1 | 1 / 0 | 4 / 4 / 18 | 0.684 / 0.627 |
-| Gemma 4 E2B | 工具图 | 报数 | 72 | 21 | 22 | 1 | 0 | 0 / 2 | 6 / 6 / 24 | 0.606 / 0.584 |
+| Qwen3-VL-2B | Original order | Words | 36 | 2 | 4 | 4 | 2 | 1 / 1 | 0 / 0 / 18 | 0.532 / 0.549 |
+| Qwen3-VL-2B | Original order | Digits | 72 | 1 | 7 | 6 | 0 | 10 / 1 | 0 / 0 / 24 | 0.344 / 0.515 |
+| Qwen3-VL-2B | Shuffled | Words | 36 | 3 | 3 | 3 | 3 | 0 / 0 | 0 / 0 / 18 | 0.534 / 0.568 |
+| Qwen3-VL-2B | Shuffled | Digits | 72 | 1 | 7 | 6 | 0 | 10 / 0 | 0 / 0 / 24 | 0.353 / 0.537 |
+| Qwen3-VL-2B | Tool image | Words | 36 | 14 | 14 | 2 | 2 | 0 / 0 | 6 / 6 / 18 | 0.677 / 0.721 |
+| Qwen3-VL-2B | Tool image | Digits | 72 | 28 | 30 | 6 | 4 | 0 / 3 | 8 / 8 / 24 | 0.628 / 0.711 |
+| Gemma 4 E2B | Original order | Words | 36 | 1 | 4 | 4 | 1 | 0 / 0 | 0 / 0 / 18 | 0.484 / 0.423 |
+| Gemma 4 E2B | Original order | Digits | 72 | 0 | 4 | 4 | 0 | 1 / 0 | 0 / 0 / 24 | 0.298 / 0.546 |
+| Gemma 4 E2B | Shuffled | Words | 36 | 3 | 4 | 3 | 2 | 0 / 0 | 0 / 0 / 18 | 0.493 / 0.427 |
+| Gemma 4 E2B | Shuffled | Digits | 72 | 0 | 4 | 4 | 0 | 0 / 0 | 0 / 0 / 24 | 0.259 / 0.535 |
+| Gemma 4 E2B | Tool image | Words | 36 | 12 | 11 | 0 | 1 | 1 / 0 | 4 / 4 / 18 | 0.684 / 0.627 |
+| Gemma 4 E2B | Tool image | Digits | 72 | 21 | 22 | 1 | 0 | 0 / 2 | 6 / 6 / 24 | 0.606 / 0.584 |
 
-### 工具图的尺寸信息
+### Tool image dimensions
 
-只用开发集书写号码的轨迹图宽度做最近邻，测试位数命中 24/24，只用开发集最常见长度为 12.0/24。并列均分。这项检查只判断号码长度。全白图片也保留各自尺寸，因而可能带有不同的信息。
+Nearest-neighbor prediction of sequence length from development trace widths scores 24/24, compared with the most frequent development length at 12.0/24. Ties split credit equally. This check only verifies number length. Full-white images retain their original sizes, thus may carry different information.
 
-## 开发集
+## Development
 
-正序原帧的 A/B 严格全对，Qwen 为 **0/18**，Gemma 为 **0/18**。Gemma 减 Qwen 为 +0.00 个百分点。两者都过 0 对，仅 Qwen 过 0 对，仅 Gemma 过 0 对。
+Original frame in order A/B Strictly correct, Qwen is **0/18**, Gemma is **0/18**.Gemma minus Qwen is +0.00 Percentage points.Both passed 0 Yes only Qwen over 0 pairs, Only Gemma over 0 pairs.
 
-| 同时交换两系统结果的单位 | 组数 | 差值非零组 | 双侧精确 p |
+| Unit of mutual exchange between two systems | Number of groups | Non-zero difference group | Bilateral precision p |
 | --- | ---: | ---: | ---: |
-| 同一内容 | 6 | 0 | 无分辨力 |
-| 再并入共用原片的内容 | 3 | 0 | 无分辨力 |
+| Same content | 6 | 0 | No discriminative power |
+| Integrate shared original clip content | 3 | 0 | No discriminative power |
 
-每一内容对含三种表达。交换检验以组为单位。共享来源的合并只考虑有记录的共同片段，不能消除同人依赖。没有差值时不做显著性判断。此时重采样会得到退化区间，不能证明两系统等效。
+Each content pair has three modalities. Permutation tests use groups. Merging shared sources accounts only for documented clip reuse. Dependencies between clips from one person remain. When the difference is zero, resampling gives a degenerate interval. We draw no significance conclusion or claim of equivalence.
 
-### 自主识别与首次分歧位置的取证
+### Free decoding and the first divergent decision
 
-前两列命中仅用自主回答。不同回答数合并认词和报数统计。右侧四列都给了分析者候选对，有共同前缀时还为模型另行强制该前缀。按两段之间的分差判对应，正向内含两段各自都严格倾向正确字的情况。这些计数无法代替完整识别。
+The first two columns use unassisted responses. Distinct outputs combine words and numbers. For the last four columns the analyst knows the candidate pair. When the candidates share a prefix, a separate probe forces that prefix. Assignment uses the difference between clip margins. Positive assignments include cases where both clips individually favor the correct character. These counts do not measure full recognition.
 
-| 系统 | 输入 | 单题 | A/B | 不同回答 | 正向 | 反向 | 平局 | 各自都对 |
+| System | Input | Item | A/B | Different answers | Correct assignment | Reversed | Tie | Both individually correct |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 0/36 | 0/18 | 11 | 10 | 7 | 1 | 0 |
-| Qwen3-VL-2B | 乱序 | 0/36 | 0/18 | 10 | 7 | 8 | 3 | 0 |
-| Qwen3-VL-2B | 白视频 | 0/36 | 0/18 | 4 | 0 | 0 | 18 | 0 |
-| Qwen3-VL-2B | 工具图 | 10/36 | 4/18 | 16 | 13 | 5 | 0 | 5 |
-| Qwen3-VL-2B | 白图 | 0/36 | 0/18 | 6 | 2 | 3 | 13 | 0 |
-| Gemma 4 E2B | 正序 | 1/36 | 0/18 | 9 | 13 | 5 | 0 | 1 |
-| Gemma 4 E2B | 乱序 | 1/36 | 0/18 | 8 | 8 | 10 | 0 | 1 |
-| Gemma 4 E2B | 白视频 | 0/36 | 0/18 | 4 | 0 | 0 | 18 | 0 |
-| Gemma 4 E2B | 工具图 | 9/36 | 4/18 | 12 | 10 | 7 | 1 | 4 |
-| Gemma 4 E2B | 白图 | 0/36 | 0/18 | 4 | 1 | 2 | 15 | 0 |
+| Qwen3-VL-2B | Original order | 0/36 | 0/18 | 11 | 10 | 7 | 1 | 0 |
+| Qwen3-VL-2B | Shuffled | 0/36 | 0/18 | 10 | 7 | 8 | 3 | 0 |
+| Qwen3-VL-2B | White video | 0/36 | 0/18 | 4 | 0 | 0 | 18 | 0 |
+| Qwen3-VL-2B | Tool image | 10/36 | 4/18 | 16 | 13 | 5 | 0 | 5 |
+| Qwen3-VL-2B | White image | 0/36 | 0/18 | 6 | 2 | 3 | 13 | 0 |
+| Gemma 4 E2B | Original order | 1/36 | 0/18 | 9 | 13 | 5 | 0 | 1 |
+| Gemma 4 E2B | Shuffled | 1/36 | 0/18 | 8 | 8 | 10 | 0 | 1 |
+| Gemma 4 E2B | White video | 0/36 | 0/18 | 4 | 0 | 0 | 18 | 0 |
+| Gemma 4 E2B | Tool image | 9/36 | 4/18 | 12 | 10 | 7 | 1 | 4 |
+| Gemma 4 E2B | White image | 0/36 | 0/18 | 4 | 1 | 2 | 15 | 0 |
 
-### 分路与交集
+### Individual and joint results
 
-三路指同一内容同一侧全部严格正确。六项还要求另一侧全部正确。口型为普通话，笔杆为合成。手语在认词里是国家通用手语，在报数里是台湾手语。多位号码来自拼接或合成。
+Three-way success requires the same side of a content pair to be strictly correct across modalities. Six-way success requires both sides. Speech is Mandarin and pen motion is synthetic. Words use Chinese National Sign Language and digits use Taiwan Sign Language. Longer sequences use concatenated recordings or synthetic motion.
 
-| 系统 | 输入 | 题型 | 口型 | 合成笔杆 | 手语 | A/B | 三路 | 六项 |
+| System | Input | Task type | Lip reading | Synthetic pen | Sign language | A/B | All three | All six |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Qwen3-VL-2B | 正序 | 报数 | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Qwen3-VL-2B | 乱序 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Qwen3-VL-2B | 乱序 | 报数 | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Qwen3-VL-2B | 白视频 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Qwen3-VL-2B | 白视频 | 报数 | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Qwen3-VL-2B | 工具图 | 认词 | 0/4 | 4/4 | 0/4 | 2/6 | 0/4 | 0/2 |
-| Qwen3-VL-2B | 工具图 | 报数 | 0/8 | 6/8 | 0/8 | 2/12 | 0/8 | 0/4 |
-| Qwen3-VL-2B | 白图 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Qwen3-VL-2B | 白图 | 报数 | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Gemma 4 E2B | 正序 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Gemma 4 E2B | 正序 | 报数 | 1/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Gemma 4 E2B | 乱序 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Gemma 4 E2B | 乱序 | 报数 | 1/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Gemma 4 E2B | 白视频 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Gemma 4 E2B | 白视频 | 报数 | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
-| Gemma 4 E2B | 工具图 | 认词 | 0/4 | 4/4 | 0/4 | 2/6 | 0/4 | 0/2 |
-| Gemma 4 E2B | 工具图 | 报数 | 0/8 | 5/8 | 0/8 | 2/12 | 0/8 | 0/4 |
-| Gemma 4 E2B | 白图 | 认词 | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
-| Gemma 4 E2B | 白图 | 报数 | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Qwen3-VL-2B | Original order | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Qwen3-VL-2B | Original order | Digits | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Qwen3-VL-2B | Shuffled | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Qwen3-VL-2B | Shuffled | Digits | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Qwen3-VL-2B | White video | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Qwen3-VL-2B | White video | Digits | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Qwen3-VL-2B | Tool image | Words | 0/4 | 4/4 | 0/4 | 2/6 | 0/4 | 0/2 |
+| Qwen3-VL-2B | Tool image | Digits | 0/8 | 6/8 | 0/8 | 2/12 | 0/8 | 0/4 |
+| Qwen3-VL-2B | White image | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Qwen3-VL-2B | White image | Digits | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Gemma 4 E2B | Original order | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Gemma 4 E2B | Original order | Digits | 1/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Gemma 4 E2B | Shuffled | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Gemma 4 E2B | Shuffled | Digits | 1/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Gemma 4 E2B | White video | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Gemma 4 E2B | White video | Digits | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
+| Gemma 4 E2B | Tool image | Words | 0/4 | 4/4 | 0/4 | 2/6 | 0/4 | 0/2 |
+| Gemma 4 E2B | Tool image | Digits | 0/8 | 5/8 | 0/8 | 2/12 | 0/8 | 0/4 |
+| Gemma 4 E2B | White image | Words | 0/4 | 0/4 | 0/4 | 0/6 | 0/4 | 0/2 |
+| Gemma 4 E2B | White image | Digits | 0/8 | 0/8 | 0/8 | 0/12 | 0/8 | 0/4 |
 
-### 同一题切换输入
+### Changing the input for the same task
 
-| 系统 | 变化 | 同答 | 单题保持 | 丢失 | 新增 | 整对保持 | 丢失 | 新增 |
+| System | Change | Identical answers | Item retention | Lost | Gained | Keep the pair | Lost | Gained |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 → 乱序 | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Qwen3-VL-2B | 正序 → 白视频 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Qwen3-VL-2B | 工具图 → 白图 | 14 | 0 | 10 | 0 | 0 | 4 | 0 |
-| Qwen3-VL-2B | 正序 → 工具图 | 6 | 0 | 0 | 10 | 0 | 0 | 4 |
-| Gemma 4 E2B | 正序 → 乱序 | 22 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Gemma 4 E2B | 正序 → 白视频 | 4 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Gemma 4 E2B | 工具图 → 白图 | 20 | 0 | 9 | 0 | 0 | 4 | 0 |
-| Gemma 4 E2B | 正序 → 工具图 | 4 | 0 | 1 | 9 | 0 | 0 | 4 |
+| Qwen3-VL-2B | Original order → Shuffled | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Original order → White video | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Tool image → White image | 14 | 0 | 10 | 0 | 0 | 4 | 0 |
+| Qwen3-VL-2B | Original order → Tool image | 6 | 0 | 0 | 10 | 0 | 0 | 4 |
+| Gemma 4 E2B | Original order → Shuffled | 22 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Gemma 4 E2B | Original order → White video | 4 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Gemma 4 E2B | Tool image → White image | 20 | 0 | 9 | 0 | 0 | 4 | 0 |
+| Gemma 4 E2B | Original order → Tool image | 4 | 0 | 1 | 9 | 0 | 0 | 4 |
 
-### 并列有多大影响
+### How ties affect accuracy
 
-以下三数依次为无并列的正确数、实际正确数、在首次错误处仍可能走对的上界。未观察替代路径的后续决策。右侧把自主解码的每条错误按第一处偏离分为四类。
+The three counts show correct answers without ties, observed correct answers and the upper bound if the correct path remained possible at the first error. Later decisions on alternative paths were not observed. The right side classifies free decoding errors by the first divergence.
 
-| 系统 | 输入 | 单题下限 / 实际 / 上限 | 整对下限 / 实际 / 上限 | 首字错 | 后续字错 | 提前结束 | 过长 |
+| System | Input | Per-question lower / actual / upper | Lower bound / actual / upper bound | First character error | Subsequent character errors | End early | Too long |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 0 / 0 / 0 | 0 / 0 / 0 | 26 | 8 | 0 | 2 |
-| Qwen3-VL-2B | 乱序 | 0 / 0 / 0 | 0 / 0 / 0 | 30 | 4 | 0 | 2 |
-| Qwen3-VL-2B | 白视频 | 0 / 0 / 0 | 0 / 0 / 0 | 36 | 0 | 0 | 0 |
-| Qwen3-VL-2B | 工具图 | 10 / 10 / 10 | 4 / 4 / 4 | 23 | 2 | 1 | 0 |
-| Qwen3-VL-2B | 白图 | 0 / 0 / 0 | 0 / 0 / 0 | 32 | 3 | 0 | 1 |
-| Gemma 4 E2B | 正序 | 1 / 1 / 1 | 0 / 0 / 0 | 24 | 4 | 5 | 2 |
-| Gemma 4 E2B | 乱序 | 1 / 1 / 1 | 0 / 0 / 0 | 25 | 5 | 3 | 2 |
-| Gemma 4 E2B | 白视频 | 0 / 0 / 0 | 0 / 0 / 0 | 36 | 0 | 0 | 0 |
-| Gemma 4 E2B | 工具图 | 9 / 9 / 9 | 4 / 4 / 4 | 16 | 8 | 1 | 2 |
-| Gemma 4 E2B | 白图 | 0 / 0 / 0 | 0 / 0 / 0 | 24 | 9 | 0 | 3 |
+| Qwen3-VL-2B | Original order | 0 / 0 / 0 | 0 / 0 / 0 | 26 | 8 | 0 | 2 |
+| Qwen3-VL-2B | Shuffled | 0 / 0 / 0 | 0 / 0 / 0 | 30 | 4 | 0 | 2 |
+| Qwen3-VL-2B | White video | 0 / 0 / 0 | 0 / 0 / 0 | 36 | 0 | 0 | 0 |
+| Qwen3-VL-2B | Tool image | 10 / 10 / 10 | 4 / 4 / 4 | 23 | 2 | 1 | 0 |
+| Qwen3-VL-2B | White image | 0 / 0 / 0 | 0 / 0 / 0 | 32 | 3 | 0 | 1 |
+| Gemma 4 E2B | Original order | 1 / 1 / 1 | 0 / 0 / 0 | 24 | 4 | 5 | 2 |
+| Gemma 4 E2B | Shuffled | 1 / 1 / 1 | 0 / 0 / 0 | 25 | 5 | 3 | 2 |
+| Gemma 4 E2B | White video | 0 / 0 / 0 | 0 / 0 / 0 | 36 | 0 | 0 | 0 |
+| Gemma 4 E2B | Tool image | 9 / 9 / 9 | 4 / 4 / 4 | 16 | 8 | 1 | 2 |
+| Gemma 4 E2B | White image | 0 / 0 / 0 | 0 / 0 / 0 | 24 | 9 | 0 | 3 |
 
-### 调用预算与核对
+### Call budget and verification
 
-决策数与其中的并列数仅统计自主解码的分支。三种令牌总数包含前缀取证。视觉令牌为提示的一部分，模型处理器不同，不能按相同帧数推定计算量相同。
+Decision and tie counts cover free decoding only. All three token totals include prefix probes. Visual tokens form part of the prompt. Different processors can require different computational budgets even for identical frame counts.
 
-| 系统 | 输入 | 自主调用 | 前缀调用 | 并列 | 决策数 | 视觉 | 提示 | 生成 |
+| System | Input | Free calls | Prefix probes | Tie | Decisions | Visual | Prompt | Output |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 36 | 12 | 9 | 91 | 65248 | 81332 | 684 |
-| Qwen3-VL-2B | 乱序 | 36 | 12 | 8 | 85 | 65248 | 81332 | 668 |
-| Qwen3-VL-2B | 白视频 | 36 | 12 | 0 | 76 | 65248 | 81332 | 644 |
-| Qwen3-VL-2B | 工具图 | 36 | 12 | 3 | 79 | 23959 | 39523 | 668 |
-| Qwen3-VL-2B | 白图 | 36 | 12 | 4 | 76 | 23959 | 39523 | 652 |
-| Gemma 4 E2B | 正序 | 36 | 12 | 2 | 73 | 48448 | 68340 | 632 |
-| Gemma 4 E2B | 乱序 | 36 | 12 | 2 | 75 | 48448 | 68340 | 638 |
-| Gemma 4 E2B | 白视频 | 36 | 12 | 0 | 100 | 48448 | 68340 | 720 |
-| Gemma 4 E2B | 工具图 | 36 | 12 | 0 | 100 | 12639 | 28215 | 756 |
-| Gemma 4 E2B | 白图 | 36 | 12 | 0 | 108 | 12639 | 28215 | 760 |
+| Qwen3-VL-2B | Original order | 36 | 12 | 9 | 91 | 65248 | 81332 | 684 |
+| Qwen3-VL-2B | Shuffled | 36 | 12 | 8 | 85 | 65248 | 81332 | 668 |
+| Qwen3-VL-2B | White video | 36 | 12 | 0 | 76 | 65248 | 81332 | 644 |
+| Qwen3-VL-2B | Tool image | 36 | 12 | 3 | 79 | 23959 | 39523 | 668 |
+| Qwen3-VL-2B | White image | 36 | 12 | 4 | 76 | 23959 | 39523 | 652 |
+| Gemma 4 E2B | Original order | 36 | 12 | 2 | 73 | 48448 | 68340 | 632 |
+| Gemma 4 E2B | Shuffled | 36 | 12 | 2 | 75 | 48448 | 68340 | 638 |
+| Gemma 4 E2B | White video | 36 | 12 | 0 | 100 | 48448 | 68340 | 720 |
+| Gemma 4 E2B | Tool image | 36 | 12 | 0 | 100 | 12639 | 28215 | 756 |
+| Gemma 4 E2B | White image | 36 | 12 | 0 | 108 | 12639 | 28215 | 760 |
 
-相同输入按相同模型、形状、RGB、题面及前缀分组，每组与首条比较。相同前缀路径只比较自主解码已经走到指定前缀的调用及其另行取证的后续分支。
+Group identical inputs by model, shape, RGB values, instructions and prefix. Compare each call with the first in its group. Prefix comparisons use only calls that independently reached the specified prefix and the subsequent branches from the separate probe.
 
-| 系统 | 核对 | 比较次数 | 回答不同 | 候选分数不同 |
+| System | Verify | Number of comparisons | Different responses | Different candidate scores |
 | --- | --- | ---: | ---: | ---: |
-| Qwen3-VL-2B | 相同输入 | 60 | 0 | 0 |
-| Qwen3-VL-2B | 相同前缀路径 | 15 | 0 | 0 |
-| Gemma 4 E2B | 相同输入 | 60 | 0 | 0 |
-| Gemma 4 E2B | 相同前缀路径 | 25 | 0 | 0 |
+| Qwen3-VL-2B | Same input | 60 | 0 | 0 |
+| Qwen3-VL-2B | Same prefix path | 15 | 0 | 0 |
+| Gemma 4 E2B | Same input | 60 | 0 | 0 |
+| Gemma 4 E2B | Same prefix path | 25 | 0 | 0 |
 
-### 补充分析，首字的完整候选集
+### All first-character candidates
 
-只看自主第一步。校正为每个字的分数减去同尺寸白输入的分数。并列第一都判错。号码只看首位。并列和胜率分别给出原值、校正值。胜率按真值与其余所有字逐个比较，平分记半。整对仅纳入首字不同的 A/B，两列命中后附该分母。
+Consider only the first unassisted decision. Subtract each character’s score on a blank input of the same size. Ties for first count as errors. Numbers contribute only their first digit. The table reports raw and adjusted ties and win rates. Compare the correct character to every alternative, counting a tie as half a win. Paired counts include only A/B pairs with distinct initial characters and show their denominator after the two hit counts.
 
-| 系统 | 输入 | 题型 | 段数 | 原对 | 校正对 | 新增 | 丢失 | 并列 | 原整对 / 校正整对 / 对数 | 胜率 |
+| System | Input | Task type | Clip count | Raw hits | Adjusted hits | Gained | Lost | Tie | Original pairs / corrected pairs / log pairs | Win rate |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B | 正序 | 认词 | 12 | 0 | 0 | 0 | 0 | 0 / 1 | 0 / 0 / 6 | 0.422 / 0.339 |
-| Qwen3-VL-2B | 正序 | 报数 | 24 | 9 | 10 | 6 | 5 | 2 / 0 | 0 / 1 / 6 | 0.692 / 0.808 |
-| Qwen3-VL-2B | 乱序 | 认词 | 12 | 0 | 0 | 0 | 0 | 0 / 0 | 0 / 0 / 6 | 0.411 / 0.336 |
-| Qwen3-VL-2B | 乱序 | 报数 | 24 | 6 | 11 | 7 | 2 | 1 / 0 | 0 / 2 / 6 | 0.646 / 0.766 |
-| Qwen3-VL-2B | 工具图 | 认词 | 12 | 4 | 4 | 0 | 0 | 1 / 0 | 2 / 2 / 6 | 0.672 / 0.55 |
-| Qwen3-VL-2B | 工具图 | 报数 | 24 | 8 | 8 | 0 | 0 | 2 / 0 | 2 / 2 / 6 | 0.752 / 0.806 |
-| Gemma 4 E2B | 正序 | 认词 | 12 | 0 | 1 | 1 | 0 | 0 / 0 | 0 / 0 / 6 | 0.542 / 0.711 |
-| Gemma 4 E2B | 正序 | 报数 | 24 | 11 | 7 | 0 | 4 | 1 / 0 | 0 / 0 / 6 | 0.84 / 0.683 |
-| Gemma 4 E2B | 乱序 | 认词 | 12 | 0 | 0 | 0 | 0 | 0 / 0 | 0 / 0 / 6 | 0.531 / 0.706 |
-| Gemma 4 E2B | 乱序 | 报数 | 24 | 11 | 8 | 0 | 3 | 1 / 0 | 0 / 0 / 6 | 0.833 / 0.692 |
-| Gemma 4 E2B | 工具图 | 认词 | 12 | 4 | 4 | 0 | 0 | 0 / 0 | 2 / 2 / 6 | 0.558 / 0.622 |
-| Gemma 4 E2B | 工具图 | 报数 | 24 | 16 | 7 | 0 | 9 | 0 / 2 | 2 / 1 / 6 | 0.907 / 0.669 |
+| Qwen3-VL-2B | Original order | Words | 12 | 0 | 0 | 0 | 0 | 0 / 1 | 0 / 0 / 6 | 0.422 / 0.339 |
+| Qwen3-VL-2B | Original order | Digits | 24 | 9 | 10 | 6 | 5 | 2 / 0 | 0 / 1 / 6 | 0.692 / 0.808 |
+| Qwen3-VL-2B | Shuffled | Words | 12 | 0 | 0 | 0 | 0 | 0 / 0 | 0 / 0 / 6 | 0.411 / 0.336 |
+| Qwen3-VL-2B | Shuffled | Digits | 24 | 6 | 11 | 7 | 2 | 1 / 0 | 0 / 2 / 6 | 0.646 / 0.766 |
+| Qwen3-VL-2B | Tool image | Words | 12 | 4 | 4 | 0 | 0 | 1 / 0 | 2 / 2 / 6 | 0.672 / 0.55 |
+| Qwen3-VL-2B | Tool image | Digits | 24 | 8 | 8 | 0 | 0 | 2 / 0 | 2 / 2 / 6 | 0.752 / 0.806 |
+| Gemma 4 E2B | Original order | Words | 12 | 0 | 1 | 1 | 0 | 0 / 0 | 0 / 0 / 6 | 0.542 / 0.711 |
+| Gemma 4 E2B | Original order | Digits | 24 | 11 | 7 | 0 | 4 | 1 / 0 | 0 / 0 / 6 | 0.84 / 0.683 |
+| Gemma 4 E2B | Shuffled | Words | 12 | 0 | 0 | 0 | 0 | 0 / 0 | 0 / 0 / 6 | 0.531 / 0.706 |
+| Gemma 4 E2B | Shuffled | Digits | 24 | 11 | 8 | 0 | 3 | 1 / 0 | 0 / 0 / 6 | 0.833 / 0.692 |
+| Gemma 4 E2B | Tool image | Words | 12 | 4 | 4 | 0 | 0 | 0 / 0 | 2 / 2 / 6 | 0.558 / 0.622 |
+| Gemma 4 E2B | Tool image | Digits | 24 | 16 | 7 | 0 | 9 | 0 / 2 | 2 / 1 / 6 | 0.907 / 0.669 |

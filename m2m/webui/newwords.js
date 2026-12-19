@@ -1,26 +1,26 @@
 import { attachMonitor, monitorMarkup } from './sync.js';
 import { concise, delta, hit, menu, openLab, pick, strip } from './lab.js';
 
-const cohorts = { primary: '主分析 · 10 字', drop_word: '敏感性 · 9 字' };
-const modes = { lip: '口型', sign: '国家通用手语', write: '合成笔杆' };
-const phases = { original: '首批逐人留出', holdout: '另组复验' };
+const cohorts = { primary: 'Main Analysis · 10 Characters', drop_word: 'Sensitivity · 9 bytes' };
+const modes = { lip: 'Lip reading', sign: 'Chinese National Sign Language', write: 'Pen shaft' };
+const phases = { original: 'First round per-person held out', holdout: 'Additional verification' };
 const liveModes = { lip: modes.lip, sign: modes.sign };
-const scopes = { shared: '两路共有字', all: '本路全部可用字', without_e: '共有字去掉饿' };
-const conditions = { lip: ['普通发音', '耳语'], sign: ['正面', '左侧'], write: ['均匀采样', '局部变速'] };
+const scopes = { shared: 'Two paths, shared characters', all: 'All characters available', without_e: 'Remove the character ’e’ from the list of characters' };
+const conditions = { lip: ['Normal speech', 'Whisper'], sign: ['Front', 'Left'], write: ['Uniform sampling', 'Local velocity change'] };
 const methods = {
-  original: '原条件', balanced: '等量混合', duplicate: '双份原条件', combined: '完整混合', changed: '仅新条件',
-  arc: '逐笔等弧长', count: '仅用笔画数',
+  original: 'Original', balanced: 'Balanced mix', duplicate: 'Original twice', combined: 'Full mix', changed: 'Changed only',
+  arc: 'Pen shaft equidistant by arc length', count: 'Number of strokes only',
 };
 const steps = {
-  full: '5 人 10 字', score_nine: '计分去掉“饿”', mask_one: '候选也去掉“饿”', fit_nine: '重训 9 字',
-  swap_one: '替换一位训练者', add_training: '增加一位训练者', add_test: '也测试第 6 人',
+  full: '5 10 characters', score_nine: 'Scoring removes ”hun”', mask_one: 'Remove ”hun” from candidates”', fit_nine: 'Retrain 9 chars',
+  swap_one: 'Replace a trainer', add_training: 'Add one more trainer', add_test: 'Also test person 6',
 };
 
 export function classify(axis, scores) {
   const active = scores.filter((v) => v !== null);
-  if (!active.length) return '无匹配';
+  if (!active.length) return 'No match';
   const best = Math.max(...active);
-  return active.filter((v) => v === best).length === 1 ? axis[scores.indexOf(best)] : '并列';
+  return active.filter((v) => v === best).length === 1 ? axis[scores.indexOf(best)] : 'Tie';
 }
 
 export function wordSelection(data, params) {
@@ -66,18 +66,18 @@ export function wordSelection(data, params) {
 
 function comparison(group, mode, options, method, later) {
   const names = conditions[mode];
-  return `<section class="panel xfer-table"><div class="section-title"><h2>各方法在${later ? '另组人员' : '所有留出折'}上的表现</h2></div>
-    <div class="table-scroll"><table><thead><tr><th>切换方法</th><th>${names[0]}</th><th>${names[1]}</th>
-    <th>都对</th><th>都错</th><th>都对的比例变化</th></tr></thead><tbody>${options.map((key) => {
+  return `<section class="panel xfer-table"><div class="section-title"><h2>Methods on ${later ? 'Another group of personnel' : 'All reserved splits'} Performance on the dataset</h2></div>
+    <div class="table-scroll"><table><thead><tr><th>Switch method</th><th>${names[0]}</th><th>${names[1]}</th>
+    <th>All correct</th><th>All wrong</th><th>Proportional change</th></tr></thead><tbody>${options.map((key) => {
       const result = group[mode][key];
       const difference = (result.both - group[mode][options[0]].both) * 100 / result.n;
       return `<tr class="${method === key ? 'current' : ''}">
       <th scope="row"><button data-choice="method" data-top value="${key}" aria-pressed="${method === key}">${methods[key]}</button></th>
       ${['original', 'changed', 'both', 'neither'].map((k) => `<td>${concise(result[k])} / ${result.n}</td>`).join('')}
-      <td>${key === options[0] ? '基准' : delta(difference) + ' 个百分点'}</td></tr>`;
+      <td>${key === options[0] ? 'Benchmark' : delta(difference) + ' Percentage points'}</td></tr>`;
     }).join('')}</tbody></table></div>
-    <p>${mode === 'write' ? '合成轨迹按不同几何参数留出。两个方法仅用均匀采样训练。笔画相同的多个候选并列时均不给分。' :
-      '双份原条件是原样重复。完整混合为每位训练者加入另一条件的录像。等量混合保持片数，每位训练者只提供一种条件，穷举两边人数最接近的分法。先逐次判分再平均，小数为期望命中数。'}</p>
+    <p>${mode === 'write' ? 'Synthetic trajectories reserved with different geometric parameters. Both methods trained with uniform sampling. No credit given for multiple candidate strokes with identical characters..' :
+      'Double baseline: original condition repeated. Full mixing: each speaker contributes one video from the other condition. Equal mixing: same number of videos, each speaker provides only one condition, split evenly between groups. Score individually then average; decimals represent expected hits..'}</p>
     </section>`;
 }
 
@@ -86,17 +86,17 @@ function overlapReference(data) {
     const other = single.without_leaders;
     return `<tr><th scope="row">${methods[key]}</th>
       <td>${concise(single.observed)} / ${concise(single.mean)}</td>
-      <td>${delta(single.excess)}</td><td>${concise(single.quantiles['5'])} 至 ${concise(single.quantiles['95'])}</td>
+      <td>${delta(single.excess)}</td><td>${concise(single.quantiles['5'])} to ${concise(single.quantiles['95'])}</td>
       <td>${concise(other.observed)} / ${concise(other.mean)}</td>
       <td>${concise(pair.observed)} / ${concise(pair.mean)}</td></tr>`;
   }).join('');
-  return `<details class="lab-overlap"><summary>如果各路认对的总数不变，交集还有多大？</summary>
-    <p>固定口型和合成书写，把手语的每个字在所有人、两种条件和训练分配下的成败整列移动。
-    共 ${data.original.single.permutations.toLocaleString('zh-CN')} 种对应。每格先列实际次数，再列对应关系打散后的均值。</p>
-    <div class="table-scroll"><table><thead><tr><th>训练</th><th>同字实际 / 重排均值</th>
-      <th>差值</th><th>重排第 5 至 95 百分位</th><th>去掉我、耳</th><th>两字同时命中</th></tr></thead>
+  return `<details class="lab-overlap"><summary>If the total number of correct identifications remains the same, how large is the intersection??</summary>
+    <p>Fixed lip and synthetic handwriting, list success/failure of each sign character across all signers, two conditions, and training splits.
+    Total ${data.original.single.permutations.toLocaleString('en-US')} Actual count, then average of shuffled correspondence.</p>
+    <div class="table-scroll"><table><thead><tr><th>Training</th><th>Actual / mean realigned</th>
+      <th>Difference</th><th>Reorder 5th to 95th percentile</th><th>Remove me, ear</th><th>Both characters hit</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p>“我、耳”根据已知贡献选出，只从统计中同时移除，未重训。各字难度可能不同。这里是描述性的参照，分位范围不代表置信区间。</p></details>`;
+    <p>“I, ear” selected based on known contributions, removed only from statistics without retraining. Difficulty may vary per character. This is descriptive reference; percentiles do not represent confidence intervals.</p></details>`;
 }
 
 function joint(group, text, overlap) {
@@ -107,22 +107,22 @@ function joint(group, text, overlap) {
     const leading = perWord.filter(([, count]) => count.both > 0).slice(0, 2);
     return `<tr><th scope="row">${methods[key]}</th><td>${concise(single.original)}</td><td>${concise(single.changed)}</td>
     <td>${concise(single.both)} / ${single.n}</td><td>${concise(pair.both)} / ${pair.n}</td>
-    <td>${leading.map(([w, c]) => text(w) + ' ' + concise(c.both)).join(' · ') || '无'}</td></tr>`;
+    <td>${leading.map(([w, c]) => text(w) + ' ' + concise(c.both)).join(' · ') || 'None'}</td></tr>`;
   }).join('');
-  return `<section class="panel xfer-table"><div class="section-title"><h2>换条件后，哪些字三路都认对？</h2></div>
-    <div class="table-scroll"><table><thead><tr><th>口型与手语训练</th><th>原三路对</th><th>新三路对</th>
-    <th>两次三路对</th><th>两个字均两次三路对</th><th>贡献最高的两个字</th></tr></thead><tbody>${jointRows}</tbody></table></div>
-    <p>笔杆固定用逐笔等弧长。每字有 ${byContent('original').n / group.words.length} 种人员与渲染组合，同一段会被多次使用。两字遍历所有无序组合，要求同一组人员和模型认对全部 12 项。这里没有语义最小对。</p>
-    <details><summary>按字查看两次三路都对的组合数</summary><div class="table-scroll"><table>
-    <thead><tr><th>训练</th>${group.words.map((w) => '<th>' + text(w) + '</th>').join('')}</tr></thead><tbody>
+  return `<section class="panel xfer-table"><div class="section-title"><h2>Which characters are correctly recognized by all three paths after condition change??</h2></div>
+    <div class="table-scroll"><table><thead><tr><th>Lip and Sign Language Training</th><th>Original three-way pair</th><th>Three-way pair</th>
+    <th>Two times three routes pair</th><th>Two characters, two paths, three-way matching</th><th>Top two</th></tr></thead><tbody>${jointRows}</tbody></table></div>
+    <p>Pen shaft fixed with equal arc length per character. Each character has ${byContent('original').n / group.words.length} Person-model combinations with repeated usage per segment. Iterate over all unordered pairs, requiring each person-model pair to correctly identify all 12 items. No semantic minimal pairs here..</p>
+    <details><summary>Number of character combinations where both three-way and two-way splits are correct</summary><div class="table-scroll"><table>
+    <thead><tr><th>Training</th>${group.words.map((w) => '<th>' + text(w) + '</th>').join('')}</tr></thead><tbody>
     ${Object.keys(group.joint).map((k) => `<tr><th scope="row">${methods[k]}</th>${group.words.map((w) =>
       '<td>' + concise(byContent(k).by_content[w].both) + '</td>').join('')}</tr>`).join('')}
     </tbody></table></div></details>${overlapReference(overlap)}</section>`;
 }
 
 function diagnosis(history) {
-  return `<section class="panel xfer-table"><div class="section-title"><h2>口型的改善对哪些选择敏感？</h2><span class="tag neutral">事后追查</span></div>
-    <p>对比等量混合与原条件训练，两次都对的比例差用百分点表示。第 2 到第 6 步固定在同样的 45 个测试项上。从第 5 步开始引入第 6 人，先逐一替换并平均，再加入训练，最后也纳入测试。步骤顺序可能影响归因。</p>
+  return `<section class="panel xfer-table"><div class="section-title"><h2>Sensitive to which choices?</h2><span class="tag neutral">Post-hoc investigation</span></div>
+    <p>Comparison of proportion differences expressed in percentage points between equal-mix and original conditions. Steps 2 to 6 use the same 45 test items. Starting from step 5, signer 6 is introduced: first individually replaced and averaged, then added to training, and finally included in testing. Step order may affect attribution.</p>
     <div class="lab-steps">${Object.entries(steps).map(([key, label], i) => {
       const v = history[key];
       return `<div><span>${i + 1}　${label}</span><small>${concise(v.original)} → ${concise(v.balanced)} / ${v.n}</small>
@@ -141,35 +141,35 @@ function timing({ study, mode, method }, control, items, axis, text) {
     <td>${concise(v.fixed)}</td><td>${concise(v.shuffled)}</td>
     <td>${concise(v.shuffled_lost_fixed)} / ${concise(v.shuffled_gained_fixed)}</td></tr>`).join('');
   const local = entries.some(([key]) => key === method) ?
-    `<details><summary>所选字在本次训练下的等帧回答</summary>
-      <div class="table-scroll"><table><thead><tr><th>条件与输入</th><th>预测</th>${axis.map((w) =>
+    `<details><summary>Frame-level response under current training</summary>
+      <div class="table-scroll"><table><thead><tr><th>Conditions and input</th><th>Prediction</th>${axis.map((w) =>
         '<th>' + text(w) + '</th>').join('')}</tr></thead><tbody>
       ${items.map((item, i) => ['fixed', 'shuffled'].map((key, j) => {
         const answer = classify(axis, item[key]);
-        return `<tr><th scope="row">${conditions[mode][i]} · ${j ? '乱序' : '等帧'}</th>
+        return `<tr><th scope="row">${conditions[mode][i]} · ${j ? 'Shuffled' : 'Equal frame'}</th>
         <td>${hit(answer === item.text, text(answer))}</td>${item[key].map((v) =>
           '<td>' + String(v) + '</td>').join('')}</tr>`;
       }).join('')).join('')}</tbody></table></div></details>` :
-    '<p>选择“原条件”或“等量混合”可查看所选字的等帧回答。</p>';
+    '<p>Choose ”Original Condition” or ”Equal Mixture” to view frame-level responses for the selected character.</p>';
   return `<section class="panel xfer-table lab-timing">
-    <div class="section-title"><h2>统一为 ${n} 帧后，还能两次都认对吗？</h2><span class="tag neutral">事后对照</span></div>
-    <div class="table-scroll"><table><thead><tr><th>训练</th><th>原分析</th><th>只看帧数</th>
-    <th>并列均分</th><th>等帧重训</th><th>测试乱序</th><th>乱序失去 / 新增</th></tr></thead>
+    <div class="section-title"><h2>Unified ${n} Can you correctly identify both frames after the frame??</h2><span class="tag neutral">Post-hoc comparison</span></div>
+    <div class="table-scroll"><table><thead><tr><th>Training</th><th>Original analysis</th><th>Only frame count</th>
+    <th>Equal split</th><th>Frame-level retraining</th><th>Test shuffle</th><th>Out of order lost / new added</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p>所有折的两次命中数。只看帧数时按每字最近训练片判断，并列算错，另列两次独立均匀选取并列字的期望。
-    训练和测试都等分取中点重训，再单独打乱测试特征。${mode === 'lip' ?
-      '口型不再裁去静止段，乱序发生在定位和归一化之后。' :
-      '手语照片张数不代表原始时长。特征与顺序无关，乱序时逐类分数应相同。'}</p>${local}</section>`;
+    <p>Number of double hits for all folded cases. When considering only frame count, determine the nearest training frame per character, and count as incorrect if tied; separately compute expected values for two independent uniform selections of tied characters..
+    Train and test split equally, retrain at midpoint, then shuffle test features independently.${mode === 'lip' ?
+      'Lip shapes are no longer trimmed of static segments; scrambling occurs after localization and normalization.' :
+      'Number of sign photo frames does not reflect original duration. Feature order is irrelevant; scores per category should remain the same when order is randomized..'}</p>${local}</section>`;
 }
 
 function jointPeople(report, word, text) {
   if (!report) return '';
   const n = report.words.length;
   return `<section class="panel xfer-table lab-shared">
-    <div class="section-title"><h2>同一字的口型和手语能同时读对吗？</h2><span class="tag neutral">事后分析</span></div>
-    <p>4 位说话人与 4 位手语者组成 16 种搭配。两路各两次都对才算一次。选中“${text(word)}”，可以查看它的贡献和从统计中去掉它的结果。每行是对全部训练配置的平均。</p>
+    <div class="section-title"><h2>Can the lip and hand gesture of the same character be read correctly at the same time??</h2><span class="tag neutral">Post-hoc analysis</span></div>
+    <p>4 A speaker paired with 4 signers forms 16 combinations. A match counts only if both paths are correct twice. Selected“${text(word)}”, View its contribution and results with it removed from statistics. Each row is the average over all training configurations.</p>
     <div class="table-scroll"><table><thead><tr>
-    <th>口型训练</th><th>手语训练</th><th>同字全对</th><th>打散字对应的均值</th><th>“${text(word)}”贡献</th><th>去掉“${text(word)}”</th><th>两字全对</th>
+    <th>Lip training</th><th>Sign language training</th><th>Same character, full correct</th><th>Mean of dispersed character values</th><th>“${text(word)}”Contribution</th><th>Remove“${text(word)}”</th><th>Two characters correct</th>
     </tr></thead><tbody>${Object.entries(report.methods).map(([key, { single, pair }]) => {
       const [lip, sign] = key.split('-');
       return `<tr><th>${methods[lip]}</th><th>${methods[sign]}</th><td>${concise(single.observed)} / ${single.n}</td>
@@ -177,14 +177,14 @@ function jointPeople(report, word, text) {
         <td>${concise(single.drop_one[word])} / ${(n - 1) * 16}</td>
         <td>${concise(pair.observed)} / ${pair.n}</td></tr>`;
     }).join('')}</tbody></table></div>
-    <p>打散时只移动手语的整列字，保留每路各自的成绩。两字全对要求相同的两个人与训练配置通过全部八条。搭配会重复使用人和字。</p>
+    <p>When dispersing, only move entire handshape columns; preserve per-stream results. Two characters correct requires two signers and the same training setup to pass all eight pairs. Pairings reuse signers and characters..</p>
   </section>`;
 }
 
 function followup(group, state, row, text) {
-  const heading = state.mode === 'lip' ? '说话人' : '手语者';
+  const heading = state.mode === 'lip' ? 'Speaker' : 'Signer';
   const strata = (label, rows, selected) => `<div class="table-scroll"><table>
-    <thead><tr><th>${label}</th><th>原条件训练</th><th>${methods[state.method]}</th><th>变化（百分点）</th></tr></thead>
+    <thead><tr><th>${label}</th><th>Original condition training</th><th>${methods[state.method]}</th><th>Change (in percentage points))</th></tr></thead>
     <tbody>${Object.entries(rows).map(([key, v]) => `<tr class="${key === selected ? 'current' : ''}">
       <th scope="row">${text(key)}</th><td>${concise(v.baseline)} / ${v.n}</td>
       <td>${concise(v.both)} / ${v.n}</td><td>${delta(v.delta_pp)}</td></tr>`).join('')}</tbody></table></div>`;
@@ -193,17 +193,17 @@ function followup(group, state, row, text) {
   const priorDiff = (balanced.prior.both - ref.prior.both) * 100 / ref.prior.n;
   const signs = row.fit_signs;
   return `<section class="panel xfer-table lab-held">
-    <div class="section-title"><h2>同一批识别器换人后，改善方向保留了吗？</h2></div>
-    <p>以下两行只比较原条件训练与等量混合。计分字相同，人数不同。每个字在两种条件都正确才计一次。</p>
-    <div class="table-scroll"><table><thead><tr><th>测试组</th><th>原条件训练</th><th>等量混合</th><th>变化（百分点）</th></tr></thead>
-    <tbody><tr><th>首批逐人留出</th><td>${concise(ref.prior.both)} / ${ref.prior.n}</td>
+    <div class="section-title"><h2>Did the improvement direction remain after swapping speakers in the same setup??</h2></div>
+    <p>Compare only original condition training vs. equal mixing. Same characters, different numbers of speakers. Count only when a character is correctly recognized under both conditions..</p>
+    <div class="table-scroll"><table><thead><tr><th>Test split</th><th>Original condition training</th><th>Balanced mix</th><th>Change (in percentage points))</th></tr></thead>
+    <tbody><tr><th>First round per-person held out</th><td>${concise(ref.prior.both)} / ${ref.prior.n}</td>
     <td>${concise(balanced.prior.both)} / ${balanced.prior.n}</td><td>${delta(priorDiff)}</td></tr>
-    <tr class="current"><th>另组 4 人</th><td>${concise(ref.both)} / ${ref.n}</td>
+    <tr class="current"><th>Another 4 people</th><td>${concise(ref.both)} / ${ref.n}</td>
     <td>${concise(balanced.both)} / ${balanced.n}</td><td>${delta(balanced.delta_pp)}</td></tr></tbody></table></div>
-    <details><summary>${methods[state.method]} · 按人员和字查看两次命中</summary>
-    <p>相对相同训练人员的原条件基准，${row.fits} 个配置里 ${signs.better} 个提高，${signs.same} 个不变，${signs.worse} 个下降。
-    平均保留 ${concise(row.kept)}，新增 ${concise(row.gained)}，失去 ${concise(row.lost)}。各次训练反复使用相同素材。</p>
-    ${strata(heading, row.by_actor, state.actor)}${strata('字', row.by_word, state.word)}</details>
+    <details><summary>${methods[state.method]} · View by person and character: two hits</summary>
+    <p>Relative to baseline under same training personnel condition, ${row.fits} Configuration here ${signs.better} An improvement, ${signs.same} Unchanged, ${signs.worse} A drop.
+    Average retention ${concise(row.kept)}, Added ${concise(row.gained)}, Lost ${concise(row.lost)}.Repeated training uses the same material.</p>
+    ${strata(heading, row.by_actor, state.actor)}${strata('characters', row.by_word, state.word)}</details>
     </section>`;
 }
 
@@ -212,11 +212,11 @@ function drawWords({ state, group, options, assignments, current, items, byWord,
   const row = group[mode][method];
   const labels = conditions[mode];
   const metrics = [
-    [labels[0] + '认对', row.original, row.n], [labels[1] + '认对', row.changed, row.n],
-    ['两次都对', row.both, row.n], ['由对转错', row.original_only, row.n], ['由错转对', row.changed_only, row.n],
+    [labels[0] + 'Correct', row.original, row.n], [labels[1] + 'Correct', row.changed, row.n],
+    ['Both correct', row.both, row.n], ['Misaligned by rotation', row.original_only, row.n], ['From wrong to correct', row.changed_only, row.n],
   ];
-  const caption = (r) => `<small>${labels[Number(r.altered)]} · ${r.frames} 帧</small>
-    <strong>${text(r.text)}</strong>${hit(r.correct, r.correct ? '命中' : '预测 ' + text(r.answer))}`;
+  const caption = (r) => `<small>${labels[Number(r.altered)]} · ${r.frames} frames</small>
+    <strong>${text(r.text)}</strong>${hit(r.correct, r.correct ? 'Hit' : 'Prediction ' + text(r.answer))}`;
   const scoreRows = items.map((r) =>
     `<tr><th scope="row">${labels[Number(r.altered)]}</th>${r.scores.map((score, i) => {
       const name = current.axis[i];
@@ -225,50 +225,50 @@ function drawWords({ state, group, options, assignments, current, items, byWord,
   const total = byWord.filter((r) => r.hits === 2).length;
   const body = `
     <div class="xfer-filter">
-      ${select('phase', '测试组', phases)}${select('study', '候选表', cohorts)}${select('mode', '表达', later ? liveModes : modes)}
-      ${later ? select('scope', '计分范围', Object.fromEntries(Object.entries(scopes).filter(([k]) => later[k]))) : ''}
-      ${select('method', mode === 'write' ? '方法' : '训练', Object.fromEntries(options.map((k) => [k, methods[k]])))}
+      ${select('phase', 'Test split', phases)}${select('study', 'Candidate table', cohorts)}${select('mode', 'Expression', later ? liveModes : modes)}
+      ${later ? select('scope', 'Scoring range', Object.fromEntries(Object.entries(scopes).filter(([k]) => later[k]))) : ''}
+      ${select('method', mode === 'write' ? 'Method' : 'Training', Object.fromEntries(options.map((k) => [k, methods[k]])))}
     </div>
-    ${later ? `<div class="xfer-note">另取 4 位${mode === 'lip' ? '说话人' : '手语者'}，均未参与这批识别器的训练。每人测试 ${group.words.length} 字，
-       <b>仍在全部 ${current.axis.length} 个候选中选答。</b>同一人同一字换条件，先判两次命中，再对 ${row.fits} 个训练配置等权平均。
-       下方视频对应其中一个配置。</div>` :
-      `<div class="xfer-note">${group.videos} 段 · ${study === 'primary' ?
-      '移除一位标注有冲突的说话人，保留全部 10 字。' : '三路都移除“饿”，保留所有人，按 9 字重新训练。'}
-      每次留出一位的全部录像，合成笔杆按渲染参数留出。下方统计所有留出折，分母为人或参数组数 × 字数。
-      ${method === 'balanced' ? `<b>每折取 ${row.assignments_per_actor} 种训练分配的平均。</b>` : ''}</div>`}
+    ${later ? `<div class="xfer-note">Another 4 ${mode === 'lip' ? 'Speaker' : 'Signer'}, None participated in the training of these recognizers. Each tested ${group.words.length} characters,
+       <b>Still all ${current.axis.length} Selected answer from candidates.</b>Same person same character different conditions: two hits first, then compare ${row.fits} Equal-weight averaging.
+       Video below corresponds to one configuration.</div>` :
+      `<div class="xfer-note">${group.videos} clips · ${study === 'primary' ?
+      'Remove one signer with conflicting annotation, retain all 10 characters.' : 'Remove ”starving” from all three paths, retain all others, retrain with 9-character input.'}
+      Leave one clip per signer, synthesize pen according to rendering parameters. Below, aggregate all left-out folds; denominator is number of speakers or parameter groups × character count.
+      ${method === 'balanced' ? `<b>Per fold ${row.assignments_per_actor} Average training split.</b>` : ''}</div>`}
     ${strip(metrics)}
     <section class="panel xfer-lab">
-      <div class="xfer-filter"><h2>同一字换条件</h2>
-       ${select('actor', mode === 'write' ? '留出参数' : later ? '测试人员' : '留出人员', menu(group.people[mode]))}
-       ${later ? select('omitted', '训练时省去', menu(later.omissions)) : ''}
-       ${method === 'balanced' ? select('fold', '用' + labels[1] + '训练的人员', assignments) : ''}
-       <span class="xfer-total">本次训练 ${current.training_clips} 段次　两次都对 ${total} / ${group.words.length}</span>
+      <div class="xfer-filter"><h2>Same character different condition</h2>
+       ${select('actor', mode === 'write' ? 'Leave parameters' : later ? 'Testers' : 'Allocate personnel', menu(group.people[mode]))}
+       ${later ? select('omitted', 'Omit during training', menu(later.omissions)) : ''}
+       ${method === 'balanced' ? select('fold', 'use' + labels[1] + 'Trainees', assignments) : ''}
+       <span class="xfer-total">This training session ${current.training_clips} Frame Both correct ${total} / ${group.words.length}</span>
       </div>
-      <div class="xfer-pairs lab-words" role="group" aria-label="选择字，显示两种条件中认对的次数">
+      <div class="xfer-pairs lab-words" role="group" aria-label="Select character, show number of correct matches between two conditions">
         ${byWord.map((r) => `<button data-choice="word" value="${text(r.w)}" aria-pressed="${r.w === word}">
           ${text(r.w)}<small>${r.hits} / 2</small></button>`).join('')}</div>
       <div class="xfer-screen lab-duo">${monitorMarkup(items, { icon, caption })}</div>
       <p class="tiny">${{
-        lip: '普通发音与耳语分开录制，口型可能对应多个同音字。模型比较对齐时间后的口部运动。',
-        sign: '同词正面与侧面图片按原序播放。图片的采样时刻可能不同，播放速度不代表实际速度。模型汇总整段运动。',
-        write: '两段均为合成笔杆，变速只改变沿笔画移动的时间分配。两种方法都不使用真人书写。',
+        lip: 'Speech and whisper recorded separately; mouth shapes may correspond to multiple homophones. Model compares lip movements after alignment.',
+        sign: 'Front and side images played in original order. Image sampling times may differ; playback speed does not represent actual speed. Model aggregates the full motion sequence.',
+        write: 'Both segments feature synthetic pens; speed variation alters only the temporal distribution of movement along strokes. Neither method uses real human handwriting..',
       }[mode]}</p>
-      <details class="lab-scores"><summary>逐类分数与训练记录</summary>
-        <p>绿色表示唯一最高分。并列或没有可比候选时不给分，横线表示缺少同笔画数模板。分数不代表概率。</p>
-        <div class="table-scroll"><table><thead><tr><th>条件</th>${current.axis.map((w) => '<th>' + text(w) + '</th>').join('')}</tr></thead>
+      <details class="lab-scores"><summary>Per-class scores and training logs</summary>
+        <p>Green indicates the unique highest score; no score if tied or no comparable candidate; dash indicates missing stroke-count template; score does not represent probability.</p>
+        <div class="table-scroll"><table><thead><tr><th>Conditions</th>${current.axis.map((w) => '<th>' + text(w) + '</th>').join('')}</tr></thead>
         <tbody>${scoreRows}</tbody></table></div>
-        <p>训练名单　${training.map((a) => text(a) + ' · ' +
-          (method === 'combined' ? '两种' : method === 'duplicate' ? labels[0] + ' 两遍' : labels[Number(current.changed_actors.includes(a))])).join('　')}</p>
-        <p>训练摘要　<code>${text(current.training_sha256)}</code></p>
+        <p>Training list ${training.map((a) => text(a) + ' · ' +
+          (method === 'combined' ? 'Two' : method === 'duplicate' ? labels[0] + ' Two passes' : labels[Number(current.changed_actors.includes(a))])).join(' ')}</p>
+        <p>Training Summary <code>${text(current.training_sha256)}</code></p>
         ${items.map((r, i) => `<p>${labels[i]}　<code>${text(r.sha256)}</code></p>`).join('')}
       </details>
     </section>
     ${comparison(group, mode, options, method, later)}
     ${later ? followup(group, state, row, text) + jointPeople(overlap, word, text) :
       timing(state, control, items, group.words, text) + joint(group, text, overlap) + diagnosis(history)}
-    <section class="xfer-credit"><h2>材料与边界</h2>
-      <p>这批字与原认词任务的 16 个字不重合。原有语料中的人仍会出现，所有测试字均在该折训练中出现。重复留出和人员组合不能当成独立样本。</p>
-      <p>口型取自 Jian Zhou 的 <a href="https://zenodo.org/records/17424107">An Audio-Visual Whisper Database in Chinese</a>，以固定框裁剪并去音轨。手语取自 Siyuan Jing 的 <a href="https://doi.org/10.6084/m9.figshare.27261843.v3">NationalCSL-DP v3</a>，按原序合成视频。二者按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。笔杆按 Hanzi Writer Data 2.0.1 的笔顺中线渲染，详见随附文鼎公共授权书。</p></section>`;
+    <section class="xfer-credit"><h2>Materials and boundaries</h2>
+      <p>These characters do not overlap with the 16 characters from the original word recognition task. The same signers appear in the original corpus, and all test characters appear in the development split. Repeated leave-out and signer combinations cannot be treated as independent samples.</p>
+      <p>Lip shapes sourced from Jian Zhou of <a href="https://zenodo.org/records/17424107">An Audio-Visual Whisper Database in Chinese</a>, Cropped to fixed bounding box and removed audio. Sign from Siyuan Jing of <a href="https://doi.org/10.6084/m9.figshare.27261843.v3">NationalCSL-DP v3</a>, Synthesize video in original order. both according to <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Signature. Pen shaft pressed Hanzi Writer Data 2.0.1 Pen shaft rendering in character stroke order, see attached Wending Public License.</p></section>`;
   return {
     body,
     attach: (root) => attachMonitor(root.querySelector('.xfer-screen'), items, { speed: 1, relative: true, previewAt: 0.53 }, icon),
@@ -276,5 +276,5 @@ function drawWords({ state, group, options, assignments, current, items, byWord,
 }
 
 export function newwordsPage(main, params, helpers) {
-  return openLab(main, params, helpers, 'newwords', '新词复验', wordSelection, drawWords);
+  return openLab(main, params, helpers, 'newwords', 'New term validation', wordSelection, drawWords);
 }

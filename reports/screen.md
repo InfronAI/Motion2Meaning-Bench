@@ -1,38 +1,38 @@
-# 画面突变提示能否帮人复查一镜录制
+# Can abrupt frame changes help reviewers check single takes?
 
-**用于定位复看时刻，不能判定素材真伪。** 公开测试集中，36 条由单个数字拼成的口型和台湾手语号码都至少提示了一处真实接缝，60 处中精确定位 59 处。224 段取自单个原片的材料中有 6 段也触发提示。未经现场核验，不知道这些原片有无剪辑，无法估计真实试采时的误报率或漏报率。
+**For locating review moments, cannot verify material authenticity.** In the public test set, 36 clips composed of single digits with lip and Taiwan sign language digits each showed at least one genuine seam, precisely localized at 59 out of 60 instances. Among 224 segments from original clips, 6 segments also triggered alerts. Without on-site verification, it's unknown whether the original clips were edited, making it impossible to estimate the true false positive or false negative rates during actual sampling.
 
-[事先方案](../experiments/screen-protocol.md) · [取样与复算](../experiments/screening.py) · [工作台实现](../m2m/screen.py) · [如何复看](../docs/field.md)
+[Prior plan](../experiments/screen-protocol.md) · [Sampling and Recalculation](../experiments/screening.py) · [Workbench implementation](../m2m/screen.py) · [How to replay](../docs/field.md)
 
-## 样本和选择过程
+## Sample and selection process
 
-标作 `sequence` 的 48 段使用各原片实际帧数之和推导 80 个边界。计数索引为切换前已有的帧数，界面从 1 开始显示下一帧帧号。不允许前后容差。另取 `recording` 的全部 320 段，以及新词的 118 段口型。排除有意稀疏取样的手语和所有合成书写。号码中多次使用同一片段，命中数不能用于独立试次检验。
+The marked `sequence` consists of 48 segments, from which 80 boundaries are derived by summing the actual frame counts of each original clip. The counting index represents the number of frames existing prior to the switch, with the interface displaying the next frame number starting from 1. No forward or backward tolerance is allowed. Additionally, all 320 segments from `recording` and 118 segments of lip-reading for newly introduced vocabulary are taken. Clips involving intentionally sparsely sampled sign language and all synthetic writing are excluded. When a segment number is reused multiple times, the hit count cannot be used for independent trial validation.
 
-每帧缩到 32 × 24。用相邻两帧各像素灰度绝对差的平均值 d。只设 d ≥ 35 的基准没有找出任何接缝。新增规则要求 d ≥ 2，并且 d 至少达到前后各四个邻近差值的中位数的 4 倍。邻域不含当前差值，中位数下限为 0.5。前后不够四个差值时只用基准。任一规则成立就提示。
+Resize each frame to 32 × 24. Compute d as the average of absolute pixel gray-level differences between adjacent frames. Only the baseline d ≥ 35 found no seams. New rule requires d ≥ 2 and d at least four times the median of the four nearest neighboring differences. Neighborhood excludes current difference; median lower bound is 0.5. When fewer than four neighboring differences exist, use only baseline. Trigger alert if either rule is met.
 
-阈值来自开发集的 96 段单原片。取 2、3、4 倍时分别有 23、3、0 段提示。第一次同时满足总提示率 ≤ 2% 且各路 ≤ 5% 的阈值为 4。没有用拼接样本或测试分数设阈值。测试集单原片上限按预案是全体 5%，操作手势单项已达 2/36，转用其他材料时仍需分路检查。
+Thresholds derived from 96 single-frame segments in the development split. At 2x, 3x, and 4x scales, 23, 3, and 0 segments triggered alerts. First threshold meeting both overall alert rate ≤ 2% and per-stream ≤ 5% is 4. No splice samples or test scores used for threshold setting. Test set single-frame upper limit is set at 5% overall as planned; per-gesture operations reached 2/36; additional materials require per-stream verification.
 
-| 样本 | 提示的单原片 | 至少定位一次的拼接片 | 精确接缝 | 拼接片其他位置的提示数 |
+| sample | single clip per prompt | at least one aligned frame | precise seam | number of hints at other locations in contact sheet |
 | --- | ---: | ---: | ---: | ---: |
-| 开发合计 | 0/96 | 12/12 | 20/20 | 0 |
-| 测试口型 | 3/98 | 18/18 | 30/30 | 0 |
-| 测试手语 | 1/90 | 18/18 | 29/30 | 0 |
-| 测试操作手势 | 2/36 | 无 | 无 | 无 |
-| 测试合计 | 6/224 | 36/36 | 59/60 | 0 |
-| 新词口型 | 0/118 | 无 | 无 | 无 |
+| Development total | 0/96 | 12/12 | 20/20 | 0 |
+| Test lip reading | 3/98 | 18/18 | 30/30 | 0 |
+| Test signs | 1/90 | 18/18 | 29/30 | 0 |
+| Test gestures | 2/36 | None | None | None |
+| Test total | 6/224 | 36/36 | 59/60 | 0 |
+| New words: lip reading | 0/118 | None | None | None |
 
-**为什么会漏掉。** 输入摘要以 `c0aae263582cccf4` 开头的手语号码，在第 147 帧与第 148 帧之间确有拼接。该处 d 只有 0.516，相对于带下限的局部中位数约为 1.03 倍。近似静止的两段画面可以平滑衔接。相反，单原片中快速局部动作也可能触发规则。复看人员需结合前后文、拍摄记录和原件判断。
+**Why is it being missed?** The hand-sign number starting with `c0aae263582cccf4` is indeed concatenated between frame 147 and frame 148. At this location, the value d is only 0.516, approximately 1.03 times the lower-bound local median. The two segments, which are nearly static, can be smoothly connected. In contrast, rapid local actions within a single original clip might trigger the rule. Review personnel must combine contextual information, filming records, and the original footage to make a judgment.
 
-## 结果随工具链和再编码的变化
+## Results vary with toolchain and re-encoding
 
-- [首轮逐帧数据](screen-first-scores.jsonl)与[首轮结果](screen-first.json)使用 FFmpeg 9.0.2 的 `scale=32:24:flags=area+accurate_rnd+bitexact,format=gray`。测试定位 58/60 处，36/36 条至少定位一次，单原片提示 6/224。换 Linux FFmpeg 7.0.2 后灰度整数出现差异。
-- 看到上述结果后修订了灰度计算。保留原始 8 位亮度平面，Pillow BOX 重采样，按有限范围 16 至 235 到 0 至 255 的固定整数映射，超界截断。该约定服务于本批 YUV 输入。阈值未改。当前[逐帧数据](screen-scores.jsonl)和[结果](screen.json)已在两种构建上核对。与首轮比，仅 `fc0879f45b95f6a9` 开头的输入多提示了第 170 帧后的一处接缝。上表是修订后的成绩，存在已查看测试数据的限制。
-- 另将全部 486 段经过一次试采规范化转码。[再编码帧差](screen-intake-scores.jsonl)与[位置比较](screen-intake.json)显示全部提示位置保持一致。这里只试了一套转码参数，不能外推到手机防抖、直播丢帧、不同曝光或跨设备剪辑。
-- 验收另标出相邻显示时间间隔 ≥ 250 毫秒、低运动、极暗或极亮以及预览相同。这些信号未参与上表。它们不自动删除材料。组织者仍需核对现场连续录制、署名与授权、遮挡、画面内文字、手语自然度和可读性。
+- [First-round frame-by-frame data](screen-first-scores.jsonl) and [First-round results](screen-first.json) use FFmpeg 9.0.2's `scale=32:24:flags=area+accurate_rnd+bitexact,format=gray`. Testing at position 58/60, at least one localization achieved for 36/36 clips, with 6/224 original clips flagged. Differences in grayscale integer values appear after switching to Linux FFmpeg 7.0.2.
+- After observing the above results, the grayscale calculation was revised. The original 8-bit brightness plane is retained, with Pillow BOX resampling, applying a fixed integer mapping from the limited range 16 to 235 to 0 to 255, with out-of-bounds clipping. This convention serves the current batch of YUV inputs. The threshold remains unchanged. The current [frame-by-frame data](screen-scores.jsonl) and [results](screen.json) have been cross-verified on both builds. Compared to the first round, only the input beginning with `fc0879f45b95f6a9` added a seam detection after frame 170. The table above shows the revised performance scores, subject to the limitation of having reviewed the test data.
+- Also, all 486 segments were processed through a single pilot encoding. [Re-encoded frame difference](screen-intake-scores.jsonl) and [Position comparison](screen-intake.json) show that all prompt positions remain consistent. Here, only one set of encoding parameters was tested, and thus cannot be extrapolated to scenarios such as smartphone shake reduction, live streaming frame loss, different exposures, or cross-device editing.
+- Verify additional annotations for adjacent display time intervals ≥ 250 ms, low motion, extreme darkness or brightness, and preview consistency. These signals are not included in the table above and are not automatically excluded. Organizers must still review on-site continuous recordings, attribution, authorization, occlusion, text in frame, sign naturalness, and legibility.
 
-## 本地复算
+## Local recalculation
 
-第一条从发布的三套帧差、来源、帧数和正式成片摘要重建分析。第二条重新解码当前版本。第三条追加复算首轮和再编码，要求匹配本轮 FFmpeg 与 libx264 构建，跨平台时优先使用前两条。
+1. Analyze reconstruction from three released frame diffs, sources, frame counts, and official film summaries.   2. Re-decode current version.   3. Recalculate first and re-encoded passes, matching current FFmpeg and libx264 builds; prioritize first two steps across platforms.
 
 ```bash
 .venv/bin/python -m experiments.screening
@@ -40,4 +40,4 @@
 .venv/bin/python -m experiments.screening --decode --decode-first --reencode
 ```
 
-读数文件逐行保存输入摘要、分集、实际帧数、边界及整数像素差之和。除以 768 即平均灰度差。新生成文件可用 `--collect build/another-screen.jsonl`，再编码采样追加 `--reencode`，均要求文件尚不存在。
+Save each line of the reading file with input summary, diversity, actual frame count, boundaries, and sum of integer pixel differences. Divide by 768 to get average grayscale difference. New file can be generated via `--collect build/another-screen.jsonl`, and reencoded sampling with `--reencode`, both requiring the file to not exist yet.

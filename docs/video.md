@@ -1,28 +1,28 @@
-# 两系统等帧对照
+# Frame-by-frame comparison between two systems
 
-[结果表](../reports/video.md) · [原始调用](../reports/video/) · [计算结果](../reports/video-summary.json) · [等帧对照页](http://127.0.0.1:8765/#/data/matched) · [预先写下的方案](../experiments/video-protocol.md)
+[Results table](../reports/video.md) · [Original call](../reports/video/) · [computation result](../reports/video-summary.json) · [Frame-by-frame reference page](http://127.0.0.1:8765/#/data/matched) · [pre-written plan](../experiments/video-protocol.md)
 
-**这套设置在正序视频上没有区分出两个模型。** 每套模型在 108 段测试输入上都给出了合法的受限回答，Qwen3-VL-2B 命中 2 段，Gemma 4 E2B 命中 1 段。同一路、同一内容的 A 和 B 都必须正确时，两系统都是 0/54。54 个计分对来自 18 个内容对。12 个号码对通过共享原片连成一组。按内容交换结果或进一步合并复用素材后，没有一组出现非零差值。不能据此排序或判断等效。
+**No distinction observed between the two models on forward video sequences. Both models produced valid bounded responses on 108 test inputs: Qwen3-VL-2B matched 2, Gemma 4 E2B matched 1. For 54 scoring pairs (from 18 content pairs), both systems achieved 0/54 when both A and B were correct. 12 number pairs were grouped via shared original clips. After content-based result swapping or further material reuse, no group showed non-zero differences. Cannot thus rank or determine equivalence.**
 
-## 先分清五种输入和两类调用
+## Distinguish five inputs and two calls
 
-用全部 144 段三路认词、报数（开发 36、测试 108），分开计算。每次模型只看一题。正序视频将每段等分取 16 个中点，保留原画幅与分辨率，短片可能重复取帧。两套处理器接收相同的 RGB 帧、顺序及每秒 8 帧的人工时间轴。乱序用固定的 16 项排列。白视频将这 16 张画面全部换白，保留形状。
+Process all 144 triple-path word and number sequences (development: 36, test: 108), compute separately. Model views one item at a time. For forward videos, divide each segment into 16 midpoints, retain original resolution and aspect ratio; short clips may repeat frame sampling. Two processors receive identical RGB frames, order, and 8 fps artificial timeline. Out-of-order uses a fixed 16-item permutation. For white videos, replace all 16 frames with white background, preserving shape.
 
-工具图直接使用已核验的旧输入。口型和手语为 16 格拼图，笔杆为根据原视频橙色接触标记生成的完整轨迹。因此工具图可以看见正序 16 帧中没有的书写点，也使用不同的提示。白图与各自工具图尺寸完全相同。轨迹图按字形裁边，尺寸随内容变化。不能将工具与正序的差异只归因于时序。
+Use verified previous input directly. Lip and sign movements are 16-puzzle pieces; pen trajectories are generated from original video's orange contact marks. Tool images reveal writing points absent in the forward 16-frame sequence and use different prompts. White images match tool images in size. Trajectory images are cropped by character shape and scale with content. Tool differences cannot be attributed solely to timing.
 
-| 调用 | 开发 | 测试 | 能回答的问题 |
+| Calls | Dev | Test | What questions can be answered |
 | --- | ---: | ---: | --- |
-| 自主识别 | 360 | 1,080 | 约束输出格式与任务词表后，能否从一段视频或一张图直接给出完整内容 |
-| 另给共同前缀 | 120 | 240 | 已知 A/B 共有的开头，在第一处分歧时模型是否更偏向对应的字 |
+| self-identification | 360 | 1,080 | Can the full content be directly provided from a video or image after constraint output format and task vocabulary? |
+| also give common prefix | 120 | 240 | Given A/B shared beginnings, does the model favor the corresponding character at the first divergence? |
 
-- 两系统均为 MLX 四位量化版，[模型文件与版本](../experiments/video-weights.json)、[候选 token](../experiments/video-axes.json)已固定。每次独立，温度零，随机种子 0，至多 64 个生成令牌。无择优重试。视觉编码、模板、实现和令牌预算不同。测试正序各 132 次调用（含前缀），Qwen 用 178,624 个视觉令牌，Gemma 用 133,248 个。耗时包含本机负载，不能用来比较在线服务延迟。
-- 强制 JSON 和一致的事实字段。认词可选全部 16 个字。报数可输出一至四位，共 11,110 种字符串，首零有效。两分词器都会合并部分双字，故每次只允许一个汉字数字。第一步选数字，第二至四步可选另一数字或结束，第四位后自动结束。日志中的分数只含真正可选的分支。不给模型答案对、正确位数或分集。约束使格式不会失败，代价是无法评估自主格式遵循。
-- 二选诊断使用正确候选。只看 A 和 B 第一次不同的字。没有共同前缀时读自主调用第一步。有共同前缀时另开一次调用并强制前缀。令每段上的分差为 A 字分数减 B 字分数。A 段的差比 B 段大，称为正向。两段各自严格倾向正确字，还要求两个差一正一负。正序下 Qwen 为 31 正向、17 反向、6 平局，只有 3 对各自倾向正确字。Gemma 为 21、32、1，仅 2 对各自倾向正确字。不能把这两组调用合并当成转录命中。
-- [首字校正](../experiments/initial-protocol.md)和[并列范围](../experiments/video-checks.md)是在看过开发结果、查看测试预测前增加的补充分析。逐个候选用原始首字分数（logit）减去同尺寸全白输入的对应分数，再选唯一最高项。该诊断不能补齐后面的数字。测试正序中，两模型校正后都没有同时认对一对首字不同的 A/B。每系统有 42 个这样的计分对。按原解码路径，对第一次偏离正确答案且真值并列最高的分支给予最宽松处理，正序整对上界仍是 0/54。
+- Both systems use 4-bit MLX weights with fixed [revisions](../experiments/video-weights.json) and [candidate tokens](../experiments/video-axes.json). Each independent call uses temperature 0, seed 0 and at most 64 generated tokens, without selective retries. Visual encoders, templates, implementations and token budgets differ. Across 132 forward-order test calls per system, including prefixes, Qwen used 178,624 visual tokens and Gemma used 133,248. Local timing includes machine load and cannot establish relative service latency.
+- Mandatory JSON and consistent factual fields. Word recognition may include all 16 characters. Count output can range from one to four digits, totaling 11,110 strings, with leading zeros allowed. Both tokenizers will merge certain double-character tokens, so only one Chinese digit character is permitted per instance. Step one selects a digit; steps two through four may optionally select another digit or terminate; automatic termination occurs after the fourth digit. Scores in logs include only truly optional branches. No model answers, correct digit counts, or score distributions are provided. Constraints ensure format validity, at the cost of being unable to evaluate autonomous format compliance.
+- Use correct candidate for two-choice diagnosis. Only consider the first differing character between A and B. When no common prefix, read the first step of autonomous call. When a common prefix exists, initiate a separate call and enforce the prefix. Define the difference per segment as score of character A minus score of character B. If A's difference is greater than B's, it is positive. Both segments must strictly favor the correct character, and additionally, the differences must be one positive and one negative. In forward order, Qwen achieves 31 positive, 17 negative, 6 ties, with only 3 pairs favoring the correct character. Gemma achieves 21 positive, 32 negative, 1 tie, with only 2 pairs favoring the correct character. Merging these two calls cannot be counted as transcription hits.
+- [First-character correction](../experiments/initial-protocol.md) and [Parallel range](../experiments/video-checks.md) are additional analyses introduced after reviewing the development results and before examining the test predictions. For each candidate, the raw first-character logit score is subtracted by the corresponding score from a full-white input of the same size, and the option with the highest resulting value is selected. This diagnosis cannot compensate for subsequent numerical values. In the test in-order sequence, neither model correctly identified a pair of A/B with different first characters after correction. Each system contains 42 such scoring pairs. Following the original decoding path, the branch that first deviates from the correct answer and has the highest true value is treated most leniently; the upper bound for in-order pairs remains 0/54.
 
-## 怎样复算
+## How to recalculate
 
-下列命令在仓库根目录执行。前两条基于发布日志，不需要模型、网络或 Docker。使用锁定的 Python 3.12 环境、FFmpeg 和 Pillow。第三条生成自带媒体、答案和日志的离线浏览页，不能用于盲读。
+Run the following commands from the repository root. The first two commands are based on release logs and do not require a model, network, or Docker. Use a locked Python 3.12 environment, FFmpeg, and Pillow. The third command generates an offline browsing page with built-in media, answers, and logs and is not suitable for blind reading.
 
 ```bash
 .venv/bin/python scripts/verify_video.py
@@ -30,11 +30,11 @@
 .venv/bin/python -m m2m offline build/video-review.html --family tasks-words --family tasks-digits --open-matched
 ```
 
-主核验重新解码视频、重建图像与提示，检查全部八个文件的顺序、覆盖、输入与协议摘要、候选分数、贪心分支及停止位置。独立计数代码直接对比规范字符串与事实字段，用集合重算 A/B、三路和六项。重复输入的像素张量与提示令牌摘要可作内部一致性检查。没有重新加载权重时，无法独立从摘要证明模型确实见过某一输入。模型和评测由同一团队在公开材料上运行，不是第三方隔离测评，均不进 Harbor 排行榜。
+Verify re-decode video, reconstruct images and prompts, check order, coverage, input, and protocol summaries of all eight files, candidate scores, greedy branches, and stop positions. Count code directly by comparing canonical strings against factual fields, and recalculate A/B, three-way, and six-way sets. Repeated pixel tensors and prompt token summaries serve as internal consistency checks. Without re-loading weights, it's impossible to independently prove from summaries that the model ever encountered a specific input. Both model and evaluation are run by the same team on public materials, not third-party isolated evaluation, and neither enters Harbor leaderboard.
 
-## 可选的本地重新推理
+## Optional local re-inference
 
-本轮环境为 Apple Silicon、macOS 26.6.1、CPython 3.12.15、[锁定的 MLX 依赖](../experiments/mlx-requirements.txt)、FFmpeg 9.0.2。两模型文件合计约 5 GiB，权重不在包内。请遵循各上游模型及转换版的使用条款。已有相符环境与权重时跳过安装并去掉 `--download`。附加脚本只使用公开题与图。请让输出目录专用于这一次运行，并保留中断记录，单独重跑整份中断的批次。
+This run operates in the environment of Apple Silicon, macOS 26.6.1, CPython 3.12.15, [locked MLX dependency](../experiments/mlx-requirements.txt), and FFmpeg 9.0.2. The two model files collectively amount to approximately 5 GiB, with weights not included in the package. Please adhere to the usage terms of each upstream and converted model. If an identical environment and weights are already available, skip installation and remove `--download`. The additional script uses only publicly available tasks and images. Ensure the output directory is dedicated to this particular run and retain interruption records; separately rerun the entire interrupted batch if needed.
 
 ```bash
 uv venv --python 3.12 build/mlx
@@ -55,55 +55,55 @@ done
 .venv/bin/python -m experiments.canvas_analysis --logs build/canvas-replay > build/canvas-replay.json
 ```
 
-新日志与发布日志分开。重新运行的耗时会改变文件摘要，底层数值差异也可能影响并列分支。核对预测、分数、处理器摘要与输入，而非要求整份计时日志逐字节一致。画布复算固定对照发布的首轮原图记录。
+Separate new logs from release logs. Retracing timing may alter file hashes; underlying numeric differences can affect tied branches. Verify predictions, scores, processor hashes, and inputs—not full log byte-for-byte consistency. Recalculate canvas against fixed reference of first-run original image.
 
-## 追加实验一，外图固定时还有多少书写命中
+## Additional experiment one: how many writing matches when the outer image is fixed?
 
-[控制方案](../experiments/canvas-protocol.md) · [每条预测和汇总](../reports/canvas.json) · [256 次追加调用](../reports/canvas/)
+[Control Scheme](../experiments/canvas-protocol.md) · [Each prediction and summary](../reports/canvas.json) · [256 additional calls](../reports/canvas/)
 
-首轮工具图的测试成绩为 Qwen 38/108、Gemma 25/108。仅合成书写就贡献了 35 和 23 条。两个系统的全部工具图整对成功都来自合成书写。初始轨迹图宽高由字形决定，单看图宽按开发样本的绝对距离做最近邻，就能在测试集判断出 24/24 条书写号码的位数。开发集最常见长度是三位，固定猜三位能猜中 12/24。原同尺寸白图中，Qwen 在这一组的预测长度固定为二，Gemma 固定为三。可用的尺寸信息未必被模型利用。
+Test score for first round of toolmaps: Qwen 38/108, Gemma 25/108. Synthetic writing alone contributed 35 and 23 entries. All pairwise successes for both systems came from synthetic writing. Initial trajectory map dimensions are determined by character shape; judging digit count for writing IDs in test set via absolute distance in development samples achieves 24/24 accuracy. Most common length in development set is three digits; guessing three digits consistently yields 12/24 correct. In original uniform white maps, Qwen fixed prediction length at two, Gemma at three. Available size information may not be utilized by the models.
 
-查看首轮测试结果后，对全部 32 条书写号码分集追加四种输入，继续约束格式，不给前缀。原图逐次重放的 64 个回答、分支分数、提示与处理器像素摘要、令牌数均与首轮相同。固定画布把原图居中贴到 1408 × 448 白底上，保留每一个笔迹像素。实心矩形把最小外接框内部全部涂成笔迹色，仍可看出范围和位置。固定白图完全清空。
+After reviewing the first-round test results, four additional inputs were added to each of the 32 handwriting number sets with format constraints and no prefixes. The 64 responses, branch scores, prompts, and processor pixel summaries from sequential re-plays of the original images remained identical to the first round. The fixed canvas centers the original image on a 1408 × 448 white background, preserving every stroke pixel. A solid rectangle fills the entire area inside the minimum bounding box with stroke color, retaining visible range and position. The fixed white canvas is completely cleared.
 
-| 模型与测试输入 | 位数对 | 完整号码对 | A/B 全对 | 视觉令牌总数 |
+| Models and test inputs | bit count | complete number pairs | A/B fully correct | Total visual tokens |
 | --- | ---: | ---: | ---: | ---: |
-| Qwen 原图 | 23/24 | 23/24 | 11/12 | 8,666 |
-| Qwen 固定画布 | 20/24 | 14/24 | 4/12 | 14,784 |
-| Qwen 实心矩形 | 6/24 | 0/24 | 0/12 | 14,784 |
-| Qwen 固定白图 | 6/24 | 0/24 | 0/12 | 14,784 |
-| Gemma 原图 | 19/24 | 13/24 | 3/12 | 6,285 |
-| Gemma 固定画布 | 20/24 | 14/24 | 4/12 | 6,264 |
-| Gemma 实心矩形 | 6/24 | 0/24 | 0/12 | 6,264 |
-| Gemma 固定白图 | 12/24 | 0/24 | 0/12 | 6,264 |
+| Qwen original image | 23/24 | 23/24 | 11/12 | 8,666 |
+| Qwen fixed canvas | 20/24 | 14/24 | 4/12 | 14,784 |
+| Qwen solid rectangle | 6/24 | 0/24 | 0/12 | 14,784 |
+| Qwen fixed white background | 6/24 | 0/24 | 0/12 | 14,784 |
+| Gemma original image | 19/24 | 13/24 | 3/12 | 6,285 |
+| Gemma fixed canvas | 20/24 | 14/24 | 4/12 | 6,264 |
+| Gemma solid rectangle | 6/24 | 0/24 | 0/12 | 6,264 |
+| Gemma fixed white background | 12/24 | 0/24 | 0/12 | 6,264 |
 
-Qwen 保留 14 条、失去 9 条、无新增。Gemma 保留 11 条、失去 2 条、新增 3 条。两个 14/24 之中，双方均正确 9 条，各自单独正确 5 条，均错 5 条。将笔迹替换为实心矩形或全部清空，两系统在测试集都没有完整命中。开发集有差别，Gemma 在 8 条矩形输入上仍命中 1 条，开发结果和分长度结果均留在汇总里。
+Qwen retains 14, loses 9, no new. Gemma retains 11, loses 2, gains 3. Among the 14/24, both correctly identify 9, each independently correct on 5, both miss 5. Replacing handwriting with solid rectangles or clearing all, neither system fully matches on test set. Development split shows differences: Gemma matches 1 out of 8 rectangle inputs, development and length results remain in summary.
 
-固定画布移除了外图尺寸差异，**笔迹自身的水平范围**依然可以让同一最近邻规则判断出 24/24 条测试位数。模型可能受到位置、边距、缩放与实际令牌预算的共同影响。不能把 Qwen 的 9 条损失单独归因于使用外图尺寸猜位数。
+Fixed canvas removes variation in external image size, but the horizontal range of pen strokes still allows the same nearest-neighbor rule to identify 24/24 test character positions. Model performance may be influenced jointly by position, margins, scaling, and actual token budget. Cannot attribute Qwen's 9 loss solely to guessing character positions using external image size.
 
-## 追加实验二，只平移相同的笔迹
+## Append experiment two: only translate identical pen traces
 
-[位置方案](../experiments/placement-protocol.md) · [逐位置结果](../reports/placement.json) · [320 次原始调用](../reports/placement/)
+[Positioning scheme](../experiments/placement-protocol.md) · [Per-position results](../reports/placement.json) · [320 raw calls](../reports/placement/)
 
-外图、提示、笔迹颜色与大小都固定。取上一项的居中图，在模型处理前向左或向右平移 1 或 16 个像素，空白处填白，不插值。每次回移都逐字节恢复原图，未丢掉笔迹。每套系统内各位置的视觉令牌数、提示令牌数和提示摘要相同。每套模型的 32 次居中重放都与上一项的居中记录一致，包括候选分数。
+Fixed background, prompts, stroke color, and size. Take the centered frame from previous step, shift left or right by 1 or 16 pixels before model processing, fill blanks with white, no interpolation. Each shift restores the original frame byte by byte, preserving all stroke information. Across all positions, visual token count, prompt token count, and prompt summary are identical. Each model's 32 centered replays match the centered record from prior step, including candidate scores.
 
-下表用“完整号码命中数，A/B 整对命中数”表示。每列都按同一批 24 条测试号码、12 个内容对统计。三位置要求居中与左右各移 1 像素都通过。五位置还要求左右各移 16 像素也通过。这些是已看过测试数据后增加的检查。
+The table uses "complete number matches, A/B pair matches" for representation. Each column is statistically derived from 24 test number sets and 12 content pairs. Three-position requirements pass when centered or shifted ±1 pixel. Five-position requirements additionally pass when shifted ±16 pixels. These are post-hoc validation checks based on observed test data.
 
-| 系统 | 左移 16 | 左移 1 | 居中 | 右移 1 | 右移 16 | 三位置全对 | 五位置全对 |
+| System | left 16 | left 1 | centered | right 1 | right 16 | three-position all correct | five-position all correct |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Qwen | 16，6 | 15，5 | 14，4 | 13，4 | 15，6 | 13，4 | 13，4 |
 | Gemma | 14，4 | 14，3 | 14，4 | 13，3 | 16，5 | 12，2 | 12，2 |
 
-三位置中，Qwen 有 5 条回答变过，其中 2 条影响正确性。Gemma 有 4 条回答变过，4 条都影响正确性。五位置中，两系统各有 8 条回答变过。即使都在居中时答对 4 对，**两系统共同通过的只有 1 对**。开发集仅有 8 条、4 对，五位置全对 Qwen 有 2 条、0 对，Gemma 有 4 条、2 对。
+At the three-position setting, Qwen has 5 responses that changed, with 2 affecting correctness. Gemma has 4 responses that changed, all 4 affecting correctness. At the five-position setting, both systems have 8 responses that changed. Even though both systems correctly answered 4 pairs when centered, **only 1 pair was jointly passed by both systems**. The development set contains only 8 responses, 4 pairs; at the five-position setting, Qwen correctly answered 2 clips, 0 pairs, while Gemma correctly answered 4 clips, 2 pairs.
 
-例如 Qwen 对测试 `n08` 的 B 侧“六四”，居中和右移 1 像素都答“六一”，左移 1 像素答“六四”。Gemma 对测试 `n05` 的 A 侧“二”，居中和左移 1 像素都答“二”，右移 1 像素却答“二二”。这两个例子的三次决策路径均无最高分并列。其他条目存在并列，查看日志时应保留。这里检验输入呈现的敏感性，尚未定位到特定编码层，也没有验证真人无墨迹书写。
+For example, Qwen responds "liu yi" to test case `n08` B-side "liu si", correctly for center and right-shift by 1 pixel, but incorrectly for left-shift by 1 pixel, giving "liu si". Gemma responds "er" to test case `n05` A-side "er", correctly for center and left-shift by 1 pixel, but incorrectly for right-shift by 1 pixel, giving "er er". Both cases have no tied highest scores in decision paths. Other entries show ties; logs should retain such cases. This evaluates sensitivity to input presentation, without identifying a specific encoding layer, and without verifying human inkless writing.
 
 ```bash
 .venv/bin/python -m experiments.placement_analysis
-# 可选重跑，使用上述 MLX 环境和同一份模型文件
+# Optional rerun using the above MLX environment and the same model file
 for model in gemma qwen; do
   build/mlx/bin/python -m experiments.placement "$model" build/offset-replay || exit 1
 done
 .venv/bin/python -m experiments.placement_analysis --logs build/offset-replay > build/offset-replay.json
 ```
 
-查看离线对照页时选“报数”和“合成笔杆”。在画布表中展开平移对照，A、B 的回答是所选一对的逐项结果，右侧是整个分集的统计。主实验 1,800 次、统一画布 256 次、平移 320 次，共 2,376 次模型调用。各项含重放和诊断，不能将这个总数视作独立问题数。
+When viewing offline reference sheets, select "counting" and "synthesized pen". In the canvas table, expand the translation reference. A and B's responses are per-item results of the selected pair; the right side shows aggregated statistics across the full set. Main experiment: 1,800 trials, unified canvas: 256 trials, translation: 320 trials, total model calls: 2,376. Each includes replay and diagnosis; the total does not represent the number of independent questions.

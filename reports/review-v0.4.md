@@ -1,121 +1,121 @@
-# Motion2Meaning 的完善度、原创性与下一阶段
+# Completeness, originality, and next-phase development
 
-2026-12-18 · 本机 v0.4 软件与补充实验，正式评测沿用 v0.3。上轮[评估](assessment.md)和[相关工作](related-work.md)保留原时点结论。本轮重做了统计、来源、输入与发布核验，并实际运行生成模型和监督分类器。所有新增实验均与正式分数隔离。
+2026-12-18 · Local version v0.4 software and supplementary experiments; formal evaluation continues using v0.3. The previous [assessment](assessment.md) and [related work](related-work.md) retain their original timing conclusions. This round revises the statistics, sources, input, and release verification, and actually runs the generative model and supervised classifier. All new experiments are isolated from the official scores.
 
-**建议按可复核的研究工具发布，暂缓把榜单用于模型选型。** 项目最值得继续投入的地方，是对同一批预测问三个不同的问题。一个系统能否区分只改一个事实的 A 和 B？它能否从口型、无墨迹书写和手语分别读出同一条消息？换人或换条件后，原来读对的究竟保留了多少？
+**Suggest releasing as a peer-reviewed research tool; defer using the leaderboard for model selection.** The most valuable direction for continued investment is to ask three different questions of the same prediction. Can a system distinguish between A and B when only one fact changes? Can it extract the same message from lip reading, inkless writing, and sign language? How much of the original accuracy remains when the signer or conditions change?
 
-一个例子说明第三问的价值。合训后，口型在普通发音和耳语中分别识别出 25 和 24 条，看总数相差很小。逐人逐词取交集，只有 **11 条在两次都对**。在本轮 50 组人员与笔杆的组合中，有 36 个词次在两种条件下三路都正确，其中 16 个来自“猫”。同一组合若再要求 A、B 两侧都通过，结果为 **0/400**。对齐的计数揭示了单路总分看不到的脆弱性。这仍是同一语料、固定词表上的事后结果，尚无法证明联合指标能稳定区分通用模型。[实测表](transfer.md) · [逐词结果](adaptation.json)
+An example illustrates the value of the third question. After co-training, lip-reading identified 25 and 24 items under normal speech and whispering, respectively, showing a minimal difference in total counts. Taking intersections person by person and word by word, only **11 items were correctly identified in both conditions**. Among the 50 person–pen combinations in this round, 36 word instances were correctly recognized under both conditions across three modalities, with 16 coming from the word "cat". When requiring both A and B sides to pass, the result was **0/400**. The alignment counts reveal fragility invisible in single-modality scores. This remains a post-hoc result on the same corpus and fixed vocabulary, still unable to prove that the joint metric can stably differentiate between general models. [real measurement table](transfer.md) · [per-word results](adaptation.json)
 
-## 一、评审判断
+## 1. Review judgment
 
-沿用上次量尺。完善度 5 表示内部试验，8 表示其他团队可以复用并定位错误，10 还需要长期维护和外部复现记录。原创性 3 表示有相近先例且主要为适配，5 表示有实质性重组，7 表示设计能回答既有工具不易联合回答的问题，9 以上还需独立验证的新发现。各项都是判断，不表示完成百分比，也不求平均。
+Retain previous scale. Completeness 5 indicates internal testing; 8 means reusable by other teams with error localization; 10 requires long-term maintenance and external reproduction records. Originality 3 indicates similar precedents with mainly adaptation; 5 indicates substantial recombination; 7 indicates design addresses questions unanswerable by existing tools jointly; 9+ requires independent validation of new findings. All are judgments, not completion percentages, nor averages.
 
-| 维度 | 上轮 → 本轮 / 10 | 提升依据或主要限制 |
+| dimension | previous → current / 10 | basis or primary limitation |
 | --- | --- | --- |
-| 交付与可复核性 | 8 → **8.5** | 版本独立，题库和榜单锁定，补充实验可重算到输入与逐类分数。仍缺外部维护者签收和提交级溯源 |
-| 界面与证据 | 8 → **8.5** | 诊断可见原片、工具图、原始回答和换位偏好。可在同一画面对照人员与条件。中间工具输出只留摘要 |
-| 研究型基准成熟度 | 5 → **5.5** | 排除了部分格式混淆，增加未见人员和同人换条件测试。核心内容少、无独立盲读、三路长消息仍未实拍 |
-| 外部模型选型 | 3 → **3** | 48 个分榜有 40 个只有一项成绩。新模型是补充诊断，公开题目还带答案 |
-| 任务和评测协议原创性 | 7 → **7** | 互相独立的单片提交同时支撑 A/B、跨表达和跨条件交集。各项操作均有先例，强系统上的增量价值待证 |
-| 数据原创性 | 4 → **4.5** | 增加逐人、逐词和条件对应关系、隔离标注冲突、精确记录渲染与来源。人像和笔顺仍来自上游 |
-| 识别算法原创性 | 3 → **3.5** | 可复算的局部口型、时序对齐、笔影与字界推断，存在可测改进。主要算法成熟，依赖合成先验和受控视角 |
+| Delivery and Verifiability | 8 → **8.5** | Version isolated, question bank and leaderboard locked, supplementary experiments can be recomputed from input and per-category scores. Still lacks external validator signature and submission-level provenance |
+| Interface and Evidence | 8 → **8.5** | Diagnose visible original, tool image, raw answer, and swapped preferences. Compare annotators and conditions side by side. Retain only summary of intermediate tool output |
+| Research Benchmark Maturity | 5 → **5.5** | Excluded some format confusions, added unseen person and co-signer testing conditions. Core content limited, no independent blind reading, three-way long message still no on-screen recording |
+| External model selection | 3 → **3** | 48 splits have 40 with only one score. New model is supplemental diagnosis, public questions come with answers |
+| Tasks and evaluation protocol originality | 7 → **7** | Independent single-commit changes simultaneously support A/B, cross-expression, and cross-condition intersections. Each operation has precedent; incremental value on strong systems remains unproven. |
+| Originality of data | 4 → **4.5** | Add per-signer, per-word, and conditional mappings; isolate annotation conflicts; precisely record rendering and source. Face and stroke order still come from upstream |
+| Originality of recognition algorithm | 3 → **3.5** | Countable local lip movements, temporal alignment, pen shadow, and character boundary inference with measurable improvements. Core algorithms mature; relies on synthetic priors and controlled viewpoints |
 
-## 二、项目实际覆盖了什么
+## What the project actually covers
 
-| 计数口径 | 结果 | 可以支持的解释 |
+| counting scope | Results | explanations supported |
 | --- | --- | --- |
-| 正式任务 | 11 个任务集 × 开发和测试，196 + 524 = 720 题，360 个计分对 | 一题是一段独立输入。320 段单次实拍、208 段有序图片、48 段拼接、144 段合成 |
-| 全库测试 | 262 个计分对，按无序完整事实对去重为 96 种 | 人员、视角、渲染和表达有重复。去重数仍不等于独立样本量 |
-| 三路核心 | 16 个词、32 个号码，144/720 题。测试 12 个词和 24 个号码，108 段、54 个计分对、18 个内容对 | 其余 576 题可用于单项诊断。三路题没有覆盖中文长消息 |
-| 正式实验 | 81 份快照，25 份对照，56 份合格。22 个原片、26 个工具、8 个监督 | 48 份生成式结果共享一个 Qwen3-VL 2B 四位量化底座。监督轨覆盖另外 4 个跨人任务集 |
-| 新增监督研究 | 首轮 208、留出 207、变体 192、事后补训 144，共 751 段，含 32 个原题视频 | 增加 719 段成片，10 位普通话说话人、10 位手语者、6 组笔杆参数，内容仍为 16 词、8 对。训练和评测都见过这些词 |
+| Official task | 11 task sets × development and test, 196 + 524 = 720 questions, 360 scoring pairs | One instance is an independent input. 320 instances of single-shot real-time capture, 208 instances of sequential images, 48 instances of stitched content, 144 instances of synthesized content |
+| full corpus test | 262 scoring pairs, deduplicated to 96 unique fact-based pairs | Multiple personnel, viewpoints, renderings, and expressions are repeated. The deduplication count still does not equal the number of independent samples |
+| three-core core | 16 words, 32 digits, 144/720 items. Test 12 words and 24 digits, 108 segments, 54 scoring pairs, 18 content pairs | The remaining 576 items can be used for single-diagnosis. Triple-set items do not cover long Chinese messages. |
+| formal experiment | 81 snapshots, 25 contact sheets, 56 valid. 22 original clips, 26 tools, 8 supervisors | 48 generated results share a Qwen3-VL 2B 4-bit quantized base. Supervised tracks cover an additional 4 cross-speaker task sets. |
+| new supervision study | Round 1: 208, Reserved: 207, Variants: 192, Post-training: 144, Total: 751 clips, 32 original video questions | Add 719 continuous clips, 10 Mandarin speakers, 10 signers, 6 pen parameters, content remains 16 words, 8 pairs. Training and test splits see these words |
 
-计数依据为[清单](inventory.json)、[榜单](leaderboard.json)、[旧结果复算](assessment-data.json)和[新实验设计](../docs/transfer.md)。正式任务中的国家通用手语与台湾手语分别计分，操作手势又是另一类任务。孤立词条或拼接号码不能用来估计自然手语翻译能力。公开成绩可供核对，不能提供隐藏测试或排除模型事先见题的保证。
+Scoring is based on [list](inventory.json), [ranking](leaderboard.json), [recomputation of previous results](assessment-data.json), and [new experimental design](../docs/transfer.md). In the official task, Chinese National Sign Language and Taiwan Sign Language are scored separately, while operational gestures constitute a distinct task category. Isolated lexemes or concatenated numbers cannot be used to estimate natural sign language translation ability. Public scores are available for verification, but no guarantee is provided regarding hidden tests or the exclusion of models that have seen the task in advance.
 
-### 两条能解释高分的替代路径
+### Two alternative pathways to explain high scores
 
-**报数的分集内复用。** [来源审计](core/reuse.json)中，528 个实拍来源编号有 512 个只出现一次，另外 16 个各出现 8 至 10 次。按编号未发现跨分集或跨题库复用。测试集的 12 个数字内容对通过共享片段连成一个分量。这个图反映依赖关系，不能把它直接解释为样本量等于 1。
+Repetition within subset collections. [Source audit](core/reuse.json) shows that among 528 real-shot source identifiers, 512 appear only once, while the remaining 16 appear between 8 and 10 times. No cross-subset or cross-task library reuse was observed by source ID. The 12 numeric content pairs in the test set are connected through shared segments to form a single unit. This diagram reflects dependency relationships and cannot be directly interpreted as a sample size of 1.
 
-[取证实验](../experiments/reuse.py)对每一帧只求亮度总和。以同一分集的单数字视频为模板，枚举总帧数吻合的候选序列，允许重复，最小化时间序列的绝对误差。评测时才核对来源。测试多位号码中，口型和手语分别唯一还原 **18/18**，两路各 **9/9** 对。只比总帧数或忽略顺序排序后均无唯一正确项。若对并列均摊，片长分别得 3.05/18 和 4.19/18，排序后各 5/18。这里用到了同分集其他题的模板，违反单题独立输入的正式条件。实验说明可识别剪辑来源，没有证据说明已归档的模型这样做过。
+[Forensic experiment](../experiments/reuse.py) For each frame, only the total luminance is required. Using a monodigital video template from the same set, enumerate candidate sequences with total frame count matching, allowing repetitions, and minimize the absolute error of the time series. Source verification is conducted during evaluation. Among multiple number tests, lip-reading and Chinese National Sign Language each uniquely reconstruct **18/18**, with two modalities achieving **9/9** matches. When only total frame count or order is ignored, no unique correct pair exists. If tied results are evenly distributed, clip durations yield 3.05/18 and 4.19/18, and after ordering, 5/18 each. Here, templates from other tasks within the same set are utilized, violating the formal condition of independent input per task. The experiment demonstrates the ability to identify clip origins, with no evidence indicating that archived models have performed such actions.
 
-**笔杆的合成字形。** [笔迹诊断](ink.md)只给 120 个字的中线、画布尺度与笔影或标记检测方式，从像素找接触点，逐笔等弧长重采样，再用动态规划同时决定字界与文字。未提供字数、整句候选、语料词频或目标字段。四种渲染的测试集整句原序分别为 **36、36、36、35 / 36**。打乱整笔次序后四种均为 0/36。它们反复用了同一批 36 句话。无标记等时组的一条测试句和一条开发句各漏检一次接触，分裂了一笔。看过错误后对孤立单帧插值，两条恢复正确，原结果单列。这个对照表明，即使取消彩色标记和组内时长差，字形先验仍然很强。它没有完成事实提取，也没有验证人手书写。
+**Synthesis of pen stroke morphology.** [Pen Tracing Diagnosis](ink.md) Only provided 120 characters' midline, canvas scale, and pen shadow or mark detection methods, extracting contact points from pixels, resampling stroke segments by equal arc length, and then using dynamic programming to simultaneously determine character boundaries and text. No information on character count, full-sentence candidates, corpus word frequencies, or target fields was provided. The full-sentence original sequences for the four rendering test sets were respectively **36, 36, 36, 35 / 36**. After randomizing the stroke order, all four achieved 0/36. They repeatedly used the same batch of 36 sentences. One test sentence and one development sentence from an unmarked duration-matched group each missed one contact point, splitting a single stroke. After reviewing the errors, interpolated isolated single frames, restoring both to correct form; the original results are listed separately. This comparison demonstrates that even without color marks and intra-group temporal differences, prior knowledge of stroke morphology remains strong. It failed to perform factual extraction and did not verify human handwriting.
 
-## 三、格式、内容和位置偏好
+## Three. Format, Content, and Preference Locations
 
-在 Apple Silicon 本地实际完成 **2,112 次**无历史调用，开发 528、测试 1,584。Qwen 的六种条件合计 768 次，换位实验另 768 次。InternVL 3.5 1B 与 SmolVLM 500M 各 288 次。三者共享公开工具图、白图、提示和候选规则。Qwen 另有原片、自由转录、重复帧、乱序和换位。详见[逐次输出和预算](core/tables.md)与[运行步骤](../experiments/README.md#三路诊断的复算与重跑)。这些是直接推理，未走 Harbor 隔离。旧成绩按快照重算。计时含本机并发的影响，不据此排名速度。
+Completed **2,112** instances of inkless writing locally on Apple Silicon with no prior calls, including 528 for development and 1,584 for testing. Qwen's six conditions totaled 768 instances, with an additional 768 for position-swapping experiments. InternVL 3.5 1B and SmolVLM 500M each accounted for 288 instances. All three models shared publicly available tool images, baseline images, prompts, and candidate rules. Qwen additionally included original clips, free transcription, repeated frames, out-of-order, and position-swapping. Details are available in [step-by-step output and budget](core/tables.md) and [execution steps](../experiments/README.md#recompute-and-rerun-with-three-way-diagnosis). These are direct inferences without passing through Harbor isolation. Previous results were recalculated from snapshots. Timing includes the impact of local concurrency and is not used for ranking speed.
 
-| 测试条件 | 格式合格 | 口型 | 笔杆 | 手语 | 三路都对 |
+| Test conditions | format compliant | Lip reading | Pen | Sign language | Both joint hits |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Qwen 原片归档 | 91/108 | 1/36 | 1/36 | 1/36 | 0/36 |
-| Qwen 原片受限 | 108/108 | 1/36 | 1/36 | 3/36 | 0/36 |
-| Qwen 工具图归档 | 57/108 | 0/36 | 32/36 | 1/36 | 0/36 |
-| Qwen 工具图受限 | 108/108 | 1/36 | 34/36 | 2/36 | 0/36 |
-| Qwen 白图受限 | 108/108 | 1/36 | 1/36 | 2/36 | 0/36 |
-| InternVL 工具图受限 | 108/108 | 1/36 | 25/36 | 2/36 | 0/36 |
-| SmolVLM 工具图受限 | 108/108 | 1/36 | 0/36 | 1/36 | 0/36 |
+| Qwen original clip archive | 91/108 | 1/36 | 1/36 | 1/36 | 0/36 |
+| Qwen original footage limited | 108/108 | 1/36 | 1/36 | 3/36 | 0/36 |
+| Qwen tool image archive | 57/108 | 0/36 | 32/36 | 1/36 | 0/36 |
+| tool image limited | 108/108 | 1/36 | 34/36 | 2/36 | 0/36 |
+| Qwen blind reading constrained | 108/108 | 1/36 | 1/36 | 2/36 | 0/36 |
+| InternVL tool image constrained | 108/108 | 1/36 | 25/36 | 2/36 | 0/36 |
+| SmolVLM tool image constrained | 108/108 | 1/36 | 0/36 | 1/36 | 0/36 |
 
-上表为定位失败而合并词与号码的计数，逐任务解读请用[分表](core/tables.md)。四个结论影响下一轮设计。
+The table above shows the count of misaligned and merged character-number pairs, with per-task analysis provided in [subtable](core/tables.md) Four conclusions influence the next round of design.
 
-1. **格式是障碍之一。** 全部正式非书写测试 416 题，Qwen 原片有效 327、事实全对 10，工具图有效 115、全对 3。核心题限定 JSON 后，工具图合格从 57 增至 108，三路仍为零。受限解码还强制内容与事实一致，认词 16 个候选，号码为含首零及重复位的 1 至 4 位共 11,110 种，不能把变化全部归因于格式。
-2. **答对可能来自固定偏好。** 测试认词的工具图受限条件，Qwen 的口型 12 次有 11 次选“热”，手语 12 次有 7 次选“扔”。两路恰各中一次，白图也各中一次。InternVL 在开发认词白图上凭“满”拿到三路 1/4，真实工具图为 0/4。白图仍有视觉 token。命中数相同也可能发生了换答，需查逐题记录。
-3. **位置偏好能掩盖失败。** [二选一方案](../experiments/choice-protocol.md)把同对两个候选交换顺序，要求两段视频、两种顺序全部答对。原序工具图的口型与手语中，144 次原始回答有 143 次输出 B，含平分。严格成对 0/36。书写为 17/18。白图相对配对均为平分。这个任务事先提供了正确词，不能等同自由识别。
-4. **模型覆盖仍不足。** 只有 Qwen 跑了原片。所测 [InternVL](https://huggingface.co/OpenGVLab/InternVL3_5-1B) 的固定权重配置写明使用 Qwen3 文本底座，[SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct) 的模型卡标注英语。三个小系统不能代表三个独立的中文视频模型家族，也无法据此推断前沿系统上限。
+1. **Format is a bottleneck.** All formal non-linguistic tests: 416 total. Qwen original video valid: 327, fully correct: 10; tool image valid: 115, fully correct: 3. After core questions restricted to JSON, tool image validity increased from 57 to 108, still zero in three modalities. Constrained decoding enforces factual consistency; word recognition among 16 candidates, number space including leading zeros and repeats from 1 to 4 digits totals 11,110 combinations—format changes cannot be solely attributed to formatting.
+2. **Correct answers may stem from fixed preferences.** Under constrained tool image conditions for word recognition, Qwen selected "hot" 11 out of 12 lip-reading instances and "throw" 7 out of 12 sign language instances. In both two-modalities, it correctly identified exactly one case, and the same occurred in the white images. InternVL achieved 1/4 success in the three-modalities on the white image by relying on "full," but scored 0/4 on the actual tool images. The white images still contain visual tokens. Identical hit counts may also indicate inconsistent responses; individual task records must be reviewed.
+3. **Position preference can mask failure. [Two-option scheme]**(../experiments/choice-protocol.md) Swap the order of two candidate videos, correct both video sequences and pair accuracy. In original mouth and hand gesture, 144 original responses had 143 output B, including ties. Strictly paired 0/36. Writing: 17/18. White image paired results were all ties. This task provided correct words in advance and cannot be equated to free recognition.
+4. **Model coverage still insufficient.** Only Qwen ran the original clips. Measured [InternVL](https://huggingface.co/OpenGVLab/InternVL3_5-1B) fixed-weight configuration specifies use of Qwen3 text backbone, [SmolVLM](https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct) The model card annotations in English. Three small systems cannot represent three independent Chinese video model families, nor can they infer the upper limits of cutting-edge systems.
 
-## 四、先换人，再换条件
+## Four: Change person, then change conditions
 
-为了排查“三路全零是否只是乘在一起太难”，另建了一个知道词表、每路独立训练、每次只看一段视频的监督实验。每条预测保留 16 个分数，最高分并列不给分。模型没见过评测人员，但见过词，笔杆只更换渲染参数。下述实验按时间顺序解读。[完整结果](transfer.md) · [复算方法](../docs/transfer.md)
+To investigate whether "three-way zero scores are merely due to extreme difficulty in multiplication," a supervised experiment was conducted with a known vocabulary, path-wise training, and video segments processed independently. Each prediction retains 16 scores, with tied highest scores not awarded. The model never met evaluators but had exposure to vocabulary; pens only varied in rendering parameters. The following experiments are interpreted in chronological order. [Complete results](transfer.md) · [Recompute method](../docs/transfer.md)
 
-**第一步，了解弱基线。** 每路每词两段训练片。时间金字塔在首轮 112 段测试中口型 1/32，笔杆 22/32，手语 25/48。三路只认对“热”的两组，2/192。A、B 都通过为 0/96。在看过这些结果后把首轮全部 208 段作为训练集，另行留出人员。不能再用首轮成绩评价新方法。
+**Step 1: Understand the weak baseline.** One speaker, one word, two training clips per segment. Time pyramid: in the first 112-test segments, lip 1/32, pen 22/32, sign 25/48. Three paths only correctly identify "re" in two groups, 2/192. Both A and B pass: 0/96. After reviewing these results, treat all 208 segments from the first round as the training set, with separate holdout. No longer use first-round performance to evaluate new methods.
 
-**第二步，隔离训练量和方法。** 据[评分前修订](../experiments/replication-protocol.md)，说话人 Fwml 的“鹅”标注 e4 与词表 e2 不符，隔离这一条。主分析固定 5 位完整说话人、2 种笔杆、5 位手语者，16 词共 192 段。下表对比使用相同测试片的三种方法。
+**Step two: Isolate training volume and methodology.** According to [scoring prior revision](../experiments/replication-protocol.md), speaker Fwml's annotation of "ge" as e4 contradicts the vocabulary e2; this instance is isolated. The main analysis fixes 5 complete speakers, 2 types of pen, 5 signers, and 16 words across 192 segments. The table below compares three methods using identical test clips.
 
-| 训练和处理 | 口型 | 笔杆 | 手语 | 三路 | A/B 各路全对 |
+| training and processing | Lip reading | Pen | Sign language | All three | A/B all correct |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 96 段，时间金字塔 | 6/80 | 23/32 | 32/80 | 19/800 | 0/400 |
-| 208 段，时间金字塔 | 11/80 | 32/32 | 42/80 | 52/800 | 2/400 |
-| 208 段，分路处理 | 25/80 | 32/32 | 50/80 | 160/800 | 14/400 |
+| 96 clips, temporal pyramid | 6/80 | 23/32 | 32/80 | 19/800 | 0/400 |
+| 208 segments, temporal pyramid | 11/80 | 32/32 | 42/80 | 52/800 | 2/400 |
+| 208 segments, split processing | 25/80 | 32/32 | 50/80 | 160/800 | 14/400 |
 
-- 口型用自动定位的局部窗口和动态时间规整。27 个候选设置仅用首轮说话人留一选择。相同训练量下，新增命中 19 条、失去 5 条，五个人各自都提高。去掉任一人仍增加 12.5 至 20.3 个百分点，去掉任一对词仍增加 11.4 至 22.9 个百分点。两者都是敏感性范围。保留 Fwml、全员去掉“鹅、驴”后，在仍有 16 个候选的条件下从 10/84 提高到 28/84。
-- [事后消融](lip-ablation.json)显示窗口与时序都值得检查。同样裁去静止段，居中窗口加规整 11/80，自动窗口无规整 17/80，二者结合 25/80。自动窗口保留全段再规整可到 29/80，列为探索结果。手语直接采用无序运动特征，乱序后仍为 50/80。不能把三路提升都归于时序推理。
-- 三路分母为 16 词乘 50 组组合。要算一对词的通过数，先在每路内找出同一人或同一笔杆同时答对两侧的次数，再将三路次数相乘。14 组里 12 组来自“猫、鸟”，2 组来自“扔、举”。给出两候选后可到 188/400，候选本身改变了难度。
-- 进一步保持 A/B 和人员完整，在同维度内置换一路的整对词。移动口型或手语分别仅有 8 种排列，三路的条件均值 165，整对 12。实际 160 和 14，双侧 p 均为 1。笔杆全对导致统计量恒定。结果能描述共同读对了什么，缺乏证据证明不同路在相同语义上有超出各自难度的联系。
+- Lip movements localized with automatic windowing and dynamic time warping. 27 candidate settings selected with one speaker retained. Net gain of 19, loss of 5; all five speakers improved. Removing any one person adds 12.5–20.3 percentage points; removing any pair adds 11.4–22.9 percentage points—both within sensitivity range. Retain Fwml, remove "ge, lu", under 16 candidates, score rises from 10/84 to 28/84.
+- [post-hoc ablation](lip-ablation.json) Check both display and timing. Remove static segments, center window with regularization 11/80, auto window without regularization 17/80, combined approach 25/80. Auto window retains full segment then regularized to 29/80, marked as exploratory result. Sign language uses unordered motion features, remains at 50/80 after shuffling. Cannot attribute all three-way improvements to sequential reasoning.
+- Three streams, each with 16 words × 50 groups. To compute pair pass count: first, within each stream, count the number of times the same signer or same pen correctly answers both sides; then multiply the three stream counts. Among 14 groups, 12 are from "cat, bird", 2 from "throw, lift". After two candidates provided, score reaches 188/400; the candidates themselves alter difficulty.
+- Further preserve A/B and subject integrity by permuting full pairs across dimensions. Mouth and sign movements each have 8 permutations; three-way mean 165, full pair 12. Actual 160 and 14; double-sided p = 1. Pen shaft alignment fixes statistical variance. Results describe what was correctly read jointly, with no evidence of cross-route semantic links beyond individual difficulty.
 
-**第三步，固定人和词，变换输入。** 耳语、同轨迹非均匀变速、左侧手语各自单独替换时，三路从 160/800 分别降至 92、16、12。三个一同替换后为 0。耳语与普通发音是不同录次，部分嘴部靠近裁剪边缘，手语有 51/80 对两机位帧数不同，故只能解释为本组材料上换条件的影响。变速时保持 180 帧和全部采样点，可以更好地隔离笔杆节奏。
+**Step 3: Fix person and word, vary input.** When replacing with whisper, non-uniform accelerated motion along the same trajectory, and left-handed sign language separately, the three modalities drop from 160/800 to 92, 16, and 12 respectively. All three together drop to 0. Whisper and normal speech are recorded on different sessions; some mouth regions are near the clip edges. Sign language has 51/80 pairs with frame mismatches between two camera views, indicating the impact of condition changes in this dataset. Duringvariable speed, maintaining 180 frames and all sampling points better isolates pen rhythm.
 
-**第四步，针对失败事后修正。** [逐笔等弧长对齐](ink.md)把变速书写从 3/32 提到 32/32。用首轮人员的 64 条耳语和 80 条左侧手语补训，保持评测人员和评测片不变。合训不提供条件标签。分开训练需要推理时给条件，作为参考。
+**Step 4: Post-hoc correction for failed cases.** [Align stroke-by-stroke with equal arc length](ink.md) Increase the variable-speed writing from 3/32 to 32/32. Use 64 auditory phrases and 80 left-hand sign phrases from the first round of participants for retraining, while keeping the evaluator and evaluation clips unchanged. Conditional labels are not provided during joint training. For separate training involving inference, provide conditions as references.
 
-| 方案 | 新条件口型、笔杆、手语 | 三路原条件 | 三路新条件 | 两次三路都对 | 两次 A/B 各路都对 |
+| Solution | new condition lip, pen, sign | three-way original condition | three new conditions | both trials correct | A/B both correct twice |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 原分路方法 | 17/80、3/32、8/80 | 160/800 | 0/800 | 0/800 | 0/400 |
-| 只改笔杆 | 17/80、32/32、8/80 | 160/800 | 16/800 | 2/800 | 0/400 |
-| 再合训两种条件 | 24/80、32/32、27/80 | 168/800 | 80/800 | 36/800 | 0/400 |
-| 已知条件分开训练 | 15/80、32/32、28/80 | 160/800 | 72/800 | 12/800 | 0/400 |
+| original splitting method | 17/80、3/32、8/80 | 160/800 | 0/800 | 0/800 | 0/400 |
+| only pen | 17/80、32/32、8/80 | 160/800 | 16/800 | 2/800 | 0/400 |
+| retrain under two conditions | 24/80、32/32、27/80 | 168/800 | 80/800 | 36/800 | 0/400 |
+| known conditions trained separately | 15/80、32/32、28/80 | 160/800 | 72/800 | 12/800 | 0/400 |
 
-合训后原条件和新条件分别有 20/400 与 6/400 组整对过关，没有一组在两次都过关。检查单路，两次均认对一对词的口型只有 1/40，手语 2/40，笔杆 16/16。把这三次口型和手语成功追到[逐类分数](adaptation-scores.jsonl)，口型只通过“满、软”，手语通过“猫、鸟”和“扔、举”。两边没有重合的内容对，任何人员组合都无法让十二项全对。下一步应先检查这些词的口型与手语是否可辨。继续优化合成书写的满分难以改善跨条件交集。上述比较看过同批测试的失败再设计，且模型增加了训练材料，需在新人员、新词对上重新验证。
+After training: 20/400 and 6/400 pairs passed under original and new conditions, respectively. No pair passed under both conditions. Per single stream: 1/40 for lip reading, 2/40 for sign language, 16/16 for pen. Trace the three successful lip and sign language cases to [per-category scores](adaptation-scores.jsonl) Lip shapes only convey "full, soft"; sign language uses "cat, bird" and "throw, raise". There are no overlapping content pairs; no personnel combination can achieve all 12 correct matches. Next, verify whether these words' lip and sign components are distinguishable. Further optimization of synthetic writing scores remains difficult to improve across conditions. The comparison was reviewed after previous batch test failures, and with expanded training data, revalidation is required on new participants and new word pairs.
 
-## 五、技术原创性逐项判断
+## 5. Judgment of technical originality item by item
 
-对照公开论文、项目说明、数据卡和本地实现，按最接近的已有能力评判。这里讨论的是学术贡献的边界，未作穷尽检索，也未验证首创时间或代码作者归属。
+Evaluate against public papers, project documentation, data cards, and local implementation based on closest existing capability. This discusses the boundary of academic contribution, without exhaustive search or verification of first-in-time or code authorship.
 
-| 可主张的方向 | 可查的先例 | 本项目能增加什么 |
+| Supported claims | available precedent | What does this project add? |
 | --- | --- | --- |
-| A/B 成对与全组计分 | [Winoground](https://arxiv.org/abs/2204.03162)考察成组图文的组合匹配。[MVP](https://arxiv.org/abs/2506.09987)用相近视频和共同问题要求一对全对 | 把差异定义在中文事实字段上，单次提交只看一片，事后对齐多个表达。猫换成鸟只保证改一个词义目标，画面可相差很大，不能宣称做到了像素级或动作级最小差异 |
-| 对同一内容改变输入 | [REST](https://arxiv.org/abs/2512.08923)改变图文呈现测一致性。[XModBench](https://arxiv.org/abs/2510.15148)覆盖六种问答模态组合、60,828 道选择题。[UniModal-LSR](https://www.techscience.com/cmc/v88n2/67609/html)联合研究唇读与手语 | 三路输入都是无声视频，改变的是传达同一事实的表达方式。把跨表达正确、同样错、成对和重复条件的交集分开，可追到某人某词具体哪侧失败 |
-| 看不见墨迹的书写 | [The Unwritten Benchmark](https://arxiv.org/abs/2608.14558)及[数据卡](https://huggingface.co/datasets/RiRi-y/unwritten-benchmark)已研究从无墨迹书写过程推断内容。[$1](https://depts.washington.edu/acelab/proj/dollar/)与[$N](https://depts.washington.edu/acelab/proj/dollar/ndollar.html)已有轨迹模板与多笔画识别 | 用可重建的中文字形和接触真值检验像素工具，定量区分笔影、节奏、字形复用与整句恢复。对合成器做故障定位有用，不能凭这一项主张原创识别范式 |
-| 国家通用手语与局部线索 | [CNSL-bench](https://aclanthology.org/2026.acl-long.1896/)覆盖国家通用手语理解。[Ye 等](https://aclanthology.org/2026.wslp-1.24/)用相同上游 NationalCSL-DP 的 150 条正面孤立手语做局部视觉干预 | 贡献在与口型和书写逐词匹配、跨人和机位追踪、保存评分证据。原始手语素材归上游。正面转侧面会同时改变可见部位与采样，不能替代局部线索实验 |
-| 反事实对照与候选顺序 | [TempCompass](https://arxiv.org/abs/2403.00476)控制视频时间线索。[MMBench](https://arxiv.org/abs/2307.06281)的 CircularEval 轮换选项 | 把换位、白图、乱序、重复帧和逐位片段来源放回同一个错误记录。由此测出 143/144 的 B 偏好和可还原的拼接线索，具体发现比单个对照方法更有价值 |
+| A/B paired and full-group scoring | [Winoground](https://arxiv.org/abs/2204.03162) Evaluate group image-text pairing. [MVP](https://arxiv.org/abs/2506.09987) Require matching videos and shared questions for a pair to be correct | Define differences on Chinese factual fields; evaluate one segment per submission, align multiple expressions post-hoc. Replace "cat" with "bird" to ensure only one semantic target changes; visual content can differ significantly, cannot claim pixel-level or action-level minimal differences |
+| change input for the same content | [REST](https://arxiv.org/abs/2512.08923) Change image-text presentation to evaluate consistency. [XModBench](https://arxiv.org/abs/2510.15148) Six question-answering modalities, 60,828 multiple-choice questions. [UniModal-LSR](https://www.techscience.com/cmc/v88n2/67609/html) joint study of lip reading and sign language | All three inputs are silent videos, differing only in expression style. Isolating intersections of correct, incorrect, paired, and repeated conditions reveals where a specific signer or word fails on a particular side. |
+| inkless writing | [The Unwritten Benchmark](https://arxiv.org/abs/2608.14558) and [data card](https://huggingface.co/datasets/RiRi-y/unwritten-benchmark) Studied inferring content from inkless writing process.[$1](https://depts.washington.edu/acelab/proj/dollar/) with [$N](https://depts.washington.edu/acelab/proj/dollar/ndollar.html) trajectory template and multi-stroke recognition | Quantitatively distinguish pen shadow, rhythm, character reuse, and full sentence recovery using reconstructible Chinese character shapes and contact truth verification pixel tools. Useful for fault localization in synthesizers; cannot claim originality of recognition paradigm based solely on this. |
+| Chinese National Sign Language and Local Cues | [CNSL-bench](https://aclanthology.org/2026.acl-long.1896/) Supports understanding of Chinese National Sign Language.[Ye et al.](https://aclanthology.org/2026.wslp-1.24/) Apply local visual intervention using the same upstream NationalCSL-DP's 150 positive isolated sign language samples | Contribution to word-level lip and writing matching, cross-signer and cross-view tracking, and scoring evidence preservation. Raw sign data managed upstream. Front-to-side transition alters visible regions and sampling simultaneously and cannot replace local cue experiments |
+| Counterfactual control and candidate ordering | [TempCompass](https://arxiv.org/abs/2403.00476) Control video temporal cues. [MMBench](https://arxiv.org/abs/2307.06281) CircularEval rotation option | Put positional, background, shuffled, repeated frames, and per-character segment sources back into the same error record. This reveals 143/144 B preferences and recoverable stitching cues, with specific findings more valuable than individual baseline methods. |
 
-**最适合写成研究问题的贡献**是把语义差异对、三种独立视觉表达、同人条件变化组织在同一个可检查的设计中，测量“同一组成功能否保留”。现有证据支持它能暴露平均分遮蔽的失败。要证明它适用于系统选型，还需要模型在有可比单路能力时，出现可重现、能由盲读或新人员验证的差别。若联合计数一直为零，或经条件置换后与逐路难度已经能解释的结果相同，应保留为错误分析，降低核心排名指标的优先级。
+**Most suitable for research question contribution** is organizing semantic pairs, three independent visual modalities, and same-person condition variations into a single checkable design to measure "can success be preserved." Existing evidence supports its ability to expose failures in average masking. To validate its applicability for system selection, models must show reproducible, verifiable differences under comparable single-stream capabilities, detectable via blind reading or new participants. If joint counts remain zero, or align with per-route difficulty after condition permutation, retain as error analysis and deprioritize in core metric ranking.
 
-## 六、工程、统计和证据质量
+## VI. Engineering, Statistics, and Evidence Quality
 
-- **内容重复影响推断。** 公开稀疏国家通用手语的无序与时序基线，测试单题从 35/144 提高到 44/144，双侧精确 McNemar p = 0.2110。按无序事实对归并后仅 12 组，逐组交换系统标签的双侧 p = 0.2656。A/B 从 5/72 至 6/72，两种 p 都为 1。这个差异尚不足以判定算法优劣。可复算的[分组统计](../m2m/content.py)也未消除跨词共用人员、跨题共用原片的问题。
-- **联合命中的检验有分辨率限制。** [重排实现](../m2m/crossed.py)保持 A/B 方向与所有录次，在相同维度、长度条件和录次结构内移动整组，精确计数所有排列。正式测试的认词只有 2 种排列，报数 1,296 种。若统计量为常数则不给显著性。小样本和底部集中都可能令这个检验没有判别力。
-- **运行记录可核查的范围。** 按[协议](../docs/protocol.md)检查单轮或多轮的请求、媒体与回答摘要、调用数量、模型配置、时间和计费用量的一致性。已归档的旧作业保留原证据等级，不回填不存在的日志。摘要无法还原未保存的中间观察，也无法排除第三方端点内部重试。
-- **已完成的本机验证。** 全库 720 段、104,071 帧、144 条轨迹与 22 组固定 A 对照完成校验。隔离环境重建 720 张送模图片，逐一与 Harbor 摘要核对。新适配器走过本地模拟端点和独立验证器。用 CPU 检查真实视频处理器的采样与图像路径，未在 CUDA 上跑模型。三路调用在 Mac 本机执行。在断网 Linux 容器中另行复算了三路诊断、补训与书写结果。旧评估里一项 McNemar 检验的精确值为 37/128，原算法在不同平台舍入到了 0.289063 和 0.289062。用整数计数后按最接近的偶数舍入，现统一为 0.289062。各项命中数与榜单没有变化。尚未由独立团队复现。选定的上游成员已核对，未下载完整上游归档，见[来源级复核范围](../docs/transfer.md#可选的来源级复核)。
-- **维护风险。** [版本检查](../scripts/verify_baseline.py)已将 v0.3 的 7,983 个文件固定下来，包含 7,126 个任务文件、81 份作业快照与 720 张实际输入图。与原 ZIP 内榜单逐项核对，所有旧值一致，56 条合格记录各多了四个诊断字段。工作区初审时没有 Git 提交，无法从历史追踪每一步。发布脚本显式列出公开文件、排除私有研究材料，能冻结本次交付。后续应保留带版本的源码和实验摘要、原始预案时间戳及外部复核记录。仅靠仓库内可编辑的方案不构成第三方预注册。
+- **Repeated content affects inference.** On sparse Chinese National Sign Language clips, pooled and temporal baselines scored 35/144 and 44/144 respectively (two-sided exact McNemar p = 0.2110). Grouping unordered fact pairs leaves 12 groups. Swapping system labels by group yields two-sided p = 0.2656. A/B hits rose from 5/72 to 6/72 with both p-values equal to 1. These results do not establish superiority. The [grouped analysis](../m2m/content.py) still reuses participants across words and source clips across tasks.
+- The joint hit test has resolution limitations. [Reordering implementation](../m2m/crossed.py) maintains A/B directionality across all recording sessions, and shifts the entire group within the same dimensional, length, and session structure, precisely counting all permutations. The formal task recognition has only 2 permutations, reporting 1,296 distinct counts. If the statistic is constant, no significance is assigned. Both small sample size and bottom-heavy concentration may render this test lacking discriminative power.
+- **Scope of verifiable operation records.** According to the [protocol](../docs/protocol.md), verify the consistency of request, media, and response summaries, call counts, model configurations, timestamps, and cost metrics across single or multiple rounds. Archived prior jobs retain their original evidence level, and logs for non-existent entries are not filled in. Summaries cannot reconstruct unsaved intermediate observations and cannot rule out internal retries by third-party endpoints.
+- **Completed on-device validation.** Full database comprising 720 segments, 104,071 frames, and 144 trajectories has been cross-validated against 22 fixed A reference sets. Reconstructed 720 mold image samples in an isolated environment have been individually verified against Harbor digests. A new adapter has passed local simulation endpoints and independent validators. CPU-based checks were performed to validate sample and image flow from the real video processor, with no model execution observed on CUDA. Three-modalities calls were executed on Mac local machines. Independent replication of three-modalities diagnostics, fine-tuning, and writing results was conducted within a disconnected Linux container. In the prior evaluation, one McNemar test yielded a precision of 37/128; the original algorithm rounded differently across platforms to 0.289063 and 0.289062. After integer-based counting and rounding to the nearest even integer, the value is now uniformly standardized to 0.289062. All hit counts remain unchanged from the leaderboard. Independent replication has not yet been achieved. Upstream contributors have been verified, though the complete upstream archive was not downloaded, as detailed in [source-level validation scope](../docs/transfer.md#optional-per-source-verification).
+- **Maintenance risk.** [Version check](../scripts/verify_baseline.py) has fixed 7,983 files from version v0.3, including 7,126 task files, 81 job snapshots, and 720 actual input clips. Cross-verified against the original ZIP list item by item, all prior values match, and each of the 56 valid records now includes four additional diagnostic fields. No Git commit was recorded during initial workspace review, thus preventing historical tracking of each step. The release script explicitly lists public files and excludes private research materials, enabling the freeze of this delivery. Future efforts should retain versioned source code and experiment summaries, original planning timestamps, and external validation records. Relying solely on editable plans within the repository does not constitute third-party pre-registration.
 
-复算例子，使用项目锁定的 Python 环境，在项目根目录执行。
+Recalculate example: use the project's locked Python environment, run from the project root directory.
 
 ```bash
 .venv/bin/python -m m2m compare ridge-csl-sparse-pooled-test ridge-csl-sparse-temporal-test --published
@@ -124,17 +124,17 @@
 .venv/bin/python -m experiments.ink_study verify
 ```
 
-## 七、下一阶段按证据分配投入
+## Next phase: allocate resources by evidence
 
-本轮已完成模型失败归因、来源复用检查、反事实对照、人员与条件复验、事后修正、逐题浏览和私有试采工具。以下按优先级安排后续。真人结果和新增正式榜单成绩仍为空。
+Model failure attribution, source reuse checks, counterfactual analysis, personnel and condition verification, post-hoc correction, per-question review, and private sampling tool completed. Next steps arranged by priority. Human evaluation results and new official leaderboard scores remain pending.
 
-| 顺序 | 已准备好 | 什么结果会改变下一步 |
+| sequence | Ready | What result changes the next step |
 | --- | --- | --- |
-| 1. 现有核心题盲读 | [操作与判读](../docs/studies.md)和 18 份本地阅读包。108 段各需 3 位独立读者，合计 324 次判断 | 分开国家通用手语和台湾手语，邀请相应熟练使用者参与。逐条检查无多数、异译、遮挡和模型失败的重合。争议项先做材料复查，保留旧版成绩 |
-| 2. 连续号码试采 | 12 张分角色提示卡、覆盖检查、同意与复核记录、打包、分角色盲读和两组人员的命中交集。已用测试素材贯通流程。开发 96 段，另留测试 288 段 | 先验收开发的授权、独立一镜、人员隔离、首零和换位覆盖，完成 288 次开发盲读，再决定测试录制。若人也无法消歧，先修订任务。测试需再做 864 次判断 |
-| 3. 真正可比的模型 | 固定提示、单轮输入证据、视频采样与白图对照、完整分集校验 | 在授权范围内选用不同底座、中文与原生视频能力明确的系统，按同一分集运行。预先固定预算和一个主要结局，公开失败项和输入预算。若三路仍全零，优先单路和 A/B，避免按平分结果排序 |
-| 4. 独立复验 | [样本量情景](core/planning.json)、聚合与分层重排，另有[长消息采集设计](../docs/collection.md) | 用未见人员、独立内容对和人工复核的真实无墨书写复验。先验证连续号码，再决定扩展到长消息。保留完整留出，不按复验失败反向调参 |
+| 1. existing core task blind reading | [Operation and Interpretation](../docs/studies.md) and 18 local reading packages. 108 segments each requiring 3 independent readers, totaling 324 judgments | Split national general sign language and Taiwan sign language, invite proficient users to participate. Check each item for no majority, divergent translations, occlusion, and model failure in overlap. Reinvestigate disputed items with material review, retain original scores. |
+| 2. consecutive number trial mining | 12 role-specific cue cards, coverage check, agreement, and review records, packaging, blind reading by role, and intersection of hits between two groups. Pipeline validated with test materials. Development split: 96 segments; test split: 288 segments | Verify development authorization, single-shot isolation, personnel separation, first-zero, and cross-role coverage. Complete 288 development blind reads before deciding on test recording. If human disambiguation fails, revise the task. Test requires an additional 864 judgment calls. |
+| 3. comparable models | Fixed prompts, single-turn input evidence, video sampling with white background reference, full split validation | Select different base platforms, Chinese-language, and native video capabilities within scope, run uniformly per episode. Fix budget and primary endpoint, disclose failure points and input budget. If all three modalities remain zero, prioritize single route and A/B, avoid equal-ranking results |
+| 4. independent verification | [sample size scenario](core/planning.json) Aggregation and hierarchical reordering, plus [long-message collection design](../docs/collection.md) | blind validation with unseen personnel and independent content against manual review of real-world, contactless writing. First verify sequential numbers, then extend to long messages. Retain full reserve; do not reverse tune parameters based on validation failure. |
 
-**24 个新测试内容对只够做试采。** 举例，假定每个独立内容对、每个系统只有一个二元结果，系统间分歧概率为 40%，较强者在分歧中胜出 75%，即总体差 20 个百分点。双侧精确 McNemar 在 5% 水平、24 对时功效约 22.9%，按四层等量增加，首次超过 80% 要 84 对。差 10 个百分点时，分歧概率为 20% 或 40% 分别需 168 或 332 对。这些是设计情景，不能直接套用到人员交叉的 800 组计数，真实分歧率与人员相关性仍待试采估计。
+**24 new test content pairs are sufficient for pilot sampling.** For example, suppose each independent content pair and each system produces only a binary outcome, with an inter-system disagreement probability of 40%, and the stronger system wins 75% of the time in disagreements, resulting in a net difference of 20 percentage points. The two-sided exact McNemar test at the 5% level has approximately 22.9% power for 24 pairs; when increasing by fourfold, the power first exceeds 80% at 84 pairs. For a 10-percentage-point difference, 168 or 332 pairs are required for disagreement probabilities of 20% or 40%, respectively. These represent design scenarios and cannot be directly applied to the 800 group counts involving human cross-verification; the actual disagreement rate and its relationship to personnel remain to be estimated through pilot sampling.
 
-**发布边界。** 可以将 v0.4 作为可复核的中文无声动作评测与诊断工具。最有说服力的证据是逐项失败、识别捷径和干预后的保留量。对真实无障碍交流、开放词表、手语翻译质量、模型通用能力或商用选型的推断，均超出现有数据。
+**Release boundary.** v0.4 can serve as a verifiable Chinese silent action evaluation and diagnostic tool. The most compelling evidence lies in per-item failures, recognition shortcuts, and retention after intervention. Inference regarding real accessible communication, open-vocabulary performance, sign translation quality, model generalization, or commercial selection surpasses current data.

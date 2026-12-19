@@ -1,4 +1,6 @@
 """Supplementary full-alphabet first-character evidence. No guessed continuation is scored."""
+from m2m.provenance import receipt_digest
+
 
 from collections import defaultdict
 from fractions import Fraction
@@ -76,7 +78,7 @@ def summarize(rows):
 
 
 def analyze(model, examples, lookup):
-    if sha(PLAN.read_bytes()) != CHECKSUM:
+    if receipt_digest(PLAN) != CHECKSUM:
         raise ValueError("Unexpected initial-character analysis plan")
     result = {"protocol_sha256": CHECKSUM}
     for cond, white in CONTROLS.items():

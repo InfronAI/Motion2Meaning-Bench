@@ -159,7 +159,7 @@ class OrderingTest(unittest.TestCase):
 
         report = json.loads(experiment.REPORT.read_text())
         self.assertEqual(
-            report["protocol_sha256"], sha256(experiment.PLAN.read_bytes()).hexdigest()
+            report["protocol_sha256"], experiment.receipt_digest(experiment.PLAN)
         )
         self.assertEqual(report["triplets_per_cell"], 4096)
         self.assertEqual(list(map(int, report["sizes"])), list(experiment.SIZES))

@@ -1,5 +1,6 @@
 """Cross-fit fixed recognition rules. Neither test condition nor a paired example enters scoring."""
 
+from m2m.grade import KEYS
 import json
 import math
 from functools import cache
@@ -158,11 +159,11 @@ def records(rows):
         elif mode == "sign":
             model = motion.fit(
                 [features[k] for k in keys],
-                [{"词义": v} for v in labels],
+                [{KEYS["meaning"]: v} for v in labels],
                 "pooled",
                 meta["training_sha256"],
             )
-            if [r["词义"] for r in model["classes"]] != axis:
+            if [r[KEYS["meaning"]] for r in model["classes"]] != axis:
                 raise ValueError("Unexpected category order")
         else:
             library = ink.templates([(v, features[k]) for v, k in zip(labels, keys, strict=True)])

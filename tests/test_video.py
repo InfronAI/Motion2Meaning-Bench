@@ -25,7 +25,7 @@ def fake(word, prefix="", *, family="digits"):
     return {
         "family": family,
         "forced": prefix,
-        "raw": encode_answer(family, word),
+        "raw": encode_answer(family, word, archived=True),
         "logits": steps,
         "completion_tokens": 13 if family == "words" else 10 + 2 * len(word),
     }

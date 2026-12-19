@@ -14,7 +14,7 @@ from pathlib import Path
 import httpx
 from harbor.agents.base import BaseAgent
 
-from .grade import SLOTS, characters
+from .grade import KEYS, SLOTS, characters, english_facts
 from .native import BoardAgent
 from .observations import ADAPTER_VERSION, fingerprint, observed
 from .prompts import model_prompt, stylus_tool
@@ -65,20 +65,13 @@ def schema_from_instruction(instruction):
     """Derive the allowed JSON schema solely from the public task instruction."""
     required_slots = None
     allowed_slots = None
-    for marker, slots in (
-        ("facts 只填「动作」「颜色」「字母」「数字」", ["动作", "颜色", "字母", "数字"]),
-        ("facts 只填「动作」和「方向」", ["动作", "方向"]),
-        ("facts 只填「号码」", ["号码"]),
-        ("facts 只填「动作」", ["动作"]),
-        ("facts 只填「词义」", ["词义"]),
-    ):
-        if marker in instruction:
-            required_slots = slots
-            allowed_slots = slots
+    for fields in ("action, color, letter and digit", "action and direction", "number", "action", "meaning"):
+        if f"Use only {fields} in facts" in instruction:
+            required_slots = allowed_slots = fields.replace(" and ", ", ").split(", ")
             break
     if allowed_slots is None:
-        allowed_slots = sorted(SLOTS)
-        required_slots = ["事项"]
+        allowed_slots = sorted(k for k, v in KEYS.items() if v in SLOTS)
+        required_slots = ["event"]
     return {
         "type": "object",
         "additionalProperties": False,
@@ -126,6 +119,8 @@ def validate_candidate_answer(answer, instruction):
     facts = answer.get("facts")
     if not isinstance(facts, dict):
         return '"facts" must be a JSON object mapping slot names to string values.'
+    if facts.keys() <= set(KEYS.values()):
+        facts = english_facts(facts)
     spec = schema_from_instruction(instruction)["properties"]["facts"]
     allowed = set(spec["properties"])
     required = set(spec["required"])
@@ -397,15 +392,17 @@ class SandboxReActAgent(BaseAgent):
 
     def _system_instructions(self, prompt_body, probe_info, init_tool, init_stats):
         return (
-            "你是一个在受控沙箱中分析无声视频的多轮视觉智能体。\n"
-            f"视频探针信息：{json.dumps(probe_info, ensure_ascii=False)}\n"
-            f"初始预处理工具 {init_tool} 输出：{json.dumps(init_stats, ensure_ascii=False)}\n\n"
-            "每轮你必须输出一个 JSON 对象，包含 action 和对应的 code 或 answer：\n"
-            '1) 若需进一步检查细节（如裁剪嘴部/手部高分辨率 ROI、加密采样关键帧区间、计算手部质心位移/面积变化、分段渲染书写笔画），设 action="python"，'
-            "在 code 中编写只依赖 Python 标准库、PIL 和 ffmpeg 的脚本分析 /app/input.mp4；若保存 /app/obs.png，下一轮将展示给你。\n"
-            '2) 若证据充分，设 action="submit"，并在 answer 中给出严格符合题面要求的 {"text": ..., "facts": {...}}。\n'
-            f"最多允许 {self.MAX_TURNS} 轮，最后一轮必须 submit。\n\n"
-            "【本题要求】\n" + prompt_body
+            "You are a multi-turn visual agent analyzing a silent video in a sandbox.\n"
+            f"Video metadata: {json.dumps(probe_info, ensure_ascii=False)}\n"
+            f"Initial {init_tool} output: {json.dumps(init_stats, ensure_ascii=False)}\n\n"
+            "Each turn, return one JSON object with action and the corresponding code or answer.\n"
+            '1) To inspect details, set action="python". In code, analyze /app/input.mp4 using only '
+            "the Python standard library, PIL and ffmpeg. You can crop mouths or hands, sample more "
+            "frames, track hand position or area, or render stroke segments. Save /app/obs.png to see "
+            "it on the next turn.\n"
+            '2) When ready, set action="submit" and provide answer as {"text": ..., "facts": {...}}.\n'
+            f"You have at most {self.MAX_TURNS} turns. Submit on the last turn.\n\n"
+            "Task requirements\n" + prompt_body
         )
 
     async def _query_turn(self, messages, images, instruction, tmp, turn):
@@ -510,7 +507,7 @@ class SandboxReActAgent(BaseAgent):
                             "content": [
                                 {
                                     "type": "text",
-                                    "text": f"提交格式校验未通过：{err} 请修正后重新 submit。",
+                                    "text": f"Invalid submission format. {err} Correct it and submit again.",
                                 }
                             ],
                         }
@@ -539,7 +536,7 @@ class SandboxReActAgent(BaseAgent):
                         f"stderr:\n{(res.stderr or '')[:1000]}"
                     )
                     if turn + 1 == self.MAX_TURNS:
-                        obs_text += '\n这是最后一轮，请直接 action="submit" 提交最终 answer。'
+                        obs_text += '\nFinal turn. Use action="submit" and provide the final answer.'
                     check_img = await environment.exec(
                         command="test -s /app/obs.png", timeout_sec=10
                     )
@@ -564,7 +561,7 @@ class SandboxReActAgent(BaseAgent):
                             "content": [
                                 {
                                     "type": "text",
-                                    "text": '这是最后一轮或未提供有效 action，请立即设 action="submit" 并给出合法的 answer。',
+                                    "text": 'Final turn or invalid action. Use action="submit" now and provide a valid answer.',
                                 }
                             ],
                         }

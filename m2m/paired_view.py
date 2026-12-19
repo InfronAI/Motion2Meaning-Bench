@@ -11,6 +11,7 @@ from .dashboard import verified_image
 from .grade import _unique
 from .lab import _stamp, published
 from .report import digest_of
+from .provenance import receipt_digest
 
 # Full regeneration by scripts/verify_video.py checks the same records independently.
 # The interactive viewer accepts only these published files, never a new model run.
@@ -122,7 +123,7 @@ def _details(split, stream, probes):
 
 def _fingerprint(paths):
     return digest_of(
-        {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+        {p.relative_to(ROOT).as_posix(): receipt_digest(p) for p in paths}
     )
 
 

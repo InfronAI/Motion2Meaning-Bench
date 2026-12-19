@@ -1,5 +1,6 @@
 """Diagnostics for independently answered A/B x lip/write/sign cells."""
 
+from .grade import KEYS
 from collections import Counter, defaultdict
 from functools import lru_cache
 from itertools import product
@@ -143,7 +144,7 @@ def crossed(rows):
                 raise ValueError("Misaligned references")
             labels.append(facts.pop())
             if rows[0]["profile"] in ("digits-v1", NUMBER_PROFILE):
-                lengths.append(len(dict(labels[-1])["号码"]))
+                lengths.append(len(dict(labels[-1])[KEYS["number"]]))
         if labels[0] == labels[1]:
             raise ValueError("Identical A/B labels")
         stratum = (dimensions.pop(), tuple(lengths), takes)

@@ -2,14 +2,14 @@
 
 SCENES = ("words", "digits", "lip", "syllables", "grid", "csl", "csl-sparse", "sign", "gesture")
 SUPERVISED = ("syllables", "csl", "csl-sparse", "gesture")
-METHODS = {"native": "Native", "board": "Agent", "pooled": "全片汇总", "temporal": "分时段"}
+METHODS = {"native": "Native", "board": "Agent", "pooled": "Pooled", "temporal": "Temporal"}
 HEADINGS = {
-    "单题与成对结果": ("输入", "成对全对", "单题全对", "目标命中", "格式有效"),
-    "同一信息的三种表达": ("方法", "口型", "书写", "手语", "三路全对"),
-    "唇读与转录": ("方法", "转录全对", "CER", "有效答案"),
-    "手语与视角": ("方法", "正面", "左侧", "双视角全对"),
-    "开发集监督": ("特征", "单题全对", "目标命中", "成对全对", "双视角全对", "A/B 同答"),
-    "时长对照": ("类别", "均匀猜", "只看时长", "时长并列多解"),
+    "Individual and paired results": ("Input", "Both correct", "Correct clips", "Target hits", "Valid format"),
+    "Three ways to express the same message": ("Method", "Lip reading", "Writing", "Sign language", "All three correct"),
+    "Lip reading and transcription": ("Method", "Exact transcripts", "CER", "Valid answers"),
+    "Sign language and camera angle": ("Method", "Front", "Left", "Both views correct"),
+    "Development-set supervision": ("Features", "Correct clips", "Target hits", "Both correct", "Both views correct", "A/B Identical answers"),
+    "Duration control": ("Class", "Uniform guess", "Duration only", "Duration ties"),
 }
 
 
@@ -58,20 +58,20 @@ def tables(board, counts, split="test"):
             valid = f"{o['valid']}/{o['n']}"
             if generative:
                 link = f"[{name}](http://127.0.0.1:8765/#/board?suite={suite['id'][:12]}&track=all&metric=pair)"
-                rows["单题与成对结果"].append(
+                rows["Individual and paired results"].append(
                     [link, run, ratio(o["pair"]), ratio(o), ratio(o, "target_accuracy"), valid]
                 )
                 if o["three_way"]:
                     modes = [ratio(r["by_mode"][k]) for k in ("lip", "write", "sign")]
-                    rows["同一信息的三种表达"].append([name, run, *modes, ratio(o["three_way"])])
+                    rows["Three ways to express the same message"].append([name, run, *modes, ratio(o["three_way"])])
                 elif o["cer"] is not None:
-                    rows["唇读与转录"].append(
+                    rows["Lip reading and transcription"].append(
                         [name, run, ratio(o, "text_accuracy"), f"{o['cer']:.1%}", valid]
                     )
             else:
                 d = r["diagnostics"]["contrasts"]
                 same = f"{d['target_patterns']['same']}/{d['comparable_targets']}"
-                rows["开发集监督"].append(
+                rows["Development-set supervision"].append(
                     [
                         name,
                         run,
@@ -84,7 +84,7 @@ def tables(board, counts, split="test"):
                 )
             if o.get("two_view"):
                 views = r["by_view"]
-                rows["手语与视角"].append(
+                rows["Sign language and camera angle"].append(
                     [name, run, ratio(views["front"]), ratio(views["left"]), ratio(o["two_view"])]
                 )
 
@@ -93,7 +93,7 @@ def tables(board, counts, split="test"):
         for scene in SUPERVISED:
             family = "tasks-" + scene
             d = counts["duration_controls"][family]
-            rows["时长对照"].append(
+            rows["Duration control"].append(
                 [
                     titles[family],
                     d["classes"],
@@ -103,17 +103,17 @@ def tables(board, counts, split="test"):
                 ]
             )
 
-    label = "测试集" if split == "test" else "开发集"
+    label = "Test" if split == "test" else "Development"
     result = {}
     for title, data in rows.items():
         if not data:
             continue
         header = [label, *HEADINGS[title]]
-        result[title] = table(header, data, 1 if title == "时长对照" else 2)
+        result[title] = table(header, data, 1 if title == "Duration control" else 2)
     return result
 
 
 def markdown(sections, split):
-    label = "开发集" if split == "dev" else "测试集"
-    intro = f"# Motion2Meaning · {label}分表\n\n汇总九组新增任务中已归档的公开实验。每行链接到作业快照，表中分母包含格式无效的回答。详见[评测说明与测试结果](README.md)。"
+    label = "Development" if split == "dev" else "Test"
+    intro = f"# Motion2Meaning · {label} results" + "\n\nEach row links to an archived run from one of nine task families. Denominators include invalid responses. See the [test report](README.md)."
     return "\n\n".join([intro, *(f"## {title}\n\n{body}" for title, body in sections.items())])

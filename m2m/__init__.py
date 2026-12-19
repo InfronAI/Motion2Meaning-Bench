@@ -1,1 +1,1 @@
-"""Motion2Meaning — 见意."""
+"""Motion2Meaning silent video benchmark."""

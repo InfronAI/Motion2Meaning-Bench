@@ -18,18 +18,18 @@ from .catalog import (
     read_index,
     schedule,
 )
-from .grade import score
+from .grade import english_facts, score
 from .numbers import PROFILE as NUMBER_PROFILE
 from .numbers import instruction as number_instruction
-from .scenes import credits, scene_prompt
+from .scenes import credits, scene_prompt, response_guide
 
 TEMPLATES = ROOT / "m2m/templates"
 PROMPTS = {
-    "lip": "观看一段无声的普通话口型视频，逐字转录说话内容。",
-    "write": "观察一段连续无墨迹书写视频，根据笔杆和手的运动逐字还原简体中文。",
-    "sign": "观看一段自然中国手语视频，用通顺的简体中文翻译其含义。允许意译。",
-    "synthetic": "观察合成的无墨迹书写视频，逐字还原简体中文。笔杆下端的圆环橙色表示落笔，灰色表示抬笔。按从左到右、从上到下的顺序书写。",
-    "kinematic": "观察无颜色标记的合成无墨迹书写视频，逐字还原简体中文。笔端无变色提示，请结合笔杆运动轨迹、停顿转折与纸面阴影距离判断落笔与抬笔。按从左到右、从上到下的顺序书写。",
+    "lip": "Lip-read this silent Mandarin clip and transcribe it verbatim.",
+    "write": "Read the hand and pen motion and transcribe the inkless writing in Simplified Chinese.",
+    "sign": "Translate the natural Chinese Sign Language message into fluent Simplified Chinese. Paraphrases are allowed.",
+    "synthetic": "Read the synthetic inkless writing from left to right, then top to bottom. The orange ring means pen down and gray means pen up.",
+    "kinematic": "Read the unmarked synthetic inkless writing from left to right, then top to bottom. Infer pen contact from motion, pauses, turns and the gap between the pen and its shadow.",
 }
 
 
@@ -171,6 +171,7 @@ def task_files(row):
     mode, source, name = row["mode"], row["source"], row["name"]
     gold = {key: row[key] for key in ("text", "facts", "target")}
     reference = {key: row[key] for key in ("text", "facts")}
+    reference["facts"] = english_facts(reference["facts"])
     manifest = (TEMPLATES / "task.toml.in").read_text().format(name=name, mode=mode, source=source)
     if source == "public" or row.get("profile") == NUMBER_PROFILE:
         task, example = scene_prompt(row) if source == "public" else number_instruction(mode)
@@ -187,14 +188,19 @@ def task_files(row):
             else ("synthetic" if source == "synthetic" else mode)
         )
         task = PROMPTS[kind]
-        instruction = (TEMPLATES / "instruction.md").read_text().format(task=task)
+        example = "message"
+        instruction = (TEMPLATES / "instruction.md").read_text().format(task=task, example=example)
         # The original Harbor digests are part of the v0.2 evidence chain.
         verifier = TEMPLATES / "tests/grade_v2.py"
+    guide = f"response-{example}.json"
+    dockerfile = (TEMPLATES / "environment/Dockerfile").read_text()
     files = {
+        f"environment/{guide}": json.dumps(response_guide(example), ensure_ascii=False, indent=2) + "\n",
         "task.toml": manifest,
         "instruction.md": instruction,
-        "environment/Dockerfile": (TEMPLATES / "environment/Dockerfile").read_text(),
+        "environment/Dockerfile": dockerfile + f"COPY {guide} /app/{guide}\n",
         "tests/test.sh": (TEMPLATES / "tests/test.sh").read_text(),
+        "tests/language.json": (ROOT / "m2m/language.json").read_text(),
         "tests/grade.py": verifier.read_text(),
         "tests/gold.json": json.dumps(gold, ensure_ascii=False) + "\n",
         "solution/solve.sh": (TEMPLATES / "solution/solve.sh").read_text(),

@@ -1,5 +1,6 @@
 """Private sentence readings. Count a whole set of facts, never a mosaic of three answers."""
 
+from .grade import KEYS
 from collections import Counter, defaultdict
 from typing import NamedTuple
 
@@ -21,8 +22,8 @@ def parse(value):
         or len(value["text"]) > 512
         or not any(c.isalnum() for c in characters(value["text"]))
         or not isinstance(value["facts"], dict)
-        or "事项" not in value["facts"]
-        or value["facts"].get("否定") not in ("0", "1")
+        or not {KEYS["event"], "event"}.intersection(value["facts"])
+        or value["facts"].get(KEYS["negated"], value["facts"].get("negated")) not in ("0", "1")
         or any(not isinstance(v, str) or len(v) > 64 for v in value["facts"].values())
     ):
         raise ValueError("Provide a transcript, action and explicit polarity, or abstain")
@@ -57,7 +58,7 @@ def details(rows, groups):
     for name, row in rows.items():
         fact_set = reference(row)
         target = row["target"]
-        default = "0" if target == "否定" else None
+        default = "0" if target == KEYS["negated"] else None
         expected = dict(fact_set).get(target, default)
         if expected is None:
             raise ValueError("Missing target fact")

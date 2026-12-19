@@ -85,7 +85,7 @@ class TasksTest(unittest.TestCase):
             for task in (output / "dev").glob("m2m-*"):
                 self.assertNotIn(b"PRIVATE-CUE", (task / "environment/input.mp4").read_bytes())
                 self.assertEqual(
-                    {p.name for p in (task / "environment").iterdir()}, {"Dockerfile", "input.mp4"}
+                    {p.name for p in (task / "environment").iterdir()}, {"Dockerfile", "input.mp4", "response-message.json"}
                 )
                 self.assertEqual(Task(task).config.verifier.environment_mode, "separate")
             with self.assertRaises(FileExistsError):
@@ -201,12 +201,12 @@ class NativeTest(unittest.IsolatedAsyncioTestCase):
                 ) as post,
             ):
                 await agent.setup(env)
-                await agent.run("视频问题\n## 文件交付\n写入 /app", env, context)
+                await agent.run("Video question\n## File delivery\nWrite to /app", env, context)
             post.assert_awaited_once()
             payload = post.call_args.kwargs["json"]
             parts = payload["messages"][0]["content"]
             self.assertEqual(parts[0]["video_url"]["url"], "data:video/mp4;base64,dmlkZW8=")
-            self.assertEqual(parts[1]["text"], "视频问题")
+            self.assertEqual(parts[1]["text"], "Video question")
             self.assertNotIn("tools", payload)
             self.assertEqual(context.n_input_tokens, 4)
             self.assertIsNone(context.cost_usd)

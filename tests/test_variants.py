@@ -220,7 +220,7 @@ class TraceAgentTest(unittest.IsolatedAsyncioTestCase):
                     "data:image/png;base64," + base64.b64encode(image).decode(),
                 )
                 self.assertEqual(content[1]["text"], replay_prompt(cls.name(), task))
-                self.assertNotIn("文件交付", content[1]["text"])
+                self.assertNotIn("File delivery", content[1]["text"])
                 self.assertEqual(ctx.metadata["media_sha256"], hashlib.sha256(image).hexdigest())
                 self.assertNotIn("unrelated", ctx.metadata["inference"])
                 self.assertEqual(ctx.metadata["image_requests"], 1)
@@ -231,6 +231,6 @@ class TraceAgentTest(unittest.IsolatedAsyncioTestCase):
                     "/app/output/answer.json",
                 )
                 with self.assertRaisesRegex(ValueError, "synthetic"):
-                    await runtime.media("普通话唇读", env, dest)
+                    await runtime.media("Mandarin lip reading", env, dest)
         for row in messages():
             self.assertNotIn(row["text"], examples_prompt())

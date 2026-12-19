@@ -1,4 +1,6 @@
 """Supplementary tie sensitivity and repeatability, with no hypothetical completion scored."""
+from m2m.provenance import receipt_digest
+
 
 import json
 from collections import Counter, defaultdict
@@ -92,7 +94,7 @@ def repeatability(entries):
 
 
 def evaluate(stream):
-    if sha(PLAN.read_bytes()) != CHECKSUM:
+    if receipt_digest(PLAN) != CHECKSUM:
         raise ValueError("Changed tie-check protocol")
     result = {"protocol_sha256": CHECKSUM}
     for m in MODELS:

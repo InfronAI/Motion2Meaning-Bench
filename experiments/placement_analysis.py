@@ -1,5 +1,6 @@
 """Audit repeated and translated image calls and require joint accuracy across shifts."""
 
+from m2m.grade import KEYS
 import argparse
 import json
 from collections import Counter
@@ -76,7 +77,7 @@ def evaluate(folder=PATH):
             counts = {m: {x: [] for x in placement.OFFSETS} for m in MODELS}
             replay = {m: Counter(dict.fromkeys(canvas_analysis.REPLAY, 0)) for m in MODELS}
             answers = {}
-            for req, _, _, row in placement.design(split):
+            for req, _, _, row in placement.design(split, archived=True):
                 key, x = row["name"], req["offset_x"]
                 for m, stream in streams.items():
                     log = json.loads(next(stream, ""), object_pairs_hook=_unique)
@@ -102,7 +103,7 @@ def evaluate(folder=PATH):
                     scored = video.grade(row, "translated", log["raw"])
                     prediction = scored["prediction"]
                     if not scored["valid"] or scored["exact"] != int(
-                        prediction == row["facts"]["号码"]
+                        prediction == row["facts"][KEYS["number"]]
                     ):
                         raise ValueError("Offset grading differs from strict comparison")
                     scored.update(ties=ties, **{k: log[k] for k in receipts.USAGE})

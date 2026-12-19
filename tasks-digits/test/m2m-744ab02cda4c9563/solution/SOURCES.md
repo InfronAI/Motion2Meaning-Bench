@@ -1,9 +1,9 @@
-# Motion2Meaning · 素材来源
+# Motion2Meaning · Sources
 
-[臺灣手語詞彙--八；8](https://tcmb.culture.tw/zh-tw/detail?id=658004&indexCode=Culture_Media) · 吳家瑜、林亞秀 · 啟妍有限公司建檔 · 國家文化記憶庫 · [CC BY 3.0 TW +](https://creativecommons.org/licenses/by/3.0/tw/)
+[Taiwan Sign Language vocabulary](https://tcmb.culture.tw/zh-tw/detail?id=658004&indexCode=Culture_Media) · Wu Jia-yu and Lin Ya-xiu · Qi Yan Co., Ltd. · Taiwan Cultural Memory Bank · [CC BY 3.0 TW +](https://creativecommons.org/licenses/by/3.0/tw/)
 
-tsl-658004 · 保留词条完整动作，按显示宽高比缩放，重新编码为无声 H.264。中文参考义取自各词条。 数字词条按给定顺序拼接。
+tsl-658004 · Retained the full sign, resized according to display aspect ratio and encoded as silent H.264. Chinese meanings come from the original entries. Digit clips were concatenated in the specified order.
 
-[臺灣手語詞彙--九；9](https://tcmb.culture.tw/zh-tw/detail?id=658083&indexCode=Culture_Media) · 吳家瑜、林亞秀 · 啟妍有限公司建檔 · 國家文化記憶庫 · [CC BY 3.0 TW +](https://creativecommons.org/licenses/by/3.0/tw/)
+[Taiwan Sign Language vocabulary](https://tcmb.culture.tw/zh-tw/detail?id=658083&indexCode=Culture_Media) · Wu Jia-yu and Lin Ya-xiu · Qi Yan Co., Ltd. · Taiwan Cultural Memory Bank · [CC BY 3.0 TW +](https://creativecommons.org/licenses/by/3.0/tw/)
 
-tsl-658083 · 保留词条完整动作，按显示宽高比缩放，重新编码为无声 H.264。中文参考义取自各词条。 数字词条按给定顺序拼接。
+tsl-658083 · Retained the full sign, resized according to display aspect ratio and encoded as silent H.264. Chinese meanings come from the original entries. Digit clips were concatenated in the specified order.

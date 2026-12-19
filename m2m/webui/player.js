@@ -12,36 +12,36 @@ export const hasTrace = (task) => task.source === 'synthetic' || task.stimulus =
 
 export function playerMarkup(task) {
   const synthetic = hasTrace(task);
-  return `<section class="panel player" aria-label="视频查看器" id="player">
+  return `<section class="panel player" aria-label="Video Viewer" id="player">
     <div class="player-top">
       ${
         synthetic
-          ? `<div class="segmented medium" aria-label="显示模式">
-        <button data-player="raw">${icon('video')}原始视频</button>
-        <button data-player="trace" title="从视频像素还原接触点，仅用于复盘">${icon('pen-line')}轨迹叠加</button>
+          ? `<div class="segmented medium" aria-label="Display mode">
+        <button data-player="raw">${icon('video')} Original video</button>
+        <button data-player="trace" title="Reconstruct contact points from video pixels for review only">${icon('pen-line')} Trajectory stacking</button>
       </div>`
-          : `<h2>${icon('video')}原始视频</h2>`
+          : `<h2>${icon('video')} Original video</h2>`
       }
       <span id="media-meta" class="tiny mono"></span>
     </div>
     <div class="screen">
-      <video playsinline muted preload="auto" aria-label="本题无声视频" src="${media('/media/' + task.name)}"></video>
+      <video playsinline muted preload="auto" aria-label="Silent video in this question" src="${media('/media/' + task.name)}"></video>
       <canvas width="1280" height="720" aria-hidden="true"></canvas>
-      <button class="video-hit" data-player="toggle" aria-label="播放或暂停视频"></button>
-      <div class="screen-note" role="status">正在载入视频…</div>
+      <button class="video-hit" data-player="toggle" aria-label="Play or pause video"></button>
+      <div class="screen-note" role="status">Loading video…</div>
     </div>
     <div class="transport">
       <div class="timeline"><canvas id="segments" height="10" aria-hidden="true"></canvas>
-        <input type="range" id="position" min="0" max="1" step="any" value="0" aria-label="播放位置">
+        <input type="range" id="position" min="0" max="1" step="any" value="0" aria-label="Play position">
       </div>
       <div class="controls">
-        ${button('toggle', 'play', '播放 (空格)')}${button('reset', 'rotate-ccw', '回到开头')}
+        ${button('toggle', 'play', 'Play (Space)')}${button('reset', 'rotate-ccw', 'Go to start')}
         <output class="mono" id="clock">0:00 / 0:00</output>
         <span class="spacer"></span>
-        ${button('prev', 'step-back', '上一帧 (←)')}<span id="frame" class="mono"></span>${button('next', 'step-forward', '下一帧 (→)')}
-        <label class="speed" title="播放速度"><select aria-label="播放速度">
+        ${button('prev', 'step-back', 'Previous frame (←)')}<span id="frame" class="mono"></span>${button('next', 'step-forward', 'Next frame (→)')}
+        <label class="speed" title="Play speed"><select aria-label="Play speed">
           ${[0.25, 0.5, 1, 1.5, 2, 4].map((n) => `<option value="${n}" ${n === 1 ? 'selected' : ''}>${n}×</option>`).join('')}
-        </select>${icon('chevron-down')}</label>${button('full', 'maximize', '全屏播放')}
+        </select>${icon('chevron-down')}</label>${button('full', 'maximize', 'Full-screen play')}
       </div>
     </div>
     <div class="player-foot" id="visual-note"></div>
@@ -146,11 +146,11 @@ export function attachPlayer(task, preferences) {
     const n = index();
     slider.value = movie.currentTime;
     slider.style.setProperty('--progress', `${(100 * movie.currentTime) / movie.duration}%`);
-    slider.setAttribute('aria-valuetext', `${movie.currentTime.toFixed(2)} 秒`);
+    slider.setAttribute('aria-valuetext', `${movie.currentTime.toFixed(2)} s`);
     $('#clock').textContent =
       `${seconds(movie.currentTime, movie.duration)} / ${seconds(movie.duration, movie.duration)}`;
     $('#frame').textContent = frames
-      ? `${fps && (synthetic || task.fps) ? '' : '≈ '}${n + 1} / ${frames} 帧`
+      ? `${fps && (synthetic || task.fps) ? '' : '≈ '}${n + 1} / ${frames} frames`
       : '';
     if (overlay() && paint) paint(n, force);
   }
@@ -162,7 +162,7 @@ export function attachPlayer(task, preferences) {
   function state() {
     const play = $('.controls [data-player="toggle"]');
     play.innerHTML = icon(movie.paused ? 'play' : 'pause');
-    play.title = movie.paused ? '播放 (空格)' : '暂停 (空格)';
+    play.title = movie.paused ? 'Play (Space)' : 'Pause (Space)';
     play.setAttribute('aria-label', play.title);
     cancelAnimationFrame(tick);
     loop();
@@ -175,9 +175,9 @@ export function attachPlayer(task, preferences) {
     }
     screen.hidden = !overlay();
     $('#visual-note').innerHTML = synthetic
-      ? `<span class="contact"><i></i>落笔</span><span class="contact lift"><i></i>抬笔</span>
-        <span class="visual-hint">${show ? (loading ? '正在提取接触点…' : '像素还原 · 仅复盘显示') : !points && !loading ? '轨迹不可用，请检查 FFmpeg' : '无声原片 · Native 输入'}</span>`
-      : `${icon('volume-x')}无声视频 · 按原始帧复盘`;
+      ? `<span class="contact"><i></i>Pen shaft</span><span class="contact lift"><i></i>Lift pen</span>
+        <span class="visual-hint">${show ? (loading ? 'Extracting contact points…' : 'Pixel reconstruction · display only for review') : !points && !loading ? 'Trajectory unavailable, please check FFmpeg' : 'Silent original clip · Native Input'}</span>`
+      : `${icon('volume-x')} Silent video · Step through original frames`;
     drawSegments();
     update(true);
   }
@@ -203,7 +203,7 @@ export function attachPlayer(task, preferences) {
     preview = false;
     movie.play().catch((e) => {
       if (!dead && e.name !== 'AbortError') {
-        message.textContent = '浏览器无法播放此视频';
+        message.textContent = 'Browser cannot play this video';
         message.hidden = false;
       }
     });
@@ -234,7 +234,7 @@ export function attachPlayer(task, preferences) {
     'error',
     () => {
       message.hidden = false;
-      message.textContent = '视频加载失败，请检查本地 MP4。';
+      message.textContent = 'Video loading failed, please check locally MP4.';
     },
     opts,
   );
@@ -292,7 +292,7 @@ export function attachPlayer(task, preferences) {
     () => {
       const full = $('[data-player="full"]');
       full.innerHTML = icon(document.fullscreenElement ? 'minimize' : 'maximize');
-      full.setAttribute('aria-label', document.fullscreenElement ? '退出全屏' : '全屏播放');
+      full.setAttribute('aria-label', document.fullscreenElement ? 'Exit fullscreen' : 'Full-screen play');
     },
     opts,
   );

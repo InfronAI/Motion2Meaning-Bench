@@ -27,22 +27,22 @@ class OfflineTest(unittest.TestCase):
             with (root / name).open("rb") as f:
                 sha = hashlib.file_digest(f, "sha256").hexdigest()
             manifest.append(f"{sha}  {name}\n".encode())
-        self.assertEqual(verify_baseline.check_v05(manifest), 532)
+        self.assertEqual(verify_baseline.check_v05(manifest, verify_baseline.ENGLISH["v05"]), 532)
         for changed in (manifest[1:], [b"0" * 64 + manifest[0][64:], *manifest[1:]]):
             with self.assertRaisesRegex(ValueError, "v0.5"):
-                verify_baseline.check_v05(changed)
+                verify_baseline.check_v05(changed, verify_baseline.ENGLISH["v05"])
 
     def test_v03_scores_pinned_without_post_release_diagnostics(self):
         path = Path(__file__).resolve().parents[1] / "reports/leaderboard.json"
         board = json.loads(path.read_bytes())
-        verify_baseline.check_board(path.read_bytes())
+        verify_baseline.check_board(path.read_bytes(), verify_baseline.ENGLISH["board"])
         row = board["boards"][0]["rows"][0]
         for field in verify_baseline.ADDED_DIAGNOSTICS:
             del row["diagnostics"][field]
-        verify_baseline.check_board(json.dumps(board))
+        verify_baseline.check_board(json.dumps(board), verify_baseline.ENGLISH["board"])
         row["rank"] += 1
         with self.assertRaisesRegex(ValueError, "differs from v0.3"):
-            verify_baseline.check_board(json.dumps(board))
+            verify_baseline.check_board(json.dumps(board), verify_baseline.ENGLISH["board"])
 
     def test_release_rejects_drift_even_with_updated_manifest(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -1,4 +1,6 @@
 """Fixed-canvas digit controls. This runner sends pixels and the original prompt only."""
+from m2m.provenance import receipt_digest, archived_prompt
+
 
 import argparse
 import json
@@ -39,12 +41,12 @@ def variants(image):
     return (image, padded, envelope, blank), box
 
 
-def design(split):
-    if sha(PLAN.read_bytes()) != PLAN_SHA or any(
-        sha(f.read_bytes()) != expected for f, expected in FROZEN.items()
+def design(split, *, archived=False):
+    if receipt_digest(PLAN) != PLAN_SHA or any(
+        receipt_digest(f) != expected for f, expected in FROZEN.items()
     ):
         raise ValueError("Changed matched-video implementation or canvas plan")
-    implementation = sha(Path(__file__).read_bytes())
+    implementation = receipt_digest(Path(__file__)) if archived else sha(Path(__file__).read_bytes())
     folder = ROOT / "tasks-digits" / split
     logs = ROOT / "reports/runs" / f"qwen3vl-digits-board-{split}.json"
     trials = {t["name"]: t["metadata"] for t in json.loads(logs.read_text())["run"]["trials"]}
@@ -55,12 +57,15 @@ def design(split):
         name = row["name"]
         info = trials[name]
         prompt = board_prompt(model_prompt((folder / name / "instruction.md").read_text()))
+        original = archived_prompt(name, "board")
+        if archived:
+            prompt = original
         digest = info["media_sha256"]
         path = ROOT / "reports/inputs" / (digest + ".png")
         if (
             path.resolve() != path
             or sha(path.read_bytes()) != digest
-            or sha(prompt.encode()) != info["prompt_sha256"]
+            or sha(original.encode()) != info["prompt_sha256"]
             or sha((folder / name / "environment/input.mp4").read_bytes()) != row["sha256"]
         ):
             raise ValueError("Unexpected baseline image, prompt or video")

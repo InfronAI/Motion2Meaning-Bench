@@ -8,204 +8,194 @@ from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
-from .grade import canonical, clean
+from .grade import KEYS, VOCAB, canonical, clean
 
 DATA = Path(__file__).resolve().parent.parent / "data/scenes"
 # The same ordered response vocabulary appears in all three modalities and both splits.
-WORD_BANK = tuple(sorted("猫鸟满软鹅驴扔举摸玩热晕木银美乱"))
-# The answer bank is identical across every speaker. Each fixed-tone pair has
-# a one-letter Mandarin initial and two different finals.
-SYLLABLE_BANK = {
-    "眯": "mi1",
-    "蒙": "meng1",
-    "门": "men2",
-    "谋": "mou2",
-    "灭": "mie4",
-    "妙": "miao4",
-    "李": "li3",
-    "柳": "liu3",
-    "农": "nong2",
-    "能": "neng2",
-    "绕": "rao4",
-    "肉": "rou4",
-}
+WORD_BANK = tuple(VOCAB["words"])
+SYLLABLE_BANK = VOCAB["syllables"]
+EXAMPLES = json.loads(Path(__file__).with_name("examples.json").read_text())
+
+
+def response_guide(name):
+    """Public format examples and fixed word banks never depend on the answer."""
+    guide = {"example": EXAMPLES[name]}
+    if name == "word":
+        guide["vocabulary"] = WORD_BANK
+    elif name == "syllables-v1":
+        guide["vocabulary"] = SYLLABLE_BANK
+    elif name == "gesture-v1":
+        guide["vocabulary"] = VOCAB["gestures"]
+    return guide
+
+
+def example(name):
+    return json.dumps(EXAMPLES[name], ensure_ascii=False, separators=(",", ":"))
+
+
 CSL_PROFILES = ("csl-v1", "csl-sparse-v1")
 SCENES = {
     "digits-v1": {
         "family": "tasks-digits",
-        "title": "三路报数",
+        "title": "Digits across three modalities",
         "coverage": "all",
-        "slots": ["号码"],
-        "targets": {"digit": "号码", "substitution": "号码", "order": "号码"},
-        "language": "普通话 · 台湾手语 · 中文书写",
-        "note": "单个数字取自独立录制的口型与手语词条。多位号码按位拼接，书写为合成轨迹。按相同的号码计算三路同时正确率。",
-        "contrast": "单项变化",
+        "slots": [KEYS["number"]],
+        "targets": {"digit": KEYS["number"], "substitution": KEYS["number"], "order": KEYS["number"]},
+        "language": "Mandarin, Taiwan Sign Language and Chinese writing",
+        "note": "Single digits come from isolated speech and sign recordings. Longer sequences concatenate individual digits. Writing is synthetic. Joint accuracy requires all three modalities to match the same number.",
+        "contrast": "Single change",
     },
     "words-v1": {
         "family": "tasks-words",
-        "title": "三路认词",
+        "title": "Words across three modalities",
         "coverage": "all",
-        "slots": ["词义"],
-        "targets": {k: "词义" for k in ("animal", "quality", "activity", "material", "sensation")},
-        "language": "普通话 · 国家通用手语 · 中文书写",
-        "note": "每个词有一段真人单音节口型、一套国家通用手语正面抽帧和一段合成笔杆动作。三路独立答题，共用固定的 16 词词表。开发集和测试集使用不同的目标词、说话人和手语者。",
-        "contrast": "同类词对照",
+        "slots": [KEYS["meaning"]],
+        "targets": {k: KEYS["meaning"] for k in ("animal", "quality", "activity", "material", "sensation")},
+        "language": "Mandarin, Chinese National Sign Language and Chinese writing",
+        "note": "Each word has a recorded syllable, frontal sign frames and simulated pen motion. Answer each clip independently using the same 16 words. The two splits use different targets, speakers and signers.",
+        "contrast": "Within-category contrast",
     },
     "syllables-v1": {
         "family": "tasks-syllables",
-        "title": "普通话口型辨音",
+        "title": "Mandarin syllables",
         "coverage": "lip",
-        "slots": ["词义"],
-        "targets": {f"final_{c}": "词义" for c in "mlnr"},
-        "language": "普通话 · 单音节",
-        "note": "同一说话人分别读两个单字。声母和声调相同，韵母不同。每题使用相同的 12 字词表，开发与测试由不同说话人录制。",
-        "contrast": "韵母对照",
+        "slots": [KEYS["meaning"]],
+        "targets": {f"final_{c}": KEYS["meaning"] for c in "mlnr"},
+        "language": "Spoken Mandarin",
+        "note": "A speaker reads two characters with the same initial and tone but different finals. Both splits use the same 12 characters and different speakers.",
+        "contrast": "Final contrast",
     },
     "mandarin-v1": {
         "family": "tasks-lip",
-        "title": "普通话唇读",
+        "title": "Mandarin lip reading",
         "coverage": "lip",
-        "slots": ["动作"],
-        "targets": {"verb": "动作"},
-        "language": "普通话",
-        "note": "真人连续短句，保留嘴部画面。转录整句并提取核心动词。两句的主语或宾语也可能不同。两次录制来自不同说话人。",
-        "contrast": "语义对照",
+        "slots": [KEYS["action"]],
+        "targets": {"verb": KEYS["action"]},
+        "language": "Mandarin",
+        "note": "Transcribe the sentence from the mouth crop and extract the main verb. Subjects and objects may also differ. The two recordings use different speakers.",
+        "contrast": "Semantic contrast",
     },
     "csl-v1": {
         "family": "tasks-csl",
-        "title": "国家通用手语",
+        "title": "Chinese National Sign Language",
         "coverage": "sign",
-        "slots": ["词义"],
-        "targets": {k: "词义" for k in ("activity", "orientation", "concept")},
-        "language": "中国国家通用手语 · 双视角",
-        "note": "同一手语者、同一词分别从正面与左侧观察。开发和测试使用不同手语者、相同词表。每条独立作答，另计双视角全对率。词义对照不要求动作只差一个细节。",
-        "contrast": "词义对照",
+        "slots": [KEYS["meaning"]],
+        "targets": {k: KEYS["meaning"] for k in ("activity", "orientation", "concept")},
+        "language": "Two views",
+        "note": "The same signer performs each word from the front and left. The splits share vocabulary but use different signers. Both views must be correct for joint credit. Signs may differ in more than one detail.",
+        "contrast": "Meaning contrast",
     },
     "csl-sparse-v1": {
         "family": "tasks-csl-sparse",
-        "title": "国家通用手语 · 抽帧",
+        "title": "Chinese National Sign Language with sparse frames",
         "coverage": "sign",
-        "slots": ["词义"],
+        "slots": [KEYS["meaning"]],
         "targets": {
-            k: "词义" for k in ("temporal", "person", "orientation", "place", "object", "activity")
+            k: KEYS["meaning"] for k in ("temporal", "person", "orientation", "place", "object", "activity")
         },
-        "language": "中国国家通用手语 · 稀疏帧",
-        "note": "使用公开的 256 × 256 有序图片，每幅展示 0.4 秒。开发和测试使用不同手语者、相同词表。词条与完整视频题组不同，成绩差异不能单独归因于抽帧。",
-        "contrast": "词义对照",
+        "language": "Sparse frames",
+        "note": "Each public 256 × 256 frame appears for 0.4 seconds. The splits use different signers with the same vocabulary. Since the full videos use different words, sampling alone cannot explain score differences.",
+        "contrast": "Meaning contrast",
     },
     "tsl-v1": {
         "family": "tasks-sign",
-        "title": "台湾手语",
+        "title": "Taiwan Sign Language",
         "coverage": "sign",
-        "slots": ["词义"],
+        "slots": [KEYS["meaning"]],
         "targets": {
-            k: "词义" for k in ("activity", "concept", "temporal", "numeral", "place", "person")
+            k: KEYS["meaning"] for k in ("activity", "concept", "temporal", "numeral", "place", "person")
         },
-        "language": "台湾手语（TSL）",
-        "note": "真人独立词条，按收录的词义和列明的同义表达评分。保留面部与双手。该题组不测连续句翻译，也不用于推断其他手语的表现。",
-        "contrast": "词义对照",
+        "language": "Taiwan Sign Language (TSL)",
+        "note": "Isolated signs show the face and both hands. Scoring accepts the listed meanings and synonyms. Results do not establish performance on continuous sentences or other sign languages.",
+        "contrast": "Meaning contrast",
     },
     "gesture-v1": {
         "family": "tasks-gesture",
-        "title": "隔空手势",
+        "title": "Touchless gestures",
         "coverage": "gesture",
-        "slots": ["动作", "方向"],
-        "targets": {k: "方向" for k in ("swipe", "fingers", "vertical", "depth")},
-        "language": "非语言操作手势",
-        "note": "按观看者视角判断手形与运动方向。每对由同一人演示，开发集与测试集使用不同参与者。操作手势独立于手语计分。",
-        "contrast": "方向对照",
+        "slots": [KEYS["action"], KEYS["direction"]],
+        "targets": {k: KEYS["direction"] for k in ("swipe", "fingers", "vertical", "depth")},
+        "language": "Nonlinguistic gestures",
+        "note": "Identify handshape and motion from the viewer’s perspective. One person performs both gestures in each pair. The splits use different people. Score gestures separately from sign language.",
+        "contrast": "Direction contrast",
     },
     "grid-v1": {
         "family": "tasks-grid",
-        "title": "英语口令",
+        "title": "English commands",
         "coverage": "lip",
-        "slots": ["动作", "颜色", "字母", "数字"],
-        "targets": {"coordinate": "数字"},
-        "language": "英语 · GRID",
-        "note": "每条为真人连续说出的六词口令。同一对仅数字词不同，两侧来自不同说话人。按动作、颜色、字母和数字四项事实评分。",
-        "contrast": "单词变化",
+        "slots": [KEYS["action"], KEYS["color"], KEYS["letter"], KEYS["digit"]],
+        "targets": {"coordinate": KEYS["digit"]},
+        "language": "English GRID corpus",
+        "note": "Each clip contains a six-word command. Only the digit differs in a pair, and the speakers differ. Score the action, color, letter and digit.",
+        "contrast": "Word contrast",
     },
 }
 BY_FAMILY = {s["family"]: p for p, s in SCENES.items()}
 DIGIT_TASKS = {
-    "lip": "观察无声普通话口型，按说出顺序读出数字。",
-    "write": "观察合成的无墨迹书写，按从左到右的顺序读出中文数字。笔端橙色表示落笔，灰色表示抬笔。",
-    "sign": "观察台湾手语（TSL）数字词，按表达顺序读出数字。须按手语词义解读。",
+    "lip": "Lip-read the Mandarin digits in order.",
+    "write": "Read the inkless writing from left to right. The orange tip means pen down and gray means pen up.",
+    "sign": "Read the Taiwan Sign Language digits in order.",
+}
+WORD_TASKS = {
+    "lip": "Lip-read one monosyllabic Mandarin word.",
+    "sign": "Identify one Chinese National Sign Language word from ordered frontal frames.",
+    "write": "Identify one character from inkless writing. The orange tip means pen down and gray means pen up.",
 }
 QUESTIONS = {
     "syllables-v1": (
-        (
-            "观察无声的普通话嘴部视频，从固定词表中选出说话人读出的一个字。括号中为拼音，末位数字表示声调。"
-            + "、".join(f"{w}（{SYLLABLE_BANK[w]}）" for w in sorted(SYLLABLE_BANK))
-            + "。text 填这个汉字，facts 只填「词义」，值也填这个汉字，不填拼音。示例中的字在词表外。"
-        ),
-        {"text": "雨", "facts": {"词义": "雨"}},
+        "Lip-read one Mandarin syllable. Choose one character from this fixed vocabulary. "
+        "The final digit in each pinyin reading indicates tone. "
+        "Write the character in text. Use only meaning in facts, with the same character, without pinyin. "
+        "The example is outside the vocabulary."
     ),
     "mandarin-v1": (
-        "仅凭无声普通话嘴部视频逐字转录整个短句。facts 只填「动作」，照录句中主要动词，不含主语、宾语、时态助词或补语。",
-        {"text": "妈妈清洗衣服", "facts": {"动作": "清洗"}},
+        "Lip-read the silent Mandarin sentence and transcribe it verbatim in Simplified Chinese. "
+        "Use only action in facts. Copy the main verb without subjects, objects, aspect particles or complements."
     ),
     "tsl-v1": (
-        (
-            "观看一段台湾手语（TSL）独立词条。用简体中文翻译这个词或短语，数字写中文或阿拉伯数字均可。"
-            "facts 只填「词义」，给出最简洁的中文词义。不要描述手的位置或形状。"
-        ),
-        {"text": "图书馆", "facts": {"词义": "图书馆"}},
+        "Translate the isolated Taiwan Sign Language word or phrase into Simplified Chinese. "
+        "For numbers, use Chinese numerals or Arabic digits. Use only meaning in facts. "
+        "Give a concise translation without describing the hands."
     ),
     "gesture-v1": (
-        (
-            "观察一段隔空操作手势，用中文简述动作。facts 只填「动作」和「方向」。"
-            "以观看者的画面为准，忽略预备和收手，判断主要动作。"
-            "「动作」选 手掌滑动、双指滑动、平掌升降、推拉 中的一种。"
-            "「方向」选 左、右、上、下、靠近、远离 中的一种。靠近表示手向镜头运动，远离表示手离开镜头。"
-            "手掌基本朝向镜头时在画面内平移为手掌滑动，掌面朝上或朝下时沿竖直方向移动为平掌升降。"
-            "沿镜头轴运动为推拉，伸出食指和中指划动为双指滑动。"
-        ),
-        {"text": "双指向画面右侧滑动", "facts": {"动作": "双指滑动", "方向": "右"}},
+        "Describe the main touchless gesture briefly in Chinese from the viewer's perspective. "
+        "Ignore preparation and retraction. Use only action and direction in facts. "
+        "A palm swipe moves across the image with the palm facing the camera. A two-finger swipe "
+        "uses the index and middle fingers. A flat palm facing up or down moves vertically for "
+        "a lift or drop. A push or pull moves along the camera axis. Use the Chinese values in the supplied vocabulary."
     ),
     "grid-v1": (
-        (
-            "根据无声英语口型转录完整的六词英文口令，数字读音写为英文单词。"
-            "词序为动词、颜色、介词、字母、数字、结尾词。facts 只填「动作」「颜色」「字母」「数字」。"
-            "前三项填英文原词或单个英文字母，数字填一位阿拉伯数字。"
-        ),
-        {
-            "text": "move yellow to w one today",
-            "facts": {"动作": "move", "颜色": "yellow", "字母": "w", "数字": "1"},
-        },
+        "Lip-read the complete six-word English command. Write the verb, color, preposition, letter, "
+        "number word and final word in order. Use only action, color, letter and digit in facts. "
+        "Give the spoken verb, color word, single letter and one Arabic digit respectively."
     ),
 }
 
 
 def scene_prompt(row):
-    if row["profile"] == "digits-v1":
-        question = DIGIT_TASKS[row["mode"]] + (
-            "视频中可能只有一位，多位时每个数字独立呈现，可能有重复。"
-            "text 逐位写成连续中文数字。facts 只填「号码」，按原顺序写成阿拉伯数字串，不加空格或其他字符。"
-        )
-        example = {"text": "三零", "facts": {"号码": "30"}}
-    elif row["profile"] == "words-v1":
-        question = {
-            "lip": "观察嘴部动作，判断说出的一个普通话单音节词。",
-            "sign": "观察按时间顺序排列的国家通用手语正面抽帧，判断表达的一个词。",
-            "write": "根据无墨迹书写的笔杆运动，判断写下的一个简体汉字。笔端橙色表示落笔，灰色表示抬笔。",
-        }[row["mode"]] + (
-            "从以下固定词表中选一个字作答。" + "、".join(WORD_BANK) + "。"
-            "text 填这个字，facts 只填「词义」，值填同一个字。示例仅表示格式，用的是词表外的字。"
-        )
-        example = {"text": "雨", "facts": {"词义": "雨"}}
-    elif row["profile"] in CSL_PROFILES:
+    profile = row["profile"]
+    if profile == "digits-v1":
+        return DIGIT_TASKS[row["mode"]] + (
+            " There may be one digit or several separately presented digits, including repeats. "
+            "Write consecutive Chinese numerals in text. Use only number in facts. "
+            "Write Arabic digits in order without spaces or separators."
+        ), "digit"
+    if profile == "words-v1":
+        return WORD_TASKS[row["mode"]] + (
+            " Choose one character from the fixed vocabulary. "
+            "Write the character in text. Use only meaning in facts, with the same character. "
+            "The example is outside the vocabulary."
+        ), "word"
+    if profile in CSL_PROFILES:
         question = (
-            "观察一段国家通用手语（中国手语）独立词条，画面可能来自正面或左侧。"
-            "用简体中文写出表达的一个词或短语。facts 只填「词义」，给出最简洁的中文词义。"
-            "不要描述手的位置或形状。"
+            "Translate one isolated Chinese National Sign Language word or phrase, viewed from "
+            "the front or left, into Simplified Chinese. Use only meaning in facts. "
+            "Give a concise translation without describing the hands."
         )
-        if row["profile"] == "csl-sparse-v1":
-            question += "视频由按时间顺序排列的稀疏采样帧组成。"
-        example = {"text": "自行车", "facts": {"词义": "自行车"}}
-    else:
-        question, example = QUESTIONS[row["profile"]]
-    return question, json.dumps(example, ensure_ascii=False, separators=(",", ":"))
+        if profile == "csl-sparse-v1":
+            question += " The clip consists of sparse frames in chronological order."
+        return question, "csl"
+    return QUESTIONS[profile], profile
 
 
 def assets():
@@ -258,23 +248,22 @@ def references(row):
         asset = sources[key]
         citation = {**collections[asset["dataset"]], "id": key}
         for k in ("title", "link"):
-            if k in asset:
+            if k in asset and (k != "title" or asset["dataset"] != "tsl"):
                 citation[k] = asset[k]
         if row["stimulus"] == "sequence":
-            citation["change"] += " 数字词条按给定顺序拼接。"
+            citation["change"] += " Digit clips were concatenated in the specified order."
         if asset["dataset"] in {"csl", "csl_sparse"}:
-            side = {"front": "正面", "left": "左侧"}[asset["view"]]
-            citation["change"] += f" 词条 {asset['gloss']}，手语者 {asset['signer']}，{side}。"
+            side = {"front": "front", "left": "left"}[asset["view"]]
+            citation["change"] += f" Gloss {asset['gloss']}, signer {asset['signer']}, {side} view."
         refs.append(citation)
     return refs
 
 
 def credits(row):
-    blocks = ["# Motion2Meaning · 素材来源"]
+    blocks = ["# Motion2Meaning · Sources"]
     if row["mode"] == "write":
         blocks.append(
-            "合成笔杆运动。笔顺中线来自 hanzi-writer-data 2.0.1（Make Me a Hanzi），按 Arphic Public License 使用。"
-            "原始包见 https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz 。"
+            "Synthetic pen motion uses stroke medians from hanzi-writer-data 2.0.1 (Make Me a Hanzi) under the Arphic Public License. Source: https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz"
         )
     for ref in references(row):
         blocks.append(
@@ -302,7 +291,7 @@ def validate_syllables(rows, sources):
             or src["dataset"] != "mandarin"
             or src.get("word") != text
             or src.get("phonetic") != label
-            or row["facts"] != {"词义": text}
+            or row["facts"] != {KEYS["meaning"]: text}
             or row["dimension"] != "final_" + label[0]
             or (speaker, text) in observed
         ):
@@ -353,8 +342,8 @@ def scene_items(profile):
                         if seen.setdefault(k, split) != split:
                             raise ValueError(f"Source reused across dev/test: {k}")
                     if profile == "digits-v1":
-                        digits = canonical({"号码": text}, rules)["号码"]
-                        if digits != facts["号码"] or (
+                        digits = canonical({KEYS["number"]: text}, rules)[KEYS["number"]]
+                        if digits != facts[KEYS["number"]] or (
                             mode != "write"
                             and "".join(sources[k]["digit"] for k in clips) != digits
                         ):
@@ -367,7 +356,7 @@ def scene_items(profile):
                         else "recording"
                     )
                     if profile == "words-v1":
-                        if text not in WORD_BANK or text != facts["词义"] or len(takes) != 1:
+                        if text not in WORD_BANK or text != facts[KEYS["meaning"]] or len(takes) != 1:
                             raise ValueError(f"Unexpected word or take in {pid}")
                         if mode != "write":
                             if len(clips) != 1 or sources[clips[0]].get("word") != text:
@@ -388,7 +377,7 @@ def scene_items(profile):
                             or asset["dataset"] != ("csl_sparse" if sparse else "csl")
                             or asset["view"] != ("front" if take == 1 else "left")
                             or asset["word"] != text
-                            or facts["词义"] != text
+                            or facts[KEYS["meaning"]] != text
                         ):
                             raise ValueError(f"Unpaired or mislabeled sign view: {pid}")
                         presenters.add(asset["signer"])

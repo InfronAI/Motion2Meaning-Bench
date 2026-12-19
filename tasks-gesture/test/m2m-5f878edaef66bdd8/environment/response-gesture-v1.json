@@ -1,0 +1,25 @@
+{
+  "example": {
+    "text": "双指向画面右侧滑动",
+    "facts": {
+      "action": "双指滑动",
+      "direction": "右"
+    }
+  },
+  "vocabulary": {
+    "action": {
+      "palm swipe": "手掌滑动",
+      "two-finger swipe": "双指滑动",
+      "flat palm lift or drop": "平掌升降",
+      "push or pull": "推拉"
+    },
+    "direction": {
+      "left": "左",
+      "right": "右",
+      "up": "上",
+      "down": "下",
+      "toward the camera": "靠近",
+      "away from the camera": "远离"
+    }
+  }
+}

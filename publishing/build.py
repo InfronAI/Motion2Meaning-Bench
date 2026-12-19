@@ -183,7 +183,7 @@ def export_task(folder, origin, row, family):
     gold = json.loads((source / "tests/gold.json").read_bytes())
     ref = json.loads((source / "solution/reference.json").read_bytes())
     if gold != {k: row[k] for k in ("text", "facts", "target", "rules") if k in row} or ref != {
-        k: gold[k] for k in ("text", "facts")
+        "text": gold["text"], "facts": {KEYS[k]: v for k, v in gold["facts"].items()}
     }:
         raise ValueError(f"Source reference mismatch in {name}")
     release = translated(gold)

@@ -1,5 +1,6 @@
 """Post-hoc condition augmentation with isolated training actors. Never part of ranking."""
 
+from m2m.grade import KEYS
 import argparse
 import json
 from pathlib import Path
@@ -75,8 +76,8 @@ def fit():
                 model = aligned.fit_lips(inputs, labels)
             else:
                 stamp = transfer.fingerprint([pool[i]["sha256"] for i in ids])
-                model = motion.fit(inputs, [{"词义": word} for word in labels], "pooled", stamp)
-                if [r["词义"] for r in model["classes"]] != list(WORD_BANK):
+                model = motion.fit(inputs, [{KEYS["meaning"]: word} for word in labels], "pooled", stamp)
+                if [r[KEYS["meaning"]] for r in model["classes"]] != list(WORD_BANK):
                     raise ValueError("Expected standard class order")
             models[mode, method] = model
     return models

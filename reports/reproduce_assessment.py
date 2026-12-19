@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from m2m import grade, motion, stats
+from m2m.provenance import receipt_digest
 
 REPEATS = 20
 RUNS = ROOT / "reports/runs"
@@ -24,7 +25,7 @@ def input_hashes():
         "m2m/stats.py",
         "m2m/grade.py",
     )
-    return {f: hashlib.sha256((ROOT / f).read_bytes()).hexdigest() for f in files}
+    return {f: receipt_digest(ROOT / f) for f in files}
 
 
 def load(path):
@@ -153,7 +154,7 @@ def evaluate(directory):
         "unique_facts": len({json.dumps(r["facts"], sort_keys=True) for r in rows}),
         "three_way": len(triples),
         "correct_facts_filler_text": sum(
-            grade.score(r, json.dumps({"text": "占位", "facts": r["facts"]}).encode())["exact"]
+            grade.score(r, json.dumps({"text": "placeholder", "facts": r["facts"]}).encode())["exact"]
             for r in rows
         ),
     }

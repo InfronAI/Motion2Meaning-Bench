@@ -1,5 +1,6 @@
 """Post-hoc fixed-length refits, order controls and an explicit frame-count shortcut."""
 
+from m2m.grade import KEYS
 import json
 import math
 from collections import Counter, defaultdict
@@ -66,11 +67,11 @@ def records(rows):
         else:
             model = motion.fit(
                 [samples[k] for k in keys],
-                [{"词义": v} for v in labels],
+                [{KEYS["meaning"]: v} for v in labels],
                 "pooled",
                 meta["training_sha256"],
             )
-            if [r["词义"] for r in model["classes"]] != meta["axis"]:
+            if [r[KEYS["meaning"]] for r in model["classes"]] != meta["axis"]:
                 raise ValueError("Unexpected category order")
         trials = []
         for r in test:

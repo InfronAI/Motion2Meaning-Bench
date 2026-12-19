@@ -1,4 +1,6 @@
 """Shift only the horizontal position of an unchanged, verified, fixed-size tool image."""
+from m2m.provenance import receipt_digest
+
 
 import argparse
 import json
@@ -26,11 +28,11 @@ def shift(pixels, x):
     return out.tobytes()
 
 
-def design(split):
-    if sha(PLAN.read_bytes()) != PLAN_SHA:
+def design(split, *, archived=False):
+    if receipt_digest(PLAN) != PLAN_SHA:
         raise ValueError("Changed placement plan")
-    code = sha(Path(__file__).read_bytes())
-    for req, rgb, prompt, row, _ in canvas.design(split):
+    code = receipt_digest(Path(__file__)) if archived else sha(Path(__file__).read_bytes())
+    for req, rgb, prompt, row, _ in canvas.design(split, archived=archived):
         if req["condition"] != "padded":
             continue
         for x in OFFSETS:

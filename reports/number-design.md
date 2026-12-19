@@ -1,65 +1,65 @@
-# 连续号码在拍摄前就能暴露哪些线索
+# Detecting potential cues in digit sequences before filming
 
-[模拟方案](../experiments/number-design-protocol.md) · [生成器](../m2m/number_design.py) · [模拟代码](../experiments/number_design.py) · [统计与生成摘要](number-design.json) · [试采操作](../docs/field.md)
+[simulation plan](../experiments/number-design-protocol.md) · [Generator](../m2m/number_design.py) · [simulated code](../experiments/number_design.py) · [Statistics and summary generation](number-design.json) · [Sampling operation](../docs/field.md)
 
-**在每份计划仍为开发 8 对、测试 24 对时，分层抽样可以让四个位置都得到检查。约束本身也可能产生新线索。** 第一版规定替换题恰有一侧含重复数字。知道单侧正确号码的观察者只挑重复位置猜，就能以 39.58% 的期望命中率猜中改的是哪一位。加入不改变重复位的对照后降为 29.19%。结合重复关系与零的位置学习，另一组模拟上仍能达到 32.54%。
+**When stratified sampling ensures 8 development pairs and 24 test pairs are checked per location, constraints may also yield new clues. In the first version, exactly one side of the replaced question contains repeated digits. Observers knowing the correct digit on one side only guess the repeated position, achieving a 39.58% expected hit rate. With a control that preserves repeated positions, this drops to 29.19%. When combined with learning of zero-position relationships, another simulation still reaches 32.54%.**
 
-这里没有拍摄或识读。模拟只使用公开报数目录的排除项。猜位置时知道本题属于单位替换且已读出一个号码，无须知道另一侧。这是用答案检查抽样偏差，不能当作模型从无声视频作答的能力。
+There is neither filming nor reading here. The simulation only uses the excluded items from the publicly available number-listing database. When guessing positions, it is known that this task involves unit substitution and one number has already been read out; thus, knowledge of the other side is unnecessary. This is used to check sampling bias in answers and cannot be regarded as the model's ability to answer from silent video.
 
-## 对比口径
+## Comparison baseline
 
-三个方案各生成 1,024 份计划，均未出现最终生成失败。每个分集把位数和变化方式交叉为四层。每个号码到正式拍摄时有 3 路、2 人，以下每条只计一次。
+Each scheme generated 1,024 plans, with no failures in final generation. Each subset cross-structured digit count and variation patterns into four layers. Each number was assigned 3 modalities and 2 new participants, with each entry counted only once.
 
-| 发生条件，分母均为 1,024 份计划 | 原方案 | 初版分层 | 修订分层 |
+| occurrence conditions, all denominators are 1,024 planned portions | original plan | Initial layering | layered split |
 | --- | ---: | ---: | ---: |
-| 开发的首个变化位置合计覆盖第 1 至 4 位 | 0 | 1,024 | 1,024 |
-| 开发没有首零 | 266 | 0 | 0 |
-| 开发两种长度都有首零 | 247 | 1,024 | 1,024 |
-| 开发四层都含相邻重复和间隔重复 | 8 | 1,024 | 1,024 |
-| 测试四层都含相邻重复和间隔重复 | 306 | 1,024 | 1,024 |
-| 开发与测试出现相同的连续三位 | 763 | 0 | 0 |
-| 开发与公开报数出现相同的连续三位 | 199 | 0 | 0 |
-| 测试与公开报数出现相同的连续三位 | 474 | 0 | 0 |
+| development split covers positions 1 to 4 | 0 | 1,024 | 1,024 |
+| development split without leading zeros | 266 | 0 | 0 |
+| develop two lengths with leading zeros | 247 | 1,024 | 1,024 |
+| development split with adjacent and spaced repetition | 8 | 1,024 | 1,024 |
+| test four layers include adjacent repetition and spaced repetition | 306 | 1,024 | 1,024 |
+| development and test split have identical three-digit sequences | 763 | 0 | 0 |
+| development split and public reporting match identical three-digit sequence | 199 | 0 | 0 |
+| test and public reporting match identical three-digit sequence | 474 | 0 | 0 |
 
-原方案每层从第一位开始轮换。开发只有两对，轮不到第三和第四位。两种分层方案在同一组模拟中共享开发题。新方案在各层内部尽量平分各位置，不能使每一层在开发时都覆盖全部位置。分层时排除跨内容对及与公开报数目录的相同连续三位。同一对内部允许重叠，例如只改动第四位就会保留前三位。两位片段仍可复用。
+The original scheme rotates starting from the first position within each layer. With only two development pairs available, the third and fourth positions cannot be reached. In the new scheme, within each layer, positions are distributed as evenly as possible, without ensuring that every layer covers all positions during development. When dividing into layers, consecutive triples matching public counting sequences or cross-content pairs are excluded. Overlap within a pair is allowed, for example, modifying only the fourth position while retaining the first three. The two-fragment segments can still be reused.
 
-- **数字出现次数**按 0 至 9 中最多次数减最少次数计算。原方案开发、测试的平均极差分别为 9.630 和 16.636。两版分层均为 1。开发 56 个数位中每个数字出现 5 或 6 次。测试 168 个数位中每个数字出现 16 或 17 次。
-- **相邻两位的不同组合数**在原方案开发、测试平均为 29.124、63.939。初版分层为 29.984、67.501。修订分层为 29.984、67.558。这一指标没有因分层下降，不能据此推断覆盖了所有口型转换。
-- **人为提高的难例占比**在两版分层中相同。开发 16 条里有 3 条首零，8 条含重复，其中 4 条相邻。测试 48 条对应为 9、24、12。首零可出现在同对两侧，也可只在一侧。这些比例适合压力检查，不代表自然号码的分布。
+- **Number frequency deviation** calculated as the difference between maximum and minimum occurrences among digits 0 to 9. Original scheme development and test splits had average deviations of 9.630 and 16.636, respectively. Both versions had stratification level of 1. In development split, among 56 digit positions, each digit appeared 5 or 6 times. In test split, among 168 digit positions, each digit appeared 16 or 17 times.
+- **Number of adjacent pair differences** in original scheme development and test averages are 29.124, 63.939. Initial stratified: 29.984, 67.501. Revised stratified: 29.984, 67.558. This metric does not decrease with stratification, and thus cannot be used to infer coverage of all lip-phoneme transitions.
+- **Increased difficulty ratio artificially introduced** is identical across the two versions of stratification. In the development set of 16 items, 3 have leading zeros, 8 contain repetitions, among which 4 have adjacent repetitions. The corresponding test set of 48 items has 9, 24, and 12. Leading zeros can appear on both sides of a pair or only on one side. These ratios are suitable for stress testing and do not reflect the natural distribution of numbers.
 
-## 为什么还要给重复位设对照
+## Why set controls for repeated positions?
 
-只看测试替换题。任取一条，若某个数字出现多次，就从所有重复位置里等概率猜一位。没有重复时在所有位置均匀猜。计算期望命中率，各方案 24,576 条，其中两种长度各 12,288 条。
+Look only at test replacement questions. Pick any one. If a number appears multiple times, randomly select one of the repeated positions. If no repetition, uniformly guess among all positions. Compute expected hit rate. Total 24,576 samples, split evenly between two lengths: 12,288 each.
 
-| 规则 | 三位 | 四位 | 合计 |
+| Rules | three | four | total |
 | --- | ---: | ---: | ---: |
-| 在所有位置均匀猜 | 33.33% | 25.00% | 29.17% |
-| 原方案，优先猜重复位置 | 33.31% | 25.08% | 29.19% |
-| 初版分层，优先猜重复位置 | 41.67% | 37.50% | 39.58% |
-| 修订分层，优先猜重复位置 | 33.33% | 25.05% | 29.19% |
+| guess uniformly at all positions | 33.33% | 25.00% | 29.17% |
+| Original plan: prioritize guessing repeated positions | 33.31% | 25.08% | 29.19% |
+| Initial layering, prioritize guessing repeated positions | 41.67% | 37.50% | 39.58% |
+| refine stratification, prioritize guessing repeated positions | 33.33% | 25.05% | 29.19% |
 
-初版分层里，每一对替换从没有重复变成有两个位置相等，或反过来。有重复的那一侧必然改动这两位之一。例如仅作说明的 112 与 312，只看 112 就能排除第三位。不能把此时的优势归于视频中的动作。
+In the initial layered version, each pair of substitutions changes from no repeats to having two positions equal, or vice versa. The side with repeats must alter one of these two positions. For example, 112 and 312: examining only 112 eliminates the third position. The advantage at this stage cannot be attributed to actions in the video.
 
-修订时，每种长度的 6 对测试替换都加入两类对照。一类保留相同的重复位、改动其他位置，另一类两侧都无重复。三位号码各加一对，四位各加一对或两对。在每层保持重复消息数和相邻重复消息数相同。开发组保留初版的集中压力条件。不能直接把开发准确率与测试准确率之差解释成换人的效果。
+During revision, each set of 6 pairs of test clips is augmented with two types of controls. One type retains the same repeated positions while modifying other positions; the other type has no repetitions on either side. One additional pair is added for each three-digit code, and one or two additional pairs for each four-digit code. Within each layer, the number of repeated messages and the number of adjacent repeated messages remain unchanged. The development team retains the original concentrated pressure condition. The difference between development accuracy and test accuracy cannot be directly interpreted as the effect of new participants.
 
-## 一个更灵活的猜测者
+## A more flexible guesser
 
-用前 512 份计划学习，在后 512 份单独看。按单侧答案的长度、相等位置组合或相等位置加零的位置分组，选同组最常见的变化位置。并列最高均分，没有见过的组则均匀猜。每个方案 12,288 条。下表第一项含原生成器对各位置的偏好。
+Train on first 512, evaluate on next 512. Group by length, equal-position combinations, or equal-position plus zero positions. Select the most frequent change position within each group. Tie-breaking by highest average score; for unseen groups, guess uniformly. 12,288 samples per scheme. The first entry in the table contains the original generator's position preferences.
 
-| 方案 | 只按长度 | 加入相等位置 | 再加入零的位置 | 末列三位 | 末列四位 |
+| Solution | only by length | add equal positions | add zero position | last three | last four |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 原方案 | 33.33% | 33.83% | 33.59% | 34.24% | 32.95% |
-| 初版分层 | 29.30% | 45.40% | 46.84% | 48.02% | 45.66% |
-| 修订分层 | 29.02% | 31.13% | 32.54% | 36.69% | 28.39% |
+| original plan | 33.33% | 33.83% | 33.59% | 34.24% | 32.95% |
+| Initial layering | 29.30% | 45.40% | 46.84% | 48.02% | 45.66% |
+| layered split | 29.02% | 31.13% | 32.54% | 36.69% | 28.39% |
 
-修订分层中，末列所用规则合计比只按长度高 3.52 个百分点。优先猜重复位这一条规则已经接近均匀猜测，更多结构仍可能透露变化位置。三位和四位上也不能假定同一规则获益相同。开发与测试分开，每项只考察指定的模拟分布，没有独立真人复验。三组都不适合宣称消除了所有捷径。
+In the revision of layered analysis, the aggregated rules in the final column yield a 3.52 percentage point increase over the length-based approach alone. The rule prioritizing guessing repeated positions has already approached uniform guessing, and further structural information may reveal variations in position. It is not valid to assume identical gains from the same rule for three- and four-digit cases. Development and testing are separated, with each evaluation examining only the specified simulated distributions, and no independent human replication is conducted. None of the three groups can claim to have eliminated all shortcuts.
 
-## 使用与复算
+## Use and recalculate
 
-在新目录使用 `number-plan --balanced` 可选修订分层。原有计划不变，原生成方式仍为默认。先选定研究目的，记录方案并单独保管首次生成摘要。不要根据试拍成绩更换或合并题库。首零和重复位是刻意设置的压力条件。仍需逐条现场复核和人员独立的盲读。
+Use `number-plan --balanced` in new directory for stratified balancing. Original plan unchanged; original generation method remains default. First define research objective, document protocol, and securely retain initial generation summary. Do not modify or merge the database based on trial performance. First zeros and repeated digits are intentionally introduced as stress conditions. Each case must be on-site verified and independently blind-read.
 
 ```bash
 .venv/bin/python -m experiments.number_design
 ```
 
-命令只读公开目录和模拟方案，重算三组生成序列与统计。每次模拟的确定性随机流仅供复算。真实计划使用系统随机源，模拟不保存可供分发的号码表。
+Read-only public directory and simulation scheme, recompute three generated sequences and statistics. Each simulation's deterministic random stream is for recomputation only. Real plan uses system random source; simulation does not preserve distributable number lists.

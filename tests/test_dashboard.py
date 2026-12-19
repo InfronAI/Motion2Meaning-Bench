@@ -278,7 +278,7 @@ class DashboardTest(unittest.TestCase):
         with httpx.Client(base_url=base, trust_env=False, timeout=20) as client:
             home = client.get("/")
             self.assertEqual(home.status_code, 200)
-            self.assertIn("排行榜", home.text)
+            self.assertIn("Leaderboard", home.text)
             for asset, mime in ASSETS.items():
                 r = client.get("/" + asset)
                 self.assertEqual(r.headers["content-type"], mime)

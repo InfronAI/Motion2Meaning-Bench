@@ -31,7 +31,7 @@ async function words(page, change) {
   assert.equal(await page.locator('.lab-scores td').count(), 20);
   await page.locator('.lab-timing summary').click();
   assert.equal(await page.locator('.lab-timing details tbody tr').count(), 4);
-  assert.match(await page.locator('.lab-timing h2').innerText(), /16 帧/);
+  assert.match(await page.locator('.lab-timing h2').innerText(), /16 frames/);
   await page.locator('.lab-overlap summary').click();
   assert.match(await page.locator('.lab-overlap').innerText(), /142.05 \/ 118.105/);
   assert.ok((await page.locator('.xfer-metrics').innerText()).includes('9 / 50'));
@@ -63,7 +63,7 @@ async function words(page, change) {
   await videos(page);
   await page.locator('[data-sync="next"]').click();
   await change('mode', 'sign');
-  assert.match(await page.locator('.lab-timing h2').innerText(), /8 帧/);
+  assert.match(await page.locator('.lab-timing h2').innerText(), /8 frames/);
   await change('method', 'balanced');
   await change('fold', '19');
   await videos(page);
@@ -126,7 +126,7 @@ async function matched(page, change) {
     assert.equal(await page.locator('button[data-choice=pair]').count(), 6);
     await change('family', 'digits');
     await page.locator('button[value=n13]').click();
-    assert.match(await page.locator('.matched .xfer-table').first().innerText(), /共同前缀“七八”/);
+    assert.match(await page.locator('.matched .xfer-table').first().innerText(), /Common prefix ”qbsb”/);
   }
   await change('split', 'dev');
   await change('family', 'digits');
@@ -135,9 +135,9 @@ async function matched(page, change) {
   await page.locator('button[value=n04]').click();
   await loaded();
   const proof = page.locator('.matched .xfer-table').first();
-  assert.match(await proof.innerText(), /强制输入正确的共同前缀“五一”/);
+  assert.match(await proof.innerText(), /Mandate correct common prefix ”May Day”/);
   await page.locator('.lab-scores summary').click();
-  assert.match(await page.locator('.lab-scores').innerText(), /另给前缀“五一”/);
+  assert.match(await page.locator('.lab-scores').innerText(), /Additional prefix ”May Day”/);
   await change('input','shuffled');
   await loaded();
   await page.locator('.match-scrub input').press('Home');

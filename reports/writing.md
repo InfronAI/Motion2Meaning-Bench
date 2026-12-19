@@ -1,83 +1,83 @@
-# 合成书写实验
+# Synthetic handwriting experiment
 
-这里保留 v0.2 的两种合成渲染及其原始基线。v0.3 继续使用相同的任务包与 12 个模型作业。唇读、手语、隔空手势和三路实验见[新版总报告](README.md)。
+Retain v0.2's two synthetic renderings and original baseline. v0.3 uses the same task suite with 12 model jobs. Lip reading, sign language, touchless gestures, and three-way experiments see [Updated Summary Report](README.md).
 
-书写实验在一个本地模型上比较三种配置。两种合成渲染各有开发集 12 题和测试集 36 题，合计 12 个模型作业、288 次独立推理。每题执行一次、验证一次。两个版本使用相同的 48 条中文消息，按分集和赛道分别报告，不合并成更大的样本量。
+Writing experiment compares three configurations on a local model. Two synthetic renderings each have a development set of 12 items and a test set of 36 items, totaling 12 model jobs and 288 independent inferences. Each item is executed and validated once. Both versions use the same 48 Chinese messages, reported by split and track separately, without combining into a larger sample.
 
-**在标准书写测试集上，原片直读没有通过任何一对。** 逐帧重建笔迹后，通用提示通过 3 对，含 8 条示例的提示通过 7 对。后一配置转录完全正确，但只有 18/36 条消息的事实完全正确。这个结果只描述公开合成数据上的表现。
+**On the standard handwriting test set, direct reading of the original clips failed all pairs. After frame-by-frame reconstruction, the general prompt passed 3 pairs, while the prompt with 8 examples passed 7 pairs. The latter configuration achieved fully correct transcription, but only 18/36 messages were factually accurate. These results describe performance on publicly available synthetic data.**
 
-- 模型采用 [mlx-community/Qwen3-VL-2B-Instruct-4bit](https://huggingface.co/mlx-community/Qwen3-VL-2B-Instruct-4bit/tree/9c4f5209e57b31f4b9dfba735de3fb983739c9cc)，本机 Apple Silicon，mlx-vlm 0.8.5，温度 0，最多 256 个输出 tokens。
-- Harbor 0.28.0 使用独立验证环境。模型每次接收一段原片或一张从本题视频像素提取的图，不提供同组另一题。96 次原片请求和 192 次轨迹图请求均可匹配媒体摘要。两种轨迹配置对同一视频收到的 PNG 字节完全相同，提示词不同。
-- 原片在模型内部以每秒 2 帧、最多 32 帧采样。工具处理合成视频的全部 30 fps 画面，并利用明确的落笔标记。两条赛道的输入及分析预算不同。8 条示例的提示还改变了任务措辞。
-- 没有调用付费推理服务。模型费用字段为 `null`，未折算硬件开销。单个作业最多并发两题，不同作业的运行时间有重叠，模型服务串行处理，时间中包含排队。具体阶段在实验页可查。
+- The model uses [mlx-community/Qwen3-VL-2B-Instruct-4bit](https://huggingface.co/mlx-community/Qwen3-VL-2B-Instruct-4bit/tree/9c4f5209e57b31f4b9dfba735de3fb983739c9cc), running on a local Apple Silicon device, with mlx-vlm 0.8.5, temperature set to 0, and a maximum of 256 output tokens.
+- Harbor 0.28.0 uses an isolated validation environment. The model receives either a raw clip or a PNG frame extracted from the video frame by frame, without access to the corresponding pair. 96 raw clip requests and 192 trajectory requests can match media summaries. Both trajectory configurations produce identical PNG bytes from the same video, despite differing prompts.
+- The original clips are sampled at 2 frames per second, up to a maximum of 32 frames, within the model. The tool processes all 30 fps frames of the synthesized video and utilizes clear stroke markers. The input and analysis budgets differ between the two tracks. The prompts for eight example clips also altered the task phrasing.
+- No paid inference service was invoked. The model cost field is `null`, and hardware overhead has not been accounted for. At most two tasks can be processed concurrently per job, with overlapping runtime across different jobs. The model service processes tasks sequentially, and the time includes waiting periods. Specific stages can be viewed on the experiment page.
 
-[标准版测试榜](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=all&metric=pair) · [等时版测试榜](http://127.0.0.1:8765/#/board?suite=cabf912f2cc2&track=all&metric=pair) · [全场景机器可读结果](leaderboard.json) · [复现方式](../experiments/README.md) · [评测协议](../docs/protocol.md)
+[Standard Edition Test Rank](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=all&metric=pair) · [Temporal Test Ranking](http://127.0.0.1:8765/#/board?suite=cabf912f2cc2&track=all&metric=pair) · [Scene-agnostic machine-readable output](leaderboard.json) · [Replication method](../experiments/README.md) · [Evaluation Protocol](../docs/protocol.md)
 
-## 测试集
+## Test
 
-每行 36 个独立视频、18 组 A/B。主指标为成对全对，单题奖励只看格式和事实。转录全对要求提交格式有效。字符错误率 CER 使用总编辑距离除以总参考字符数，可以大于 100%。
+36 independent videos per row, 18 A/B pairs. Primary metric is pair accuracy. Per-question reward evaluates only format and facts. Transcription accuracy requires valid format. Character Error Rate (CER) uses total edit distance divided by total reference characters; may exceed 100%.
 
-| 版本 | 赛道与输入 | 成对全对 | 单题全对 | 格式有效 | 变化字段命中 | 事实 F1 | 转录全对 | CER |
+| version | Tracks and Inputs | Both correct | Correct clips | Valid format | field change hit | Fact F1 | Exact transcripts | CER |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 标准 | [Native 原片](runs/qwen3vl-native-test.json) | 0/18 | 0/36 | 11/36 | 0/36 | 0% | 0/36 | 201.1% |
-| 标准 | [Agent 轨迹图与通用提示](runs/qwen3vl-trace-test.json) | 3/18 | 7/36 | 18/36 | 15/36 | 50.3% | 18/36 | 64.0% |
-| 标准 | [Agent 轨迹图与 8 条示例](runs/qwen3vl-examples-test.json) | **7/18** | 18/36 | 36/36 | 28/36 | 73.2% | 36/36 | 0% |
-| 等时 | [Native 原片](runs/qwen3vl-matched-native-test.json) | 0/18 | 0/36 | 14/36 | 3/36 | 0% | 0/36 | 207.2% |
-| 等时 | [Agent 轨迹图与通用提示](runs/qwen3vl-matched-trace-test.json) | 2/18 | 6/36 | 15/36 | 13/36 | 43.9% | 15/36 | 71.6% |
-| 等时 | [Agent 轨迹图与 8 条示例](runs/qwen3vl-matched-examples-test.json) | **6/18** | 15/36 | 34/36 | 28/36 | 72.4% | 34/36 | 11.4% |
+| standard | [native original](runs/qwen3vl-native-test.json) | 0/18 | 0/36 | 11/36 | 0/36 | 0% | 0/36 | 201.1% |
+| standard | [Agent Trajectory Map and General Prompt](runs/qwen3vl-trace-test.json) | 3/18 | 7/36 | 18/36 | 15/36 | 50.3% | 18/36 | 64.0% |
+| standard | [Agent trajectory map with 8 examples](runs/qwen3vl-examples-test.json) | **7/18** | 18/36 | 36/36 | 28/36 | 73.2% | 36/36 | 0% |
+| duration-matched | [native original](runs/qwen3vl-matched-native-test.json) | 0/18 | 0/36 | 14/36 | 3/36 | 0% | 0/36 | 207.2% |
+| duration-matched | [Agent Trajectory Map and General Prompt](runs/qwen3vl-matched-trace-test.json) | 2/18 | 6/36 | 15/36 | 13/36 | 43.9% | 15/36 | 71.6% |
+| duration-matched | [Agent trajectory map with 8 examples](runs/qwen3vl-matched-examples-test.json) | **6/18** | 15/36 | 34/36 | 28/36 | 72.4% | 34/36 | 11.4% |
 
-变化字段命中是单独诊断。对于否定题，肯定句的“否定”字段允许省略。提交含“事项”并正确表达肯定或否定时即可命中该变化，即使“事项”的值错了，也可能没有任何匹配的事实键值对。因此等时版 Native 出现 3 条变化字段命中与事实 F1 为零并存的情况。
+Field change hit is diagnosed individually. For negative questions, the "negation" field in the affirmative statement may be omitted. A hit for this change is achieved as long as the "matter" is submitted and correctly expresses either affirmation or negation, even if the value of "matter" is incorrect, and no matching fact key-value pair exists. Thus, a native version with 3 field change hits and factual F1 score of zero can coexist.
 
-### 从转录到事实
+### From transcription to fact
 
-**格式问题。** 标准版的通用轨迹提示有 36 条原始 `text` 与参考一致，其中 17 条用了题面未定义的事实键，另 1 条出现重复键。它们的正式转录均按全删处理，因此正式转录全对 18/36。原始转录诊断不重写回答或奖励。
+**Format issue.** The standard version of the general trajectory prompt has 36 original `text` entries matching the reference, of which 17 use fact keys undefined in the prompt and 1 has a repeated key. All formal transcriptions are fully deleted, resulting in 18/36 correct formal transcriptions. Original transcription diagnosis does not rewrite responses or provide rewards.
 
-**数量与单位。** 对[预订三张车票](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=agent&left=qwen3vl-trace-test&right=qwen3vl-examples-test&task=m2m-b7d5a8f745e7e952)，两次转录一致。通用提示在数量栏填“三张”，又单独填了单位“张”。示例提示分别填“3”和“张”。标准版两种轨迹实验有 2 对共同全对、1 对仅通用提示全对、5 对仅示例提示全对、10 对双方均未全对。
+**Quantity and unit.** Both runs transcribed [the reservation for three tickets](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=agent&left=qwen3vl-trace-test&right=qwen3vl-examples-test&task=m2m-b7d5a8f745e7e952) identically. The generic prompt included the unit twice, once in the quantity and again as a separate field. The example prompt separated the numeral 3 from its unit. On standard traces, both prompts solved 2 pairs, only the generic prompt solved 1, only the example prompt solved 5 and neither solved 10.
 
-**多填事实。** [比较同一消息的两个渲染](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=agent&left=qwen3vl-examples-test&right=qwen3vl-matched-examples-test&filter=left&task=m2m-17974714bc451e18)。在 8 条示例配置下，18 对中只有 T04 的成对结果变化。两个版本都转录出“周日上午十点接站”，等时版又填入没有明说的原时间 09:00 和地点“车站”。等时版还改变了位置和倾斜等几何条件，无法单独识别时长效应。
+**Extra facts.** [Compare the two renderings](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=agent&left=qwen3vl-examples-test&right=qwen3vl-matched-examples-test&filter=left&task=m2m-17974714bc451e18). With 8 examples, only T04 changed pair outcomes among the 18 pairs. Both transcriptions specified a Sunday morning pickup at ten. The duration-matched version added an unstated original time of 09:00 and a station location. Changes to position and slant prevent attribution to duration alone.
 
-### 按变化类型统计通过的对数
+### Number of passed pairs by change type
 
-每一类的分母均为 3 对，一对约占 33.3 个百分点。两次 Native 在六类中的成对全对数均为 0。下表只列工具辅助配置。
+Each category has a denominator of 3 pairs, accounting for approximately 33.3 percent. Both Native trials have zero perfect pair matches across the six categories. The following table lists only the tool-assisted configurations.
 
-| 版本与提示 | 数量 | 时间 | 方向 | 否定 | 更正 | 地点 |
+| Versions and Prompts | Quantity | Time | Direction | Negation | correction | Place |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 标准 · 通用 | 2 | 0 | 0 | 0 | 0 | 1 |
-| 标准 · 8 条示例 | 2 | 2 | 1 | 1 | 0 | 1 |
-| 等时 · 通用 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 等时 · 8 条示例 | 2 | 1 | 1 | 1 | 0 | 1 |
+| Standard · General | 2 | 0 | 0 | 0 | 0 | 1 |
+| Standard · 8 example sequences | 2 | 2 | 1 | 1 | 0 | 1 |
+| Duration-matched · General-purpose | 2 | 0 | 0 | 0 | 0 | 0 |
+| Duration-matched · 8 examples | 2 | 1 | 1 | 1 | 0 | 1 |
 
-## 开发集
+## Development
 
-仅供调试，每格分别给出成对全对数、单题全对数和格式有效数。分母依次为 6、12 和 12。
+For debugging, provide separately the number of perfectly matched pairs, single-item perfect matches, and validly formatted entries. Denominators are 6, 12, and 12 respectively.
 
-| 配置 | 标准 | 等时 |
+| Configuration | standard | duration-matched |
 | --- | --- | --- |
-| Native 原片 | [0、0、2](runs/qwen3vl-native-dev.json) | [0、0、3](runs/qwen3vl-matched-native-dev.json) |
-| Agent 轨迹图与通用提示 | [0、0、4](runs/qwen3vl-trace-dev.json) | [0、0、5](runs/qwen3vl-matched-trace-dev.json) |
-| Agent 轨迹图与 8 条示例 | [3、7、12](runs/qwen3vl-examples-dev.json) | [3、7、12](runs/qwen3vl-matched-examples-dev.json) |
+| Native clip | [0、0、2](runs/qwen3vl-native-dev.json) | [0、0、3](runs/qwen3vl-matched-native-dev.json) |
+| Agent trajectory map and general prompts | [0、0、4](runs/qwen3vl-trace-dev.json) | [0、0、5](runs/qwen3vl-matched-trace-dev.json) |
+| Agent trajectory and 8 example cases | [3、7、12](runs/qwen3vl-examples-dev.json) | [3、7、12](runs/qwen3vl-matched-examples-dev.json) |
 
-## 封装和媒体复核
+## Packaging and media review
 
-[标准开发](dev-oracle.json)、[标准测试](test-oracle.json)、[等时开发](runs/matched-dev-oracle.json)和[等时测试](runs/matched-test-oracle.json)使用 Harbor 的参考答案代理回放，96/96 题通过独立验证。Oracle 读取参考答案，不能用作模型成绩。[其他对照](controls.json)中的 Nop 与本地模拟端点各试跑一题，分别检验空答案得零分和单次请求链路。固定提交同组 A 的模拟在 300 条计划记录上得到单题 150/300、成对 0/150、三路同时正确 50/100。该模拟无视频推理。
+The Harbor reference agent passed 96/96 independent checks across [standard development](dev-oracle.json), [standard test](test-oracle.json), [duration-matched development](runs/matched-dev-oracle.json) and [duration-matched test](runs/matched-test-oracle.json). It reads the answers, so its scores cannot measure model performance. [Other controls](controls.json) used one task each to check zero credit for an empty response and the single-request pipeline with a mock endpoint. Always submitting side A on 300 planned records gave 150/300 individual, 0/150 paired and 50/100 three-way hits without video inference.
 
-| [帧级审计](audit) | 帧数 | 落笔帧 | 笔画 | 组内时长不同 | 落笔状态错误 |
+| [frame-level audit](audit) | frame count | pen frame | stroke | different intra-session durations | pen error |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 标准开发 | 6,751 | 4,044 | 479 | 5/6 | 0 |
-| 标准测试 | 23,307 | 13,991 | 1,705 | 16/18 | 0 |
-| 等时开发 | 7,080 | 4,252 | 479 | 0/6 | 0 |
-| 等时测试 | 24,540 | 14,747 | 1,705 | 0/18 | 0 |
+| development split | 6,751 | 4,044 | 479 | 5/6 | 0 |
+| standard test | 23,307 | 13,991 | 1,705 | 16/18 | 0 |
+| development split | 7,080 | 4,252 | 479 | 0/6 | 0 |
+| temporal test | 24,540 | 14,747 | 1,705 | 0/18 | 0 |
 
-[逐题快照](runs)保留实际提交，加载时核对任务指纹和重新评分。[请求图像](inputs)按 SHA-256 命名。`trajectories.json.gz` 保留从视频像素解码得到的接触点，供浏览器叠加展示。运行以下命令可从快照重新生成聚合结果。
+[Per-question snapshot](runs) Retain actual submissions; verify task fingerprints upon loading and re-score accordingly. [Request image](inputs) Named using SHA-256. `trajectories.json.gz` Retain decoded contact points obtained from video pixels for browser overlay display. Run the following command to regenerate the aggregated results from the snapshot.
 
 ```bash
 .venv/bin/python -m m2m leaderboard --published > reports/leaderboard.json
 ```
 
-## 书写分榜与单题复盘
+## Writing leaderboard and individual question review
 
-下图记录 v0.2 的标准书写实验，保留了当时的导航和作业数量。v0.3 仍可打开[标准书写分榜](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=all&metric=pair)和[轨迹图实验](http://127.0.0.1:8765/#/runs/qwen3vl-trace-test)逐项复核。
+The figure below records the standard handwriting experiment v0.2, retaining the original navigation and number of assignments. v0.3 still allows access to [Standard Handwriting Ranking](http://127.0.0.1:8765/#/board?suite=c0a3f7ed5d81&track=all&metric=pair) and [Trajectory Map Experiment](http://127.0.0.1:8765/#/runs/qwen3vl-trace-test) for individual verification.
 
-![标准书写测试集的 Native 与 Agent 分榜](../docs/screens/board.png)
+![Evaluation interface](../docs/screens/board.png)
 
-![标准书写的执行过程、请求图像和字段检查](../docs/screens/runs.png)
+![Evaluation interface](../docs/screens/runs.png)

@@ -1,11 +1,11 @@
-# 首字全词表诊断
+# Diagnosing predictions from the first character
 
-2026 年 12 月 18 日。已查看等帧实验的开发集计数。两系统的正序视频均为 0/18 对完整命中，二选对应正确数分别为 13 和 10。测试集的原定调用正在执行，尚未查看本轮测试预测或计分。这是一项受开发结果启发的补充分析，不改原协议、模型调用和主要结果。
+December 18, 2026. The count of matched frames in the development set has been reviewed. Both systems achieved 0/18 complete matches, with 13 and 10 correct correspondences respectively in the two-choice selection. The original call for the test set is currently being executed, and the round's test predictions or scoring have not yet been reviewed. This is a supplementary analysis inspired by the development results, without altering the original protocol, model calls, or primary outcomes.
 
-想知道弱的视觉信息能否在不提示备选对的情况下改变第一步预测。所有项目仅使用自主识别（空前缀）的第一步分数。每个认词字都和全部 16 个字竞争，号码只看首位，让它与另外 9 个数字竞争。两边完整答案、另一段视频、真实位数和正确前缀均不参与解码。号码首位正确不能当作整条认对。
+Can weak visual cues alter the first prediction without prompting alternative pairs? All items use only the autonomous identification (prefix-only) score from the first step. Each character competes against all 16 characters, with the digit only considering its first digit, competing against the other 9 digits. Full answers, alternate video segments, true length, and correct prefixes are not involved in decoding. Correcting the first digit alone does not count as full recognition.
 
-对正序、打乱和工具图各做两次判分。一次用原始分数，一次逐候选减去同形状、同题面的全白输入分数，系数固定为一，无训练也无调参。统一要求第一名唯一，并列保留、判错。原协议中的贪心答案仍按原规则保留。另报真实首字相对其他首字的成对胜率，平局占半。名次与两模型的绝对 logit 尺度无关。
+Score twice for chronological, shuffled, and tool images. Once with original scores, once with per-candidate minus full-white input scores of same shape and same problem face, coefficient fixed at one, no training or tuning. Enforce unique first place; ties retained and counted as errors. Original greedy answers retained per original rules. Also report pairwise win rates of true first characters against others, with ties counting as half a win. Rankings are independent of absolute logit scales of the two models.
 
-按词与数字、三种表达、模型、分集分别报告原始首字、校正首字、新增和失去的命中、并列及平均成对胜率。评估 A/B 同时正确时，仅对首字不同的内容对计分，避免总选同一首字也能过关。该筛选只作用于统计分母。只读原始日志，不生成补全号码，不按测试结果择优报告。
+Report raw first character, corrected first character, gained and lost hits, ties, and average pairwise win rate by word, number, expression type, model, and split. Score only when A/B are correct but differ in first character; exclude cases where both select the same first character. This filter applies only to the denominator of the statistics. Analyze only raw logs; do not generate completion numbers; do not select best results based on test outcomes.
 
-思路与 [Zhao 等的无内容校正](https://proceedings.mlr.press/v139/zhao21c.html)和 [Leng 等的视觉对比解码](https://arxiv.org/abs/2311.16922)相关。本实验只对已记录的首步候选做同尺寸白输入相减，没有复现其整套方法。白输入可能偏离训练分布，差值不必代表动作信息。
+Ideas are related to [Zhao et al.'s content-free correction](https://proceedings.mlr.press/v139/zhao21c.html) and [Leng et al.'s visual contrast decoding](https://arxiv.org/abs/2311.16922). In this experiment, only the initial-step candidates already recorded were subjected to subtraction with uniform white inputs, without reproducing their full methodology. The white input may deviate from the training distribution, and the difference does not necessarily represent action information.

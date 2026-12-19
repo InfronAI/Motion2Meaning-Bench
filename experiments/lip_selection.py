@@ -1,5 +1,6 @@
 """Reproduce leave-one-speaker-out selection on the initial 64 clips only."""
 
+from m2m.grade import KEYS
 import json
 from functools import partial
 from itertools import combinations
@@ -43,7 +44,7 @@ def validate():
             def ridge(train, test, data=data, variant=variant):
                 model = motion.fit(
                     [data[i] for i in train],
-                    [{"词义": labels[i]} for i in train],
+                    [{KEYS["meaning"]: labels[i]} for i in train],
                     variant,
                     "selection",
                 )

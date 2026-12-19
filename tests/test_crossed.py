@@ -134,7 +134,7 @@ class AlignmentTest(unittest.TestCase):
     def test_grammar_uses_the_public_bank_including_out_of_split_choices(self):
         self.assertEqual(len(set(vocabulary("digits"))), 11110)
         self.assertEqual(len(set(vocabulary("words"))), 16)
-        self.assertEqual(json.loads(encode_answer("digits", "零零七"))["facts"]["号码"], "007")
+        self.assertEqual(json.loads(encode_answer("digits", "零零七"))["facts"]["number"], "007")
         for invalid in ("", "01", "一 二", "号码是一", "一二三四五"):
             self.assertEqual(encode_answer("digits", invalid), "")
         case = read_index(ROOT / "tasks-digits/dev")[0]
@@ -239,3 +239,25 @@ class ReaderTest(unittest.TestCase):
             (folder / "responses/copy.json").write_text(json.dumps(doc))
             with self.assertRaises(ValueError):
                 summarize_readers(folder)
+
+class EnglishTaskTests(unittest.TestCase):
+    def test_published_instructions_and_reference_answers(self):
+        from m2m.grade import score
+        from m2m.prompts import model_prompt
+        from m2m.scenes import response_guide
+
+        count = 0
+        for index in ROOT.glob("tasks*/*/index.jsonl"):
+            for row in read_index(index.parent):
+                directory = index.parent / row["name"]
+                instruction = (directory / "instruction.md").read_text()
+                self.assertNotRegex(instruction, r"[\u3400-\u9fff]")
+                guide, = (directory / "environment").glob("response-*.json")
+                self.assertIn(f"/app/{guide.name}", instruction)
+                expected = response_guide(guide.stem.removeprefix("response-"))
+                self.assertEqual(json.loads(guide.read_text()), json.loads(json.dumps(expected)))
+                self.assertNotIn("/app/response-", model_prompt(instruction))
+                answer = (directory / "solution/reference.json").read_bytes()
+                self.assertEqual(score(row, answer)["exact"], 1)
+                count += 1
+        self.assertEqual(count, 720)

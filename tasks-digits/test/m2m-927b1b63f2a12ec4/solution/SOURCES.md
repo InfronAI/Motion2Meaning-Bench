@@ -1,13 +1,13 @@
-# Motion2Meaning · 素材来源
+# Motion2Meaning · Sources
 
 [An Audio-Visual Whisper Database in Chinese](https://zenodo.org/records/17424107) · Jian Zhou · Anhui University · 2025 · v2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-mandarin-Mccy-2 · 取 normal 普通话录制，固定裁剪嘴部，移除音轨、封装信息和标注并转为 H.264。 数字词条按给定顺序拼接。
+mandarin-Mccy-2 · Selected normal Mandarin speech, cropped the mouth and removed audio, annotations and container metadata before H.264 encoding. Digit clips were concatenated in the specified order.
 
 [An Audio-Visual Whisper Database in Chinese](https://zenodo.org/records/17424107) · Jian Zhou · Anhui University · 2025 · v2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-mandarin-Mccy-8 · 取 normal 普通话录制，固定裁剪嘴部，移除音轨、封装信息和标注并转为 H.264。 数字词条按给定顺序拼接。
+mandarin-Mccy-8 · Selected normal Mandarin speech, cropped the mouth and removed audio, annotations and container metadata before H.264 encoding. Digit clips were concatenated in the specified order.
 
 [An Audio-Visual Whisper Database in Chinese](https://zenodo.org/records/17424107) · Jian Zhou · Anhui University · 2025 · v2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-mandarin-Mccy-4 · 取 normal 普通话录制，固定裁剪嘴部，移除音轨、封装信息和标注并转为 H.264。 数字词条按给定顺序拼接。
+mandarin-Mccy-4 · Selected normal Mandarin speech, cropped the mouth and removed audio, annotations and container metadata before H.264 encoding. Digit clips were concatenated in the specified order.

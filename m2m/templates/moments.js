@@ -1,6 +1,6 @@
 const flags = {
-  low_motion:'运动幅度低', dark_or_bright:'有过暗或过亮画面', matching_preview:'本批有相同的灰度预览',
-  abrupt_change:'画面突变', local_jump:'相邻画面变化明显快于附近时段', long_gap:'相邻帧间隔过长',
+  low_motion:'Low motion amplitude', dark_or_bright:'Over or underexposed frames', matching_preview:'Same grayscale preview',
+  abrupt_change:'Sudden frame change', local_jump:'Adjacent frame changes are more pronounced than in nearby periods', long_gap:'Long frame interval',
 };
 function showMoments(holder, movie, list) {
   holder.replaceChildren();
@@ -8,10 +8,10 @@ function showMoments(holder, movie, list) {
   movie.onloadedmetadata = null;
   if (!list.length) return;
   const pick = document.createElement('select');
-  pick.setAttribute('aria-label','画面变化时间');
+  pick.setAttribute('aria-label','Time between frames');
   for (const m of list) {
     const names = m.flags.map((f) => flags[f]).join('、');
-    pick.add(new Option((m.at_us / 1e6).toFixed(3)+' 秒 · 第 '+m.frame+' 帧 · '+names));
+    pick.add(new Option((m.at_us / 1e6).toFixed(3)+' Sec · item '+m.frame+' frames · '+names));
   }
   holder.append(pick);
   const row = document.createElement('div');
@@ -23,7 +23,7 @@ function showMoments(holder, movie, list) {
     movie.currentTime = current()[key] / 1e6;
   };
   pick.onchange = () => seek('after_us');
-  for (const [label,key] of [['前一帧','before_us'],['变化帧','after_us'],['从前 0.5 秒播放','play']]) {
+  for (const [label,key] of [['Previous frame','before_us'],['Changed frame','after_us'],['Previously 0.5s playback','play']]) {
     const b = document.createElement('button');
     b.textContent = label;
     b.onclick = () => {

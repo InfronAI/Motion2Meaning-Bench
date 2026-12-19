@@ -1,22 +1,22 @@
-# 同词同人，改变呈现条件
+# Same word same speaker, altered presentation conditions
 
-2026-12-18。已知首轮和人员复验的成绩，在计算下列新条件的预测前写下本方案。沿用[人员复验](replication-protocol.md)中词表完整的 5 位普通话说话人、5 位国家通用手语者、两种笔杆变换、16 个词、8 组 A/B。分析用于检验已知词的识别稳定性。人员、拍摄者和字均非新的独立重复，本地方案未经外部预注册。
+2026-12-18. Given the results from the first round and personnel revalidation, prior to computing predictions under the following new conditions, outline this plan. Retain [personnel revalidation](replication-protocol.md) 5 spoken Chinese speakers, 5 national hand gesture speakers, 2 pen changes, 16 characters, 8 A/B pairs. Analysis for known-word recognition stability. No new independent repetitions of participants, camera, or characters. Internal protocol, not externally pre-registered.
 
-## 问题与预期
+## Questions and expectations
 
-在每个词、每个来源一一配对后，原先正确的判断有多少跨条件保留？首要指标是每路在两种条件下都命中的单题数和分母，其次看同一来源 A/B 在两条件下均正确、三路联合及完整 A/B 联合。预计侧面手语对只在正面训练的分类器有影响，改变笔杆节奏会影响按帧对齐的内积。耳语方向未定。允许出现所有假设都不支持的结果。
+How many originally correct judgments carry across conditions? Primary metric: number of individual items correct under both conditions and denominator; secondary: same-source A/B correct under both conditions, three-way joint, and full A/B joint. Expected: lateral sign language affects only classifiers trained on front-facing data; pen rhythm changes affect frame-level alignment via inner product. Whisper direction unknown. Allow results where no hypothesis is supported.
 
-## 材料
+## Materials
 
-- 口型取 Flrm、Fpxj、Mlt、Mpc、Mwq 的同编号 whisper 录制，与 normal 比较。每人复用原 480 × 320 窗口，不根据帧或成绩移框，去掉音轨。重新核查每条 TextGrid 的带调拼音。耳语与普通发音是两次录制，位置、照明、时长和运动均可能改变。
-- 手语按同一编号和词条取 06 至 10 的 left 机位，对照 front，逐张按原序编码。使用 2.5 fps 的回放约定。不同机位可能有不同帧数和采样时刻，不假设逐帧同步，不将下降单独归因于视角。
-- 笔杆保持 P5、P6 的仿射参数、笔画、接触状态顺序及总帧数 180。保留每一个原始采样点。将等间距重复采样改成仅在 P5 的前 1/3、P6 的后 1/3 重复采样，剩余时段按原速度前进。所需重复次数根据字的原始帧数确定。两种变速和几何参数对应固定，不能分离估计两种速度曲线的平均效应。
-- 预计新增 80、80、32 段。先检查源摘要、标注、帧数和范围，再拟合或评分。若标签与参考不一致，列明缺失原因，仅在完整来源上作平衡比较，不覆盖原复验结果。
+- Lip reading of Flrm, Fpxj, Mlt, Mpc, Mwq with whisper recordings of same ID, compared to normal. Each signer reuses original 480 × 320 window, no frame or score-based repositioning, audio tracks removed. Reverify each TextGrid's tonal pinyin. Whisper and normal speech are separate recordings with potential changes in position, lighting, duration, and motion.
+- Sign language: for the same ID and term, use left camera frames 06–10, align with front, and encode in original order. Use 2.5 fps playback convention. Different camera views may have different frame counts and sampling times; do not assume frame-by-frame synchronization, and do not attribute frame drops to viewpoint.
+- Pen shaft maintains affine parameters, stroke, contact sequence, and total frames 180. Retains each original sample point. Re-sampling at regular intervals is modified to repeat only in the first 1/3 of P5 and the last 1/3 of P6; all other periods advance at original speed. Number of repetitions is determined by the original frame count of the character. Both velocity and geometric parameters remain fixed; the average effect of the two velocity curves cannot be separated.
+- Expected addition of 80, 80, 32 segments. First verify source summary, annotations, frame count, and range, then fit or score. If labels differ from reference, list reasons for discrepancy; perform balanced comparison only on complete sources, without overriding original revalidation results.
 
-## 冻结模型和计数
+## Frozen model and counting
 
-用同一批首轮 208 段拟合分路处理和扩大训练的时间金字塔，逐项核对模型摘要。前者为主，后者为同训练量对照。保留原有算法的其余分数。每次只给模型一段视频及表达类别，不给参考、人员、条件或另一版本。无需重跑旧条件，其原始分数按视频摘要和同一模型绑定。主要报告固定 16 词中单一最高分的结果，并列不给分。
+Use the same initial batch of 208 segments for both the pilot route processing and expanded training time pyramid, and verify the model summary item by item. The former serves as the primary reference, while the latter acts as a control under identical training volume. Retain all other scores from the original algorithm. Each time, provide the model with only one video clip and its expression category, without offering references, personnel, conditions, or a different version. No need to rerun previous conditions; original scores are retained based on the video summary and the model's binding. Primarily report the highest score among the fixed 16-word vocabulary, and list any cases where no score is assigned.
 
-1. 各路记录都对、仅原条件对、仅改变后对、都错。另列两次输出同一非空答案的次数，避免把稳定答错误认为正确。按人或渲染列出变化。成对成功要求同一来源对 A、B 均正确，跨条件成对还需两版本都满足。
-2. 每组由一位说话人、一种笔杆变换和一位手语者组成。分别计算三个原条件，同时改变三路，逐次只改变一路，共五种配置。计算同一组在所有原条件及新条件下均正确的词数和 A/B 对数。单词需 3 × 2 个判断均正确，一对需 2 × 3 × 2 个判断均正确。每词 50 组，联合计数总共 800 个词次和 400 个对次，各项共享视频，不能当成独立试验。
-3. 各指标以原始计数为主，按词和来源报告。不据结果调整模型或筛样，不为多重探索提供显著性结论。另给配对二选一作为描述性诊断，仅在计分时使用候选。研究结果不进入 Harbor 成绩。
+1. All records are correct, only the original condition is correct, only the post-change condition is correct, and both are incorrect. Additionally, list the number of times two outputs produce the same non-empty answer to avoid treating stable incorrect answers as correct. Document variations by person or rendering. Success for paired clips requires both A and B to be correct from the same source; for cross-condition pairing, both versions must satisfy the condition.
+2. Each group consists of one speaker, one pen variation, and one signer. Three baseline conditions are evaluated, with one factor changed at a time, resulting in five configurations. For each group, count the number of words and A/B pairs correct under all baseline and modified conditions. A word is correct if 3 × 2 judgments are correct; a pair is correct if 2 × 3 × 2 judgments are correct. Each word has 50 trials, totaling 800 word instances and 400 pair instances. All trials share the same video and are not treated as independent experiments.
+3. All metrics reported as raw counts by word and source. Model adjustments or sample filtering not applied; no multiple comparison corrections provided. Pairwise binary selection provided for descriptive diagnosis, used only during scoring. Results not included in Harbor scores.

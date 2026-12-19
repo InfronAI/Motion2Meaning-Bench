@@ -57,18 +57,18 @@ const text = (v) =>
   );
 const icon = (id) => `<svg class="icon" aria-hidden="true"><use href="/icons.svg#${id}"/></svg>`;
 const pct = (n) => (n == null ? '—' : (100 * n).toFixed(1).replace(/\.0$/, '') + '%');
-const qty = (n) => (n == null ? '—' : n.toLocaleString('zh-CN'));
+const qty = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
 const time = (n) =>
   n == null
     ? '—'
     : n < 0.01
-      ? '< 0.01 秒'
+      ? '< 0.01 s'
       : n < 60
-        ? n.toFixed(2) + ' 秒'
-        : Math.floor(n / 60) + ' 分 ' + Math.floor(n % 60) + ' 秒';
+        ? n.toFixed(2) + ' s'
+        : Math.floor(n / 60) + ' min ' + Math.floor(n % 60) + ' s';
 const date = (v) =>
   v
-    ? new Date(v).toLocaleString('zh-CN', {
+    ? new Date(v).toLocaleString('en-US', {
         month: '2-digit',
         day: '2-digit',
         hour: '2-digit',
@@ -76,104 +76,104 @@ const date = (v) =>
         hour12: false,
       })
     : '—';
-const money = (n) => (n == null ? '未报告' : '$' + n.toFixed(4));
+const money = (n) => (n == null ? 'Not reported' : '$' + n.toFixed(4));
 const uniq = (xs) => [...new Set(xs)];
 const display = (v, fallback = '—') => (v == null ? fallback : text(v));
 const dims = {
-  quantity: ['数量', 'hash'],
-  time: ['时间', 'clock-3'],
-  direction: ['方向', 'compass'],
-  negation: ['否定', 'ban'],
-  correction: ['更正', 'square-pen'],
-  location: ['地点', 'map-pin'],
-  animal: ['动物', 'layers'],
-  quality: ['特征', 'layers'],
-  sensation: ['感觉', 'activity'],
-  material: ['材料', 'layers'],
-  digit: ['单个数字', 'hash'],
-  substitution: ['数字替换', 'arrow-right-left'],
-  order: ['顺序', 'git-compare-arrows'],
-  verb: ['动词', 'activity'],
-  final_m: ['m 声母 · 韵母变化', 'audio-lines'],
-  final_l: ['l 声母 · 韵母变化', 'audio-lines'],
-  final_n: ['n 声母 · 韵母变化', 'audio-lines'],
-  final_r: ['r 声母 · 韵母变化', 'audio-lines'],
-  activity: ['活动', 'hand'],
-  concept: ['概念', 'layers'],
-  temporal: ['时间词', 'clock-3'],
-  numeral: ['数词', 'hash'],
-  orientation: ['方位词', 'compass'],
-  object: ['物件', 'layers'],
-  place: ['场所', 'map-pin'],
-  person: ['人物', 'hand'],
-  swipe: ['手掌滑动', 'arrow-right-left'],
-  fingers: ['双指滑动', 'hand'],
-  vertical: ['平掌升降', 'arrow-up-down'],
-  depth: ['推拉', 'scan-line'],
-  coordinate: ['口令数字', 'hash'],
+  quantity: ['Quantity', 'hash'],
+  time: ['Time', 'clock-3'],
+  direction: ['Direction', 'compass'],
+  negation: ['Negation', 'ban'],
+  correction: ['Correction', 'square-pen'],
+  location: ['Place', 'map-pin'],
+  animal: ['Animals', 'layers'],
+  quality: ['Features', 'layers'],
+  sensation: ['Feeling', 'activity'],
+  material: ['Materials', 'layers'],
+  digit: ['A single digit', 'hash'],
+  substitution: ['Digit replacement', 'arrow-right-left'],
+  order: ['Sequence', 'git-compare-arrows'],
+  verb: ['Verb', 'activity'],
+  final_m: ['m Plosive · vowel change', 'audio-lines'],
+  final_l: ['l Plosive · vowel change', 'audio-lines'],
+  final_n: ['n Plosive · vowel change', 'audio-lines'],
+  final_r: ['r Plosive · vowel change', 'audio-lines'],
+  activity: ['Event', 'hand'],
+  concept: ['Concept', 'layers'],
+  temporal: ['Temporal word', 'clock-3'],
+  numeral: ['Cardinal numbers', 'hash'],
+  orientation: ['Directional words', 'compass'],
+  object: ['Item', 'layers'],
+  place: ['Scene', 'map-pin'],
+  person: ['Character', 'hand'],
+  swipe: ['Palm swipe', 'arrow-right-left'],
+  fingers: ['Two-finger swipe', 'hand'],
+  vertical: ['Palm lift or drop', 'arrow-up-down'],
+  depth: ['Push or pull', 'scan-line'],
+  coordinate: ['Command digits', 'hash'],
 };
 
-const families = { tasks: '标准书写', 'tasks-controlled': '等时书写' };
+const families = { tasks: 'Standard writing', 'tasks-controlled': 'Matched writing' };
 const methodLabels = {
-  'm2m-native': '原片直读',
-  'm2m-board': '时序拼图 / 笔迹',
-  'm2m-board-left-control': '拼图对照 · 示例改为左',
-  'm2m-trace': '轨迹图 · 通用提示',
-  'm2m-trace-examples': '轨迹图 · 8 条示例',
-  'm2m-react': '多轮沙箱视觉 Agent',
+  'm2m-native': 'Direct video',
+  'm2m-board': 'Temporal Puzzle / Inkless Writing',
+  'm2m-board-left-control': 'Jigsaw reference · example changed to left',
+  'm2m-trace': 'Trajectory plot · General hint',
+  'm2m-trace-examples': 'Trajectory plot · 8 examples',
+  'm2m-react': 'Multi-turn sandbox vision Agent',
 };
 const method = (r) =>
   r.agent === 'm2m-ridge'
     ? r.model?.endsWith('-temporal')
-      ? '岭回归 · 时序分段'
-      : '岭回归 · 整段汇总'
+      ? 'Lasso Regression · Temporal Segment'
+      : 'Lasso Regression · Summary'
     : r.agent === 'm2m-board' && asSuite(r)?.coverage !== 'all'
-      ? '16 帧时序拼图'
+      ? '16 Frame timing puzzle'
       : methodLabels[r.agent] || r.agent;
-const tracks = { native: 'Native', agent: 'Agent', supervised: '开发集监督', control: '对照' };
+const tracks = { native: 'Native', agent: 'Agent', supervised: 'Development-set supervision', control: 'Reference answer' };
 
-const states = { running: '进行中', finished: '已完成', failed: '有异常' };
+const states = { running: 'In progress', finished: 'Completed', failed: 'Anomaly' };
 const phases = {
-  environment_setup: '环境准备',
-  agent_setup: 'Agent 初始化',
-  agent_execution: '模型执行',
-  verifier: '独立验证',
+  environment_setup: 'Environment Setup',
+  agent_setup: 'Agent Initialize',
+  agent_execution: 'Model executes',
+  verifier: 'Independent validation',
 };
 const outcomes = {
-  pass: '全对',
-  miss: '事实错误',
-  invalid: '格式无效',
-  error: '执行异常',
-  verifying: '验证中',
-  finalizing: '收尾中',
-  running: '执行中',
-  pending: '排队中',
-  missing: '未完成',
+  pass: 'All correct',
+  miss: 'Fact error',
+  invalid: 'Invalid format',
+  error: 'Exception occurred',
+  verifying: 'Verifying',
+  finalizing: 'Closing phase',
+  running: 'Running',
+  pending: 'In queue',
+  missing: 'Incomplete',
 };
 const failures = {
-  unavailable: '未保留提交',
-  too_large: '超过 16 KiB',
-  empty: '没有提交答案',
-  fenced: '提交含 Markdown 围栏',
-  json: '无法解析 JSON',
-  duplicate: 'JSON 含重复键',
-  shape: '顶层字段不符合要求',
-  text: '缺少有效转录',
-  facts: 'facts 不是一个对象',
-  slot: '字段类型或取值无效',
-  unknown_keys: '字段名未在题面定义',
+  unavailable: 'Submission not retained',
+  too_large: 'Over 16 KiB',
+  empty: 'No answer submitted',
+  fenced: 'Submitted with Markdown Fence',
+  json: 'Cannot parse JSON',
+  duplicate: 'JSON With repeated keys',
+  shape: 'Top-level field does not meet requirements',
+  text: 'Missing effective transcription',
+  facts: 'facts Not the same object',
+  slot: 'Invalid field type or value',
+  unknown_keys: 'Field name not defined in question prompt',
 };
 const reasons = {
-  control: '对照实验',
-  running: '尚在运行',
-  failed: '试验异常',
-  partial: '未覆盖整个分集',
-  unknown_model: '模型未标识',
-  retry: '含重试',
-  verifier: '验证环境不独立',
-  artifact: '缺少答案文件',
-  native_protocol: '视频调用记录不符',
-  supervised_protocol: '训练来源、权重或输入记录不符',
+  control: 'Control experiment',
+  running: 'Still running',
+  failed: 'Abnormality detected',
+  partial: 'Not covering the full split',
+  unknown_model: 'Model not identified',
+  retry: 'With retry',
+  verifier: 'Independent evaluation environment not ensured',
+  artifact: 'Missing answer file',
+  native_protocol: 'Video call record mismatch',
+  supervised_protocol: 'Mismatched training source, weights, or inputs',
 };
 const main = $('#content');
 const prefs = { overlay: true, speed: 1, preview: true };
@@ -214,12 +214,12 @@ const fmtFamily = (f) => {
   if (suite?.title) return suite.title;
   return suite?.source === 'synthetic' && Object.hasOwn(families, f) ? families[f] : f;
 };
-const splitName = (split) => (split === 'dev' ? '开发集' : '测试集');
+const splitName = (split) => (split === 'dev' ? 'Development' : 'Test');
 const label = (task) => task.pair.toUpperCase() + '-' + task.side;
 const identifier = (task) =>
   `${label(task)}${task.view ? ' · ' + viewLabel(task.view) : task.take > 1 ? ' · ' + task.take : ''}`;
 const jobName = (r) => r.model?.split('/').at(-1) || { oracle: 'Oracle', nop: 'Nop' }[r.agent] || r.agent;
-const sourceLabel = (r) => (r.origin === 'snapshot' ? '存档' : '本地');
+const sourceLabel = (r) => (r.origin === 'snapshot' ? 'Archive' : 'Local');
 const trackTag = (r) => `<span class="tag ${r.track}">${tracks[r.track]}</span>`;
 const stateTag = (r) => `<span class="state ${r.state}"><i></i>${states[r.state]}</span>`;
 const tag = (k) => `<span class="tag outcome ${k}">${outcomes[k]}</span>`;
@@ -266,15 +266,15 @@ function dialog(title, body) {
   detachMonitor();
   $('#dialog').classList.remove('wide');
   $('#modal').innerHTML =
-    `<header><h2 id="dialog-title">${title}</h2>${iconBtn('close', 'x', '关闭')}</header><div class="dialog-body">${body}</div>`;
+    `<header><h2 id="dialog-title">${title}</h2>${iconBtn('close', 'x', 'Close')}</header><div class="dialog-body">${body}</div>`;
   if (!$('#dialog').open) $('#dialog').showModal();
 }
 async function copy(value) {
   try {
     await navigator.clipboard.writeText(value);
-    toast('已复制到剪贴板');
+    toast('Copied to clipboard');
   } catch {
-    dialog('复制内容', snippet(value));
+    dialog('Copy content', snippet(value));
   }
 }
 function download(name, body, type) {
@@ -312,7 +312,7 @@ function whichPage() {
 }
 function familySelect() {
   const choices = Object.fromEntries(familiesIn(data).map(([s]) => [s.family, fmtFamily(s.family)]));
-  return Object.keys(choices).length > 1 ? select('family', '评测场景', choices, family, 'family') : '';
+  return Object.keys(choices).length > 1 ? select('family', 'Scenes', choices, family, 'family') : '';
 }
 function splitSelect(action, value) {
   const options = {};
@@ -363,19 +363,19 @@ function taskRail() {
   const s = cohort(family, selectedSplit),
     rows = group(s);
   const available = uniq(rows.map((r) => r.mode));
-  return `<aside id="rail" class="rail" aria-label="任务目录">
+  return `<aside id="rail" class="rail" aria-label="Tasks">
     <div class="rail-head">
-      <div class="section-title"><h2>任务目录 <span class="counter">${s.n}</span></h2>
-      ${iconBtn('collapse', 'panel-left-close', '收起目录')}</div>
+      <div class="section-title"><h2>Tasks <span class="counter">${s.n}</span></h2>
+      ${iconBtn('collapse', 'panel-left-close', 'Collapse directory')}</div>
       ${familySelect()}
       ${splitSelect('split', selectedSplit)}
-      ${search('search-tasks', '搜索消息或任务 ID', query)}
+      ${search('search-tasks', 'Search messages or tasks ID', query)}
       <div class="rail-filters">
         ${select(
           'dimension',
-          '变化类型',
+          'Type of change',
           {
-            '': '全部变化类型',
+            '': 'All change types',
             ...Object.fromEntries(
               Object.entries(dims)
                 .filter(([k]) => rows.some((t) => t.dimension === k))
@@ -384,17 +384,17 @@ function taskRail() {
           },
           dimFilter,
         )}
-        ${available.length > 1 ? select('mode', '模态', { '': '全部模态', ...Object.fromEntries(available.map((k) => [k, modes[k]])) }, modeFilter) : '<span id="pair-count" class="tiny"></span>'}
+        ${available.length > 1 ? select('mode', 'Modality', { '': 'All modalities', ...Object.fromEntries(available.map((k) => [k, modes[k]])) }, modeFilter) : '<span id="pair-count" class="tiny"></span>'}
       </div>
     </div>
     <div class="rail-scroll" id="pair-list"></div>
     <div class="rail-foot">${icon('layers')}<span>${text(fmtFamily(family))} · ${datasetSource(s)}</span>
-      ${iconBtn('dataset', 'info', '查看数据集与评分说明')}</div>
+      ${iconBtn('dataset', 'info', 'View dataset and scoring instructions')}</div>
   </aside>`;
 }
 function fillPairs(scroll = false) {
   const pairs = taskPairs();
-  if ($('#pair-count')) $('#pair-count').textContent = `${pairs.length} 对 · ${pairs.length * 2} 题`;
+  if ($('#pair-count')) $('#pair-count').textContent = `${pairs.length} pairs · ${pairs.length * 2} tasks`;
   let items = '';
   for (const [dim, [title, glyph]] of Object.entries(dims)) {
     const subset = pairs.filter((p) => p.A.dimension === dim);
@@ -415,7 +415,7 @@ function fillPairs(scroll = false) {
   }
   $('#pair-list').innerHTML =
     items ||
-    `${empty('没有匹配的任务', '试试其他编号或消息', 'search')}${getAction('reset-filter', 'rotate-ccw', '清除筛选')}`;
+    `${empty('No matching task', 'Try other ids or messages', 'search')}${getAction('reset-filter', 'rotate-ccw', 'Clear filters')}`;
   if (scroll) scrollList($('#pair-list'), $('.pair-row[aria-current]'));
   const pos = pairs.findIndex((p) => [p.A.name, p.B.name].includes(openTask?.name));
   if ($('#pair-pos')) {
@@ -440,11 +440,11 @@ $('#dialog').addEventListener('close', () => {
 function watchVideos(key = 'pair') {
   const options = relatedVideos(openTask, data.tasks);
   const names = {
-    pair: 'A/B 差异对',
-    versions: '同题不同版本',
-    modes: '三路同步',
-    takes: openTask.view ? '双视角' : '不同录制',
-    signers: '不同手语者',
+    pair: 'Compare A/B',
+    versions: 'Same task, different versions',
+    modes: 'Sync three clips',
+    takes: openTask.view ? 'Two views' : 'Different recordings',
+    signers: 'Different signers',
   };
   const clips = options[key];
   if (!clips?.length) return;
@@ -460,7 +460,7 @@ function watchVideos(key = 'pair') {
               ? viewLabel(t.view)
               : recordingLabel(t)
             : key === 'signers'
-              ? '手语者 ' + t.signer
+              ? 'Signer ' + t.signer
               : t.side;
     const msg = hiddenRef
       ? text(label(t))
@@ -474,7 +474,7 @@ function watchVideos(key = 'pair') {
       ? segments('watch-group', Object.fromEntries(Object.keys(options).map((k) => [k, names[k]])), key)
       : '';
   dialog(
-    '同步对照 · ' + text(openTask.pair.toUpperCase()),
+    'Synchronized comparison · ' + text(openTask.pair.toUpperCase()),
     switcher + monitorMarkup(clips, { caption, icon }),
   );
   $('#dialog').classList.add('monitor-dialog');
@@ -494,32 +494,32 @@ function watchVideos(key = 'pair') {
 function renderContrast(t, pair) {
   const gap = durationGap(pair.A, pair.B);
   const mixed = pair.A.fps !== pair.B.fps;
-  const frameCount = (clip) => clip.frames + ' 帧' + (mixed ? ' · ' + clip.fps + ' fps' : '');
+  const frameCount = (clip) => clip.frames + ' frames' + (mixed ? ' · ' + clip.fps + ' fps' : '');
   return `<section class="panel contrast">
-    <div class="section-title"><h2>${icon('git-compare-arrows')}${text(asSuite(t).contrast || '最小差异对')}</h2>${getAction('watch', 'play', '同步对照', 'link')}</div>
+    <div class="section-title"><h2>${icon('git-compare-arrows')}${text(asSuite(t).contrast || 'Minimum difference pair')}</h2>${getAction('watch', 'play', 'Synchronized comparison', 'link')}</div>
     <div class="alternatives">${['A', 'B']
       .map((side) => {
         const item = pair[side],
           other = pair[side === 'A' ? 'B' : 'A'];
         return `<a href="${taskLink(item)}" class="alternative" ${item.name === t.name ? 'aria-current="true"' : ''}>
         <span class="letter mono">${side}</span>
-        <span>${hiddenRef ? '点击查看样本 ' + side : compare(item.text, other.text)}</span>
+        <span>${hiddenRef ? 'Click to view sample ' + side : compare(item.text, other.text)}</span>
         ${icon(item.name === t.name ? 'circle-check' : 'chevron-right')}
       </a>`;
       })
       .join('')}</div>
-    <div class="pair-time">${gap != null ? `${icon('film')} <span>A ${frameCount(pair.A)}</span><span>B ${frameCount(pair.B)}</span><span>${gap < 1e-6 ? '等时长' : '相差 ' + gap.toFixed(2) + ' 秒'}</span>` : ''}</div>
+    <div class="pair-time">${gap != null ? `${icon('film')} <span>A ${frameCount(pair.A)}</span><span>B ${frameCount(pair.B)}</span><span>${gap < 1e-6 ? 'Same-length' : 'Difference ' + gap.toFixed(2) + ' s'}</span>` : ''}</div>
     <div class="line"></div>
-    <div class="section-title facts-title"><h2>参考事实</h2>${hiddenRef ? '' : getAction('reference', 'braces', 'JSON', 'link mono')}</div>
-    ${hiddenRef ? empty('参考答案已隐藏', '点击上方眼睛图标显示。', 'eye-off') : factList(t)}
+    <div class="section-title facts-title"><h2>Reference fact</h2>${hiddenRef ? '' : getAction('reference', 'braces', 'JSON', 'link mono')}</div>
+    ${hiddenRef ? empty('Reference answer hidden', 'Click eye icon to show.', 'eye-off') : factList(t)}
   </section>`;
 }
 function taskHistory(t) {
   const runs = data.runs
     .filter((r) => r.suite === t.suite && (t.name in r.outcomes || t.name in r.active))
     .sort((a, b) => Number(a.track === 'control') - Number(b.track === 'control'));
-  if (!runs.length) return empty('该题还没有运行记录', '可在「Harbor 配置」中复制试跑命令。', 'activity');
-  return `<div class="table-scroll"><table class="history"><thead><tr><th>实验 / 模型</th><th>赛道</th><th>本题结果</th><th>分集成对全对率</th><th>开始时间</th><th></th></tr></thead>
+  if (!runs.length) return empty('No run records yet', 'Copy the trial command from the Harbor configuration panel.', 'activity');
+  return `<div class="table-scroll"><table class="history"><thead><tr><th>Experiment / model</th><th>Track</th><th>This problem’s result</th><th>Pair accuracy</th><th>Start time</th><th></th></tr></thead>
     <tbody>${runs
       .map(
         (
@@ -527,7 +527,7 @@ function taskHistory(t) {
         ) => `<tr><td><a class="row-link" href="${jobLink(r, t)}"><strong>${text(jobName(r))}</strong><small class="mono">${text(r.id)}</small></a></td>
     <td>${trackTag(r)}</td><td>${tag(r.outcomes[t.name] || r.active[t.name])}</td>
     <td class="num">${r.report?.complete ? pct(r.report.overall.pair.accuracy) : '—'}</td><td class="muted">${date(r.started_at)}</td>
-    <td><a class="link" href="${jobLink(r, t)}">复盘${icon('arrow-up-right')}</a></td></tr>`,
+    <td><a class="link" href="${jobLink(r, t)}">Review ${icon('arrow-up-right')}</a></td></tr>`,
       )
       .join('')}</tbody></table></div>`;
 }
@@ -546,10 +546,10 @@ function companions(t) {
   const set = available.modes ? 'modes' : available.takes ? 'takes' : '';
   if (!set) return '';
   return `<div class="companions">
-    <span>${set === 'modes' ? '同一消息' : t.view ? '手语者 ' + text(t.signer) : '同一内容'}</span>
+    <span>${set === 'modes' ? 'Same message' : t.view ? 'Signer ' + text(t.signer) : 'Same content'}</span>
     ${available[set].map((row) => `<a href="${taskLink(row)}" ${row.name === t.name ? 'aria-current="true"' : ''}>${set === 'modes' ? icon(glyph[row.mode]) + text(modeLabel(row)) : text(row.view ? viewLabel(row.view) : recordingLabel(row))}</a>`).join('')}
-    <button class="link" data-action="watch-group" data-value="${set}">${icon('play')}${set === 'modes' ? '三路同步' : t.view ? '双视角' : '对比录制'}</button>
-    ${available.signers ? `<button class="link" data-action="watch-group" data-value="signers">不同手语者</button>` : ''}</div>`;
+    <button class="link" data-action="watch-group" data-value="${set}">${icon('play')}${set === 'modes' ? 'Sync three clips' : t.view ? 'Two views' : 'Side-by-side recording'}</button>
+    ${available.signers ? `<button class="link" data-action="watch-group" data-value="signers">Different signers</button>` : ''}</div>`;
 }
 const hasRounds = (s) => !hasViews(s) && group(s).some((t) => t.take > 1);
 async function taskTabs(t) {
@@ -560,10 +560,10 @@ async function taskTabs(t) {
   $('#task-tabs').innerHTML = segments(
     'task-tab',
     {
-      history: `同题实验 <span>${count}</span>`,
-      prompt: '任务说明',
-      ...(t.source === 'public' ? { references: '来源与评分' } : {}),
-      config: 'Harbor 配置',
+      history: `Same-task experiment <span>${count}</span>`,
+      prompt: 'Task description',
+      ...(t.source === 'public' ? { references: 'Source and scoring' } : {}),
+      config: 'Harbor Configuration',
     },
     tab,
     'underline',
@@ -581,16 +581,16 @@ async function taskTabs(t) {
     if (tab === 'references') {
       body.innerHTML = creditsPanel(t, asSuite(t), d, hiddenRef, { icon, text });
     } else if (tab === 'prompt') {
-      body.innerHTML = `<div class="padded"><div class="section-title"><h3>${icon('file-text')}instruction.md</h3>${getAction('copy-instruction', 'copy', '复制题面', 'link')}</div>${snippet(d.instruction)}</div>`;
+      body.innerHTML = `<div class="padded"><div class="section-title"><h3>${icon('file-text')}instruction.md</h3>${getAction('copy-instruction', 'copy', 'Copy problem statement', 'link')}</div>${snippet(d.instruction)}</div>`;
     } else {
       const cmd = executable(t);
       body.innerHTML = `<div class="padded">
-        ${keyValues({ 任务标识: 'motion2meaning/' + t.name, 'Harbor Schema': d.schema, 资源: d.resources.cpus + ' CPU · ' + d.resources.memory_mb + ' MB RAM · ' + d.resources.storage_mb + ' MB 磁盘', 网络: d.resources.network_mode, 独立验证: d.verifier_mode, 时间限制: `Agent ${d.agent_timeout} 秒 · 验证 ${d.verifier_timeout} 秒`, 输入文件: '/app/input.mp4 · ' + (d.bytes / 1024).toFixed(1) + ' KiB', 输出文件: '/app/output/answer.json', ...(d.media ? { 视频规格: `${d.media.width} × ${d.media.height} · ${d.media.fps} fps · ${d.media.frames} 帧` } : {}), '视频 SHA-256': t.sha256, 'Harbor 任务摘要': d.digest })}
-        ${d.audit ? `<h3>${icon('scan-line')}像素审计</h3>${keyValues({ 总帧数: d.audit.frames, 落笔帧数: d.audit.contacts, 识别笔画: d.audit.detected_strokes + ' / ' + d.audit.strokes, 状态错误: d.audit.contact_errors + ' 帧', 平均定位偏差: d.audit.mean_error_px + ' px' })}` : ''}
-        ${cmd ? `<div class="section-title"><h3>${icon('terminal')}用 Oracle 试跑单题</h3>${getAction('copy-run', 'copy', '复制命令', 'link')}</div>${snippet(cmd)}` : ''}</div>`;
+        ${keyValues({ 'Task id': 'motion2meaning/' + t.name, 'Harbor Schema': d.schema, 'Resources': d.resources.cpus + ' CPU · ' + d.resources.memory_mb + ' MB RAM · ' + d.resources.storage_mb + ' MB Disk', 'Network': d.resources.network_mode, 'Independent validation': d.verifier_mode, 'Time limit': `Agent ${d.agent_timeout} Sec · verify ${d.verifier_timeout} s`, 'Input file': '/app/input.mp4 · ' + (d.bytes / 1024).toFixed(1) + ' KiB', 'Output file': '/app/output/answer.json', ...(d.media ? { 'Video specifications': `${d.media.width} × ${d.media.height} · ${d.media.fps} fps · ${d.media.frames} frames` } : {}), 'Video SHA-256': t.sha256, 'Harbor Task summary': d.digest })}
+        ${d.audit ? `<h3>${icon('scan-line')} Pixel audit</h3>${keyValues({ 'Total frames': d.audit.frames, 'Pen shaft frame count': d.audit.contacts, 'Recognize strokes': d.audit.detected_strokes + ' / ' + d.audit.strokes, 'State error': d.audit.contact_errors + ' frames', 'Average localization deviation': d.audit.mean_error_px + ' px' })}` : ''}
+        ${cmd ? `<div class="section-title"><h3>${icon('terminal')} use Oracle Run a single question</h3>${getAction('copy-run', 'copy', 'Copy command', 'link')}</div>${snippet(cmd)}` : ''}</div>`;
     }
   } catch {
-    if (body.isConnected) body.innerHTML = empty('无法获取题面', '请刷新后重试。', 'circle-alert');
+    if (body.isConnected) body.innerHTML = empty('Unable to retrieve problem statement', 'Please refresh and retry.', 'circle-alert');
   }
 }
 function renderTasks(id) {
@@ -603,7 +603,7 @@ function renderTasks(id) {
   }
   let t = byId.get(id || lastTask);
   if (!t) {
-    if (id) toast('未找到该任务，已切换至当前分集');
+    if (id) toast('Task not found, switched to current split');
     const suite = cohort(family, selectedSplit) || data.suites[0];
     t = group(suite).sort(sortTask)[0];
   }
@@ -619,19 +619,19 @@ function renderTasks(id) {
   openTask = t;
   canonicalRoute(taskLink(t));
   const pair = pairsIn(asSuite(t)).find((p) => p[t.side].name === t.name);
-  document.title = `${label(t)} · 任务浏览 · Motion2Meaning`;
+  document.title = `${label(t)} · Tasks · Motion2Meaning`;
   main.innerHTML = `<div class="workspace ${compact ? 'compact' : ''}">
     ${taskRail()}
     <section class="work-area">
-      <div class="crumbs"><div>${getAction('directory', 'panel-left', '目录', 'link mobile-dir')}
+      <div class="crumbs"><div>${getAction('directory', 'panel-left', 'Table of Contents', 'link mobile-dir')}
         <span>${splitName(t.split)}</span>${icon('chevron-right')}<span>${dims[t.dimension][0]}</span>${icon('chevron-right')}<b class="mono">${text(identifier(t))}</b></div>
-        <div class="pager">${iconBtn('previous', 'chevron-left', '上一对')}<span id="pair-pos" class="mono"></span>${iconBtn('next', 'chevron-right', '下一对')}</div>
+        <div class="pager">${iconBtn('previous', 'chevron-left', 'Previous pair')}<span id="pair-pos" class="mono"></span>${iconBtn('next', 'chevron-right', 'Next pair')}</div>
       </div>
       <div class="page-title task-title"><div>
         <h1>${hiddenRef ? text(label(t)) : text(t.text)}</h1>
         <span class="tag subtag">${icon(glyph[t.mode])}${text(modeLabel(t))}</span>
         <span class="tag plain">${text(stimulus(t))}</span>
-      </div><div class="actions">${iconBtn('hide-ref', hiddenRef ? 'eye-off' : 'eye', hiddenRef ? '显示参考答案' : '隐藏参考答案')}${iconBtn('copy-link', 'link', '复制任务链接')}</div></div>
+      </div><div class="actions">${iconBtn('hide-ref', hiddenRef ? 'eye-off' : 'eye', hiddenRef ? 'Show reference answer' : 'Hide reference answer')}${iconBtn('copy-link', 'link', 'Copy task link')}</div></div>
       ${companions(t)}<div class="lesson">${playerMarkup(t)}${renderContrast(t, pair)}</div>
       <section class="panel task-bottom"><div id="task-tabs"></div><div id="task-body"></div></section>
     </section></div>`;
@@ -643,14 +643,14 @@ function renderTasks(id) {
 
 // Runs and trial inspection
 function runRail() {
-  return `<aside class="rail" id="rail" aria-label="实验目录">
+  return `<aside class="rail" id="rail" aria-label="Experiment directory">
     <div class="rail-head">
-      <div class="section-title"><h2>实验记录 <span class="counter" id="runs-count">${data.runs.length}</span></h2>${iconBtn('collapse', 'panel-left-close', '收起目录')}</div>
-      ${select('run-scene', '按场景筛选实验', { '': '全部场景', ...Object.fromEntries(familiesIn(data).map(([s]) => [s.family, fmtFamily(s.family)])) }, runScene, 'family')}
-      ${search('search-runs', '搜索模型或实验名称', runQuery)}
-      ${segments('run-track', { '': '全部', ...tracks }, runTrack, 'splits runs-split')}
+      <div class="section-title"><h2>Runs <span class="counter" id="runs-count">${data.runs.length}</span></h2>${iconBtn('collapse', 'panel-left-close', 'Collapse directory')}</div>
+      ${select('run-scene', 'Filter by scene', { '': 'All scenes', ...Object.fromEntries(familiesIn(data).map(([s]) => [s.family, fmtFamily(s.family)])) }, runScene, 'family')}
+      ${search('search-runs', 'Search model or experiment name', runQuery)}
+      ${segments('run-track', { '': 'All', ...tracks }, runTrack, 'splits runs-split')}
     </div><div class="rail-scroll runs-scroll" id="run-list"></div>
-    <div class="rail-foot">${icon(offline ? 'archive' : 'refresh-cw')}<span>${offline ? '离线快照 · 实验归档' : '本地记录 · 自动刷新'}</span>${iconBtn('guide', 'circle-help', '查看说明')}</div>
+    <div class="rail-foot">${icon(offline ? 'archive' : 'refresh-cw')}<span>${offline ? 'Offline snapshot · Experiment archive' : 'Local recording · auto-refresh'}</span>${iconBtn('guide', 'circle-help', 'View instructions')}</div>
     </aside>`;
 }
 function fillRuns() {
@@ -674,7 +674,7 @@ function fillRuns() {
     ${percentBar(r.done / r.total, r.state)}
   </a>`,
       )
-      .join('') || empty('无匹配实验', '可调整筛选或运行新的 Harbor 作业。', 'activity');
+      .join('') || empty('No-match experiment', 'Adjust filtering or run new Harbor Assignment.', 'activity');
 }
 const stat = (label, value, hint = '') =>
   `<div class="stat"><label>${label}</label><strong>${value}</strong>${hint ? `<small>${hint}</small>` : ''}</div>`;
@@ -707,12 +707,12 @@ function wallClockTimeline(run) {
     if (!Number.isFinite(span) || span < 0) return '';
     return `<i class="${css}" title="${text(title)} · ${time((span * width) / 100000)}" style="left:${left.toFixed(5)}%;width:${span.toFixed(5)}%"></i>`;
   };
-  const clock = (stamp) => new Date(stamp).toLocaleTimeString('zh-CN', { hour12: false });
+  const clock = (stamp) => new Date(stamp).toLocaleTimeString('en-US', { hour12: false });
   return `<details class="wall-time">
-    <summary>并行时间轴 <span>并发上限 ${display(run.concurrency)} · ${active.length} 条已完成</span></summary>
-    <div class="wall-key"><span><i></i>准备与切换</span><span><i></i>模型执行</span><span><i></i>独立验证</span></div>
+    <summary>Parallel timeline <span>Concurrent upper limit ${display(run.concurrency)} · ${active.length} Completed</span></summary>
+    <div class="wall-key"><span><i></i>Prepare and switch</span><span><i></i>Model executes</span><span><i></i>Independent validation</span></div>
     <div class="wall-scroll">
-      <div class="wall-row wall-labels"><span>任务</span><div><span>${clock(start)}</span><span>${clock(end)}</span></div><span>历时</span></div>
+      <div class="wall-row wall-labels"><span>Task</span><div><span>${clock(start)}</span><span>${clock(end)}</span></div><span>Duration</span></div>
       ${active
         .map((t) => {
           const task = byId.get(t.name),
@@ -725,20 +725,20 @@ function wallClockTimeline(run) {
         })
         .join('')}
     </div>
-    <p class="tiny">按试验开始时间排列，点选一行查看该题。时间轴覆盖第一条试验启动至最后一条完成。</p>
+    <p class="tiny">Click a row to view the item, ordered by start time. Timeline spans from first trial start to last trial completion..</p>
   </details>`;
 }
 
-const fieldKinds = { match: '一致', missing: '漏填', extra: '多填', wrong: '取值错误' };
+const fieldKinds = { match: 'Consistent', missing: 'Missing entry', extra: 'Add more', wrong: 'Invalid value' };
 const axes = {
-  by_dimension: '变化类型',
-  by_mode: '模态',
-  by_role: '采集轮次',
-  by_view: '拍摄角度',
-  by_signer: '手语者',
+  by_dimension: 'Type of change',
+  by_mode: 'Modality',
+  by_role: 'Collection round',
+  by_view: 'Camera angle',
+  by_signer: 'Signer',
 };
 function groupsFor(run, stats) {
-  const keys = { '': '所有样本' };
+  const keys = { '': 'All samples' };
   for (const item of run.planned.map((id) => byId.get(id)).sort(sortTask)) {
     keys['by_dimension/' + item.dimension] = dims[item.dimension][0];
     if (asSuite(item).coverage === 'all') keys['by_mode/' + item.mode] = modes[item.mode];
@@ -747,50 +747,50 @@ function groupsFor(run, stats) {
       keys['by_view/' + item.view] = viewLabel(item.view);
     }
     if (hasRounds(asSuite(item)))
-      keys['by_role/' + item.mode + '-' + item.take] = modes[item.mode] + ' · 第 ' + item.take + ' 轮';
+      keys['by_role/' + item.mode + '-' + item.take] = modes[item.mode] + ' · No. ' + item.take + ' round';
   }
   if (stats)
-    for (const row of stats.rows) keys['by_target/' + row.value] = '参考' + stats.field + ' · ' + row.value;
+    for (const row of stats.rows) keys['by_target/' + row.value] = 'Reference' + stats.field + ' · ' + row.value;
   return keys;
 }
 const pairLabels = {
-  both: '两题全对',
-  a_only: '仅 A 全对',
-  b_only: '仅 B 全对',
-  neither: '两题都错',
-  invalid: '至少一题格式无效',
-  unavailable: '缺少提交',
+  both: 'Both correct',
+  a_only: 'Only A All correct',
+  b_only: 'Only B All correct',
+  neither: 'Both wrong',
+  invalid: 'At least one question has invalid format',
+  unavailable: 'Missing submission',
 };
 const patternLabels = {
-  same: '两题同答',
-  swapped: '两题答反',
-  correct_order: '目标值都对',
-  other: '其他不同值',
-  absent: '缺少目标值',
+  same: 'Two questions, one answer',
+  swapped: 'Two questions reversed',
+  correct_order: 'All targets are correct',
+  other: 'Other different values',
+  absent: 'Missing ground truth',
 };
 const inspectable = (run) => run.track !== 'control' || run.agent === 'm2m-board-left-control';
 
 function filtersFor(run, stats) {
   const options = {
-    '': '全部试验',
-    pass: '全对',
-    loss: '未通过',
-    invalid: '格式无效',
-    miss: '事实错误',
-    error: '异常',
+    '': 'All experiments',
+    pass: 'All correct',
+    loss: 'Not passed',
+    invalid: 'Invalid format',
+    miss: 'Fact error',
+    error: 'Anomaly',
   };
   const d = run.report?.diagnostics;
   if (d && inspectable(run)) {
     const limited = run.trials.filter(atOutputLimit).length;
-    if (limited) options['output-limit'] = '输出达到上限 · ' + limited + ' 题';
+    if (limited) options['output-limit'] = 'Output reached limit · ' + limited + ' tasks';
     if (d.contrasts) {
       for (const [k, n] of Object.entries(d.contrasts.outcomes))
         if (n && k !== 'unavailable') options['pair/' + k] = 'A/B · ' + pairLabels[k];
       for (const [k, n] of Object.entries(d.contrasts.target_patterns))
-        if (n) options['pattern/' + k] = '目标字段 · ' + patternLabels[k];
+        if (n) options['pattern/' + k] = 'Target field · ' + patternLabels[k];
     }
     if (d.transcripts)
-      Object.assign(options, { read: '原始文本一致', schema: '文本对格式错', fact: '文本对事实错' });
+      Object.assign(options, { read: 'Original text consistent', schema: 'Text pair format error', fact: 'Text pair fact error' });
     for (const [k, n] of Object.entries(d.format_failures)) if (n) options['format/' + k] = failures[k] || k;
     for (const [field, counts] of Object.entries(d.fact_fields)) {
       for (const [k, n] of Object.entries(counts))
@@ -799,7 +799,7 @@ function filtersFor(run, stats) {
   }
   if (stats)
     for (const { value, total } of stats.predictions)
-      options['answer/' + value] = `回答「${value}」 · ${total} 题`;
+      options['answer/' + value] = `Response“${value}” · ${total} tasks`;
   return options;
 }
 function fieldReport(d) {
@@ -813,12 +813,12 @@ function fieldReport(d) {
   const misses = ([field, counts]) => counts.extra + counts.missing + counts.wrong;
   const total = fields.reduce((n, entry) => n + misses(entry), 0);
   return `<details class="field-report">
-    <summary>字段与格式诊断 <span class="tiny">${total} 处字段差异 · ${errors.reduce((n, [, v]) => n + v, 0)} 条无法比较</span></summary>
-    ${errors.length ? `<div class="format-counts">${errors.map(([k, n]) => pick('format/' + k, n, failures[k] + '，' + n + ' 条', failures[k] + ' · ' + n)).join('')}</div>` : ''}
+    <summary>Field and format diagnosis <span class="tiny">${total} Field discrepancy · ${errors.reduce((n, [, v]) => n + v, 0)} Cannot compare</span></summary>
+    ${errors.length ? `<div class="format-counts">${errors.map(([k, n]) => pick('format/' + k, n, failures[k] + ', ' + n + ' records', failures[k] + ' · ' + n)).join('')}</div>` : ''}
     ${
       fields.length
-        ? `<p class="tiny">仅统计可复算且格式有效的 ${d.graded_facts} 条提交，按评分规则归一化。一条提交可能有多处差异。点击数字筛选样本。</p>
-    <div class="table-scroll"><table><thead><tr><th>字段</th>${Object.values(fieldKinds)
+        ? `<p class="tiny">Only count derivable and properly formatted ${d.graded_facts} One submission, normalized according to scoring rules. A single submission may have multiple discrepancies. Click number to filter samples.</p>
+    <div class="table-scroll"><table><thead><tr><th>Field</th>${Object.values(fieldKinds)
       .map((k) => `<th>${k}</th>`)
       .join('')}</tr></thead><tbody>
       ${fields
@@ -828,7 +828,7 @@ function fieldReport(d) {
             `<tr><td>${text(field)}</td>${Object.entries(fieldKinds)
               .map(
                 ([k, kind]) =>
-                  `<td>${pick('field/' + field + '/' + k, counts[k], field + ' · ' + kind + ' ' + counts[k] + ' 条')}</td>`,
+                  `<td>${pick('field/' + field + '/' + k, counts[k], field + ' · ' + kind + ' ' + counts[k] + ' records')}</td>`,
               )
               .join('')}</tr>`,
         )
@@ -846,22 +846,22 @@ function pairBreakdown(d) {
         const label = labels[k];
         const state =
           n && k !== 'unavailable'
-            ? `data-action="select-diagnosis" data-value="${kind}/${k}" aria-label="${label} · 筛选这 ${n} 对的两侧回答" title="筛选这 ${n} 对的两侧回答"`
+            ? `data-action="select-diagnosis" data-value="${kind}/${k}" aria-label="${label} · Filter this ${n} Responses from both sides" title="Filter this ${n} Responses from both sides"`
             : 'disabled';
         return `<button ${state}>${label} <b>${n}</b></button>`;
       })
       .join('');
   const patterns = d.target_patterns;
   const note = d.comparable_targets
-    ? `目标值相同 ${patterns.same} / ${d.comparable_targets} 对 · 答反 ${patterns.swapped} 对`
-    : '暂无可比较的目标值';
-  return `<details class="paired-diagnosis"><summary>A/B 作答分析 <span>${note}</span></summary>
-    <h4>整题判分 · 共 ${d.n} 对</h4>
+    ? `Same target value ${patterns.same} / ${d.comparable_targets} Yes · wrong answer ${patterns.swapped} pairs`
+    : 'No comparable target value';
+  return `<details class="paired-diagnosis"><summary>A/B Answer analysis <span>${note}</span></summary>
+    <h4>Question scoring · total ${d.n} pairs</h4>
     <div class="diagnostic-nums">${blocks(d.outcomes, pairLabels, 'pair')}</div>
-    <p>先排除缺少提交或格式无效的对，再区分 A、B 是否全对。点数字可同时查看这组的两侧提交。</p>
-    <h4>目标字段 · ${d.comparable_targets} 对可以比较</h4>
+    <p>First filter out pairs missing submission or invalid format, then distinguish A, B Are all correct. Click numbers to view both submissions side by side.</p>
+    <h4>Target field · ${d.comparable_targets} Comparable</h4>
     <div class="diagnostic-nums">${blocks(patterns, patternLabels, 'pattern')}</div>
-    <p>比较两个格式有效的回答。两题同答表示目标字段相同，答反表示恰好交换了 A、B 的目标值。缺少目标值时另列。目标值都对时，其他事实仍可能出错。</p>
+    <p>Compare two valid responses. Same answer to both questions indicates identical target fields; swapped answers indicate exact exchange. A, B Ground truth. missing ground truth listed separately. when ground truth is correct, other facts may still be erroneous.</p>
   </details>`;
 }
 
@@ -873,7 +873,7 @@ function contrastPeer(run, trial) {
   const filter = trialFilter.startsWith('pair/') || trialFilter.startsWith('pattern/') ? trialFilter : '';
   const href = trialHash(jobLink(run, peer), filter, inGroup(peer, scope) ? scope : '');
   return `<div class="paired-peer"><span>${pairLabels[pair.outcome]}${pair.pattern ? ' · ' + patternLabels[pair.pattern] : ''}</span>
-    <a class="link" href="${text(href)}">查看 ${peer.side} 侧提交 ${icon('arrow-right-left')}</a></div>`;
+    <a class="link" href="${text(href)}">View ${peer.side} Side submission ${icon('arrow-right-left')}</a></div>`;
 }
 
 function referenceGroups(run, entries) {
@@ -887,36 +887,36 @@ function targetReport(run) {
   const { field, rows, predictions } = report;
   const answered = predictions.reduce((n, p) => n + p.total, 0);
   const frequent = predictions.slice(0, 5).map(({ value, total, match }) => {
-    const label = `回答「${value}」的 ${total} 题中，${field}命中 ${match} 题`;
+    const label = `Response“${value}”of ${total} Question in, ${field} Hit ${match} tasks`;
     return `<button data-action="select-diagnosis" data-value="answer/${text(value)}" aria-label="${text(label)}" title="${text(label)}">
-        <b>${text(value)}</b>${total} 题 · 命中 ${match}</button>`;
+        <b>${text(value)}</b>${total} Hit ${match}</button>`;
   });
   const row = ({ value, total, match, wrong, invalid, missing, errors }) => {
     const cell = (count, filter, hint, content = count) =>
       count
-        ? `<button data-action="select-diagnosis" data-group="by_target/${text(value)}" data-value="${text(filter)}" aria-label="${text(value + ' · ' + hint + ' ' + count + ' 题')}">${text(String(content))}</button>`
+        ? `<button data-action="select-diagnosis" data-group="by_target/${text(value)}" data-value="${text(filter)}" aria-label="${text(value + ' · ' + hint + ' ' + count + ' tasks')}">${text(String(content))}</button>`
         : '0';
     const fieldCell = (count, kind) => cell(count, 'field/' + field + '/' + kind, fieldKinds[kind]);
     const mistakes = errors
       .slice(0, 3)
-      .map(([answer, n]) => cell(n, 'answer/' + answer, `答成「${answer}」`, `${answer} × ${n}`))
+      .map(([answer, n]) => cell(n, 'answer/' + answer, `Answer completed“${answer}”`, `${answer} × ${n}`))
       .join('');
-    return `<tr><td>${cell(total, '', '查看全部', value)}</td><td>${total}</td>
+    return `<tr><td>${cell(total, '', 'View all', value)}</td><td>${total}</td>
       <td>${fieldCell(match, 'match')}</td><td>${fieldCell(wrong, 'wrong')}</td>
-      <td>${fieldCell(missing, 'missing')}</td><td>${cell(invalid, 'invalid', '格式无效')}</td>
+      <td>${fieldCell(missing, 'missing')}</td><td>${cell(invalid, 'invalid', 'Invalid format')}</td>
       <td><div class="mistakes">${mistakes || '—'}</div></td></tr>`;
   };
   return `<details class="target-report">
-    <summary>按参考${text(field)}复盘 <span>${rows.length} 种取值 · ${run.total} 题</span></summary>
+    <summary>By reference ${text(field)} Review <span>${rows.length} possible values · ${run.total} tasks</span></summary>
     ${
       answered
-        ? `<p>有 ${answered} 题格式有效且填写了「${text(field)}」，归一化后共 ${predictions.length} 种回答。${predictions.length > 5 ? '下列为最常见的五种，全部回答可在试验筛选中查看。' : '点击回答查看对应提交。'}</p>
+        ? `<p>Yes ${answered} Format valid and filled“${text(field)}”, Normalized yield a total of ${predictions.length} This response.${predictions.length > 5 ? 'The following are the five most common ones. All responses can be viewed in the experiment screening..' : 'Click to answer to view corresponding submission.'}</p>
           <div class="frequent-answers">${frequent.join('')}</div>`
-        : `<p>没有格式有效且填写了「${text(field)}」的回答。</p>`
+        : `<p>No format valid and filled“${text(field)}”The answer.</p>`
     }
-    <p class="tiny">只看「${text(field)}」这一项。点击参考值或数字筛选提交。点常见误答可同时限定参考值和回答，每行最多显示三种。</p>
+    <p class="tiny">Only look“${text(field)}”This. Click reference or digit to filter submit. Click common errors to constrain both reference and answer, up to three per line.</p>
     <div class="table-scroll"><table>
-      <thead><tr><th>参考${text(field)}</th><th>题数</th><th>命中</th><th>误答</th><th>漏填</th><th>格式无效</th><th>常见误答</th></tr></thead>
+      <thead><tr><th>Reference ${text(field)}</th><th>Number of questions</th><th>Hit</th><th>Wrong answer</th><th>Missing entry</th><th>Invalid format</th><th>Common wrong answers</th></tr></thead>
       <tbody>${rows.map(row).join('')}</tbody>
     </table></div>
   </details>`;
@@ -928,11 +928,11 @@ function diagnostics(run) {
   return `<div class="diagnostic">
     ${
       d.transcripts
-        ? `<div class="diagnostic-head"><h3>${icon('scan-text')}原始转录诊断</h3><span class="tiny">已读取 ${d.artifacts} 份转录提交${d.text_only_cer != null ? ' · 解耦格式 CER ' + pct(d.text_only_cer) : ''}${d.fenced_recoverable_valid ? ' · 去围栏可恢复 ' + d.fenced_recoverable_valid + ' 份（全对 ' + d.fenced_recoverable_exact + ' 份）' : ''} · 不参与排名</span></div>
+        ? `<div class="diagnostic-head"><h3>${icon('scan-text')} Original transcription diagnosis</h3><span class="tiny">Read ${d.artifacts} Transcript submission ${d.text_only_cer != null ? ' · Decoupled format CER ' + pct(d.text_only_cer) : ''}${d.fenced_recoverable_valid ? ' · Go to fence recoverable ' + d.fenced_recoverable_valid + ' Pair accuracy ' + d.fenced_recoverable_exact + ' files)' : ''} · Not ranked</span></div>
       <div class="diagnostic-nums">
-        <button data-action="select-diagnosis" data-value="read">${icon('check-check')}仅看文本一致 <b>${d.text_only_exact}</b></button>
-        <button data-action="select-diagnosis" data-value="schema">其中文本对、格式错 <b>${d.text_exact_but_invalid}</b></button>
-        <button data-action="select-diagnosis" data-value="fact">其中文本对、事实错 <b>${d.text_exact_but_wrong_facts}</b></button>
+        <button data-action="select-diagnosis" data-value="read">${icon('check-check')} Only text consistency <b>${d.text_only_exact}</b></button>
+        <button data-action="select-diagnosis" data-value="schema">Text pairs, format error <b>${d.text_exact_but_invalid}</b></button>
+        <button data-action="select-diagnosis" data-value="fact">Text pair, fact wrong <b>${d.text_exact_but_wrong_facts}</b></button>
       </div>`
         : ''
     }
@@ -957,12 +957,12 @@ function jointResults(run) {
   const correct = done.filter((g) => g.passed === g.entries.length).length;
   const joint = run.report?.complete ? run.report.overall[dual ? 'two_view' : 'three_way'] : null;
   const summary = joint
-    ? `${correct} / ${joint.n} 条全对 · ${pct(joint.accuracy)}`
-    : `已评完 ${done.length} / ${groups.length} 组`;
+    ? `${correct} / ${joint.n} All correct · ${pct(joint.accuracy)}`
+    : `Evaluated ${done.length} / ${groups.length} groups`;
   const title = (item) =>
     text(
       label(item) +
-        (dual ? ' · 手语者 ' + item.signer : hasRounds(asSuite(item)) ? ' · 第 ' + item.take + ' 轮' : ''),
+        (dual ? ' · Signer ' + item.signer : hasRounds(asSuite(item)) ? ' · No. ' + item.take + ' round' : ''),
     );
   function result(entry) {
     if (!entry) return '<td>—</td>';
@@ -972,9 +972,9 @@ function jointResults(run) {
     return `<td><a class="joint-result" href="${jobLink(run, item)}" title="${text(heading)}" aria-label="${text(heading)}">${tag(status)}${value != null ? `<span>${text(value)}</span>` : ''}</a></td>`;
   }
   return `<details class="joint-table">
-    <summary>${dual ? '双视角' : '三路'}联合复盘 <span>${summary}</span></summary>
-    <div class="tiny">${dual ? '按手语者和词义配对，两个角度独立提交。' : '同一条消息分别提交三次。'}每列显示该题结果与归一化后的关键字段。点击结果查看提交和评分。</div>
-    <div class="table-scroll"><table><thead><tr><th>参考消息</th>${dual ? '<th>正面</th><th>左侧</th>' : '<th>口型</th><th>书写</th><th>手语</th>'}<th>全对题数</th></tr></thead>
+    <summary>${dual ? 'Two views' : 'All three'} Joint review <span>${summary}</span></summary>
+    <div class="tiny">${dual ? 'Handshape and meaning pairing, submitted from two perspectives independently.' : 'Submit the same message three times.'} Each column shows the result and normalized key fields. Click result to view submission and rating.</div>
+    <div class="table-scroll"><table><thead><tr><th>Reference message</th>${dual ? '<th>Front</th><th>Left</th>' : '<th>Lip reading</th><th>Writing</th><th>Sign language</th>'}<th>Total correct questions</th></tr></thead>
     <tbody>${groups
       .map(
         ({ item, entries, done, passed }) => `<tr>
@@ -990,20 +990,20 @@ function exampleControl(run) {
   const c = run.example_control;
   if (!c)
     return run.agent === 'm2m-board-left-control'
-      ? '<div class="notice">开发集提示对照。将格式示例中的两个「右」改为「左」。这组结果不参与排名。两组实验完整且输入核验通过后可对照。</div>'
+      ? '<div class="notice">Development control. Both instances of “right” in the example change to “left”. Compare the two runs after they finish and the inputs pass verification. This control is unranked.</div>'
       : '';
   const changes = {
-    invalid: '格式无效',
-    absent: '缺少方向',
-    same: '相同',
-    right_to_left: '右 → 左',
-    left_to_right: '左 → 右',
-    other: '其他变化',
+    invalid: 'Invalid format',
+    absent: 'Missing direction',
+    same: 'Same',
+    right_to_left: 'Right → Left',
+    left_to_right: 'Left → Right',
+    other: 'Other changes',
   };
   const results = new Map(c.rows.map((r) => [r.name, r]));
   const direction = (item, row, key) => {
     const value = row[key] || '—';
-    const hint = `${identifier(item)} · 示例${key === 'original' ? '右' : '左'} · 回答${value}`;
+    const hint = `${identifier(item)} · Example ${key === 'original' ? 'Right' : 'Left'} · Response ${value}`;
     return `<td><a class="joint-result" href="${jobLink({ id: c[key] }, item)}" aria-label="${text(hint)}">${text(value)} ${icon('arrow-up-right')}</a></td>`;
   };
   const rows = orderRun(run)
@@ -1018,9 +1018,9 @@ function exampleControl(run) {
     })
     .join('');
   return `<details class="joint-table">
-    <summary>格式示例对照 <span>${c.comparable} / ${c.n} 题可比较 · 方向相同 ${c.changes.same} 题 · 右 → 左 ${c.changes.right_to_left} 题</span></summary>
-    <div class="tiny">仅在开发集将格式示例中的两个「右」换成「左」。已逐题核对拼图、提示词差异和模型设置。点击方向可查看原始提交。改动后的运行不参与排名。</div>
-    <div class="table-scroll"><table><thead><tr><th>任务</th><th>参考方向</th><th>示例为右</th><th>示例为左</th><th>变化</th></tr></thead>
+    <summary>Example format control <span>${c.comparable} / ${c.n} Comparable · same direction ${c.changes.same} Right → Left ${c.changes.right_to_left} tasks</span></summary>
+    <div class="tiny">Only the development example changes from “right” to “left” in both fields. Contact sheets, prompt differences and model settings were checked for every task. Select a direction to inspect the original answer. The modified run is unranked.</div>
+    <div class="table-scroll"><table><thead><tr><th>Task</th><th>Reference direction</th><th>Example is right</th><th>Example is left</th><th>Change</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
   </details>`;
 }
@@ -1033,24 +1033,24 @@ function runCounts(run) {
   const invalid = results.filter((x) => x === 'invalid').length;
   const pairCi = report?.diagnostics?.confidence_intervals?.pair?.clopper_pearson_95;
   const pairHint = report?.complete
-    ? `${report.overall.pair.n} 组 A/B` + (pairCi ? ` · 二项 95% CI [${pct(pairCi[0])}, ${pct(pairCi[1])}]` : '')
-    : '完整分集后统计';
+    ? `${report.overall.pair.n} groups A/B` + (pairCi ? ` · Binomial 95% CI [${pct(pairCi[0])}, ${pct(pairCi[1])}]` : '')
+    : 'Complete split statistics';
   return `<div class="panel run-summary">
     <div class="stat-grid">
-      ${stat('已完成', `${run.done}<em> / ${run.total}</em>`, run.errors ? `${run.errors} 题异常` : `进度 ${pct(run.done / run.total)}`)}
-      ${stat('事实全对', `${correct}<em> / ${n}</em>`, '已评分样本')}
-      ${stat('格式有效', `${n - invalid}<em> / ${n}</em>`, `${invalid} 条无效`)}
-      ${stat('成对全对率', report?.complete ? pct(report.overall.pair.accuracy) : '—', pairHint)}
-      ${stat('平均执行时间', report?.agent_seconds_mean != null ? report.agent_seconds_mean.toFixed(2) + '<em> 秒</em>' : '—', `${report?.timed_trials || 0} 题有计时`)}
-      ${stat('已知费用', money(report?.cost_usd_observed), `${report?.priced_trials || 0} 题有费用`)}
+      ${stat('Completed', `${run.done}<em> / ${run.total}</em>`, run.errors ? `${run.errors} Abnormality detected` : `Progress ${pct(run.done / run.total)}`)}
+      ${stat('All facts correct', `${correct}<em> / ${n}</em>`, 'Rated samples')}
+      ${stat('Valid format', `${n - invalid}<em> / ${n}</em>`, `${invalid} Invalid`)}
+      ${stat('Pair accuracy', report?.complete ? pct(report.overall.pair.accuracy) : '—', pairHint)}
+      ${stat('Average execution time', report?.agent_seconds_mean != null ? report.agent_seconds_mean.toFixed(2) + '<em> s</em>' : '—', `${report?.timed_trials || 0} Timer question`)}
+      ${stat('Known cost', money(report?.cost_usd_observed), `${report?.priced_trials || 0} Costs included`)}
     </div>
     ${exampleControl(run)}
     ${jointResults(run)}
     ${diagnostics(run)}
-    <div class="progress-head"><h3>试验进度</h3>
+    <div class="progress-head"><h3>Experiment progress</h3>
       <div class="legend">${['pass', 'miss', 'invalid', 'running', 'pending', 'error'].map((k) => `<span><i class="dot ${k}"></i>${outcomes[k]}</span>`).join('')}</div>
     </div>
-    <div class="progress-cells" aria-label="按任务跳转">${orderRun(run)
+    <div class="progress-cells" aria-label="Task jump">${orderRun(run)
       .map(
         ({ item, status }) =>
           `<a href="${jobLink(run, item)}" class="${status}" aria-label="${text(identifier(item))} ${text(modeLabel(item))} ${outcomes[status]}" title="${text(identifier(item))} · ${text(modeLabel(item))} · ${outcomes[status]}"></a>`,
@@ -1072,7 +1072,7 @@ function trialList(run, filtered, name) {
     <span title="${text(item.text)}">${text(item.text)}${trialCaption(item)}</span>${tag(status)}
   </a>`,
       )
-      .join('') || empty('暂无匹配样本', '请调整上方两项筛选。', 'filter');
+      .join('') || empty('No matching samples', 'Please adjust the above two filters.', 'filter');
   $$('.progress-cells a,.wall-row[href]').forEach((a) =>
     a.setAttribute('aria-current', String(Boolean(name) && a.hash.endsWith('/' + name))),
   );
@@ -1080,13 +1080,13 @@ function trialList(run, filtered, name) {
 function diffTable(t, trial) {
   const truth = trial.reference || t.facts;
   const answer = trial.facts || {};
-  return `<div class="table-scroll"><table class="comparison"><thead><tr><th>事实字段</th><th>参考值</th><th>提交值</th><th>匹配</th></tr></thead><tbody>
+  return `<div class="table-scroll"><table class="comparison"><thead><tr><th>Fact field</th><th>Reference answer</th><th>Submitted value</th><th>Match</th></tr></thead><tbody>
   ${uniq([...Object.keys(truth), ...Object.keys(answer)])
     .map((k) => {
       const ok = truth[k] === answer[k];
-      return `<tr><td>${text(k)}${k === t.target ? '<small class="key-indicator">变化项</small>' : ''}</td>
+      return `<tr><td>${text(k)}${k === t.target ? '<small class="key-indicator">Variation item</small>' : ''}</td>
       <td>${display(truth[k])}</td><td class="${ok ? '' : 'bad'}">${display(answer[k])}</td>
-      <td>${!trial.facts ? '—' : `<span aria-label="${ok ? '正确' : '错误'}" class="${ok ? 'good' : 'bad'}">${icon(ok ? 'check' : 'x')}</span>`}</td></tr>`;
+      <td>${!trial.facts ? '—' : `<span aria-label="${ok ? 'Correct' : 'Error'}" class="${ok ? 'good' : 'bad'}">${icon(ok ? 'check' : 'x')}</span>`}</td></tr>`;
     })
     .join('')}</tbody></table></div>`;
 }
@@ -1095,14 +1095,14 @@ function timing(trial) {
   if (!entries.length) return '';
   const start = new Date(trial.started_at).getTime();
   const width = Math.max(1, (trial.seconds || Math.max(...entries.map(([, p]) => p.seconds))) * 1000);
-  return `<div class="timeline-head"><h3>${icon('workflow')}执行过程</h3><span>总计 ${time(trial.seconds)}</span></div>
+  return `<div class="timeline-head"><h3>${icon('workflow')} Execution process</h3><span>Total ${time(trial.seconds)}</span></div>
     <div class="gantt">${entries
       .map(([k, p]) => {
         const offset = Math.max(0, Math.min(100, ((new Date(p.started_at).getTime() - start) / width) * 100));
         return `<div><label>${phases[k]}</label><span class="track"><i class="${k}" style="margin-left:${offset}%;width:${Math.max(0.65, (p.seconds * 100000) / width)}%"></i></span><span class="mono">${time(p.seconds)}</span></div>`;
       })
       .join('')}</div>
-    <p class="tiny">空白间隔包含容器切换与文件传递。图中只绘制 Harbor 记录的阶段。</p>`;
+    <p class="tiny">Blank intervals include container switching and file transfer. Only drawn in the figure Harbor Recording phase.</p>`;
 }
 function diagnosis(t, trial) {
   const m = trial.metrics;
@@ -1110,15 +1110,15 @@ function diagnosis(t, trial) {
   const d = trial.diagnostic || {};
   if (!m.valid) {
     const keys = d.unknown_keys?.length ? ' · ' + d.unknown_keys.join(' / ') : '';
-    const cap = atOutputLimit(trial) ? '。输出达到上限（' + trial.output_tokens + ' tokens）' : '';
-    const msg = (failures[d.failure] || '答案不符合题面约束') + keys + cap;
-    return `<div class="notice warn">${icon('circle-alert')}<span>${text(msg)}。正式计分按无效答案处理。</span></div>
-      ${d.text ? `<div class="transcripts"><div><label>参考文本</label><span>${text(t.text)}</span></div><div><label>原始 text</label><span>${text(d.text)} ${d.text_match ? '<small class="text-match">转录一致</small>' : ''}</span></div></div>` : ''}`;
+    const cap = atOutputLimit(trial) ? '.Output reached limit (' + trial.output_tokens + ' tokens)' : '';
+    const msg = (failures[d.failure] || 'Answer does not conform to problem constraints') + keys + cap;
+    return `<div class="notice warn">${icon('circle-alert')}<span>${text(msg)}.Score formally as invalid.</span></div>
+      ${d.text ? `<div class="transcripts"><div><label>Reference answer</label><span>${text(t.text)}</span></div><div><label>Original text</label><span>${text(d.text)} ${d.text_match ? '<small class="text-match">Transcription consistent</small>' : ''}</span></div></div>` : ''}`;
   }
-  return `<div class="transcripts"><div><label>参考文本</label><span>${text(t.text)}</span></div>
-    <div><label>提交文本</label><span>${!canTranscribe(t.mode) ? text(trial.transcript) : compare(trial.transcript, t.text)}</span></div></div>
+  return `<div class="transcripts"><div><label>Reference answer</label><span>${text(t.text)}</span></div>
+    <div><label>Submit text</label><span>${!canTranscribe(t.mode) ? text(trial.transcript) : compare(trial.transcript, t.text)}</span></div></div>
     ${diffTable(t, trial)}
-    <div class="score-line"><span>正确事实 <b>${m.matches} / ${m.expected}</b></span><span>关键字段 <b>${m.target_hit ? '命中' : '未命中'}</b></span>${canTranscribe(t.mode) ? `<span>编辑距离 <b>${m.edits}</b></span>` : ''}</div>`;
+    <div class="score-line"><span>Correct facts <b>${m.matches} / ${m.expected}</b></span><span>Key fields <b>${m.target_hit ? 'Hit' : 'Not matched'}</b></span>${canTranscribe(t.mode) ? `<span>Edit distance <b>${m.edits}</b></span>` : ''}</div>`;
 }
 function trialDetail(run, entry) {
   const { item: t, trial, status } = entry;
@@ -1128,37 +1128,37 @@ function trialDetail(run, entry) {
     trace = info.trace || {};
   return `<article class="trial-detail">
     <div class="section-title"><h2><span class="mono">${text(identifier(t))}</span>${tag(status)}</h2>
-    <a class="link" href="${taskLink(t)}">${icon('video')}回看任务${icon('arrow-up-right')}</a></div>
+    <a class="link" href="${taskLink(t)}">${icon('video')} Review task ${icon('arrow-up-right')}</a></div>
     ${
       !trial
         ? empty(
             outcomes[status],
-            run.state === 'running' ? '完成后自动显示提交与评分。' : '没有收到完整的试验结果。',
+            run.state === 'running' ? 'Auto-display submission and scoring.' : 'Incomplete trial results received.',
             'hourglass',
           )
         : `
       ${contrastPeer(run, trial)}
-      <div class="trial-byline">${text(run.agent)} · ${info.classifier ? text(method(run)) + ' · ' + text(info.classifier.frames) + ' 帧' : info.react ? `沙箱多轮交互 · ${text(info.react.turns)} 轮 · ${text(info.react.exec_calls)} 次执行` : info.video_requests ? '原始视频' : board?.tiles ? '时序拼图 · ' + board.frames + ' 帧中抽取 ' + board.tiles + ' 帧' : info.image_requests ? (info.stylus_tool === 'kinematics.py' ? '笔影轨迹' : '轨迹图') : run.track === 'control' ? '封装对照' : 'Agent 执行'}${infer.sampled_frames && info.video_requests ? ` · 采样 ${text(infer.sampled_frames)} 帧` : ''}${trace.frames ? ` · 解码 ${text(trace.frames)} 帧 · ${text(trace.strokes)} 笔` : ''}</div>
-      ${info.calls?.length ? `<details><summary>适配器调用 · ${info.calls.length} 次 · ${info.calls[0].transport === 'agy' ? 'CLI' : 'HTTP'}</summary>
-        <p class="tiny">记录主机端请求和返回内容的摘要。CLI 的视频读取次数按指令声明，未独立核验后端调用次数。</p>
-        ${info.calls.map((c, i) => keyValues({ 轮次: i + 1, 请求结构约束: c.schema_requested ? '是' : '否', 操作: c.action, 退出码: c.exit_code, 请求摘要: c.request_sha256, 回答摘要: c.response_sha256, 代码摘要: c.code_sha256, 工具结果摘要: c.observation_sha256, 新图像摘要: c.image_sha256 })).join('')}</details>` : info.video_requests || info.image_requests || info.react ? '<p class="tiny">历史记录仅含适配器声明，缺少逐次请求摘要。</p>' : ''}
-      ${trial.verified_image ? `<div class="trace-image ${board?.tiles ? 'board-image' : ''}"><button data-action="view-input" aria-label="放大查看模型输入" title="放大查看模型输入"><img src="${media('/api/input/' + info.media_sha256)}" alt="本次模型请求的${board?.tiles ? '时序拼图' : '笔迹图'}">${icon('maximize')}</button><span>${icon('badge-check')}${board?.tiles ? '从左到右、从上到下 · ' : ''}请求图像 · 摘要一致</span></div>` : ''}
-      ${trial.error ? `<div class="notice warn">${icon('circle-alert')}执行异常 · ${text(trial.error)}</div>` : diagnosis(t, trial)}
-      ${trial.answer != null ? `<details ${status === 'invalid' ? 'open' : ''}><summary>原始提交 <span class="mono">answer.json</span></summary>${snippet(trial.answer || '（空文件）')}</details>` : ''}
-      ${run.prompts?.[info.prompt_sha256] ? `<details><summary>题面提示词 <span class="mono">SHA-256 已核对</span></summary>${snippet(run.prompts[info.prompt_sha256])}</details>` : ''}
+      <div class="trial-byline">${text(run.agent)} · ${info.classifier ? text(method(run)) + ' · ' + text(info.classifier.frames) + ' frames' : info.react ? `Sandbox multi-turn interaction · ${text(info.react.turns)} round · ${text(info.react.exec_calls)} Next execution` : info.video_requests ? 'Original video' : board?.tiles ? 'Temporal puzzle · ' + board.frames + ' Frame extraction ' + board.tiles + ' frames' : info.image_requests ? (info.stylus_tool === 'kinematics.py' ? 'Pen shadow trajectory' : 'Trajectory plot') : run.track === 'control' ? 'Packaging contrast' : 'Agent Execute'}${infer.sampled_frames && info.video_requests ? ` · Sampling ${text(infer.sampled_frames)} frames` : ''}${trace.frames ? ` · Decode ${text(trace.frames)} frames · ${text(trace.strokes)} pen` : ''}</div>
+      ${info.calls?.length ? `<details><summary>Adapter call · ${info.calls.length} times · ${info.calls[0].transport === 'agy' ? 'CLI' : 'HTTP'}</summary>
+        <p class="tiny">Summary of host-side requests and responses.CLI Number of video lip-reading requests as instructed, without independent verification of backend call count.</p>
+        ${info.calls.map((c, i) => keyValues({ 'Round': i + 1, 'Request structural constraints': c.schema_requested ? 'Yes' : 'No', 'Operation': c.action, 'Exit code': c.exit_code, 'Request summary': c.request_sha256, 'Summary answer': c.response_sha256, 'Code summary': c.code_sha256, 'Tool result summary': c.observation_sha256, 'New image summary': c.image_sha256 })).join('')}</details>` : info.video_requests || info.image_requests || info.react ? '<p class="tiny">History records contain only adapter declarations and lack per-request summaries.</p>' : ''}
+      ${trial.verified_image ? `<div class="trace-image ${board?.tiles ? 'board-image' : ''}"><button data-action="view-input" aria-label="Zoom in on model input" title="Zoom in on model input"><img src="${media('/api/input/' + info.media_sha256)}" alt="This model request’s ${board?.tiles ? 'Temporal puzzle' : 'Ink trace'}">${icon('maximize')}</button><span>${icon('badge-check')}${board?.tiles ? 'Left to right, top to bottom · ' : ''} Request image · Summary consistent</span></div>` : ''}
+      ${trial.error ? `<div class="notice warn">${icon('circle-alert')} Exception occurred · ${text(trial.error)}</div>` : diagnosis(t, trial)}
+      ${trial.answer != null ? `<details ${status === 'invalid' ? 'open' : ''}><summary>Original submission <span class="mono">answer.json</span></summary>${snippet(trial.answer || ' (Empty file)')}</details>` : ''}
+      ${run.prompts?.[info.prompt_sha256] ? `<details><summary>Problem statement hint <span class="mono">SHA-256 Verified</span></summary>${snippet(run.prompts[info.prompt_sha256])}</details>` : ''}
       ${
         info.classifier
           ? `<details open class="classifier-info">
-        <summary>开发集监督模型 <span>${text(info.classifier.training_clips)} 段训练视频</span></summary>
-        <p>在同场景开发集上拟合。测试时只读本题视频、固定权重和类别表。${info.classifier.bins === 1 ? '按像素统计整段视频的亮度和色度变化，不使用帧序。' : '在整段变化量上增加二等分、四等分时各段相对均值的偏差。'}</p>
-        ${keyValues({ 类别数: info.classifier.classes, 特征维数: info.classifier.features, 前两名分差: info.classifier.margin, 权重摘要: infer.revision?.slice(0, 12) })}
-        <p>分差是前两名的线性打分之差，不能当作置信概率。</p>
+        <summary>Development split supervised model <span>${text(info.classifier.training_clips)} Segment training video</span></summary>
+        <p>Fit on development split. At test time, read only the video, fixed weights, and category list.${info.classifier.bins === 1 ? 'Compute pixel-wise luminance and chroma variations across the entire video segment without using frame ordering.' : 'Add half, quarter, and other segment-wise deviations of relative mean values across the entire variation..'}</p>
+        ${keyValues({ 'Number of categories': info.classifier.classes, 'Feature dimension': info.classifier.features, 'Top two gap': info.classifier.margin, 'Weight Summary': infer.revision?.slice(0, 12) })}
+        <p>The gap is the linear score difference between the top two, not a confidence probability.</p>
       </details>`
           : ''
       }
       ${timing(trial)}
-      <details><summary>运行环境与消耗</summary>
-      ${keyValues({ 模型: trial.model || trial.agent, 'Agent 版本': trial.version, 'Harbor 版本': run.harbor, 验证模式: trial.verifier_mode, '输入 tokens': qty(trial.input_tokens), '输出 tokens': qty(trial.output_tokens), 输出上限: infer.max_tokens ? qty(infer.max_tokens) + ' tokens' : null, 计费: money(trial.cost_usd), 推理引擎: infer.runtime, 模型修订号: infer.revision, '视觉 tokens': infer.visual_tokens, ...(infer.requested_fps ? { 目标采样率: infer.requested_fps + ' fps', 最多采样: infer.max_frames + ' 帧' } : {}), '提示 SHA-256': info.prompt_sha256, ...(board?.tiles ? { 图像预处理: `${board.columns} × ${board.tiles / board.columns} 等间隔抽帧` } : {}), '媒体 SHA-256': info.media_sha256, 任务摘要: trial.digest })}</details>`
+      <details><summary>Runtime Environment and Consumption</summary>
+      ${keyValues({ 'Model': trial.model || trial.agent, 'Agent Version': trial.version, 'Harbor Version': run.harbor, 'Validation split': trial.verifier_mode, 'Input tokens': qty(trial.input_tokens), 'Output tokens': qty(trial.output_tokens), 'Output ceiling': infer.max_tokens ? qty(infer.max_tokens) + ' tokens' : null, 'Billing': money(trial.cost_usd), 'Inference engine': infer.runtime, 'Model revision number': infer.revision, 'Visual tokens': infer.visual_tokens, ...(infer.requested_fps ? { 'Target sampling rate': infer.requested_fps + ' fps', 'Maximum sampling': infer.max_frames + ' frames' } : {}), 'Prompt SHA-256': info.prompt_sha256, ...(board?.tiles ? { 'Image preprocessing': `${board.columns} × ${board.tiles / board.columns} Even-spaced framing` } : {}), 'Media SHA-256': info.media_sha256, 'Task summary': trial.digest })}</details>`
     }
     </article>`;
 }
@@ -1177,11 +1177,11 @@ function showTrial(run, requested, auto = false, readURL = true) {
   const { entry, items } = selectTrials(entries, requested, trialFilter, scope);
   canonicalRoute(trialHash(jobLink(run, entry?.item), trialFilter, scope));
   $('.trial-filters').innerHTML =
-    select('scope', '样本分组', groups, scope) + select('trials', '试验筛选', choices, trialFilter);
+    select('scope', 'Sample grouping', groups, scope) + select('trials', 'Trial screening', choices, trialFilter);
   trialList(run, items, entry?.item.name);
   $('#trial-detail').innerHTML = entry
     ? trialDetail(run, entry)
-    : `<div class="no-trials">${empty('筛选范围内没有试验', '可查看其他样本或清除筛选。', 'filter')}${getAction('reset-trials', 'rotate-ccw', '清除筛选')}</div>`;
+    : `<div class="no-trials">${empty('No experiments in the selected range', 'View other samples or clear filter.', 'filter')}${getAction('reset-trials', 'rotate-ccw', 'Clear filters')}</div>`;
   const selected = $('.trial-row[aria-current]');
   if (selected && !auto) scrollList($('#trial-list'), selected);
 }
@@ -1202,11 +1202,11 @@ async function renderRuns(id, trial, seq, auto = false) {
     openRun = selected;
   }
   lastRun = selected?.id;
-  document.title = `${selected?.id || '实验记录'} · Motion2Meaning`;
+  document.title = `${selected?.id || 'Runs'} · Motion2Meaning`;
   const previousScroll = $('#run-list')?.scrollTop || 0;
   if (!auto) {
     main.innerHTML = `<div class="workspace ${compact ? 'compact' : ''}">${runRail()}<section class="work-area run-area">
-      <div id="run-head"></div><div id="run-data"><div class="loading"><span class="spinner"></span>读取试验…</div></div></section></div>`;
+      <div id="run-head"></div><div id="run-data"><div class="loading"><span class="spinner"></span>Read test…</div></div></section></div>`;
   }
   fillRuns();
   $('#run-list').scrollTop = previousScroll;
@@ -1217,18 +1217,18 @@ async function renderRuns(id, trial, seq, auto = false) {
         ? sample.family + '/' + sample.split
         : 'YOUR_SPLIT';
     $('#run-data').innerHTML =
-      `<div class="panel">${empty('还没有实验记录', '运行 Harbor 后，作业会显示在这里。', 'activity')}${snippet('.venv/bin/harbor run -p ' + example + ' -a oracle -k 1')}</div>`;
+      `<div class="panel">${empty('No experiment records', 'Run Harbor After, the assignment will appear here.', 'activity')}${snippet('.venv/bin/harbor run -p ' + example + ' -a oracle -k 1')}</div>`;
     return;
   }
   if (!auto) scrollList($('#run-list'), $('.run-card[aria-current]'));
-  if (id && id !== selected.id) toast('该实验不存在，已打开最近的记录');
+  if (id && id !== selected.id) toast('This experiment does not exist, opening the latest record');
   const suite = asSuite(selected);
-  const header = `<div class="crumbs"><div>${getAction('directory', 'panel-left', '目录', 'link mobile-dir')}
-    <span>实验记录</span>${icon('chevron-right')}<span>${text(fmtFamily(suite.family))}</span>${icon('chevron-right')}${splitName(suite.split)}</div>
-    <div class="actions">${iconBtn('copy-link', 'link', '复制实验链接')}${getAction('export-job', 'download', '导出 JSON')}</div></div>
+  const header = `<div class="crumbs"><div>${getAction('directory', 'panel-left', 'Table of Contents', 'link mobile-dir')}
+    <span>Runs</span>${icon('chevron-right')}<span>${text(fmtFamily(suite.family))}</span>${icon('chevron-right')}${splitName(suite.split)}</div>
+    <div class="actions">${iconBtn('copy-link', 'link', 'Copy experiment link')}${getAction('export-job', 'download', 'Export JSON')}</div></div>
     <div class="page-title"><div><h1>${text(selected.id)}</h1>${stateTag(selected)}</div></div>
     <div class="byline">${trackTag(selected)}<span>${text(jobName(selected))}</span><span title="${text(selected.agent)}">${text(method(selected))}</span><span>${sourceLabel(selected)} · Harbor ${text(selected.harbor)}</span>
-    ${selected.report?.sampling ? `<span>${selected.report.sampling.requested_fps} fps · 最多 ${selected.report.sampling.max_frames} 帧</span>` : ''}<span>${date(selected.started_at)} – ${selected.finished_at ? date(selected.finished_at) : '进行中'}</span></div>`;
+    ${selected.report?.sampling ? `<span>${selected.report.sampling.requested_fps} fps · Most ${selected.report.sampling.max_frames} frames</span>` : ''}<span>${date(selected.started_at)} – ${selected.finished_at ? date(selected.finished_at) : 'In progress'}</span></div>`;
   if (!auto || $('#run-head').dataset.header !== header) {
     $('#run-head').innerHTML = header;
     $('#run-head').dataset.header = header;
@@ -1250,8 +1250,8 @@ async function renderRuns(id, trial, seq, auto = false) {
     $('#run-data').innerHTML =
       runCounts(r) +
       `<div class="panel inspector">
-        <section class="trial-rail"><div class="section-title"><h2>单题复盘 <span class="counter" id="trial-count"></span></h2>
-        ${getAction('reset-trials', 'rotate-ccw', '重置', 'link')}</div>
+        <section class="trial-rail"><div class="section-title"><h2>Problem review <span class="counter" id="trial-count"></span></h2>
+        ${getAction('reset-trials', 'rotate-ccw', 'Reset', 'link')}</div>
         <div class="trial-filters"></div>
         <div id="trial-list"></div></section>
         <div id="trial-detail"></div>
@@ -1278,7 +1278,7 @@ async function renderRuns(id, trial, seq, auto = false) {
     }
   } catch {
     if (seq === generation)
-      $('#run-data').innerHTML = empty('暂时无法读取试验详情', '请刷新数据后重试。', 'circle-alert');
+      $('#run-data').innerHTML = empty('Trial details unavailable', 'Refresh the data and retry.', 'circle-alert');
   }
 }
 
@@ -1289,7 +1289,7 @@ function matrixRoute(split = boardSplit, key = metric) {
 function renderMatrix() {
   if (!data.suites.some((s) => s.split === boardSplit)) boardSplit = data.suites[0].split;
   if (!data.suites.some((s) => s.split === boardSplit && supportsMetric(s, metric))) metric = 'pair';
-  document.title = '排行榜 · 全部场景 · Motion2Meaning';
+  document.title = 'Ranking · All Scenarios · Motion2Meaning';
   canonicalRoute(matrixRoute());
   main.innerHTML = matrixMarkup(data, boardSplit, metric, {
     text,
@@ -1333,22 +1333,22 @@ function boardRows(track, rows, s) {
   return `<section class="panel board-table"><div class="section-title"><h2>
     <span class="square-icon ${track}">${icon(track === 'native' ? 'video' : track === 'supervised' ? 'layers' : 'workflow')}</span>
     ${tracks[track]} <span class="counter">${rows.length}</span></h2>
-    <span class="minor">${track === 'native' ? '单次原片直读' : track === 'supervised' ? '固定词表 · 仅开发集训练' : '允许工具与代码'}</span></div>
+    <span class="minor">${track === 'native' ? 'One video request' : track === 'supervised' ? 'Fixed vocabulary · train only on development split' : 'Tools and code allowed'}</span></div>
     ${
       !rows.length
-        ? empty('还没有完整成绩', '完整覆盖本分集并通过核对的运行会出现在这里。', 'hourglass')
+        ? empty('No complete results yet', 'The complete coverage of this episode and verified runs appear here.', 'hourglass')
         : `
-    <div class="table-scroll"><table class="leaders"><thead><tr><th>排名</th><th>模型 / 实验</th>
+    <div class="table-scroll"><table class="leaders"><thead><tr><th>Ranking</th><th>Model / Experiment</th>
     ${keys.map((k) => `<th class="${k === metric ? 'sorted' : ''}"><button data-action="metric" data-value="${k}">${measures[k]}${icon(k === metric ? (k === 'cer' ? 'arrow-up' : 'arrow-down') : 'arrow-up-down')}</button></th>`).join('')}
-    <th>格式有效</th><th>平均用时</th><th>已知费用</th></tr></thead><tbody>
+    <th>Valid format</th><th>Average duration</th><th>Known cost</th></tr></thead><tbody>
     ${sorted
       .map(({ run: r, rank }) => {
         const d = r.report.overall;
-        return `<tr><td>${rows.length === 1 ? '<span class="tiny" title="本分榜仅有一项成绩">基线</span>' : `<span class="rank ${rank === 1 ? 'first' : ''}">${rank ?? '—'}</span>`}</td>
+        return `<tr><td>${rows.length === 1 ? '<span class="tiny" title="One metric only">Baseline</span>' : `<span class="rank ${rank === 1 ? 'first' : ''}">${rank ?? '—'}</span>`}</td>
         <td><a class="row-link" href="${jobLink(r)}"><strong>${text(jobName(r))}${icon('arrow-up-right')}</strong><small>${text(method(r))} · ${text(r.id)}</small></a></td>
-        ${keys.map((k) => `<td data-title="${measures[k]}" class="num ${k === metric ? 'sorted' : ''}">${pct(measure(d, k))}${k === 'pair' ? `<small>${Math.round(d.pair.n * d.pair.accuracy)} / ${d.pair.n} 对</small>` : ['three_way', 'two_view'].includes(k) ? `<small>${Math.round(d[k].n * d[k].accuracy)} / ${d[k].n} 条</small>` : ''}</td>`).join('')}
-        <td data-title="格式有效">${d.valid} / ${d.n}</td><td data-title="平均用时">${r.report.agent_seconds_mean == null ? '—' : r.report.agent_seconds_mean.toFixed(2) + ' s'}</td>
-        <td data-title="已知费用">${money(r.report.cost_usd_observed)}${r.report.priced_trials ? `<small>${r.report.priced_trials}/${d.n} 题</small>` : ''}</td></tr>`;
+        ${keys.map((k) => `<td data-title="${measures[k]}" class="num ${k === metric ? 'sorted' : ''}">${pct(measure(d, k))}${k === 'pair' ? `<small>${Math.round(d.pair.n * d.pair.accuracy)} / ${d.pair.n} pairs</small>` : ['three_way', 'two_view'].includes(k) ? `<small>${Math.round(d[k].n * d[k].accuracy)} / ${d[k].n} records</small>` : ''}</td>`).join('')}
+        <td data-title="Valid format">${d.valid} / ${d.n}</td><td data-title="Average duration">${r.report.agent_seconds_mean == null ? '—' : r.report.agent_seconds_mean.toFixed(2) + ' s'}</td>
+        <td data-title="Known cost">${money(r.report.cost_usd_observed)}${r.report.priced_trials ? `<small>${r.report.priced_trials}/${d.n} tasks</small>` : ''}</td></tr>`;
       })
       .join('')}</tbody></table></div>`
     }
@@ -1358,9 +1358,9 @@ function groupLabel(axis, key) {
   if (axis === 'by_dimension') return dims[key][0];
   if (axis === 'by_mode') return modes[key];
   if (axis === 'by_view') return viewLabel(key);
-  if (axis === 'by_signer') return '手语者 ' + key;
+  if (axis === 'by_signer') return 'Signer ' + key;
   const [mode, take] = key.split('-');
-  return modes[mode] + ' · 第 ' + take + ' 轮';
+  return modes[mode] + ' · No. ' + take + ' round';
 }
 function heatmap(entries, options) {
   const report = entries[0].report;
@@ -1369,10 +1369,10 @@ function heatmap(entries, options) {
       ? Object.keys(dims).filter((k) => report.by_dimension[k])
       : Object.keys(report[breakdown]).sort();
   const orderedRows = rankTracks.flatMap((track) => ranked(entries.filter((r) => r.track === track)));
-  return `<section class="panel heat"><div class="section-title"><h2>${icon('layout-grid')}${axes[breakdown]}分解</h2>
-    <div class="actions">${Object.keys(options).length > 1 ? select('breakdown', '分解维度', options, breakdown) : ''}
-    ${select('metric', '分解指标', Object.fromEntries(Object.entries(measures).filter(([k]) => entries.some((r) => measure(r.report.overall, k) != null))), metric)}</div></div>
-    <div class="table-scroll"><table><thead><tr><th>实验</th>${columns.map((k) => `<th>${text(groupLabel(breakdown, k))}</th>`).join('')}</tr></thead>
+  return `<section class="panel heat"><div class="section-title"><h2>${icon('layout-grid')}${axes[breakdown]} Split</h2>
+    <div class="actions">${Object.keys(options).length > 1 ? select('breakdown', 'Dimensional breakdown', options, breakdown) : ''}
+    ${select('metric', 'Breakdown metrics', Object.fromEntries(Object.entries(measures).filter(([k]) => entries.some((r) => measure(r.report.overall, k) != null))), metric)}</div></div>
+    <div class="table-scroll"><table><thead><tr><th>Experiment</th>${columns.map((k) => `<th>${text(groupLabel(breakdown, k))}</th>`).join('')}</tr></thead>
     <tbody>${orderedRows
       .map(
         ({ run: r }) => `<tr><td><a class="row-link" href="${jobLink(r)}">${trackTag(r)}${text(r.id)}</a></td>
@@ -1380,7 +1380,7 @@ function heatmap(entries, options) {
       .map((k) => {
         const d = r.report[breakdown][k],
           n = measure(d, metric);
-        if (n == null) return '<td title="该组不适用此指标">—</td>';
+        if (n == null) return '<td title="This group does not apply this metric">—</td>';
         const score = Math.min(1, metric === 'cer' ? Math.max(0, 1 - n) : n);
         const scope = breakdown + '/' + k;
         const first = group(asSuite(r))
@@ -1391,17 +1391,17 @@ function heatmap(entries, options) {
           groupLabel(breakdown, k) +
           ' · ' +
           (metric === 'pair'
-            ? Math.round(n * d.pair.n) + ' / ' + d.pair.n + ' 对'
+            ? Math.round(n * d.pair.n) + ' / ' + d.pair.n + ' pairs'
             : ['three_way', 'two_view'].includes(metric)
-              ? Math.round(n * d[metric].n) + ' / ' + d[metric].n + ' 条'
-              : d.n + ' 题') +
-          ' · 点击筛选该组';
+              ? Math.round(n * d[metric].n) + ' / ' + d[metric].n + ' records'
+              : d.n + ' tasks') +
+          ' · Click to filter this group';
         return `<td><a class="heat-cell" href="${text(url)}" aria-label="${text(r.id + ' · ' + title + ' · ' + pct(n))}" title="${text(title)}" style="--level:${Math.round(score * 100)}%;color:${score > 0.6 ? 'white' : '#204a3f'}">${pct(n)}</a></td>`;
       })
       .join('')}</tr>`,
       )
       .join('')}</tbody></table></div>
-    <div class="heat-foot tiny">点击色块仅查看该组试验。颜色越深，表现越好。${metric === 'cer' ? ' 字符错误率越低越好，超过 100% 也以最浅色显示。' : ''}</div>
+    <div class="heat-foot tiny">Click color block to view only this trial group. Deeper color indicates better performance.${metric === 'cer' ? ' Lower character error rate is better; over 100% is displayed in the lightest color.' : ''}</div>
   </section>`;
 }
 function renderBoard() {
@@ -1422,18 +1422,18 @@ function renderBoard() {
   if (!Object.hasOwn(options, breakdown)) breakdown = 'by_dimension';
   const sections = boardTrack === 'all' ? available : [boardTrack];
   if (!$('#dialog.wide[open]')) canonicalRoute(boardRoute());
-  document.title = '排行榜 · Motion2Meaning';
+  document.title = 'Leaderboard · Motion2Meaning';
   main.innerHTML = `<div class="board">
-    <div class="page-title"><div><a class="matrix-back" href="${matrixRoute()}">${icon('layout-grid')}全部场景</a><h1>模型排行榜</h1><span class="tag subtag">${datasetSource(s)}</span></div>
-      <div class="actions">${getAction('dataset', 'info', '排名规则')}${possibleLeft().length ? getAction('compare', 'git-compare-arrows', '对比实验') : ''}${entries.length ? getAction('csv', 'download', '导出 CSV', 'button primary') : ''}</div></div>
+    <div class="page-title"><div><a class="matrix-back" href="${matrixRoute()}">${icon('layout-grid')} All scenes</a><h1>Leaderboard</h1><span class="tag subtag">${datasetSource(s)}</span></div>
+      <div class="actions">${getAction('dataset', 'info', 'Ranking rules')}${possibleLeft().length ? getAction('compare', 'git-compare-arrows', 'Ablation study') : ''}${entries.length ? getAction('csv', 'download', 'Export CSV', 'button primary') : ''}</div></div>
     <div class="board-filter">
       <div>${familySelect()}${splitSelect('board-split', boardSplit)}</div>
-      ${segments('board-track', { all: '全部赛道', ...Object.fromEntries(available.map((k) => [k, tracks[k]])) }, boardTrack)}
-      ${entries.length ? select('metric', '排名指标', Object.fromEntries(Object.entries(measures).filter(([k]) => entries.some((r) => measure(r.report.overall, k) != null))), metric, 'small-sort') : ''}
+      ${segments('board-track', { all: 'All tracks', ...Object.fromEntries(available.map((k) => [k, tracks[k]])) }, boardTrack)}
+      ${entries.length ? select('metric', 'Ranking metric', Object.fromEntries(Object.entries(measures).filter(([k]) => entries.some((r) => measure(r.report.overall, k) != null))), metric, 'small-sort') : ''}
     </div>
     <div class="dataset-line">${icon('layers')}<b>${text(fmtFamily(s.family))}</b><span>${text(s.language || modes[s.coverage])}</span>
-      <span>${s.n} 题 · ${s.n / 2} 对 A/B</span><span class="mono" title="${s.id}">${s.id.slice(0, 10)}</span>
-      <span class="right">${boardSplit === 'dev' ? '开发集仅供调试' : '按同一分集独立排名'} · ${measures[metric]}${metric === 'cer' ? ' ↑' : ' ↓'}</span>
+      <span>${s.n} tasks · ${s.n / 2} pairs A/B</span><span class="mono" title="${s.id}">${s.id.slice(0, 10)}</span>
+      <span class="right">${boardSplit === 'dev' ? 'Development split for debugging' : 'Rank independently per split'} · ${measures[metric]}${metric === 'cer' ? ' ↑' : ' ↓'}</span>
     </div>
     ${sections
       .map((track) =>
@@ -1447,8 +1447,8 @@ function renderBoard() {
     ${entries.length ? heatmap(entries, options) : ''}
     ${
       excluded.length
-        ? `<details class="panel excluded" open><summary>未参与排名的实验 <span class="counter">${excluded.length}</span></summary>
-      <div class="table-scroll"><table><thead><tr><th>实验记录</th><th>赛道</th><th>进度</th><th>原因</th><th>状态</th></tr></thead>
+        ? `<details class="panel excluded" open><summary>Not participated in the ranking experiment <span class="counter">${excluded.length}</span></summary>
+      <div class="table-scroll"><table><thead><tr><th>Runs</th><th>Track</th><th>Progress</th><th>Reason</th><th>Status</th></tr></thead>
       <tbody>${excluded
         .map(
           (
@@ -1460,7 +1460,7 @@ function renderBoard() {
     </details>`
         : ''
     }
-    <div class="notice">${icon('info')}<span>每次运行独立展示。成对全对要求同一模态、同一轮的 A、B 两题全部事实匹配。${s.note ? text(s.note) : ''}${s.source === 'synthetic' ? '合成书写结果仅验证公开题库，不能代表真人唇读、书写或手语能力。' : ''}</span></div>
+    <div class="notice">${icon('info')}<span>Show once per run. Pair accuracy requires same modality, same turn. A, B Both questions fully fact-matched.${s.note ? text(s.note) : ''}${s.source === 'synthetic' ? 'Synthetic writing results validate only public datasets and do not reflect real-world lip-reading, handwriting, or sign language ability.' : ''}</span></div>
   </div>`;
 }
 function exportCSV() {
@@ -1485,7 +1485,7 @@ function comparisonLink(task = '') {
   );
   $('#dialog').classList.add('wide');
   const close = $('#modal header [data-action="close"]');
-  close.insertAdjacentHTML('beforebegin', iconBtn('copy-comparison', 'link', '复制对比链接'));
+  close.insertAdjacentHTML('beforebegin', iconBtn('copy-comparison', 'link', 'Copy comparison link'));
 }
 function openComparison(params) {
   const left = params.get('left'),
@@ -1495,7 +1495,7 @@ function openComparison(params) {
   const other = data.runs.find((r) => r.id === right);
   const pairs = align(one, other, data.tasks);
   if (!pairs) {
-    toast('未找到这两次可对比的实验，请核对本机数据与分集');
+    toast('No matching experiments found for these two cases. Please verify local data and split assignments.');
     return;
   }
   const chosen = params.get('filter'),
@@ -1517,7 +1517,7 @@ function possibleLeft() {
 function compareDialog() {
   const choices = possibleLeft();
   const left = choices.find((r) => r.id === comparison.left) || choices[0];
-  if (!left) return toast('请等待第二个可对比的实验完成');
+  if (!left) return toast('Wait for the second comparable experiment to complete');
   const peers = candidates(left, data.runs, data.tasks);
   const right = peers.find((r) => r.id === comparison.right) || peers[0];
   comparison.left = left.id;
@@ -1528,11 +1528,11 @@ function compareDialog() {
   const summary = (
     r,
     side,
-  ) => `<div class="compare-choice"><div class="section-title"><h3>${side}侧实验</h3>${trackTag(r)}</div>
-    ${select(side === '左' ? 'compare-left' : 'compare-right', side + '侧实验', opts(side === '左' ? choices : peers), r.id)}
+  ) => `<div class="compare-choice"><div class="section-title"><h3>${side} Side experiment</h3>${trackTag(r)}</div>
+    ${select(side === 'Left' ? 'compare-left' : 'compare-right', side + 'Side experiment', opts(side === 'Left' ? choices : peers), r.id)}
     <div class="tiny">${text(fmtFamily(asSuite(r).family))} · ${splitName(asSuite(r).split)} · ${text(method(r))}</div>
-    <div class="compare-stat"><span>成对全对 <b>${pct(r.report.overall.pair.accuracy)}</b></span><span>单题全对 <b>${pct(r.report.overall.accuracy)}</b></span></div></div>`;
-  const groups = { both: '两侧全对', left: '仅左侧全对', right: '仅右侧全对', neither: '两侧均未全对' };
+    <div class="compare-stat"><span>Both correct <b>${pct(r.report.overall.pair.accuracy)}</b></span><span>Correct clips <b>${pct(r.report.overall.accuracy)}</b></span></div></div>`;
+  const groups = { both: 'Both sides correct', left: 'Only left fully correct', right: 'Only right side all correct', neither: 'Not fully correct on both sides' };
   const items = pairs.filter(
     (p) => filter === 'all' || (filter === 'changed' ? p.changed : p.group === filter),
   );
@@ -1543,10 +1543,10 @@ function compareDialog() {
     )
     .join('');
   const row = ({ task, peer, a, b }, group, first) => `<tr>
-    <td><a href="${taskLink(task)}" title="回看视频">${smallLabel(task)}</a></td>
-    <td class="message-cell"><button data-action="read-comparison" data-value="${task.name}" title="对照两份提交">${text(task.text)}${icon('chevron-right')}</button></td>
-    <td><a href="${jobLink(left, task)}" aria-label="左侧试验 ${text(identifier(task))}">${tag(a)}${icon('arrow-up-right')}</a></td>
-    <td><a href="${jobLink(right, peer)}" aria-label="右侧试验 ${text(identifier(peer))}">${tag(b)}${icon('arrow-up-right')}</a></td>
+    <td><a href="${taskLink(task)}" title="Rewatch video">${smallLabel(task)}</a></td>
+    <td class="message-cell"><button data-action="read-comparison" data-value="${task.name}" title="Compare two submissions">${text(task.text)}${icon('chevron-right')}</button></td>
+    <td><a href="${jobLink(left, task)}" aria-label="Left trial ${text(identifier(task))}">${tag(a)}${icon('arrow-up-right')}</a></td>
+    <td><a href="${jobLink(right, peer)}" aria-label="Right trial ${text(identifier(peer))}">${tag(b)}${icon('arrow-up-right')}</a></td>
     ${first ? `<td rowspan="2">${groups[group]}</td>` : ''}</tr>`;
   const pValue = mcnemarP(
     pairs.filter((p) => p.group === 'left').length,
@@ -1554,14 +1554,14 @@ function compareDialog() {
     6,
   );
   dialog(
-    '逐对比较 · ' + pairs.length + ' 组',
+    'Pairwise comparison · ' + pairs.length + ' groups',
     `
-    <div class="compare-choices">${summary(left, '左')}${summary(right, '右')}</div>
-    <p class="minor compare-note">${left.suite !== right.suite ? '两种合成视频按相同参考消息配对。时长、书写缩放和位置均可能变化。' : '同一分集、同一批任务。'}按计分对计算的双侧 McNemar p ${pValue === 0 ? '&lt; 0.000001' : '= ' + pValue.toFixed(6)}。多机位、多人和多路可能重复同一事实对，按内容聚类的结果见 m2m compare。${left.track !== right.track ? '跨赛道仅用于诊断，名次分开计算。' : ''}</p>
+    <div class="compare-choices">${summary(left, 'Left')}${summary(right, 'Right')}</div>
+    <p class="minor compare-note">${left.suite !== right.suite ? 'Two synthetic videos paired with identical reference messages. Duration, handwriting scaling, and position may vary..' : 'Same episode, same batch of tasks.'} Per-side scoring for computation McNemar p ${pValue === 0 ? '&lt; 0.000001' : '= ' + pValue.toFixed(6)}.Multi-view, multi-person, and multi-stream potential duplicate pairs seen in content clustering results m2m compare.${left.track !== right.track ? 'Cross-track only for diagnosis, rankings calculated separately.' : ''}</p>
     <div class="compare-groups">${columns}</div>
-    <div class="section-title"><h3>样本明细 · ${items.length} 组</h3>${select('compare-filter', '对比筛选', { all: '全部消息对', changed: '单题结果有变化', ...groups }, filter)}</div>
-    <p class="tiny">点击参考消息并排看两份提交，也可以点击得分标签单独复盘。</p>
-    ${items.length ? `<div class="table-scroll compare-scroll"><table><thead><tr><th>任务</th><th>参考消息</th><th>左侧</th><th>右侧</th><th>成对结果</th></tr></thead><tbody>${items.map((p) => row(p.A, p.group, true) + row(p.B, p.group, false)).join('')}</tbody></table></div>` : empty('没有符合条件的消息对', '可切换到全部消息对。', 'git-compare')}`,
+    <div class="section-title"><h3>Sample Details · ${items.length} groups</h3>${select('compare-filter', 'Comparison filtering', { all: 'All message pairs', changed: 'Per-question results vary', ...groups }, filter)}</div>
+    <p class="tiny">Click reference message to view two submissions side by side, or click score tag to review individually.</p>
+    ${items.length ? `<div class="table-scroll compare-scroll"><table><thead><tr><th>Task</th><th>Reference message</th><th>Left</th><th>Right</th><th>Paired results</th></tr></thead><tbody>${items.map((p) => row(p.A, p.group, true) + row(p.B, p.group, false)).join('')}</tbody></table></div>` : empty('No matching message pairs', 'Switch to all message pairs.', 'git-compare')}`,
   );
   comparisonLink();
 }
@@ -1577,15 +1577,15 @@ async function readComparison(name) {
   const { task, peer } = group.A.task.name === name ? group.A : group.B;
   const pairButtons = segments(
     'read-comparison',
-    { [group.A.task.name]: 'A 侧', [group.B.task.name]: 'B 侧' },
+    { [group.A.task.name]: 'A side', [group.B.task.name]: 'B side' },
     task.name,
   );
   if ($('.compare-scroll')) comparison.listPosition = $('.compare-scroll').scrollTop;
   dialog(
-    '对照两份提交 · ' + text(identifier(task)),
+    'Compare two submissions · ' + text(identifier(task)),
     `<div class="section-title">
-    ${getAction('compare-back', 'chevron-left', '返回逐对比较', 'link')}${pairButtons}</div>
-    <div id="pair-output" aria-live="polite"><div class="loading"><span class="spinner"></span>读取两次提交…</div></div>`,
+    ${getAction('compare-back', 'chevron-left', 'Pairwise comparison', 'link')}${pairButtons}</div>
+    <div id="pair-output" aria-live="polite"><div class="loading"><span class="spinner"></span>Read two commits…</div></div>`,
   );
   comparisonLink(task.name);
   $('#dialog').scrollTop = 0;
@@ -1605,7 +1605,7 @@ async function readComparison(name) {
     const truth = trials[0].reference || trials[1].reference || task.facts;
     const keys = uniq([truth, ...trials.map((t) => t.facts || {})].flatMap((row) => Object.keys(row)));
     const value = (t, k) => {
-      if (!t.facts) return '<td class="muted">未计分</td>';
+      if (!t.facts) return '<td class="muted">Not scored</td>';
       if (!(k in t.facts) && !(k in truth)) return '<td class="muted">—</td>';
       const kind = t.diagnostic.fields[k];
       return `<td class="${kind === 'match' ? 'good' : 'bad'}">${display(t.facts[k])} <small>${fieldKinds[kind]}</small></td>`;
@@ -1617,34 +1617,34 @@ async function readComparison(name) {
       const diagnostic = trial.diagnostic;
       const transcript = diagnostic.text;
       return `<section class="compare-choice observed">
-        <div class="section-title"><h3>${i ? '右' : '左'}侧 · ${text(method(run))}</h3>${tag(state)}</div>
+        <div class="section-title"><h3>${i ? 'Right' : 'Left'} side · ${text(method(run))}</h3>${tag(state)}</div>
         <a class="link" href="${jobLink(run, item)}">${text(run.id)}${icon('arrow-up-right')}</a>
         <div class="tiny">${text(jobName(run))} · ${text(fmtFamily(asSuite(run).family))}</div>
-        <div class="comparison-text">${transcript ? (!canTranscribe(item.mode) ? text(transcript) : compare(transcript, item.text)) : '无法提取独立转录'}</div>
+        <div class="comparison-text">${transcript ? (!canTranscribe(item.mode) ? text(transcript) : compare(transcript, item.text)) : 'Cannot extract independent transcription'}</div>
         ${diagnostic.failure ? `<div class="bad">${text(failures[diagnostic.failure])} ${text(diagnostic.unknown_keys.join('、'))}</div>` : ''}
-        <p class="tiny">模型执行 ${time(trial.phases.agent_execution?.seconds)}</p>
-        ${snippet(trial.answer || '（空文件）')}
+        <p class="tiny">Model executes ${time(trial.phases.agent_execution?.seconds)}</p>
+        ${snippet(trial.answer || ' (Empty file)')}
       </section>`;
     };
-    target.innerHTML = `<div class="reference-message"><span>参考消息</span><strong>${text(task.text)}</strong>
-      <a class="link" href="${taskLink(task)}">${icon('video')}回看</a></div>
+    target.innerHTML = `<div class="reference-message"><span>Reference message</span><strong>${text(task.text)}</strong>
+      <a class="link" href="${taskLink(task)}">${icon('video')} Rewind</a></div>
       <div class="compare-choices">${trials.map(submission).join('')}</div>
-      <h3>归一化事实</h3>
-      <div class="table-scroll"><table class="compare-fields"><thead><tr><th>字段</th><th>参考值</th><th>左侧</th><th>右侧</th></tr></thead>
+      <h3>Normalized facts</h3>
+      <div class="table-scroll"><table class="compare-fields"><thead><tr><th>Field</th><th>Reference answer</th><th>Left</th><th>Right</th></tr></thead>
       <tbody>${keys
         .map(
           (
             k,
-          ) => `<tr><td>${text(k)}${task.target === k ? '<small class="key-indicator">变化项</small>' : ''}</td>
+          ) => `<tr><td>${text(k)}${task.target === k ? '<small class="key-indicator">Variation item</small>' : ''}</td>
       <td>${display(truth[k])}</td>${trials.map((t) => value(t, k)).join('')}</tr>`,
         )
         .join('')}</tbody></table></div>
-      <p class="tiny compare-note">格式无效的回答不作逐字段计分。点击实验名可查看实际输入、提示和执行过程。</p>`;
+      <p class="tiny compare-note">Invalid responses are not scored field by field. Click experiment name to view actual input, prompts, and execution process.</p>`;
   } catch {
     if (target.isConnected)
       target.innerHTML = empty(
-        '无法同时读取两次试验',
-        '记录可能已更新。请刷新后重新选择实验。',
+        'Cannot read two trials simultaneously',
+        'Record may have been updated. Please refresh and select the experiment again.',
         'circle-alert',
       );
   }
@@ -1656,42 +1656,42 @@ function smallLabel(t) {
 
 function guide() {
   dialog(
-    '评测协议 · 见意',
-    `<p>模型独立观察一段无声视频，转录、翻译或描述动作，再把任务指定的事实填写为 JSON。对照组按语义、数字、顺序或动作方向划分，具体规则见各场景。</p>
-    <h3>如何读榜</h3>
+    'Evaluation Protocol · See Meaning',
+    `<p>Model independently observes a silent video, transcribes, translates, or describes actions, then fills in the task-specific facts as JSON.Control group divided by semantics, digits, order, or action direction; specific rules per scenario.</p>
+    <h3>How to read the leaderboard</h3>
     <dl class="definitions">
-    <div><dt>成对全对率</dt><dd>A/B 全部事实均正确才记为一组通过。默认按此项降序，数值相同并列。</dd></div>
-    <div><dt>单题全对率</dt><dd>答案格式有效，归一化事实集合与参考完全一致。逐字转录另计。</dd></div>
-    <div><dt>关键命中率</dt><dd>有效提交中的目标字段与参考一致。其他字段单独计分。标准和等时书写须提交“事项”，省略“否定”视为肯定。</dd></div>
-    <div><dt>事实 F1</dt><dd>全体正确键值对数的两倍除以预测与参考键值对总数。</dd></div>
-    <div><dt>转录与 CER</dt><dd>仅书写和唇读比较归一化文字，手语和操作手势只比较事实。无效提交作全删处理。字符错误率可大于 100%，越低越好。</dd></div>
-    <div><dt>原始转录诊断</dt><dd>单独读取唯一的 text。即使 facts 格式不合格，也可检查转录是否正确。只供复盘，不改变正式成绩。</dd></div>
-    <div><dt>三路全对率</dt><dd>同一消息、同一轮的唇读、书写和手语均全对。只用于完整三模态数据。</dd></div>
-    <div><dt>双视角全对率</dt><dd>同一手语者表达同一个词，正面和左侧录像分别交给模型，两次都答对才算通过。这项指标可按词义类别或手语者分解。</dd></div>
+    <div><dt>Pair accuracy</dt><dd>A/B All facts must be correct to count as a pass. Default sorted in descending order, ties are equal.</dd></div>
+    <div><dt>Pair accuracy</dt><dd>Answer format valid, normalized fact set matches reference exactly. Word-by-word transcription excluded..</dd></div>
+    <div><dt>Target accuracy</dt><dd>Target field matches reference. Other fields scored separately. For standard and timed writing, submit ”item”; omitting ”negative” is considered affirmative.</dd></div>
+    <div><dt>Fact F1</dt><dd>2 × number of correct key pairs / total number of predicted and reference key pairs.</dd></div>
+    <div><dt>Transcription and CER</dt><dd>Normalize text for writing and lip reading; compare facts for sign language and gesture. Invalid submissions are fully removed. Character error rate may exceed 100%; lower is better.</dd></div>
+    <div><dt>Original transcription diagnosis</dt><dd>Read individually text. Even if facts Format invalid, also verify transcription accuracy. For review only, does not affect official scores.</dd></div>
+    <div><dt>Three-way accuracy</dt><dd>Same message, same round of lip reading, writing, and sign language all correct. Only for complete tri-modal data.</dd></div>
+    <div><dt>Two-view accuracy</dt><dd>Same signer expressing the same word, video from front and left views fed to model; passes only if both responses are correct. Metric can be broken down by lexical category or signer..</dd></div>
     </dl>
-    <h3>运行与复核</h3><p>Native 单次接收原片。Agent 可以使用工具。开发集监督赛道使用开发集标签训练固定分类器，只在测试集上评估。各赛道与分集分别比较。只显示同一任务摘要下每题一次、独立验证并能从原始答案复算的完整运行。对照与未完成实验单列。</p>
-    <p>这是评测方的本地界面，包含参考答案。隐藏答案只改变显示。任务列表、配对信息和实验记录不输入模型。</p>
-    <h3>键盘操作</h3><div class="shortcuts"><span><kbd>/</kbd> 搜索</span><span><kbd>空格</kbd> 播放或暂停</span><span><kbd>←</kbd> <kbd>→</kbd> 逐帧查看</span><span><kbd>Esc</kbd> 关闭弹窗</span></div>`,
+    <h3>Run and verify</h3><p>Native Single receipt of original film. Agent Use tools. Development split supervised track trains a fixed classifier using development set labels and evaluates only on the test split. Compare tracks and splits separately. Show only one complete run per question under each task summary, independently validated and computable from original answers. List completed vs. incomplete experiments separately..</p>
+    <p>This is the evaluator’s local interface, including reference answers. Hidden answers only affect display. Task list, pairing information, and experiment records are not input to the model..</p>
+    <h3>Keyboard operations</h3><div class="shortcuts"><span><kbd>/</kbd> Search</span><span><kbd>Space</kbd> Play or pause</span><span><kbd>←</kbd> <kbd>→</kbd> Frame-by-frame review</span><span><kbd>Esc</kbd> Close popup</span></div>`,
   );
 }
 function dataset() {
   const s = current.page === 'tasks' ? asSuite(openTask) : boardView().s;
   const rows = group(s);
   dialog(
-    '任务集与排名规则',
-    `<p>${text(fmtFamily(s.family))} · ${splitName(s.split)} · ${text(s.language || modes[s.coverage])} · ${s.n} 题</p>
-    <p>${s.note ? text(s.note) : s.family === 'tasks-controlled' ? '每个 A/B 对的总帧数一致，同一对共用书写几何变化。仍保留落笔标记。' : s.source === 'synthetic' ? '合成无墨迹书写使用汉字笔顺驱动的笔杆。落笔标记、固定字距和视频时长都可能提供线索。' : '真人任务只在本地展示。请按采集许可使用。'}</p>
+    'Task Set and Ranking Rules',
+    `<p>${text(fmtFamily(s.family))} · ${splitName(s.split)} · ${text(s.language || modes[s.coverage])} · ${s.n} tasks</p>
+    <p>${s.note ? text(s.note) : s.family === 'tasks-controlled' ? 'Each A/B Total frames align, shared writing geometry for each pair. Pen shaft marks preserved.' : s.source === 'synthetic' ? 'Synthetic inkless writing using Chinese character stroke order to drive pen. Stroke onset, fixed character spacing, and video duration may provide cues.' : 'Real-world tasks are shown only locally. Use according to collection license.'}</p>
     ${keyValues(
       Object.fromEntries(
         Object.entries(dims)
           .filter(([k]) => rows.some((t) => t.dimension === k))
-          .map(([k, [v]]) => [v, rows.filter((t) => t.dimension === k).length + ' 题']),
+          .map(([k, [v]]) => [v, rows.filter((t) => t.dimension === k).length + ' tasks']),
       ),
     )}
-    ${s.audit ? `<h3>成片审计</h3>${keyValues(auditInfo(s.audit))}` : ''}
-    ${s.source === 'public' ? `<h3>评分口径</h3><p>${scoreNote(s)}</p>` : ''}<h3>分集摘要</h3>${snippet(s.id)}
-    <p>摘要包含每题 Harbor 内容、分组和参考字段。完整分集经过单独验证和答案复算后入榜。Native、Agent 与开发集监督分开排序。开发集监督模型事先知道可选类别，使用开发集训练权重。同一模型的多次运行逐次展示，不挑选最高分。默认按成对全对率排序，点击表头可切换比较项。</p>
-    ${getAction('guide', 'book-open', '查看完整协议')}`,
+    ${s.audit ? `<h3>Video audit</h3>${keyValues(auditInfo(s.audit))}` : ''}
+    ${s.source === 'public' ? `<h3>Scoring criteria</h3><p>${scoreNote(s)}</p>` : ''}<h3>Episode Summary</h3>${snippet(s.id)}
+    <p>Summary contains each question Harbor Content, splits, and reference fields. Full splits validated and answer recalculation completed for ranking.Native, Agent Sort development split supervision separately. Development split supervision model knows optional categories in advance and trains weights on the development split. Multiple runs of the same model are shown sequentially without selecting the highest score. Default sorted by pair accuracy. Click header to switch comparison metric.</p>
+    ${getAction('guide', 'book-open', 'Full protocol')}`,
   );
 }
 function chooseFirst() {
@@ -1749,12 +1749,12 @@ document.addEventListener('click', (e) => {
   switch (action) {
     case 'practice':
       main.querySelectorAll('video').forEach((v) => v.pause());
-      dialog('试答一题', '');
+      dialog('Try a task', '');
       closeMonitor = practice($('#dialog .dialog-body'), data, { text, icon, fmtFamily });
       break;
     case 'view-input': {
       const img = el.querySelector('img');
-      dialog('模型实际输入', '<div class="input-zoom"></div>');
+      dialog('Model actual input', '<div class="input-zoom"></div>');
       $('#dialog .input-zoom').append(img.cloneNode(true));
       $('#dialog').classList.add('wide');
       break;
@@ -1796,10 +1796,10 @@ document.addEventListener('click', (e) => {
       copy(location.href).then(() => {
         if (el.isConnected) {
           el.innerHTML = icon('check');
-          el.setAttribute('aria-label', '对比链接已复制');
+          el.setAttribute('aria-label', 'Comparison link copied');
           setTimeout(() => {
             el.innerHTML = icon('link');
-            el.setAttribute('aria-label', '复制对比链接');
+            el.setAttribute('aria-label', 'Copy comparison link');
           }, 2000);
         }
       });
@@ -1832,9 +1832,9 @@ document.addEventListener('click', (e) => {
       break;
     case 'reference':
       dialog(
-        '参考答案 · ' + text(identifier(openTask)),
+        'Reference answer · ' + text(identifier(openTask)),
         snippet({ text: openTask.text, facts: openTask.facts }) +
-          getAction('copy-reference', 'copy', '复制 JSON'),
+          getAction('copy-reference', 'copy', 'Copy JSON'),
       );
       break;
     case 'copy-reference':
@@ -2016,7 +2016,7 @@ function renderOverview() {
     return;
   }
   if (id === 'probes') return evidence(main, data, params, { text, icon, taskLink, sortTask, splitName });
-  document.title = '数据概览 · Motion2Meaning';
+  document.title = 'Data · Motion2Meaning';
   main.innerHTML = overview(data, {
     icon,
     text,
@@ -2055,7 +2055,7 @@ function render() {
     a.dataset.page === next.page ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'),
   );
   if (next.page === 'scenes') {
-    document.title = '评测场景 · Motion2Meaning';
+    document.title = 'Scenes · Motion2Meaning';
     removePlayer = scenesPage(main, data, {
       icon,
       text,
@@ -2113,11 +2113,11 @@ async function refresh(manual = false) {
     if (!family) throw new Error('empty');
     const running = data.runs.filter((r) => r.state === 'running').length;
     $('#running').hidden = !running;
-    $('#running').title = running + ' 个实验进行中';
+    $('#running').title = running + ' Experiment in progress';
     const warn = $('#banner');
     warn.hidden = !data.issues.length;
     warn.textContent = data.issues.length
-      ? '以下记录暂未通过读取或一致性核对，已跳过 · ' + data.issues.map((i) => i.id).join('、')
+      ? 'Skipped records that could not be read or verified · ' + data.issues.map((i) => i.id).join(', ')
       : '';
     if (manual) detailsCache.clear();
     if (!current || JSON.stringify(old?.suites) !== JSON.stringify(data.suites)) render();
@@ -2127,7 +2127,7 @@ async function refresh(manual = false) {
         for (const el of $$('[data-scene-count]'))
           el.textContent =
             data.runs.filter((r) => r.eligible && asSuite(r).family === el.dataset.sceneCount).length +
-            ' 项成绩';
+            ' results';
       } else if (page === 'data') renderOverview();
       else if (page === 'tasks') {
         if (
@@ -2159,13 +2159,13 @@ async function refresh(manual = false) {
         else fillRuns();
       } else render();
     }
-    if (manual) toast('已重新读取 Harbor 记录');
+    if (manual) toast('Reloaded Harbor Record');
   } catch (err) {
     console.error(err);
     if (!current)
-      main.innerHTML = empty('暂时无法读取评测数据', '请确认本地服务正在运行，再刷新页面。', 'circle-alert');
+      main.innerHTML = empty('Evaluation data unavailable', 'Please confirm the local service is running, then refresh the page.', 'circle-alert');
     $('#banner').hidden = false;
-    $('#banner').textContent = '本地数据读取失败，稍后将自动重试。';
+    $('#banner').textContent = 'Local data read failed, will automatically retry later.';
   } finally {
     busy = false;
     button.classList.remove('spinning');
@@ -2175,7 +2175,7 @@ window.addEventListener('hashchange', render);
 if (offline) {
   $('[data-action="refresh"]').hidden = true;
   $('.tools').classList.add('offline');
-  $('.tools').insertAdjacentHTML('beforeend', '<span class="offline-label">离线快照</span>');
+  $('.tools').insertAdjacentHTML('beforeend', '<span class="offline-label">Offline snapshot</span>');
 } else {
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) refresh();

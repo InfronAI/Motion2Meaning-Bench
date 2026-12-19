@@ -1,18 +1,18 @@
-# 二选一辨别实验的固定设计
+# Fixed design for binary selection experiment
 
-2026-12-18。开始本项推理前确定以下规则。设计参考了已有公开答案和本地生成诊断的开发结果。题库公开，未进行外部预注册，结果仅供探索。阅读[实验说明](README.md)和[本轮评估](../reports/review-v0.4.md)。
+2026-12-18. Before starting this inference, establish the following rules. Design references publicly available answers and locally generated diagnosis from development results. Question bank is public, no external pre-registration, results for exploratory use only. Read [Experiment Instructions](README.md) and [this evaluation](../reports/review-v0.4.md).
 
-## 问题与输入
+## Questions and inputs
 
-口型和手语的自由回答很少命中。给出同一对中的两个候选后，模型能否依据画面稳定排除相邻选项？只测试已有 Qwen3-VL 2B Instruct MLX 四位量化版。输入为现有工具图，口型和手语各用 16 帧拼图，合成书写用恢复轨迹。书写作为正对照。再将图替换为统一白图，检验单靠候选文本是否也能通过。口型和手语另测同一排列打乱的拼图。打乱的提示与原序完全一致，因而包含提示与输入不一致的影响。
+Few free responses for lip and sign language match the ground truth. Can the model stably eliminate adjacent candidates given two hypotheses per pair? Only evaluate Qwen3-VL 2B Instruct MLX 4-bit quantized version. Input is a tool diagram; lip and sign each use 16-frame puzzles, synthesized stroke recovery trajectories. Writing serves as positive reference. Then replace the diagram with uniform white background to test if text-only candidates can still pass. For lip and sign, separately test shuffled puzzle arrangements. Shuffled prompts match original order exactly, thus introducing input-consistency mismatch effects.
 
-每个模型调用只见一张图片和一个提示。两个候选均来自该对的参考文本，按 Unicode 码点排序和倒序各问一次，位置分别标为 A、B。两段视频使用完全一样的两份提示。保留原有工具说明首段，加上问题、选项和只答字母的要求。每次重新进入生成，固定随机种子 0，温度 0。记录首步掩码前 A、B 的两个 logit，只允许这两个单 token 字母，随后只允许 EOS。记录首步值相等的次数。开发集 192 次调用，测试集 576 次，整批报告。分开汇总认词、报数、表达和条件，保留逐题结果。测试输出不用于修改本轮阈值或筛选样本。
+Each model call receives one image and one prompt. Two candidates are drawn from the reference text of the pair, sorted by Unicode code point in forward and reverse order, labeled A and B respectively. Both video clips use identical prompts. Fixed random seed 0 and temperature 0 upon each generation. Record the logit values of A and B before the first mask token, allowing only single-token letter tokens, then only EOS. Count the number of times the first-step logit values are equal. Development set: 192 calls, test set: 576 calls, full batch report. Separate summaries by word recognition, counting, expression, and condition; retain per-question results. Test outputs are not used to adjust current threshold or filter samples.
 
-这是带参考候选的额外实验。禁止并入正式成绩，也不能据此判断模型可在未知词表里自行转录。这种换位受 [MMBench 的 CircularEval](https://arxiv.org/abs/2307.06281) 启发。对两个相近输入和文本的联合检查与 [Winoground](https://arxiv.org/abs/2204.03162) 有关，两者的输入和评分不同。
+Additional experiment with reference candidates. Not included in official score. Cannot be used to assess model's ability to transcribe out-of-vocabulary words. This swap follows [MMBench's CircularEval](https://arxiv.org/abs/2307.06281) Inspiration. Joint verification of two similar inputs and texts like [Winoground](https://arxiv.org/abs/2204.03162) Related, the inputs and ratings differ.
 
-## 指标和反例
+## Metrics and counterexamples
 
-- **主指标为严格成对全对**。每段视频两种选项顺序都须将更高分给正确内容，该对的两段都通过才计 1。任一步相等都不给分。固定字母、固定内容或完全忽略图像的确定性策略都不可能在白图上通过一对。
-- **换位稳定**要求两次偏好同一个内容，不要求正确。同时列出稳定且正确的视频数。能稳定答错，故须分开报告。
-- **相对配对**是更弱的辅助指标。每次计算正确选项 logit 减错误选项 logit，每个视频取两次均值。对内两段的均值之和大于零记正配，小于零记反配，等于零记并列。相同内容偏好对两侧贡献相反，会抵消。即便两次都选择同一内容，偏好强度的微小差异也足以产生正配，故这项只反映相对排序。白图预期全部并列。若实际出现非并列，单列出来并检查数值稳定性。
-- 不将四次确定性回答当作四个独立伯努利实验，不按 1/16 解释严格成对的随机概率。每路测试仅 6 个认词对、12 个报数对，报数还复用了源片。只给原始计数，保留分数差与原始记录。不以探索性差异宣布模型理解动作或显著优于其他系统。
+- **Primary metric is strict pairwise exact match**. For each video pair, both segments must assign higher score to the correct content; only if both segments are correct does the pair count as 1. Any tie results in zero score. Deterministic strategies using fixed letters, fixed content, or complete image ignorance cannot pass a pair on a blank image.
+- **Ten-character stability** requires that the same content is preferred twice, without requiring correctness. Also list the number of stable and correct video clips. Errors can be stable, hence they must be reported separately.
+- **Relative pairing** is a weaker auxiliary metric. For each video, compute the difference between the logit of the correct option and the logit of the incorrect option, then take the average of the two. If the sum of the averages from the two segments within a pair is greater than zero, it is recorded as a positive pairing; if less than zero, as a negative pairing; if equal to zero, as a tie. Preference for the same content on both sides cancels out. Even if both selections are identical, minor differences in preference strength can produce a positive pairing, so this metric only reflects relative ranking. The baseline expectation for the white image is all ties. If non-ties actually occur, they are listed separately and checked for numerical stability.
+- Do not treat four deterministic responses as four independent Bernoulli trials; do not interpret strict pairwise random probabilities as 1/16. Each stream has only 6 word pairs and 12 number pairs, with number pairs reusing source frames. Provide only raw counts, retain score differences and original records. Do not declare model understanding of actions or significant superiority over other systems based on exploratory differences.

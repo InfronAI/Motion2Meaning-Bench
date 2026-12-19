@@ -78,12 +78,12 @@ class ReviewScreenTest(unittest.TestCase):
         self.assertEqual(report["test"]["combined"]["all"]["flagged_singles"], 6)
         table = []
         for part, mode, label in (
-            ("dev", "all", "开发合计"),
-            ("test", "lip", "测试口型"),
-            ("test", "sign", "测试手语"),
-            ("test", "gesture", "测试操作手势"),
-            ("test", "all", "测试合计"),
-            ("newwords", "lip", "新词口型"),
+            ("dev", "all", "Development total"),
+            ("test", "lip", "Test lip reading"),
+            ("test", "sign", "Test signs"),
+            ("test", "gesture", "Test gestures"),
+            ("test", "all", "Test total"),
+            ("newwords", "lip", "New words: lip reading"),
         ):
             row = report[part]["combined"][mode]
             columns = [label, f"{row['flagged_singles']}/{row['single_clips']}"]
@@ -96,7 +96,7 @@ class ReviewScreenTest(unittest.TestCase):
                     ]
                 )
             else:
-                columns.extend(["无"] * 3)
+                columns.extend(["None"] * 3)
             table.append("| " + " | ".join(columns) + " |")
         article = screening.REPORT.with_suffix(".md").read_text()
         self.assertEqual([line for line in article.splitlines() if line.startswith("|")][2:], table)
@@ -105,7 +105,7 @@ class ReviewScreenTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as path:
             root = Path(path)
             args = fixture(root, jump=True)
-            desk = root / "画面复核.html"
+            desk = root / "review.html"
             group = root / "built"
             info = recheck(root / "plan", group, pairs=args["pairs"], desk=desk)
             self.assertEqual(info["screen"]["moments"], 1)

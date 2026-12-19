@@ -1,0 +1,11 @@
+{
+  "example": {
+    "text": "move yellow to w one today",
+    "facts": {
+      "action": "move",
+      "color": "yellow",
+      "letter": "w",
+      "digit": "1"
+    }
+  }
+}

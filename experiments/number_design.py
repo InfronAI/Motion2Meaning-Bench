@@ -1,4 +1,6 @@
 """Reproducible sampling diagnostics. Reads public exclusions only. No study or reader paths."""
+from m2m.provenance import receipt_digest
+
 
 import argparse
 import hashlib
@@ -148,7 +150,7 @@ def measure(method, draws):
 
 def simulate():
     result = {
-        "protocol_sha256": hashlib.sha256(PLAN.read_bytes()).hexdigest(),
+        "protocol_sha256": receipt_digest(PLAN),
         "status": "design_simulation_only",
         "draws_per_method": DRAWS,
         "fit_draws": DRAWS // 2,

@@ -6,16 +6,23 @@ import unicodedata
 from pathlib import Path
 
 MAX_BYTES = 16_384
-SLOTS = {"事项", "对象", "数量", "单位", "星期", "原时间", "时间", "方向", "地点", "否定"}
-DIGITS = dict(zip("零一二三四五六七八九", "0123456789"))
-DIGITS.update({"〇": "0", "两": "2"})
-ALIASES = {
-    "事项": {"会议": "开会", "开会": "开会", "预定": "预订", "购买": "买", "转": "转弯",
-           "等待": "等", "打开": "开", "关闭": "关", "会面": "见面", "集合起来": "集合"},
-    "对象": {"窗户": "窗", "电灯": "灯", "雨伞": "伞"},
-    "地点": {"沿河": "河边", "河岸": "河边", "学校": "校园"},
-    "否定": {"是": "1", "否": "0", "true": "1", "false": "0", "肯定": "0", "否定": "1"},
-}
+# The vocabulary is data, shared by the host and the standalone verifier.
+VOCAB = json.loads(Path(__file__).with_name("language.json").read_text(encoding="utf-8"))
+KEYS = VOCAB["keys"]
+LANG = VOCAB["language"]
+SLOTS = {KEYS[name] for name in (
+    "event", "object", "quantity", "unit", "weekday", "previous_time",
+    "time", "direction", "place", "negated",
+)}
+DIGITS = dict(zip(LANG["digits"], "0123456789"))
+DIGITS.update(LANG["extra_digits"])
+ALIASES = {KEYS[k]: v for k, v in LANG["aliases"].items()}
+
+
+def english_facts(facts):
+    """Expose English field names without changing the recorded answer values."""
+    names = {v: k for k, v in KEYS.items()}
+    return {names[k]: v for k, v in facts.items()}
 
 
 def clean(value):
@@ -25,8 +32,8 @@ def clean(value):
 def number(value):
     if re.fullmatch(r"[0-9]+", value):
         return str(int(value))
-    if "十" in value and re.fullmatch("[一二两三四五六七八九]?十[一二三四五六七八九]?", value):
-        tens, ones = value.split("十")
+    if LANG["ten"] in value and re.fullmatch(LANG["tens"], value):
+        tens, ones = value.split(LANG["ten"])
         return DIGITS.get(tens, "1") + DIGITS.get(ones, "0")
     if value and all(c in DIGITS for c in value):
         return str(int("".join(DIGITS[c] for c in value)))
@@ -35,30 +42,33 @@ def number(value):
 
 def clock(value):
     match = re.fullmatch(
-        r"(早上|上午|中午|下午|晚上)?([0-9零一二两三四五六七八九十]+)(?:点|时|:)(半|一刻|[0-9零一二三四五六七八九十]+分?)?",
+        LANG["clock"],
         value,
     )
     if not match:
         return value
     period, hours, minutes = match.groups()
     h = int(number(hours))
-    m = {"半": 30, "一刻": 15, None: 0}.get(minutes)
+    m = {LANG["half"]: 30, LANG["quarter"]: 15, None: 0}.get(minutes)
     if m is None:
-        m = int(number(minutes.removesuffix("分")))
-    if period in {"下午", "晚上", "中午"} and h < 12:
+        m = int(number(minutes.removesuffix(LANG["minute"])))
+    if period in LANG["afternoon"] and h < 12:
         h += 12
-    if period in {"上午", "早上"} and h == 12:
+    if period in LANG["morning"] and h == 12:
         h = 0
     return f"{h:02d}:{m:02d}" if h < 24 and m < 60 else value
 
 
 def canonical(facts, rules=None):
     allowed = set(rules["slots"]) if rules else SLOTS
+    # Historical snapshots use the original field names. Reject mixed schemas.
+    if isinstance(facts, dict) and facts.keys() <= KEYS.keys():
+        facts = {KEYS[k]: v for k, v in facts.items()}
     if not isinstance(facts, dict) or not facts.keys() <= allowed:
         raise ValueError("facts must contain only documented fields")
     result = {}
     for key, raw in facts.items():
-        if type(raw) is bool and key == "否定":
+        if type(raw) is bool and key == KEYS["negated"]:
             raw = int(raw)
         if type(raw) not in (str, int):
             raise ValueError("invalid slot type")
@@ -66,28 +76,28 @@ def canonical(facts, rules=None):
         if not 0 < len(value) <= 64:
             raise ValueError("empty or overlong slot")
         if rules:
-            if key in ("号码", "数字"):
+            if key in (KEYS["number"], KEYS["digit"]):
                 value = "".join(DIGITS.get(c, c) for c in value)
             result[key] = rules.get("aliases", {}).get(key, {}).get(value, value)
             continue
-        if key == "星期":
-            value = re.sub("^(星期|周|礼拜)", "", value)
-            value = "7" if value in ("日", "天") else number(value)
-        elif key == "数量":
+        if key == KEYS["weekday"]:
+            value = re.sub(LANG["week"], "", value)
+            value = "7" if value in LANG["sunday"] else number(value)
+        elif key == KEYS["quantity"]:
             value = number(value)
-        elif key in ("时间", "原时间"):
+        elif key in (KEYS["time"], KEYS["previous_time"]):
             value = clock(value)
-        elif key == "方向":
-            value = re.sub(r"^(?:向|往)?([东西南北左右上下])(?:边|方)?$", r"\1", value)
+        elif key == KEYS["direction"]:
+            value = re.sub(LANG["direction"], r"\1", value)
         result[key] = ALIASES.get(key, {}).get(value, value)
     if rules:
         return result
     # A gate may be expressed as one place or as two slots.
-    place = result.get("地点", "")
-    if re.fullmatch("[东西南北]门", place) and result.get("方向", place[0]) == place[0]:
-        result.update({"方向": place[0], "地点": "门"})
-    if result.get("否定") == "0":
-        result.pop("否定")
+    place = result.get(KEYS["place"], "")
+    if re.fullmatch(LANG["gate_pattern"], place) and result.get(KEYS["direction"], place[0]) == place[0]:
+        result.update({KEYS["direction"]: place[0], KEYS["place"]: LANG["gate"]})
+    if result.get(KEYS["negated"]) == "0":
+        result.pop(KEYS["negated"])
     return result
 
 
@@ -134,11 +144,11 @@ def score(gold, raw):
         hyp, valid = text, True
     except (ValueError, RecursionError):
         pass
-    default = "0" if target == "否定" else None
+    default = "0" if target == KEYS["negated"] else None
     return {
         "valid": int(valid),
         "exact": int(valid and pred == truth),
-        "target_hit": int(valid and (rules is not None or "事项" in pred) and pred.get(target, default) == truth.get(target, default)),
+        "target_hit": int(valid and (rules is not None or KEYS["event"] in pred) and pred.get(target, default) == truth.get(target, default)),
         "matches": len(pred.items() & truth.items()),
         "predicted": len(pred),
         "expected": len(truth),

@@ -1,36 +1,36 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#12372f">
-  <title>Motion2Meaning · 见意</title>
+  <title>Motion2Meaning</title>
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/ui.css">
   <script type="module" src="/app.js"></script>
 </head>
 <body>
-  <a href="#content" class="skip">跳至主要内容</a>
+  <a href="#content" class="skip">Skip to content</a>
   <header class="top">
-    <a href="#/scenes" class="brand" aria-label="Motion2Meaning 评测场景">
+    <a href="#/scenes" class="brand" aria-label="Motion2Meaning Scenes">
       <img src="/mark.svg" width="33" height="33" alt=""><span>Motion<span>2</span>Meaning</span>
     </a>
-    <nav aria-label="主导航" id="nav">
-      <a href="#/scenes" data-page="scenes"><svg class="icon"><use href="/icons.svg#layout-grid"/></svg>评测场景</a>
-      <a href="#/tasks" data-page="tasks"><svg class="icon"><use href="/icons.svg#layers"/></svg>任务浏览</a>
-      <a href="#/runs" data-page="runs"><svg class="icon"><use href="/icons.svg#activity"/></svg>实验记录<i id="running" hidden></i></a>
-      <a href="#/board/all" data-page="board"><svg class="icon"><use href="/icons.svg#trophy"/></svg>排行榜</a>
-      <a href="#/data" data-page="data"><svg class="icon"><use href="/icons.svg#database"/></svg>数据概览</a>
+    <nav aria-label="Main navigation" id="nav">
+      <a href="#/scenes" data-page="scenes"><svg class="icon"><use href="/icons.svg#layout-grid"/></svg>Scenes</a>
+      <a href="#/tasks" data-page="tasks"><svg class="icon"><use href="/icons.svg#layers"/></svg>Tasks</a>
+      <a href="#/runs" data-page="runs"><svg class="icon"><use href="/icons.svg#activity"/></svg>Runs<i id="running" hidden></i></a>
+      <a href="#/board/all" data-page="board"><svg class="icon"><use href="/icons.svg#trophy"/></svg>Leaderboard</a>
+      <a href="#/data" data-page="data"><svg class="icon"><use href="/icons.svg#database"/></svg>Data</a>
     </nav>
     <div class="tools">
-      <button data-action="guide" class="guide" title="评测协议与快捷键" aria-label="评测协议与快捷键"><svg class="icon"><use href="/icons.svg#book-open"/></svg><span>评测协议</span></button>
-      <button data-action="refresh" class="icon-button" aria-label="刷新数据" title="重新读取本地 Harbor 记录"><svg class="icon"><use href="/icons.svg#refresh-cw"/></svg></button>
+      <button data-action="guide" class="guide" title="Protocol and keyboard shortcuts" aria-label="Protocol and keyboard shortcuts"><svg class="icon"><use href="/icons.svg#book-open"/></svg><span>Protocol</span></button>
+      <button data-action="refresh" class="icon-button" aria-label="Refresh data" title="Reload local Harbor Record"><svg class="icon"><use href="/icons.svg#refresh-cw"/></svg></button>
     </div>
   </header>
   <div id="banner" role="status" hidden></div>
-  <main id="content" tabindex="-1"><div class="loading"><span class="spinner"></span>正在读取本地 Harbor 数据…</div></main>
+  <main id="content" tabindex="-1"><div class="loading"><span class="spinner"></span>Loading local Harbor Data…</div></main>
   <dialog id="dialog" aria-labelledby="dialog-title"><div id="modal"></div></dialog>
   <div id="toast" role="status" aria-live="polite" hidden></div>
-  <noscript>使用本地评测界面需要启用 JavaScript。</noscript>
+  <noscript>To use the local interface, enable JavaScript.</noscript>
 </body>
 </html>

@@ -1,96 +1,96 @@
-# Motion2Meaning v0.5 评估与复验
+# Motion2Meaning v0.5 Evaluation and Retest
 
-2026-12-18 · [上轮评估](review-v0.4.md) · [试采操作单](../docs/field.md) · [两系统等帧对照](video.md) · [换字](newwords.md) · [换人](holdout.md) · [画面突变](screen.md) · [号码抽样](number-design.md)
+2026-12-18 · [Previous evaluation](review-v0.4.md) · [Trial Mining Operation Order](../docs/field.md) · [Two systems frame-by-frame alignment](video.md) · [substitute character](newwords.md) · [Change person](holdout.md) · [Sudden scene change](screen.md) · [Number sampling](number-design.md)
 
-**本轮最有价值的发现是，单路得分提高时，两路都读对同一个字的人员组合反而可能减少。** 固定口型训练后，更换手语训练条件，手语单路两条件都对的比例提高了 12.29 个百分点，口型和手语共同通过的期望组合数却从 4.344/80 降到 2.979/80。这个方向依赖一个字，去掉它就会反转。这给出了需要逐字、逐路、逐人配对评测的具体理由。
+**The most valuable finding this round shows that when one modality performs better, the number of signer pairs correctly recognizing the same character in both modalities may actually decrease. After fixed lip training and switching to a new sign language condition, the proportion of signers correctly recognizing the character under both conditions increased by 12.29 percentage points, while the expected number of co-recognized pairs (lip and sign) dropped from 4.344/80 to 2.979/80. This effect depends on a specific character—removing it reverses the trend. This underscores the necessity of per-character, per-modality, per-signer pairwise evaluation.**
 
-**最大的证据缺口仍是人能不能读懂。** 现有材料足够做工具演示、受控诊断和复现研究。还缺熟练读者盲读、连续号码和真实无墨迹书写，暂时不能用来给模型选型，也不能推断真实无障碍沟通效果。
+**The biggest evidence gap remains whether humans can read. Current materials suffice for tool demonstrations, controlled diagnostics, and replication studies. Missing are skilled readers doing blind reading, continuous number sequences, and real-world inkless writing—thus insufficient for model selection or inferring actual accessible communication outcomes.**
 
-## 一、完善度与交付状态
+## Completeness and Delivery Status
 
-沿用[原有量尺](assessment.md)。完善度 5 分对应内部试验，8 分对应其他团队能够复用和查错，10 分还需外部复现与长期维护。原创性 3 分对应已有方案适配，5 分对应有实质性重组，7 分对应能联合回答有价值的新问题，9 分以上还需独立发现与复验。以下是基于本仓库的判断，不是完成百分比，不合并成总分。
+Retain [original scale](assessment.md). Completeness: 5 points for internal testing, 8 points for other teams being able to reuse and verify, 10 points requiring external replication and long-term maintenance. Originality: 3 points for adaptation to existing schemes, 5 points for substantial reorganization, 7 points for jointly addressing valuable new questions, 9 points or above requiring independent discovery and replication. The following assessment is based on this repository and does not represent a completion percentage, nor is it aggregated into a total score.
 
-| 维度 | v0.4 → v0.5，满分 10 | 依据与限制 |
+| dimension | v0.4 → v0.5, max score 10 | Basis and Limitations |
 | --- | ---: | --- |
-| 交付与可复核性 | 8.5 → **9** | 旧版任务和证据单独锁定。新增调用能重建输入、约束分支与判分。独立 Linux 环境核对输入与重新拟合，尚无第三方团队复现记录 |
-| 界面与证据 | 8.5 → **9** | 支持检查抽到的 16 帧、分支、画布扰动、不同训练分配与换人后的命中交集。组织者与盲读者有独立离线页面，真实易用性待试采 |
-| 研究型基准成熟度 | 5.5 → **6** | 增加等帧比较、整组人员留出与复用排除。正式试题公开，训练选项可能受旧结果影响，主要结局仍有地板效应 |
-| 外部模型选型 | 3 → **3** | [48 个分榜](leaderboard.json)中 40 个仍只有一项成绩，两套新模型在主结局上均为零，不能排序 |
-| 任务和评测协议原创性 | 7 → **7.5** | 同一字、人员和模型配置下的交集揭示了单路平均会漏掉的反转。受单字影响且来自事后分析，尚需新材料复现 |
-| 数据原创性 | 4.5 → **5** | 新建 478 段研究片与可回查的人员、条件、标注和分组。上游摄制素材、字形与人员均有既有来源 |
-| 识别算法原创性 | 3.5 → **3.5** | 核心仍是已有的轨迹模板、动态时间规整和线性分类。新增价值主要在实验设计、对照与错误归因 |
+| Delivery and Verifiability | 8.5 → **9** | Legacy tasks and evidence locked separately. New call enables input reconstruction, constraint branching, and scoring. Independent Linux environment verifies input and re-fitting; no third-party replication records. |
+| Interface and Evidence | 8.5 → **9** | Supports checking 16 frames, branches, canvas perturbations, different training splits, and hit intersections after signer change. Organizers and blind readers have independent offline pages; real-world usability under evaluation. |
+| Research Benchmark Maturity | 5.5 → **6** | Add frame-level comparison, group retention, and reuse exclusion. Official test released; training options may be affected by prior results; primary outcome still shows floor effect |
+| External model selection | 3 → **3** | [48 leaderboard entries](leaderboard.json) 40 Chinese: only one score, two new models zero on primary outcome, cannot rank |
+| Tasks and evaluation protocol originality | 7 → **7.5** | Intersection under same character, signer, and model setup reveals missed reversals in single-stream average. Affected by single-character effects and post-hoc analysis; further material needed for replication |
+| Originality of data | 4.5 → **5** | Create 478 research clips with traceable personnel, conditions, annotations, and groupings. Source material, character shapes, and personnel from existing sources. |
+| Originality of recognition algorithm | 3.5 → **3.5** | Core remains the existing trajectory template, dynamic time warping, and linear classification. Added value lies primarily in experimental design, comparison, and error attribution. |
 
-正式评测沿用 [720 题](inventory.json)、[81 份作业快照](runs/)与历史分数，未加入本轮补充研究。原有 144 段三路认词、报数用于模型对照，其中 108 段测试用于盲读计划。扩展材料由首批 358 段和另组 120 段组成，口型 166 段、国家通用手语 192 段、合成笔杆 120 段。它们不增加正式题数。手语抽帧与真人连续拍摄单列。
+The official evaluation retains [720 tasks](inventory.json), [81 job snapshots](runs/), and historical scores, without incorporating the supplementary research from this round. The original 144 clips of three modalities for word recognition and number reporting are used for model comparison, with 108 clips designated for blind reading tasks. Expanded materials consist of 358 clips from the initial batch and an additional 120 clips, comprising 166 lip-reading clips, 192 Chinese National Sign Language clips, and 120 synthetic pen clips. These do not increase the total number of official tasks. Sign language frame extraction and real-person continuous video recording are listed separately.
 
-| 研究 | 本轮真实回收 | 计划与已核验的工具 |
+| study | this round's real recall | Plan with verified tools |
 | --- | ---: | --- |
-| 核心题测试盲读 | **0 / 324 次判断** | 108 段，每段 3 人，18 个阅读包。分工、收件、投票、分歧复看与模型同题对照 |
-| 连续报数开发 | **0 / 96 段** | 6 个拍摄角色、288 次盲读。保留首零、重复、换位和两人同号结果，另留 288 段测试 |
-| 长消息开发 | **0 / 84 段** | 9 个角色、252 次盲读。区分整组事实、单一目标字段与转录，另留 216 段测试 |
+| core test blind reading | **0 / 324 judgments** | 108 segments, 3 speakers per segment, 18 reading packages. Responsibilities, delivery, voting, dispute review, and model co-annotation |
+| counting continuously development split | **0 / 96 segments** | 6 filming actors, 288 blind readings. Retain leading zeros, duplicates, swaps, and co-identifier results; reserve 288 test segments |
+| long message development | **0 / 84 segments** | 9 actors, 252 blind readings. Distinguish group facts, single-target field, and transcription; leave 216 test segments |
 
-[完整演练](../tests/rehearse.py)走完开发和测试的 684 个位置与 2,052 次模拟判断。临时色卡只验证程序行为。数值不进入上表。录制、研究使用、对外发布与提交外部模型的许可范围均须逐项核实。目前没有发出邀请、采集真人或对外提交研究数据。
+[Full drill](../tests/rehearse.py) Complete 684 positions and 2,052 simulated judgments through development and testing. Temporary color cards verify only program behavior. Values are not entered into the table above. Recording, study usage, external release, and licensing scope for submitting external models must be individually verified. Currently, no invitations have been sent, no live participants have been recruited, and no research data has been submitted externally.
 
-## 二、本轮完成了哪些验证和实验
+## Completed verification and experiments in this round: development split, test split, pair accuracy, signer, speaker, character, pen, frame, blind reading, reference answer, contact sheet
 
-### 从拍摄到盲读
+### From capture to blind reading
 
-[试采操作单](../docs/field.md)覆盖分角色无声录制、独立复核、入库、盲读、收件与分歧复看。对审核未通过的原片跳过解码。对通过的原片绑定人员代号、原件、审核、转码视频、逐帧显示时间与计划，支持另存回执摘要。合并测试集时可用旧摘要重建开发回执，避免无记录地换片或换人。发包前可冻结分工和页面。检查冲突、资格和同意后再收件。回执不齐只统计进度，复看意见单独存放。开发盲读收齐后可保存完成摘要，测试时重查开发页面、分工、录制人员和实际回执，排除重复代号。此项仍依赖组织者为同一人分配稳定的代号。
+[Sampling Operation Order](../docs/field.md) Cover silent recordings by role, independent verification, archiving, blind reading, receipt, and dispute review. Skip decoding for rejected clips; bind personnel ID, original, review, encoded video, frame-by-frame timestamp, and schedule for approved clips. Support saving receipt summaries. Reconstruct development receipts from old summaries during test set merging to prevent unrecorded film or personnel swaps. Freeze assignments and pages before dispatch. Check for conflicts, eligibility, and consent before receipt. Incomplete receipts only track progress; dispute opinions are stored separately. After development blind reading is complete, save final summary. During testing, recheck development pages, assignments, recording personnel, and actual receipts to eliminate duplicate IDs. This still relies on the same organizer assigning stable IDs.
 
-针对浏览器录制的变帧率输入，转码保留逐帧呈现时间，检查平均帧率、帧数和漂移。仅靠帧差定位可疑位置的[压力测试](screen.md)中，开发集选定阈值，测试的 36 条已知拼接片均至少定位一处接缝，准确帧位为 **59/60**。224 条单原片中也有 6 条提示。一次平滑接缝未检出。首版工具在测试集定位 58/60，发现跨系统灰度舍入不同后调整实现，两版都保留。修订版在两套环境重现，不能把这次测试视为第二次独立验证。原片是否经过上游剪辑未知，提示只帮助复看。
+For browser-recorded variable-frame-rate input, transcode to preserve per-frame presentation timing, verify average frame rate, frame count, and drift. Detect suspicious locations via frame difference [stresstest](screen.md) development split sets threshold; 36 known splices in test set each have at least one seam localization, pair accuracy **59/60**. 6 out of 224 single original frames also show hints. No smooth seam detected. First version localizes 58/60 in test split; adjusted for cross-system grayscale rounding differences, both versions retain. Revised version reproduced in two environments; this test does not constitute a second independent validation. Unclear if original frames underwent upstream editing; hints only aid replay.
 
-每条都得到多数正确，也未必有多数读者能分辨同一对的两侧。若甲乙答对 A、乙丙答对 B，整对答对的只有乙。新增统计保留逐侧多数，另报每路每录次有几人整对正确、哪几对只有一人同时答对，以及使用两种口径时与模型错误的重合。三人六个对错判断的 64 种模式中，16 种逐侧通过，10 种同人整对通过。该枚举只检查计分规则，没有假定模式等概率。
+Each side gets majority correct, but not necessarily does any reader distinguish both sides. If A is correct forreader Aandreader B, and B is correct forreader Bandreader C, onlyreader Bachieves full pair accuracy. New statistics retain per-side majority, report how many per session achieve full pair accuracy, which pairs are answered correctly by only one signer, and overlap with model errors under two scoring criteria. Among 64 possible triplet pair judgment patterns, 16 achieve per-side majority, 10 achieve full pair accuracy by the same signer. This enumeration only validates scoring rules and does not assume equal probability of patterns.
 
-### 采集前的题目检查
+### Pre-collection question check
 
-[阅读顺序检查](reading-order.md)比较了 86,016 组三份页面。各份独立打乱时，平均每包有一对 A、B 恰好相邻，同一对在三份包里都先列同一侧的概率为 1/4。可选的随机间隔让三份包覆盖两种先后，且每包至少 12 段时，同对中间至少隔两段。代价是位置线索增加。12 段一包时，只给一侧序号，最优猜测另一侧位置的命中率从 9.09% 变为 15.61%。工作台核对发放顺序，回收完整后再比较相同片段先列和后列的命中率。允许回看，不记录观看轨迹。这里没有真人结果。
+[Reading Order Check](reading-order.md) Compared 86,016 triplets of three pages. When each set is independently shuffled, on average one pair of A, B appears adjacent within a set, and the probability that the same pair appears on the same side across all three sets is 1/4. Optional random spacing ensures coverage of both orders with at least 12 segments per set, and at least two segments between the same pair. Cost: increased positional cues. With 12 segments per set, only one side is labeled, and the best guess accuracy for the other side's position increases from 9.09% to 15.61%. Workstation verifies distribution order, and full recovery is required before comparing hit rates for identical fragments appearing in either order. Replay is allowed, viewing paths are not recorded. No human results are provided.
 
-[3,072 份号码计划的模拟](number-design.md)只检查抽样，不产生识读成绩。开发每层只有两对，原方案按位置从头轮换，首个差异都在前两位。原方案的 1,024 份计划里有 763 份在开发和测试间出现相同连续三位。新的可选分层方案保持采集量，四个差异位置都有覆盖，两个分集和公开目录之间均无相同连续三位。难例占比经过人为调整，不能代表自然号码。
+[simulated 3,072-number plan](number-design.md) Only sample validation, no reading score generation. Development split has only two pairs per layer; original scheme rotates by position starting from the first, with first discrepancy in the first two. Among original 1,024 planned cases, 763 show identical consecutive triplets across development and test splits. The new optional layering scheme maintains collection volume, covers all four discrepancy positions, and has no identical consecutive triplets between any two splits or public directory. Hard case ratio adjusted manually and does not reflect natural distribution.
 
-增加重复位的初版方案会引入另一条线索。假设已知道一侧正确号码和题型为替换，优先猜重复位会以 39.58% 的期望命中率猜中改变位置。为测试增加重复位不动的对照后降为 29.19%，均匀猜是 29.17%。进一步结合重复关系和零的位置学习，另一半计划上仍能达到 32.54%，按长度猜是 29.02%。这项尝试说明为什么在加入难例后仍需检查新的提示。
+Adding a baseline version with repeated positions introduces an additional cue. Assuming the correct number and question type are known to be replacement, guessing the repeated position first achieves a 39.58% expected hit rate when the position changes. With the control case where repeated positions remain unchanged, this drops to 29.19%, while uniform guessing yields 29.17%. Further incorporating repeated relationships and zero position learning still reaches 32.54% for the other half, while guessing by length gives 29.02%. This attempt illustrates why new cues must still be verified after including hard cases.
 
-### 两个模型仍难以区分相近的消息
+### Two models still struggle to distinguish similar messages
 
-[主实验](video.md)使用 Qwen3-VL-2B-Instruct 和 Gemma 4 E2B 的本地 MLX 四位量化版本。144 段视频独立作答，两个系统使用相同 16 帧 RGB、顺序与人工时间轴，格式和可选字符受约束。主分析预先要求正序视频同一路 A、B 均正确。两套模型视觉处理器和实际令牌开销仍有差异。
+[Main experiment](video.md) Uses the local MLX four-bit quantized versions of Qwen3-VL-2B-Instruct and Gemma 4 E2B. 144 video clips independently respond, with both systems using the same 16-frame RGB, sequential order, and artificial time axis, with format and optional character constraints. The main analysis requires that both the A and B streams of the forward video sequences are correct. There remain differences in the visual processors and actual token costs between the two models.
 
-| 测试输入 | Qwen 单题 | Gemma 单题 | Qwen 整对 | Gemma 整对 |
+| test input | Qwen single question | Gemma single-item | Qwen pairwise | Gemma pairwise |
 | --- | ---: | ---: | ---: | ---: |
-| 正序 | 2/108 | 1/108 | 0/54 | 0/54 |
-| 乱序 | 3/108 | 3/108 | 0/54 | 0/54 |
-| 白视频 | 3/108 | 3/108 | 0/54 | 0/54 |
-| 工具图 | 38/108 | 25/108 | 17/54 | 7/54 |
-| 白图 | 3/108 | 3/108 | 0/54 | 0/54 |
+| Original order | 2/108 | 1/108 | 0/54 | 0/54 |
+| Shuffled | 3/108 | 3/108 | 0/54 | 0/54 |
+| White video | 3/108 | 3/108 | 0/54 | 0/54 |
+| Tool image | 38/108 | 25/108 | 17/54 | 7/54 |
+| White image | 3/108 | 3/108 | 0/54 | 0/54 |
 
-- **解码失败主要发生在第一步。** 正序中 Qwen 105 条、Gemma 107 条第一字就偏离答案。即便宽松处理真值并列最高的情况，整对上界仍为 0/54。另给两个候选的共同前缀，只考察首个不同字，两侧都严格偏好正确字为 3/54 与 2/54。这类探针不能算作完整转录。54 对只对应 18 个基础内容对，按已知素材复用合并只余 7 组。无差值不代表等效。
-- **工具图改变了可见信息。** 所有整对成功都来自带接触标记的合成书写轨迹。工具图利用整段视频，提示也有变化。原图宽度能用开发集最近邻猜对全部 24 条测试书写号码的位数，固定猜最常见长度为 12/24。该线索存在不等于模型实际利用了它。
-- **布局也会改分。** 保留轨迹的每一个像素，统一画布后 Qwen 从 23/24 变为 14/24，Gemma 从 13/24 变为 14/24。两个 14 只有 9 条相同。再固定输入大小、各模型令牌数与提示，只水平移动笔迹。居中和左右各一像素三种输入中，Qwen 5 条、Gemma 4 条回答发生过变化。加入左右各 16 像素，五个位置始终正确的号码为 13/24 与 12/24。重放核对保留一致的回答与分数。缩放、边距和编码位置等作用没有分离，不能将差异归因于某一网络层。
+- **Decoding failures primarily occur in the first step.** In the forward order, Qwen has 105 cases and Gemma has 107 cases where the first character deviates from the correct answer. Even with a relaxed treatment of true value ties, the upper bound across paired clips remains 0/54. For two candidates sharing a common prefix, considering only the first differing character, the strict preference for the correct character is observed in 3/54 and 2/54 cases respectively. Such probes cannot be considered complete transcriptions. The 54 pairs correspond to only 18 base content pairs; after merging and reusing known materials, only 7 groups remain. No difference does not imply equivalence.
+- **The tool image alters visible information. All successful pairs originate from synthetic writing trajectories with contact marks. Tool images leverage entire video segments, with prompts also changing. The original image width can predict all 24 test writing number digit positions via development set nearest-neighbor, fixed at the most common length of 12/24. The presence of this clue does not imply the model actually utilizes it.**
+- **The layout also affects the scores.** Each pixel of the trajectory is preserved, and after aligning the canvas, Qwen's score drops from 23/24 to 14/24, and Gemma's score drops from 13/24 to 14/24. The two models with 14/24 share only 9 identical results. When input size, token count per model, and prompts are fixed, and only the horizontal movement of the stroke is varied, among three inputs—centered and shifted left/right by one pixel—Qwen shows changes in 5 cases and Gemma in 4. When extending the left and right by 16 pixels, the five positions with consistently correct results are 13/24 and 12/24. The playback verification confirms consistent responses and scores. The effects of scaling, margins, and encoding positions are not decoupled, so differences cannot be attributed to any specific network layer.
 
-[首轮与追加方案](../docs/video.md)区分 1,440 次受限自主作答、360 次前缀调用、256 次画布与 320 次平移调用。共 2,376 次，含白输入和重放。后两项为事后分析。模型权重未打包。离线审查验证输入、记录和分数，不能独立证明设备实际运行过某个权重文件。
+[First-round and supplemental schemes](../docs/video.md) Distinguish 1,440 instances of constrained autonomous responses, 360 instances of prefix calls, 256 instances of canvas operations, and 320 instances of pan operations. Totaling 2,376 instances, including white input and replay. The last two categories are post-hoc analyses. Model weights are not bundled. Offline review verifies inputs, records, and scores; however, it cannot independently prove that the device actually executed a specific weight file.
 
-### 改善依赖哪些人和字
+### Improvement depends on who and which characters
 
-[十字复验](newwords.md)换掉前一轮的 16 个认词目标，仍为训练时见过所有目标字的封闭词表。核对声调发现一处“饿”有冲突，隔离该人该字的两段。主分析移除该说话人，另一次保留人员并去掉这个字。两种条件都认对才算成功。等量混合只改变部分训练者用哪一种条件，片数保持相同。
+[cross-verification](newwords.md) Replace the previous 16 word recognition targets with a closed-word list of all words seen during training. Verify tone and identify one conflict for "è", isolating two segments from that speaker. Main analysis removes the speaker; in a second run, retain the speaker and exclude the word. Success requires correct recognition under both conditions. Equal mixing only changes which condition a subset of trainees use, with the same number of frames.
 
-1. 十字主分析中口型从 9/50 升到平均 13.167/50，手语从 13/60 升到 14.95/60。九字重训后口型从 16/54 变成 15.65/54。固定 45 个测试人字组合，九字重训的改善为 +4.074 个百分点，只更换一位训练者后的四种替换平均为 −0.556 个百分点。等帧后再打乱测试特征，原训练口型由 10/50 降为 2/50，手语逐类分数完全不变，符合其无序特征的设计。
-2. 十字完整混合增加了训练数据。两条件三路均对为 222/1,800 个组合，其中“我、耳”贡献 144。将手语成绩按整字移动，保留各路单独命中，全部 3,628,800 种对应的均值是 172.8。去掉这两个字后实际为 78、均值为 75。这是按固定成绩做的敏感性分析。合成笔杆在本组全部认对，对交集的作用是固定倍数。
-3. [另组复验](holdout.md)只用没有参加上述拟合的四位说话人和四位手语者。旧任务已用过的原片按字整路排除。复现 482 个既定配置在旧留出人员上的全部候选分数，再评估新组。两路共同的五个字上，口型 1.4 → 2.7/20，手语 5.5 → 7.958/20。九类模型在剩余四字上分别提高 10 和 5.313 个百分点。新组方向为正，但首批九类在相同四个字上的口型变化为负。
-4. **共同识别会改变方法比较的方向。** 另组人员的[事后交集分析](holdout-overlap.json)中，两路都由原条件改为等量混合，同字四项全对确实从 0.433/80 提高到 2.979/80。但只改口型可达到 4.344/80。固定口型混合后，手语也切换混合，“撸”一字的贡献减少 2.278，抵消了其他四字增加的 0.912。只统计其余四字，这一步会从 0.733/64 提高到 1.646/64。不能据此挑出最佳组合。所有小数均为训练配置的期望计数，80 指人员和字的组合，未新增 80 位独立观察者。
+1. In the ten-character main analysis, lip movements increased from 9/50 to an average of 13.167/50, and sign language increased from 13/60 to 14.95/60. After the nine-character retraining, lip movements decreased from 16/54 to 15.65/54. With 45 fixed test person combinations, the improvement after nine-character retraining was +4.074 percentage points, while the average of four different replacement training participants (each replacing one training participant) decreased by −0.556 percentage points. After matched frames, the test features were shuffled again, resulting in the original training lip movements dropping from 10/50 to 2/50, while sign language scores per category remained unchanged, consistent with the design of their unordered nature.
+2. Cross-complete mixed dataset expands training data. Under two conditions and three modalities, 222/1,800 combinations yield 144 for "I, ear". Hand gesture performance shifted by whole character, preserving per-path hits; overall 3,628,800 corresponding averages to 172.8. After removing these two characters, actual values drop to 78 with mean 75. This is a sensitivity analysis based on fixed scores. Synthetic pen is correctly recognized across all cases, with intersection effect acting as a fixed multiplier.
+3. [Alternate verification](holdout.md) Only four speakers and four signers not involved in prior fitting. Original clips previously used in the old task are excluded frame-by-character. Reproduce all candidate scores for 482 predefined configurations on the old held-out participants, then evaluate the new group. On the five shared characters, lip reading: 1.4 → 2.7/20, sign language: 5.5 → 7.958/20. Nine model classes improve by 10 and 5.313 percentage points respectively on the remaining four characters. New group direction is positive, but the first nine models show negative lip reading changes on the same four characters.
+4. **Joint identification will reverse the direction of method comparison. Post-hoc intersection analysis by another group [post hoc overlap analysis]**(holdout-overlap.json) With both streams modified to equal mixing, the four-item accuracy for each character indeed rises from 0.433/80 to 2.979/80. However, changing only the lip movements achieves 4.344/80. After fixing lip movements and switching to mixed signing, the contribution of the character "lǚ" decreases by 2.278, offsetting the 0.912 gain from the other four characters. When considering only the remaining four characters, the score increases from 0.733/64 to 1.646/64. No single combination can be identified as optimal. All decimals represent expected counts under training configurations; 80 refers to speaker-character pairs, without adding 80 independent observers.
 
-## 三、技术原创性的边界
+## The boundary of technical originality
 
-[上轮相关工作对照](review-v0.4.md#五技术原创性逐项判断)已经讨论成对计分、跨表达、无墨书写、手语和反事实输入。此处把本轮新增设计按可主张的贡献分开。没有穷尽检索或独立确认首创时间。
+[Comparison of previous work](review-v0.4.md#5-judgment-of-technical-originality-item-by-item) has already discussed paired scoring, cross-expression, inkless writing, sign language, and counterfactual inputs. Here, the newly designed features in this round are separated by their claimable contributions. A comprehensive retrieval or independent verification of originality timing is not exhaustive.
 
-- **可以主张的贡献**是把同一中文事实的多种表达逐片提交，在评分时固定人员、条件、训练分配和 A/B 两侧，再检验单路增量与共同通过是否同向。[Winoground](https://arxiv.org/abs/2204.03162)和 [MVP](https://arxiv.org/abs/2506.09987)已有成组全对或成对视频。这里的实证增量在于能指出哪一个字、哪种输入使比较反转，并能用不改每路成绩的整列重排给出参照。它值得独立复验，尚不足以宣称发现普遍规律。
-- **有价值的工程改进**包括同一 RGB 和全候选分数的审计、逐帧定位、人员分工和开发回执核验。无内容校正与视觉对比已有 [Zhao 等](https://proceedings.mlr.press/v139/zhao21c.html)和 [Leng 等](https://arxiv.org/abs/2311.16922)的相关工作。微小平移造成输出变化也已有[视觉模型先例](https://proceedings.mlr.press/v97/zhang19a.html)。本项目在两套模型的中文轨迹任务上测量这些现象，不作底层机制推断。
-- **证据仍不足的方向**包括新识别算法、自然连续手语翻译、无提示的开放词义恢复和真实无墨笔书写。共同字来自既有目录，部分字仅凭口型不能区分同音义项。手语两个角度可对应同一次动作。首批和另组来自相同上游，部分成员已用于早期开发。训练参数和试验问题也受到之前结果影响。
+- **The claimed contribution** is to submit multiple expressions of the same Chinese fact in clip-by-clip fashion, evaluate them under fixed personnel, conditions, training allocation, and A/B side settings, and then verify whether the incremental performance of a single modality aligns with the joint pass rate. [Winoground](https://arxiv.org/abs/2204.03162) and [MVP](https://arxiv.org/abs/2506.09987) already have grouped full matches or paired video clips. The empirical increment lies in being able to identify which character or input causes a reversal in comparison, and to provide a reference through reordering entire columns without altering the performance of each modality. It merits independent replication, but is still insufficient to claim the discovery of universal patterns.
+- **Valuable engineering improvements** include audit of the same RGB and full candidate scores, frame-by-frame localization, personnel assignment, and development reconciliation verification. Content correction and visual comparison have been previously studied by [Zhao et al.](https://proceedings.mlr.press/v139/zhao21c.html) and [Leng et al.](https://arxiv.org/abs/2311.16922). Minor translations causing output variations have also been observed in [visual model precedents](https://proceedings.mlr.press/v97/zhang19a.html). This project measures these phenomena on a Chinese trajectory task across two models without inferring underlying mechanisms.
+- **Directions with insufficient evidence** include new recognition algorithms, natural continuous sign translation, open-ended semantic recovery without cues, and real-world inkless writing. Shared characters come from existing corpora; some characters cannot be distinguished by lip movement alone due to homophonic semantic ambiguity. A sign action may be represented from two different angles. Initial and alternate sets originate from the same upstream source, with some members previously used in early development. Training parameters and experimental questions are influenced by prior results.
 
-## 四、下一阶段计划
+## Four. Next-phase plan
 
-| 顺序 | 已准备好 | 下一步和停止条件 |
+| sequence | Ready | next and stop conditions |
 | --- | --- | --- |
-| P0 核心题人工标定 | 18 份阅读包、匿名分工、外部摘要、冲突与分歧复看 | 获得授权并确认参与范围后，分开国家通用手语与台湾手语招募。回收 324 次判断。明确报告无多数、无法辨认、异译和同题模型失败。先核对争议材料，保留旧成绩。任何缺件只报进度 |
-| P0 连续号码 | 原方案与分层方案择一。每套 6 份开发拍摄页、96 个位置，另留 288 个测试位置 | 先完成开发授权和一镜实拍，筛查异常、逐条审核，分两组完成 288 次判断。按首零、换位、重复和表达者分析。读者也经常混淆时先修订表达与提示，单独立版。只有开发复核结束后才决定测试，启用时核对开发摘要和人员隔离，再完成 864 次判断 |
-| P1 有区分度的模型 | 两个底座的等帧诊断与 7 组来源依赖分析 | 先在读者已能分辨的独立开发内容上验证单路和 A/B 有非零差异。冻结输入、提示、预算、完整答案与主结局后才做新测试。保留原始全量分母和困难子组，限制只向获准的模型提交素材 |
-| P1 复验跨路反转 | [每人每字与训练配置的分数](holdout-scores.jsonl)、[共同命中](holdout-overlap.json) | 另选未公开的人员和内容。事前固定两路训练的四种组合、同字四项全对、逐字省去与保留量。对照熟练读者的理解，考察方向是否在多数词条和新人员上保留。功效按独立内容对和人员依赖重估，24 个测试内容对只作试采 |
-| P2 长消息 | [300 段计划](../docs/collection.md)、84 段开发拍摄页、整组事实投票和转录复核 | 连续号码可读后再试开发集。由熟练使用者审核自然手语、否定、更正、数量等目标。只有整组事实可以稳定判读才进入 216 段留出，不拼接逐字段多数 |
+| P0 Manual Annotation of Core Task | 18 reading packages, anonymous assignment, external summarization, conflict and disagreement rereview | Authorized and confirmed participation scope, then recruit separately for Chinese National Sign Language and Taiwan Sign Language. Collected 324 judgments. Clearly reported no majority, unrecognizable, divergent translations, and model failures on same-question cases. Review disputed materials first, retain prior scores. Any missing items reported only as progress. |
+| P0 consecutive numbers | Either original scheme or stratified scheme. 6 development-shot pages, 96 positions per set, plus 288 test positions | Complete development authorization and one-shot real footage, screen anomalies, review item by item, split into two groups for 288 judgments. Analyze by first-zero, position change, repetition, and signer. Readers often confuse initial expression vs. prompt—revise and publish separately. Test enabled only after development reconciliation, verify development summary and personnel isolation, then complete 864 judgments |
+| P1 model with discrimination | Frame-level diagnosis for two baselines and 7 source-dependent analyses | First validate single-stream and A/B with non-zero differences on independently developed content where readers can distinguish. Freeze inputs, prompts, budget, full answers, and main outcome before new testing. Retain original full denominator and difficult subgroup; restrict submission of materials to approved models. |
+| P1 recheck cross-road reversal | [per-person-per-character-score-with-training-configuration](holdout-scores.jsonl)[common hit](holdout-overlap.json) | Select unseen personnel and content. Fix four training combinations a priori, full correct for each character, with and without character retention. Against proficient readers' comprehension, evaluate whether direction is preserved across most terms and new participants. Effectiveness re-estimated per independent content pairs and personnel; 24 test content pairs only sampled. |
+| P2 long message | [300-item plan](../docs/collection.md) 84 development shooting pages, group fact voting, and transcription reconciliation | Sequential numbers readable then retry development split. Reviewed by experienced users for natural sign language, negation, correction, and quantity targets. Only full sequences reliably interpretable enter the 216 segment reserved, no field-by-field majority voting. |
 
-**发布范围。** v0.5 可作为中文无声动作评测、采集和诊断工具交付。[复算命令](../README.md#复算与发布)覆盖冻结题库、逐类分数、媒体和输入复核。私有页面与试采数据不在包内。公开任务及网页带参考答案，不能作为未曝光盲测集。
+**Distribution Scope.** v0.5 can be delivered as a Chinese silent action evaluation, data collection, and diagnostic tool. [Recompute command](../README.md#reproduce-the-reports) covers frozen corpus, per-category scores, media, and input verification. Private pages and trial data are not included in the package. Public tasks and webpages come with reference answers and cannot be used as an unexposed blind test set.

@@ -1,32 +1,32 @@
-# 新词复验与同样训练量的换条件对照
+# New term validation vs. condition change control with same training volume
 
-2026 年 12 月 18 日，先于新词打分。已知 v0.4 的全部结果，沿用其中据旧数据选定的算法、人员裁剪窗和合成笔杆，研究的是词表改变后先前的改善能否保留。以下设计没有第三方预注册。结果单独归档，不进入正式排名。
+December 18, 2026, scoring ahead of new terms. Based on all v0.4 results, using the algorithms, personnel clip windows, and pen synthesis selected from prior data, this study investigates whether prior improvements hold under a changed vocabulary list. No third-party pre-registration. Results archived separately, not included in official ranking.
 
-## 样本和主问题
+## Samples and main question
 
-选择普通话语料和国家通用手语稀疏照片词表中有明确单字对应的门、柳、李、肉、嫩、饿、耳、我、也、撸。逐项检查字形、拼音声调和手语 gloss。李按手语目录指姓氏，撸指挽起。单音节无法证明具体词义，故这里只考固定字表识别。这些字与先前 16 字的认词研究不重合。其他赛道曾出现其中一些字，须另查原始素材复用。
+Select Mandarin speech data and sparse photographic sign vocabulary from the Chinese National Sign Language corpus, featuring clearly defined single-character correspondences such as men, liu, li, rou, neng, e, er, wo, ye, lu. Check each character individually for character shape, pinyin tone, and sign gloss. For "li," the hand gesture refers to a surname; for "lu," it denotes the action of pulling or winding. Single syllables cannot establish specific lexical meanings, so here the focus is limited to recognition of fixed character lexicons. These characters do not overlap with the previous 16-character word recognition study. Some of these characters appeared in earlier tracks; further verification of original materials for reuse is required.
 
-口型取 Flrm、Fpxj、Fwml、Mlt、Mpc、Mwq，手语取 05 至 10，书写取六种笔杆参数。每字同一主体配两条件。语音为普通与耳语两次摄制，手语为正与左两个机位，合成笔杆为原速与局部变速，奇数笔杆放慢前三分之一、偶数放慢后三分之一。每片保留全部轨迹点、180 帧，无接触标记。两种真实来源都只有十位人员，已经在早期研究中使用。此处每一折在拟合时完全留出该人的两种条件和所有字，复用人员的其他折不独立，不能称作全新受试者。
+Lip: Flrm, Fpxj, Fwml, Mlt, Mpc, Mwq; Sign: 05 to 10; Writing: six pen parameters. Each character paired with two conditions. Speech: ordinary and whisper (two recordings); Sign: front and left camera views; Synthesized pen: original speed and local speed variation—odd pens slowed by first third, even by last third. Each clip retains all trajectory points and 180 frames, no contact marks. Both real-world sources involve only ten speakers, previously used in early studies. Each fold retains both conditions and all characters of the same signer during fitting; reused signer data from other folds are not independent and cannot be considered new participants.
 
-**主分析要求同一人所有字的两条件标注都符合词表。** 原始标注保留，比较时仅删除首尾空白。取样时已见 Flrm 的“肉”普通音 rou4 后有换行，Fwml 的“饿”耳语标作 e2，与 e4 不符。后者不能纳入。主分析整人留出这类不完整说话人，亦不作训练。敏感性分析则保留全部说话人，三路统一去掉有冲突的字，重训并缩小候选表。记录所有排除的原始摘要与原因，不手改声调，不根据后续得分剔除样本。出现新的冲突按同一规则处理。
+**Main analysis requires both annotations for each character by the same speaker to conform to the lexicon.** Original annotations are retained; whitespace at the beginning and end is stripped during comparison. Sampling reveals Flrm's "rou4" for "meat" followed by a newline, and Fwml's "e2" for "hunger" as whispered, inconsistent with "e4"—the latter is excluded. The main analysis retains such incomplete speakers and does not include them in training. In sensitivity analysis, all speakers are retained; conflicting characters are uniformly removed, retrained, and the candidate set is reduced. All excluded original summaries and reasons are recorded; no manual tone adjustment or sample removal based on subsequent scores. New conflicts are resolved using the same rule.
 
-主要比较是**同样训练片数下，口型、手语各自同人同字两条件均认对的数量**。按人、按字报告并列和失败，分路描述，不把人和字的乘积用于独立二项检验。补充逐人留一、逐字留一的计数差范围，仅从已完成的预测剔除相应格，不将其解释成置信区间。
+Main comparison: under the same number of training samples, the number of correct recognitions for lip reading and sign language under identical signer and character conditions. Report by signer and by character, including both correct and failed cases, with split descriptions. Do not perform independent binomial tests on the product of signer and character. Supplement with range of count differences from leave-one-signer and leave-one-character cross-validation, excluding corresponding cells from completed predictions; do not interpret these as confidence intervals.
 
-## 固定训练和对照
+## Fixed training and control
 
-每轮完整留一位，所有训练人员都覆盖同一词表。每段单独推理，不提供待测的人员编号、条件、另一段视频、选项对或标注。预测来自完整词表，最高分并列、没有匹配或不能恢复笔画均不计命中。
+One sample per round, all annotators cover the same vocabulary. Infer independently per segment, without providing tester ID, conditions, other video, option pairs, or labels. Predict from full vocabulary; ties, no match, or unable to recover stroke patterns count as zero.
 
-1. **原条件**每人每字仅一段原条件。
-2. **等量混合**每位训练者只提供一个条件，所有字相同，人数尽量各半。穷举分配。训练者 4 人时有 6 种，5 人时有 20 种。逐一判分再等权平均，同一主体、同一字的两个测试条件共用完全相同的训练分配。禁止平均分数或投票后再选赢家。
-3. **双份原条件**重复原训练输入一次。此对照增加行数并改变正则项相对影响，未增加新画面。**完整混合**训练人员每个字的两个条件都纳入。两者同样多行，后一种拥有更多独特画面，且两机位可能是同次动作。
-4. **只用改变后条件**为训练的对称参考，分配方式不依赖待测条件。全部设置额外报告各条件命中、两次均错、只对一次、两次均对和两次预测相同。
+1. **Original condition**: one segment per character per person.
+2. **Equal mixing** Each trainer provides one condition, all characters identical, with roughly equal numbers per group. Exhaustive assignment. 6 combinations for 4 trainers, 20 for 5. Score each pair individually, then average equally. Same signer, same character across two test conditions share identical training splits. No averaging or voting to select winner.
+3. **Dual baseline** repeats the original training input once. This control increases row count and alters regularizer impact relative, without adding new frames. **Full mixing** includes both conditions for each character in training. Both have equal row count, the latter features more unique frames, and both camera views may correspond to the same action.
+4. **Only change the post-condition** as symmetric reference for training, assignment independent of test condition. Report separately for each condition: hit, both wrong, one correct, both correct, and both predictions match.
 
-口型沿用 v0.4 自适应定位、裁去静止段、默认局部特征和带宽 4 的动态时间规整加正则拟合。手语仍用无序运动特征和相同正则化线性模型。标准化和拟合只依赖本折训练片。书写在上述设置间完全相同，只从其他笔杆的原条件视频中提取轨迹，按原算法逐笔重采样并匹配，不进行补帧。另报只用笔画数匹配的结果。存下各折训练片摘要和每项候选分数。
+Lip: reuse v0.4 with adaptive alignment, static segment removal, default local features, and DTW with bandwidth 4 plus regularization fitting. Sign: retain unordered motion features and same regularized linear model. Standardization and fitting depend solely on training clips from this fold. Writing: identical setup, only extract trajectories from original pen video conditions, resample pen-by-pen according to original algorithm and match; no frame interpolation. Also report result from stroke count matching only. Save per-fold training clip summaries and candidate scores.
 
-## 交集
+## Intersection
 
-按每字在三路中分别找出普通条件、改变后条件、两次均命中的主体数，再分别相乘，合计三路同时命中。每个三元组由一位说话人、一种渲染和一位手语者组成。另对全部无序两字组合，在每一路要求同一主体两字都满足对应条件，再求三路乘积。这是对任意两字的敏感性分析，并未构造最小语义对。等量混合中，两字及两条件都保持同一训练分配，不同路的分配独立。先对各路取分配期望再相乘，保留分数，绝不当成新增试次。只用交集定位限制所在，不能拿组合数当独立人数。
+For each character, identify the number of subjects that meet the ordinary condition, the modified condition, and both conditions simultaneously across the three modalities, then multiply these counts separately for each modality, and finally compute the total for a triple match. Each triplet consists of one speaker, one rendering style, and one signer. Additionally, for all unordered pairs of characters, require that the same subject satisfies both characters under the corresponding conditions in each modality, and then compute the product across the three modalities. This constitutes a sensitivity analysis for any pair of characters, without constructing a minimal semantic pair. In equal mixing, both the characters and the conditions maintain the same training allocation, while the assignment across modalities is independent. First, compute the expected assignment within each modality, then multiply the results, retaining fractions and never treating them as additional trials. Restrictions are determined solely through intersection, and the combination count must not be treated as an independent subject count.
 
-### 评分前修订
+### Pre-score revision
 
-上述初稿的 SHA-256 为 `77a258f704055d034ae0000954b67960af517d72535317f7df1f363fb0dfc986`。校验汉字中线后，“撸”有 182 个原始时刻，“嫩”有 177 个。180 帧无法在全部字上保留每一个时刻和足够的变速余量。因此本次所有新书写片的两种条件一律改为 **240 帧**，旧版试验保持原值。其他约定不变。修订发生在生成这批书写视频和训练识别器之前。
+The SHA-256 of the above draft is `77a258f704055d034ae0000954b67960af517d72535317f7df1f363fb0dfc986`. After verifying the Chinese midline, "lǚ" has 182 original timestamps, and "nèn" has 177. It is not feasible to retain every timestamp and sufficient speed variation margin across all characters at 180 frames. Therefore, for all newly generated writing clips, both conditions are uniformly changed to **240 frames**; the original version retains its original value. All other agreements remain unchanged. The revision occurs prior to the generation of these writing videos and the training of the recognizer.

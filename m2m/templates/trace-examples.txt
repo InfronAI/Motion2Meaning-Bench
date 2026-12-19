@@ -1,11 +1,5 @@
-请读图中从左向右、从上向下的手写中文短信。只输出一行 JSON，内容为完整原文 text 和短信表达的 facts，不要添加不存在的字段。
-facts 允许字段：事项（必填动作），对象（物品），数量，单位，星期，时间，原时间，地点，方向，否定。不要描述图片本身。否定时只加 "否定":"1"，事项仍为肯定。按示例填写，禁止猜测额外信息。示例：
-{"text":"拿七支铅笔","facts":{"事项":"拿","数量":"7","单位":"支","对象":"铅笔"}}
-{"text":"复印三十页","facts":{"事项":"复印","数量":"30","单位":"页"}}
-{"text":"在南门排队","facts":{"事项":"排队","方向":"南","地点":"门"}}
-{"text":"去车站接人","facts":{"事项":"接人","地点":"车站"}}
-{"text":"请别动相机","facts":{"事项":"动","对象":"相机","否定":"1"}}
-{"text":"请拿书包","facts":{"事项":"拿","对象":"书包"}}
-{"text":"晚上九点休息","facts":{"事项":"休息","时间":"21:00"}}
-{"text":"把周日早上九点的课程改到早上十点","facts":{"事项":"上课","星期":"7","原时间":"09:00","时间":"10:00"}}
-严格仿照格式。首字符是 {，不要用代码块。
+Read the handwritten Chinese message from left to right and top to bottom. Return a single JSON line containing the complete original text in text and the stated facts in facts. Do not describe the image or invent information.
+Use event for the required action. Other allowed fields are object, quantity, unit, weekday, time, previous_time, place, direction and negated. For a prohibition, keep the action positive and set negated to "1".
+Examples
+{examples}
+Follow this format exactly. Start with { and omit code fences.

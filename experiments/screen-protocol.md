@@ -1,9 +1,9 @@
-# 连续采集时的画面突变提示能否找到已知接缝
+# Can continuous capture visual jumps identify known seams?
 
-2026 年 12 月 18 日。先查阅了公开素材的来源、长度、切分和拼接方式，尚未检查这些视频上画面差的分布或规则成绩。这个内部压力测试不取代单镜头的现场确认。
+December 18, 2026. Reviewed public material sources, lengths, splitting, and stitching methods; no inspection of frame-level visual variation or performance patterns. This internal stress test does not replace on-site single-camera verification.
 
-1. 只取 v0.3 中标为 sequence（本项目拼接）和 recording（本项目取单个原片）的素材。正例为 48 条多位号码。按每个成员实际交付的帧数累加确定接缝，共 80 处。对照是 320 个单原片输入。未核实原始数据提供者是否剪辑，称“单原片提示率”，不把它等同真实场景误报率。还在新词实验 118 段发音上单列提示率。排除有意稀疏取帧的手语和全部合成笔杆。
-2. 基准提示为相邻两帧缩到 32 × 24 灰度后平均绝对差至少 35（范围 0 到 255）。候选局部规则要求该差至少为 2，并除以前后各 4 个相邻帧差的中位数（分母下限 0.5）。必须两侧各有 4 个邻居。近邻变化速度用来区分快速连续运动与孤立变化。比值向下保留三位小数。
-3. 在开发集的 96 段单原片中，选 2、3、4、5、6、8、10、12、16、20、24、32 中最小的阈值，使基准与局部规则合并后的提示率不超过 2%，且每路不超过 5%。不据正例调阈值。找不到时只用基准。按选定设置报告开发集和测试集，**不再用测试结果改阈值**。
-4. 计每条号码的任意提示、正好落在至少一个接缝的提示和全部接缝的准确命中，另列接缝外的提示次数。没有前后帧宽容。按口型和台湾手语分开报告。由于同一片段反复参与拼接，不按独立样本计算置信区间。
-5. 只有在测试集的 224 段单原片上合并提示率不高于 5%，且在 36 条拼接号码中至少 1/4 准确定位一个接缝、比基准多定位至少一条，才加入试采复核界面。新词单列用来界定适用范围。不因任何提示自动拒收，也不把未提示视为连续录制的证明。
+1. Only include materials marked as sequence (project concatenation) and recording (project single original clip) from v0.3. Positive cases are 48 multi-digit number sequences. Seam alignment is determined by summing actual delivered frames per member, resulting in 80 seams. Ground truth consists of 320 single original clip inputs. Raw data providers' editing status is unverified; termed "single original clip prompt rate," not equated to misreporting in real-world scenarios. Separate prompt rate is reported for 118 new word utterances. Exclude intentionally sparsely sampled sign language and all synthetic pen clips.
+2. Baseline prompt: adjacent two frames downsampled to 32 × 24 grayscale, average absolute difference at least 35 (range 0 to 255). Candidate local rule requires difference at least 2, divided by the median of differences with preceding and following 4 adjacent frames (denominator lower bound 0.5). Must have 4 neighbors on each side. Nearby change velocity used to distinguish rapid continuous motion from isolated changes. Ratio rounded down to three decimal places.
+3. In the development set of 96 single-clip segments, select the smallest threshold from 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32 such that the prompt rate after merging baseline and local rules is at most 2%, and per stream at most 5%. Do not adjust thresholds based on positive examples. When no such threshold is found, use only the baseline. Report development and test splits under the selected settings. **Do not use test results to adjust thresholds.**
+4. For each number, report any hint, hints exactly on at least one seam, and accurate hits on all seams; also list the number of hints outside seams. No frame tolerance. Report separately by lip movement and Taiwan sign language. Do not compute confidence intervals as the same segment is reused in stitching.
+5. Only included in trial review interface if prompt merge rate ≤5% on 224 test clips and at least 1/4 of 36 stitched numbers correctly locates a seam, with at least one additional seam detected beyond reference; new words are separately defined for scope. No automatic rejection due to prompts; absence of prompts does not constitute proof of continuous recording.

@@ -1,18 +1,18 @@
-# 连续号码抽样的覆盖与位置线索
+# Coverage and positional cues of consecutive number sampling
 
-2026 年 12 月 18 日。只做题库生成模拟，不用真人影像、回执、私有计划或模型。内部方案写于检查过默认生成器、少量试生成和 100 组工程排错之后，大批比较之前。一个较难满足的布局曾耗尽尝试次数，已加入整段布局重抽。没有外部登记。
+December 18, 2026. Only generate a question bank simulation; no human video, receipts, private plans, or models. Internal scheme developed after verification of the default generator, limited trial generation, and 100 engineering error corrections, prior to large-scale comparisons. A particularly difficult layout exhausted attempt counts and has been augmented with a full layout re-sampling. No external registration.
 
-## 设计
+## Design
 
-原方案保持不变。另设两组。三组都用公开报数目录排除已出现的完整答案。对每个策略分别模拟 1,024 份计划。每份按三位、四位与相邻换位、单位替换交叉分四层，每层开发两对、测试六对。每对的 A、B 分开计数。每个方案第 i 份使用 Python 3.12 的 `random.Random("m2m-number-design-1/" + str(i))`，i 从 0 到 1023。两种分层方案共享开发集，后续消耗随机数的顺序可不同。不能按一份计划内的匹配试验解释。模拟种子不用于正式发放。
+The original plan remains unchanged. Two additional groups are established. All three groups use a public counting directory to exclude fully appearing answers that have already occurred. For each strategy, 1,024 plans are simulated. Each plan is divided into four layers—three-digit, four-digit, adjacent transposition, and unit substitution—crossing these layers. Each layer develops two development pairs and six test pairs. The A and B components of each pair are counted separately. For each scheme, the i-th plan uses Python 3.12's `random.Random("m2m-number-design-1/" + str(i))`, with i ranging from 0 to 1023. The two layering schemes share the development set, though the order of random number consumption after that may differ. The matching tests within a single plan cannot be used to justify the results. The simulation seeds are not used for official distribution.
 
-1. 原方案。原来的逐位均匀抽样与位置轮换，避开相同号码。
-2. 初版分层。十种数字在每个分集的总频次最大差 1。开发首零 3 条，测试 9 条。每层有一半号码恰有一个数字重复两次，其中一半相邻。换位对可以改变重复位是否相邻。所有替换对只有一侧出现重复，另一侧全部不同。开发的第一个变化位置合计覆盖 1 至 4，测试按各层内可用位置尽量平分。跨内容对及与公开报数目录不共用连续三位。该组只作机制对照。
-3. 修订分层。保持上述总量。每种长度在测试的 6 个替换对中安排一部分对照。3 位固定有一对保持重复位不动、改另一位，另有一对两边均无重复。4 位各安排一对或两对，计划概率各半。其他替换对仍只有一侧有重复。选择此比例，是要让重复位置与改变位置重合的平均机会接近 2/3 和 2/4。抽样失败重试会影响实际比例。开发组保留初版的压力条件。
+1. Original scheme. Previous per-character uniform sampling and position rotation, avoiding identical numbers.
+2. Initial stratification. Ten digits; max frequency difference per subset is 1. Development split: 3 samples, Test split: 9 samples. In each layer, half the numbers have one digit repeated twice, with half the repetitions adjacent. Reordering pairs can toggle whether repeated digits are adjacent. All substitution pairs have repetition on one side only; the other side has all distinct digits. Development first variation positions cover 1–4; test split positions are evenly distributed within layers. Cross-content pairs and public counting list avoid shared three-digit sequences. This set serves as a mechanism baseline.
+3. Layered revision. Maintain total count. Assign a portion of control pairs among the 6 test substitution pairs per length. 3 signers: one pair with fixed repeated positions, one signer changed; one pair with no repeats on either side. 4 signers: assign one or two pairs, each with 50% probability. Other substitution pairs retain only one side with repeats. This ratio ensures average overlap between repeated and changed positions is near 2/3 and 2/4. Sampling failures may affect actual proportions. Development split retains original pressure conditions.
 
-## 输出
+## Output
 
-- 所有生成失败均计入，不能用新种子补齐。按开发、测试分别报告四个变化位置是否都出现、无首零、四层是否都有相邻重复与间隔重复、十种数字频次极差，以及与公开题和跨分集的三位重叠。另看相邻两位的不同组合数，检查设计代价。不按通过率判断人能否读懂。
-- **主要线索检查**只考察测试中的单位替换。假设只知道一侧的正确字符串、题型为替换，猜哪一位发生变化。按长度在所有位置等概率猜作基准。有重复时只在重复位置内等概率猜，否则用基准。对所有号码计算期望命中，无须随机抽一次。三位、四位及合计都报告，尤其检查合计是否掩盖两个长度相反的偏差。
-- **其他线索**。另按单侧字符串的相等位置分组，或增加其中零的位置，以前 512 份计划的同一组中最常发生变化的位置为猜测，并列最高均分。没有见过的组用全位置均匀猜。后 512 份单独统计，同时给只按长度学习位置的参照。若还能从重复与零的位置获益，应说明残余偏差。不同长度分开统计。
-- 各项只衡量生成分布。猜测者利用正确字符串，无法据此推断只看视频的模型已获得线索。修订分层是可选压力设计，不建议用来估计自然号码频率。效果描述限于这些确定的模拟种子。
+- All generation failures are counted and cannot be compensated by new seeds. Report separately for development and testing whether all four change locations appear, there is no leading zero, adjacent repetitions and interval repetitions exist in all four layers, the extreme frequency differences of ten digit types are observed, and there is three-digit overlap with public tasks and across-division sets. Additionally, examine the number of distinct two-digit adjacent combinations to assess design cost. Evaluation is not based on readability pass rate.
+- **Main Lineage Verification** examines only unit substitutions in the test. Assume only the correct string from one side is known, and the task type is substitution; guess which position has changed. Assign equal probability across all positions based on length as the baseline. When repetitions occur, assign equal probability only within the repeated positions; otherwise, use the baseline. Compute the expected hit rate for all number sets, without performing a random draw. Report results for three-digit, four-digit, and total cases, especially verifying whether the total masks opposite deviations in length.
+- **Other clues**. Group by equal positions in single-side strings, or by adding zeros at zero positions; for each group, guess the most frequently changing position across the first 512 planned instances, and tie the highest average score. For unseen groups, guess uniformly across all positions. Statistically analyze the last 512 separately, and provide a reference based on length-only learned positions. If additional benefit is gained from repeated and zero positions, report residual error. Analyze different lengths separately.
+- Evaluates only generated distributions. Guessers using correct strings cannot infer that a video-only model has obtained cues. Stratified revision is optional pressure design and not recommended for estimating natural character frequencies. Effect descriptions are limited to these specific simulation seeds.

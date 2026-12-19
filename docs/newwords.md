@@ -1,62 +1,62 @@
-# 换一份词表后，改变训练条件的收益还在吗
+# Is the gain from changing training conditions still present with a new vocabulary list?
 
-[主分析表](../reports/newwords.md) · [试验方案和评分前修订](../experiments/newwords-protocol.md) · [逐字查看](http://127.0.0.1:8765/#/data/newwords) · [上轮 16 字实验](transfer.md)
+[Main Analysis Table](../reports/newwords.md) · [Experiment protocol and scoring revisions](../experiments/newwords-protocol.md) · [View character by character](http://127.0.0.1:8765/#/data/newwords) · [Previous 16-char experiment](transfer.md)
 
-**先看同一个人、同一个字，换条件前后能否都认对。** 主分析中，保持每人每字一段训练片，口型两次都对由 9/50 变为平均 13.167/50，手语由 13/60 变为 14.95/60。换一种同样符合标注约束的排除方式，口型从 16/54 变为 15.65/54。结合后面的人员替换和等帧检查，这些结果不足以支持稳定的跨条件收益。
+**Can the classifier recognize the same character from the same participant under both conditions?** With one training clip per person and character, double hits rose from 9/50 to a mean of 13.167/50 for lip reading and from 13/60 to 14.95/60 for signing. Under another exclusion rule consistent with the annotations, lip reading fell from 16/54 to 15.65/54. Together with the participant substitutions and matched-frame checks below, these results do not establish a consistent gain across conditions.
 
-[另组复验](../reports/holdout.md)沿用这批识别器的 482 个口型和手语配置，另取未参与任何一折训练的 8 位表达者，核对 120 段口型和手语。下文的首批 358 段与它分开统计。
+The [replication](../reports/holdout.md) reuses 482 lip-reading and sign configurations on 120 clips from 8 people excluded from all training folds. We report the initial 358 clips separately below.
 
-## 哪些观察是新的
+## What observations are new
 
-- 十个字为也、嫩、我、撸、李、柳、耳、肉、门、饿。与旧三路认词的 16 个字无交集。门、柳、李、肉曾用于口型辨音，我曾用于国家通用手语抽帧和台湾手语任务。书写的我、门复用已有字形数据。每折训练者示范全部测试字，协议测量封闭词表的跨人识别。口型存在同音歧义。李按目录指姓氏，撸指挽起。固定字表不能证明词义已恢复。
-- [来源表](../experiments/newwords-sources.jsonl)共 240 行，含 120 份普通话视频和标注、120 组手语照片。与正式任务的 528 个来源摘要及之前换人研究的实拍摘要比较，没有相同原件。与 720 题及之前四批研究比较，没有相同成片。按摘要比较不能排除同一场表演的不同机位、不同处理版本或同一人员的影响。
-- 普通话目录的 81 号“饿”为 e4，Fwml 耳语标成 e2。保留两条原始记录，排除该人的这个字的**两段**，不改标、不用于任何训练。Flrm 普通发音 55 号“肉”的 rou4 后有换行，只在比较时剥离首尾空白。其余依据目录核对。[投放索引](../data/newwords/index.jsonl)有 118 段口型、120 段国家通用手语和 120 段合成笔杆。
-- 主分析用 5 位说话人、6 位手语者和 6 种渲染，10 个字各两条件，共 340 段。敏感性分析三路都去掉“饿”，保留 6 位说话人，重训九字，共 324 段。两份分析共享大部分输入。人员已出现在早期研究。每折把待测者的所有字和两种条件都留出，训练人员和测试人员仅在该折分开。
-- 笔杆原始序列里“撸”有 182 个时刻。评分前将本批两种条件统一为 240 帧，保留全部原始时刻。局部变速交替放慢前后段，笔尖没有接触标记。使用相同中线家族生成和识别的成绩不适用于真实无墨迹书写。
+- The ten characters are ye3, nen4, wo3, lu1, li3, liu3, er3, rou4, men2 and e4. None appears in the earlier 16-word study. The syllable task used men2, liu3, li3 and rou4. Sparse Chinese National Sign Language and Taiwan Sign Language tasks used wo3. Writing reuses stroke data for wo3 and men2. Training participants demonstrate all test characters in each fold, so this measures closed-vocabulary recognition across people. Lip reading has homophone ambiguities. The catalog uses li3 as a surname and lu1 for rolling up a sleeve. Choosing from the list does not establish understanding of meaning.
+- [Source Table](../experiments/newwords-sources.jsonl) contains 240 rows, including 120 Mandarin video clips with annotations and 120 sets of sign language photographs. Compared to the 528 source summaries of the official task and previous studies involving new participants, no identical original sources are shared. Compared to 720 tasks and previous four batches of studies, no identical clips are shared. Comparison based on summaries cannot rule out the possibility of different camera angles, different post-production versions, or variations due to the same performer.
+- The 81st entry in the Mandarin directory for "è" is marked as e4; the Fwml whispered speech is annotated as e2. Retain two original records and exclude the speaker's two segments for this character, without modifying the annotations or using them in any training. For Flrm standard pronunciation, the 55th entry for "ròu" has rou4 followed by a line break; only the leading and trailing whitespaces are stripped during comparison. All other entries are verified according to the directory. [Deployment index](../data/newwords/index.jsonl) contains 118 lip-reading segments, 120 segments of Chinese National Sign Language, and 120 synthetic pen segments.
+- Main analysis uses 5 speakers, 6 signers, and 6 renderings, 10 characters each with two conditions, totaling 340 segments. Sensitivity analysis removes "è" from all three modalities, retains 6 speakers, re-trains nine characters, totaling 324 segments. Both analyses share most inputs. Participants appear in prior studies. Each fold holds out all characters and both conditions for the evaluator, with training and testing participants separated only within that fold.
+- The original pen sequence for lu1 contains 182 time points. Before scoring we standardized both conditions to 240 frames while retaining every original time point. Local speed changes alternately slow the first and last sections. The tip has no contact indicator. Generation and recognition share a family of stroke centerlines, limiting generalization to real inkless writing.
 
-## 在页面复核一条记录
+## Review record on page
 
-先选择主分析或九字敏感性分析，再选表达和方法。上方是所有留出折的期望计数。下方选择具体留出人员、字和训练分配，查看两段视频、预测、逐类分数、训练人员与摘要。训练分配的下拉框列出只提供新条件的训练者。两段录像以相对进度同步，不能将画面对齐当成动作本来同时发生。手语每张图显示 0.4 秒，原始动作速度未知。
+Select main analysis or jiuzi sensitivity analysis, then choose expression and method. Above shows expected counts for all held-out splits. Below select specific held-out persons, characters, and training assignments to view two video clips, predictions, per-category scores, training personnel, and summary. The training assignment dropdown lists trainers provided only with new conditions. The two clips are synchronized by relative progress; aligning frames does not imply actions occurred simultaneously. Sign language displays 0.4 seconds per frame; original action speed is unknown.
 
-原条件训练只用普通发音或正面手语。等量混合让训练人中尽量各半分别提供普通或耳语、正面或左侧，穷举所有分配。4 位训练者有 6 种，5 位有 20 种。每种先独立判分，再取平均。两段必须来自同一次拟合。双份原条件重复相同数据，完整混合看到了每人的两种条件。口型使用局部特征与带宽 4 的动态时间规整，手语使用无序运动特征。两者沿用旧版的正则化拟合。笔杆只从其他参数的原条件片提取模板。并列和缺少匹配均不判对。
+Original condition training uses ordinary speech or positive sign language. Equal mixing assigns each trainer half ordinary and half whispered, positive or left-hand, exhaustively covering all combinations. 4 trainers have 6 variants, 5 have 20. Each variant is scored independently, then averaged. Both segments must come from the same fit. Duplicate original conditions reuse identical data, full mixing reveals each trainer's two conditions. Lip movements use local features with dynamic time warping bandwidth 4; sign language uses unordered motion features. Both use the legacy regularized fitting. Pen shaft templates are extracted from original condition clips of other parameters. No matches or missing matches are scored as correct.
 
-三路交集以字为单位，对不同路分别计数再相乘。完整混合两次三路全对 222/1,800，其中我、耳共 144 次。两字分析遍历全部 45 种无序组合，固定每一路的人、条件和拟合，12 项均正确才计一次。完整混合为 120/8,100，等量混合为期望 47.55/8,100。这里没有构造最小语义对，人员与字反复出现，不能把 8,100 当成样本量。另有独立实现用位掩码枚举所有折的交集，和乘法公式核对。
+For each character, multiply the counts of correct responses across the three modalities. With full mixed training, all three modalities were correct on both takes in 222/1,800 combinations. Two characters (“I” and “ear”) accounted for 144 of those hits. For all 45 unordered pairs, keep the participant, condition and fit fixed within each modality and require all 12 predictions to be correct. Full mixing yielded 120/8,100 and equal-size mixing yielded an expected 47.55/8,100. These are not minimal semantic pairs. Repeated participants and characters mean that 8,100 is not a sample size. An independent implementation enumerates intersections across folds with bit masks to check the product calculation.
 
-## 三项事后检查
+## Three post-hoc checks
 
-**三路交集是否集中于特定字。** [方案](../experiments/word-overlap.md)和[精确重排结果](../reports/word-overlap.json)保留每路、每个人、每次训练及两条件下的命中记录，只改变手语的字和其他路的字如何对应。手语同一字的成绩整列移动。每个字都曾由所有六种笔杆认对，两条件下笔杆贡献固定为 6。单字均值因此等于口型双命中总数乘手语双命中总数，再乘 6 除以字数。两字看同一人、同一训练分配的联合命中。任意两字在重排后等概率映到任一无序组合，因此将上式的字数换为组合数，并使用每路的两字联合命中总数即可得到均值。
+Does the intersection of three modalities concentrate on specific characters? [Scheme](../experiments/word-overlap.md) and [Precise Reordering Results](../reports/word-overlap.json) retain per-modality, per-person, per-training session, and per condition hit records, altering only how hand gesture characters and other modality characters correspond. The performance of each hand gesture character is shifted across the entire column. Each character has been correctly identified by all six pen types, with pen contributions fixed at 6 under both conditions. Thus, the per-character average equals the total number of lip-reading double hits multiplied by the total number of hand gesture double hits, multiplied by 6, divided by the number of characters. For pairs of characters, the joint hit rate is observed within the same person and same training session. After reordering, any two characters are equally likely to map to any unordered pair, so the number of characters in the previous expression is replaced by the combination number, and the average is obtained by using the total number of two-character joint hits per modality.
 
-| 字表与训练 | 单字观察值 | 重排均值 | 第 5 至 95 百分位 | 统计去掉我、耳后，观察值 / 均值 | 两字观察值 / 均值 |
+| Character set and training | character observation value | mean pooling | 5th to 95th percentile | statistic exclude me, ear behind, observation / mean | two-observation value / mean |
 | --- | ---: | ---: | --- | --- | --- |
-| 十字原条件 | 66 | 70.2 | 18 至 132 | 30 / 33.75 | 12 / 12 |
-| 十字等量混合 | 142.05 | 118.105 | 76 至 161.2 | 55.8 / 56.25 | 47.55 / 35.444 |
-| 十字完整混合 | 222 | 172.8 | 108 至 234 | 78 / 75 | 120 / 92.4 |
-| 九字原条件 | 120 | 106.667 | 60 至 156 | 36 / 46.286 | 12 / 22.167 |
-| 九字等量混合 | 177.615 | 134.59 | 90.315 至 181.35 | 52.575 / 51.163 | 53.745 / 32.743 |
-| 九字完整混合 | 228 | 180 | 108 至 252 | 84 / 72 | 84 / 58.333 |
+| cross original condition | 66 | 70.2 | 18 to 132 | 30 / 33.75 | 12 / 12 |
+| cross-equivalent blending | 142.05 | 118.105 | 76 to 161.2 | 55.8 / 56.25 | 47.55 / 35.444 |
+| cross-complete mixed | 222 | 172.8 | 108 to 234 | 78 / 75 | 120 / 92.4 |
+| nine-character original condition | 120 | 106.667 | 60 to 156 | 36 / 46.286 | 12 / 22.167 |
+| nine-character equal-weight mixture | 177.615 | 134.59 | 90.315 to 181.35 | 52.575 / 51.163 | 53.745 / 32.743 |
+| nine-character complete mixed | 228 | 180 | 108 to 252 | 84 / 72 | 84 / 58.333 |
 
-对单字用子集递推保留所有排列的重数，十字共 3,628,800 种，九字 362,880 种。方法间比较使用同一排列相减。十字等量混合对原训练增加 76.05 组，在打散字对应关系时平均也会增加 47.905 组。两者相差 28.145 组。额外去掉我、耳两列是看过结果后选取的敏感性检查，没有重训。十字分析此时每种方法的分母从 1,800 变为 1,440，九字分析从 1,944 变为 1,512。词条难度可能相关，整列交换只给出描述性参照，不能用来证明共享语言能力。表中百分位也不是置信区间。
+For single-character subsets, retain permutation frequencies using recursive subsetting; cross-character: 3,628,800 combinations, nine-character: 362,880. Method comparison uses pairwise subtraction of identical permutations. Cross-character equal-mix pairs add 76.05 to original training, and average 47.905 when scrambling character mappings—differing by 28.145. Excluding "I" and "ear" columns was a sensitivity check post-analysis; no retraining performed. Cross-analysis denominators drop from 1,800 to 1,440, and from 1,944 to 1,512 for nine-character analysis. Term difficulty may be related; full column swaps provide only descriptive reference, not evidence of shared linguistic ability. Percentiles in the table are not confidence intervals.
 
-**排除方式与训练人员。** [方案](../experiments/word-diagnosis.md)和[逐步计算](../reports/word-diagnosis.json)用相同的 45 个留出人字组合，依次更改计分范围、候选字和拟合词表。九字重训的口型差为 +4.074 个百分点。保持训练人数不变，轮换其中一位为标注齐全的 Fwml，四种替换平均为 −0.556 个百分点。变动方向随训练人选改变。此分解依赖步骤顺序，不能归因到一个人的能力。
+**Exclusion Methods and Training Personnel.** [Scheme](../experiments/word-diagnosis.md) and [Stepwise Computation](../reports/word-diagnosis.json) use the same 45 reserved character combinations, sequentially varying scoring ranges, candidate characters, and fitted vocabulary lists. The lip-reading deviation for the nine-character retraining is +4.074 percentage points. With training personnel kept constant, one participant is rotated in to serve as a fully annotated Fwml; on average, the four substitutions yield −0.556 percentage points. The direction of change varies with the selected training participant. This decomposition depends on the sequence of steps and cannot be attributed to the capability of any individual.
 
-**只看帧数与统一采样。** 口型有 58/59 组、手语有 38/60 组在两条件下帧数不同。[对照方案](../experiments/frame-budget.md)复用相同训练分配，先对每字取帧数最近训练片。另在训练和测试都只取等分中点，口型 16 帧，手语 8 帧，无需重复帧。口型不再另行去掉静止段。最后固定重训的模型，只打乱测试特征次序。[汇总](../reports/frame-budget.json)和[完整逐类分数](../reports/frame-budget-scores.jsonl)分开保存。
+**Only consider frame count and uniform sampling.** For lip reading, there are 58/59 groups and for Chinese National Sign Language, there are 38/60 groups with different frame counts under the two conditions. [Baseline scheme](../experiments/frame-budget.md) reuses the same training allocation, first selecting the training clip with the closest frame count for each character. Then, during both training and testing, only the midpoint of evenly divided frames is selected: 16 frames for lip reading and 8 frames for sign language, without requiring repeated frames. Static segments are no longer removed from lip reading. Finally, the retrained model is fixed, and only the order of test features is randomized. [Summary](../reports/frame-budget.json) and [Complete per-category scores](../reports/frame-budget-scores.jsonl) are saved separately.
 
-下表各列是两次都对的数量。并列均分列假定每段独立地在并列第一的**类别**中均匀挑选，其余各列只给唯一正确的最高分计分。
+The following table lists the number of correct responses for each category. The column for equal division assumes that each segment is independently and uniformly selected from the top-ranked category; all other columns award only the highest score for the uniquely correct response.
 
-| 字表 | 通道与训练 | 组数 | 原分析 | 只看帧数 | 帧数并列均分 | 等帧重训 | 等帧后测试乱序 |
+| character set | Channels and training | number of groups | Original analysis | only frame count | frames per second (fps) equalized average | frame-level retraining | out-of-order testing with equal-frame delay |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 十字 | 口型原条件 | 50 | 9 | 1 | 1.750 | 10 | 2 |
-| 十字 | 口型等量混合 | 50 | 13.167 | 0.500 | 1.208 | 11.167 | 3.167 |
-| 十字 | 手语原条件 | 60 | 13 | 0 | 1.160 | 9 | 9 |
-| 十字 | 手语等量混合 | 60 | 14.950 | 0.050 | 1.067 | 13.900 | 13.900 |
-| 九字 | 口型原条件 | 54 | 16 | 0 | 1.333 | 11 | 2 |
-| 九字 | 口型等量混合 | 54 | 15.650 | 0.350 | 0.972 | 13.250 | 4.050 |
-| 九字 | 手语原条件 | 54 | 10 | 0 | 1.190 | 9 | 9 |
-| 九字 | 手语等量混合 | 54 | 12.900 | 0.050 | 1.045 | 12.400 | 12.400 |
+| cross | Lip reading · Original | 50 | 9 | 1 | 1.750 | 10 | 2 |
+| cross | Lip reading · Balanced mix | 50 | 13.167 | 0.500 | 1.208 | 11.167 | 3.167 |
+| cross | Sign language · Original | 60 | 13 | 0 | 1.160 | 9 | 9 |
+| cross | Sign language · Balanced mix | 60 | 14.950 | 0.050 | 1.067 | 13.900 | 13.900 |
+| nine characters | Lip reading · Original | 54 | 16 | 0 | 1.333 | 11 | 2 |
+| nine characters | Lip reading · Balanced mix | 54 | 15.650 | 0.350 | 0.972 | 13.250 | 4.050 |
+| nine characters | Sign language · Original | 54 | 10 | 0 | 1.190 | 9 | 9 |
+| nine characters | Sign language · Balanced mix | 54 | 12.900 | 0.050 | 1.045 | 12.400 | 12.400 |
 
-十字原条件训练时，手语的 120 次单片帧数判断中有 118 次并列。31 组的两个最佳集合均包含正确字，严格双命中仍为 0。这个简单的帧数规则不能重现完整分类器的表现。等帧后口型原训练的 10 组双命中在乱序后丢失 9 组且新增 1 组。手语的无序特征逐类分数完全不变，符合算法定义。等帧涉及采样密度和口型预处理，乱序可能造成分布外输入。未排除其他速度线索，结果不能证明理解自然语序。
+Under original-condition training on ten characters, frame counts produced ties on 118 of 120 sign clips. For 31 groups both top sets contained the correct character, yet strict double hits remained at 0. Frame counts alone did not reproduce the full classifier. After matching frame counts, shuffling lost 9 of the 10 lip-reading double hits and added 1 new hit. The order-independent sign features gave unchanged class scores by design. Matching affects sampling density and lip preprocessing. Shuffling may introduce unfamiliar inputs. Other speed cues remain possible, so the results cannot establish an understanding of natural order.
 
-## 离线复算
+## Offline recalculation
 
 ```bash
 .venv/bin/python scripts/verify_newwords.py
@@ -64,15 +64,15 @@
 .venv/bin/python -m m2m offline build/ten-words.html --family tasks-words --open-newwords
 ```
 
-使用 Python 3.12、锁定依赖、FFmpeg 和 ffprobe。第一条核对来源清单、全部成片、训练分配、预测、汇总和主表。加 `--refit` 从像素重建 506 次主分析及敏感性拟合、490 次标注与人员诊断拟合、413 次等帧拟合，逐项比对分数。主分析及敏感性共有 9,520 次单片预测，等帧每种顺序 7,756 次。同一片多次评分，以上是复算工作量。
+Use Python 3.12, locked dependencies, FFmpeg, and ffprobe. Verify the source list, all clips, training assignments, predictions, aggregation, and master table. Add `--refit` from pixel reconstruction of 506 main analysis and sensitivity fitting runs, 490 annotation and human diagnosis fitting runs, and 413 matched frames fitting runs, with individual score comparisons. The main analysis and sensitivity fitting together involve 9,520 per-clip predictions, with 7,756 per-order matched frames. Multiple scoring instances for the same clip are included, representing the total replication workload.
 
-## 来源、署名与可选重建
+## Source, Attribution, and Optional Reconstruction
 
-- 口型使用 Jian Zhou 的 [An Audio-Visual Whisper Database in Chinese v2](https://zenodo.org/records/17424107)。从 Flrm、Fpxj、Fwml、Mlt、Mpc、Mwq 六人的 normal 与 whisper 中提取单音节，沿用固定裁剪框，保留每帧，转成 480 × 320 无声 H.264。
-- 国家通用手语使用 Siyuan Jing 的 [NationalCSL-DP v3](https://doi.org/10.6084/m9.figshare.27261843.v3) 中 Participant_05 到 Participant_10 的 Pics，每人 front 与 left，按照片顺序转为无声 H.264。以上两套材料按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名并说明改动。归档编号与许可记录见[来源核对](transfer.md#可选的来源级复核)。
-- [另存中线](../data/newwords-medians.json)于 2026 年 12 月 18 日从 [Hanzi Writer Data 2.0.1](../data/strokes/README.md) 同一上游包提取，仅保留十个字的原始 medians，未修改笔顺坐标，按[文鼎公共授权书](../data/strokes/ARPHICPL.TXT)提供。
+- Lip reading uses Jian Zhou's [An Audio-Visual Whisper Database in Chinese v2](https://zenodo.org/records/17424107). Single syllables are extracted from normal and whisper conditions of Flrm, Fpxj, Fwml, Mlt, Mpc, and Mwq, using a fixed cropping box, retaining each frame, and converted to silent H.264 with resolution 480 × 320.
+- For Chinese National Sign Language, we used Siyuan Jing’s [NationalCSL-DP v3](https://doi.org/10.6084/m9.figshare.27261843.v3). We converted front and left image sequences from Participant_05 through Participant_10 into silent H.264 clips in frame order. Both sources are credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with modifications noted. See the [source checks](transfer.md#optional-per-source-verification) for archive identifiers and licenses.
+- [Save midline](../data/newwords-medians.json) extracted on December 18, 2026, from the same upstream package [Hanzi Writer Data 2.0.1](../data/strokes/README.md), retaining only the original medians of ten characters without modifying stroke order coordinates, provided under [Wen Ding Public License](../data/strokes/ARPHICPL.TXT).
 
-发布包包含派生成片。需要从源文件重建时，在 `build/archives` 准备[来源清单](../experiments/transfer_sources.json)中上述 12 个 ZIP 与 `corpus.docx`、`gloss.csv`。手语选择 Pics。若已有按清单解出的文件，可跳过第一条命令。重建要求新输出目录。
+Release package includes generated videos. Source files must be reconstructed from `build/archives` with [source list](../experiments/transfer_sources.json) Above 12 ZIP files and `corpus.docx`, `gloss.csv`. Select Sign Language as Pics. If files are already extracted per the list, skip the first command. Rebuild requires new output directory.
 
 ```bash
 .venv/bin/python scripts/transfer_sources.py --newwords build/ten --archives build/archives
@@ -81,4 +81,4 @@
 diff -qr data/newwords build/ten-rebuilt
 ```
 
-本轮按 ZIP 的目标成员读取并校验，没有声称下载和核对了全部上游压缩包。原件核对包含被隔离的一对，保留原始标注和摘要。编码使用 FFmpeg 9.0.2 与 libx264，其他构建可能改变成片字节。严格重放分类实验可直接使用随附成片。
+This round verifies ZIP target members without claiming full upstream archive downloads and checksums. Original validation includes an isolated pair, retaining original annotations and summaries. Encoding uses FFmpeg 9.0.2 with libx264; other builds may alter bitstream. Strict replay classification experiments can directly use provided bitstreams.

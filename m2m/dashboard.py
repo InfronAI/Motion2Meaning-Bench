@@ -18,6 +18,7 @@ from .grade import MAX_BYTES, canonical, score
 from .inventory import duration_controls
 from .numbers import PROFILE as NUMBER_PROFILE
 from .prompts import replay_prompt
+from .provenance import archived_prompt, original_digests, records
 from .report import (
     completed_trials,
     digest_of,
@@ -102,7 +103,17 @@ class Suite:
                 raise ValueError(f"Video and index disagree for {name}")
             self.digests[name] = task_digest(path)
         # Include the host's pair/side assignments as well as each Harbor package.
-        self.id = digest_of([self.cases, self.digests])
+        self.current_digests = self.digests
+        self.current_id = digest_of([self.cases, self.digests])
+        self.id = self.current_id
+        # Resolve the exact frozen benchmark for reading published results.
+        # New job locks are always checked against their own package digests.
+        original = original_digests(self.current_digests)
+        if original:
+            prior = digest_of([self.cases, original])
+            if prior in records("translation.json")["cohorts"]:
+                self.digests = original
+                self.id = prior
         self.family = folder.parent.resolve().name or rows[0]["source"]
         self.info = {
             "id": self.id,
@@ -120,15 +131,15 @@ class Suite:
         if self.info["profile"] in KINEMATIC_PROFILES:
             matched = self.info["profile"] in MATCHED_PROFILES
             self.info.update(
-                title="等时无标记书写" if matched else "无标记书写",
+                title="Duration-matched unmarked writing" if matched else "Unmarked writing",
                 note=(
-                    "合成笔端不变色，轨迹由笔影和笔杆的位置估计。"
-                    + ("同一对内总帧数和几何扰动一致。" if matched else "配对时长可能不同。")
+                    "The simulated pen tip keeps the same color. Estimate its path from the shaft and shadow. "
+                    + ("Each pair shares a frame count and geometric perturbation." if matched else "Clip lengths may differ within a pair.")
                 ),
             )
         if self.info["profile"] == NUMBER_PROFILE:
             self.info.update(
-                title="连续报数", note="真人口型、书写与台湾手语。私有试采，仅供授权评测。"
+                title="Continuous numbers", note="Lip reading, handwriting and Taiwan Sign Language. Private pilot for authorized evaluation only."
             )
         if self.info["source"] == "public":
             spec = SCENES[self.info["profile"]]
@@ -178,7 +189,7 @@ class Suite:
             except (OSError, ValueError, ZeroDivisionError, KeyError, subprocess.SubprocessError):
                 pass
         return {
-            "digest": self.digests[name],
+            "digest": self.current_digests[name],
             "audit": self.clips.get(name) if self.has_trace(name) else None,
             "media": media,
             "references": references(row),
@@ -416,6 +427,22 @@ class Library:
                 raise ValueError("Damaged snapshot")
             check_snapshot(record, self.suites[record["suite"]])
             return record
+        # A local English job has a different cohort even when the videos match.
+        lock = read_json(file / "lock.json")
+        trials = lock.get("trials") or []
+        if trials:
+            first = trials[0]["task"]
+            name = first["name"].split("/")[-1]
+            suite = self.tasks.get(name)
+            if suite and suite.id != suite.current_id and first["digest"] == suite.current_digests[name]:
+                from copy import copy
+
+                current = copy(suite)
+                current.digests = suite.current_digests
+                current.id = suite.current_id
+                current.info = dict(suite.info, id=current.id)
+                self.suites[current.id] = current
+                return read_job(file, dict.fromkeys(current.cases, current))
         return read_job(file, self.tasks)
 
     def _refresh_records(self, *, force=False, only=None):
@@ -528,6 +555,8 @@ class Library:
             if digest := meta.get("prompt_sha256"):
                 instruction = (suite.folder / key / "instruction.md").read_text()
                 prompt = replay_prompt(trial["agent"], instruction)
+                if suite.id != suite.current_id and prompt:
+                    prompt = archived_prompt(key, trial["agent"])
                 if prompt and hashlib.sha256(prompt.encode()).hexdigest() == digest:
                     prompts[digest] = prompt
             if (

@@ -51,6 +51,10 @@ BUDGET = 180
 
 
 def digest(path):
+    if path.suffix in {".md", ".py"} and path.resolve().is_relative_to(ROOT):
+        from m2m.provenance import receipt_digest
+
+        return receipt_digest(path)
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 

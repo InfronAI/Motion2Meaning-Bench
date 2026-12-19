@@ -1,5 +1,6 @@
 """Apply the previously specified fits to disjoint people, after checking the old score paths."""
 
+from m2m.grade import KEYS
 import json
 import math
 import tempfile
@@ -83,11 +84,11 @@ def records(old, new):
         else:
             weight = motion.fit(
                 [features[x] for x in xs],
-                [{"词义": y} for y in ys],
+                [{KEYS["meaning"]: y} for y in ys],
                 "pooled",
                 meta["training_sha256"],
             )
-            if [r["词义"] for r in weight["classes"]] != axis:
+            if [r[KEYS["meaning"]] for r in weight["classes"]] != axis:
                 raise ValueError("Wrong class order")
         for rows in (original, test):
             trials = []

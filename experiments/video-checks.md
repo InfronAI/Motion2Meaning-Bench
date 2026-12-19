@@ -1,12 +1,12 @@
-# 等帧诊断中的并列与重复输入核对
+# Parallel and repeated input verification in frame-level diagnosis
 
-2026 年 12 月 18 日。看过开发结果后追加，测试集号码调用进行中，尚未打开本轮测试输出。此处不追加调用、不改贪心成绩。主比较仍按[最初的方案](video-protocol.md)执行。
+December 18, 2026. After reviewing the development results, an additional call to the test set indices is being made, and the output from this round has not yet been opened. No additional calls are being made here, and the greedy score is not being modified. The main comparison still proceeds according to [the original plan](video-protocol.md).
 
-开发集发现部分解码步有多个并列最高项。记录只覆盖实际经过的路径，改选另一支后续分数未知。为区分量化并列和明确的错误，将逐段检查两个边界。
+Development split identifies multiple tied top decoding steps. Records cover only the actual path taken; alternative branches have unknown subsequent scores. To distinguish quantized ties from clear errors, each boundary is checked segment by segment.
 
-- 保守计数只包括自主解码已答对且所有决策均有唯一最高分的段。
-- 宽松上界计入原来答对的段，以及从正确前缀上第一次走错时正确选项也并列最高的段。后者只表示记录不能排除另一种破同分规则成功。即使第一处能走对，余下数字仍可能出错。上界不是可实现的得分。
-- 按同样原则在同一表达方式内对 A、B 取交集。上下界针对已记录模型、输入和量化精度，假定相同前缀有同样的分数，不是抽样置信区间。
-- 按第一处错误计数。首字选错、后续字选错、过早结束、多输出数字与完全正确互斥。只看未给前缀的正式解码。
+- Conservative counting includes only autonomous decoding of segments that were answered correctly and where all decisions have a unique highest score.
+- Upper bound includes segments originally correct, as well as segments where the correct prefix is first misaligned but the correct option is still tied for highest. The latter indicates the record cannot exclude another tie-breaking rule succeeding. Even if the first step is correct, remaining digits may still be wrong. The upper bound is not a achievable score.
+- Take intersection of A and B under the same principle within the same expression mode. Bounds are for recorded models, inputs, and quantization precision; assume identical scores for same prefixes, not sampling confidence intervals.
+- Count first error. Wrong first character, wrong subsequent characters, early termination, extra digits — mutually exclusive with perfect accuracy. Only evaluate formal decoding without prefixes.
 
-核对同系统内、题面与媒体字节摘要相同、输入形状相同且强制前缀相同的重复调用。另对自主输出恰有指定前缀的情况，比较对应取证调用的共同后缀轨迹。报告不一致数，不剔除异常项。不能仅凭像素张量展平后的摘要判断两个输入等同。尺寸、位置和处理器其他参数都可能影响结果。
+Verify repeated calls within the same system that have identical task descriptions and media byte summaries, identical input shapes, and enforced common prefixes. Additionally, for cases where autonomous output has exactly the specified prefix, compare the corresponding evidence call's common suffix trajectories. Report the number of inconsistencies without excluding anomalous entries. It is not sufficient to determine two inputs are equivalent based solely on the hash of the flattened pixel tensor. Dimensions, positions, and other processor parameters may all influence the outcome.

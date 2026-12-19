@@ -1,5 +1,6 @@
 """Closed-vocabulary, held-out-person word study. No Harbor or VLM scores are changed."""
 
+from m2m.grade import KEYS
 import argparse
 import hashlib
 import json
@@ -49,11 +50,11 @@ def fit(rows, *, expanded=False):
     samples = [motion.decode(video(r)) for r in rows]
     if [len(f) for f in samples] != [r["frames"] for r in rows]:
         raise ValueError("Unexpected training frame count")
-    labels = [{"词义": r["text"]} for r in rows]
+    labels = [{KEYS["meaning"]: r["text"]} for r in rows]
     source = fingerprint([r["sha256"] for r in rows])
     models = {v: motion.fit(samples, labels, v, source) for v in ("pooled", "temporal")}
     for model in models.values():
-        if [c["词义"] for c in model["classes"]] != list(WORD_BANK):
+        if [c[KEYS["meaning"]] for c in model["classes"]] != list(WORD_BANK):
             raise ValueError("Unexpected classifier class order")
     models["duration"] = [[r["frames"] for r in rows if r["text"] == word] for word in WORD_BANK]
     return models

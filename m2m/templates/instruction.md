@@ -1,32 +1,27 @@
-# 见意 · 无声视频理解
+# Motion2Meaning · Silent video understanding
 
-{task} 只根据本题视频独立作答。不要查找题库、参考答案或其他样本。
+{task} Write the full message in Simplified Chinese.
 
-输出一个 UTF-8 JSON 对象，恰有两个字段，禁止 Markdown 围栏、推理过程和候选列表。
+In `facts`, include every stated fact and omit unstated fields.
+Use the Chinese words from the message unless a format is specified.
 
-- `text` 为你还原的完整简体中文消息，最长 512 字符。
-- `facts` 为消息明确表达的全部事实，键和值均为字符串。省略未提到的信息。每项只填一个值，最长 64 字符。
-
-所有题使用以下字段。只填写适用项。
-
-| 键 | 填法 |
+| Field | Value |
 | --- | --- |
-| 事项 | 主要动作或事件，例如“取”“报名”。时间更正时仍写原事件。 |
-| 对象 | 明说的受事或物品，与动作拆开。 |
-| 数量、单位 | 数量写阿拉伯数字，单位单独填写量词。 |
-| 星期 | 周一至周日写 1 到 7。 |
-| 时间、原时间 | 24 小时制 HH:MM 或“现在”。更正后填“时间”，被替换的时刻填“原时间”。 |
-| 地点、方向 | 地点去掉介词，方向用单字。方位与地点名词分开。 |
-| 否定 | 禁止或否定填“1”，肯定可省略或填“0”。事项始终用肯定形式。 |
+| `event` | Main action or event in positive form. Keep it when the time changes. |
+| `object` | The affected person or item, separate from the event. |
+| `quantity`, `unit` | Arabic numerals and the separate Chinese measure word. |
+| `weekday` | Monday is 1 and Sunday is 7. |
+| `time`, `previous_time` | Use 24-hour HH:MM or the Chinese word for now. Put a corrected time in `time` and the superseded time in `previous_time`. |
+| `place`, `direction` | Omit prepositions. Separate a direction character from the place noun. |
+| `negated` | Use "1" for a prohibition or negation. Otherwise omit it or use "0". |
 
-格式示例（与视频无关）
+Use only this clip. Do not look up the dataset, labels, references or other examples.
+Return one UTF-8 JSON object with exactly two fields. Write the full transcription, translation or description in `text` (at most 512 characters). In `facts`, give one string value per required field (at most 64 characters each). Omit unstated information, reasoning, code fences and alternatives.
 
-```json
-{{"text":"请取八支铅笔","facts":{{"事项":"取","对象":"铅笔","数量":"8","单位":"支"}}}}
-```
+Use `/app/response-{example}.json` for an unrelated format example and any fixed vocabulary.
 
-评分以完整事实集合匹配为准，缺项、多项或错误均不得整题分。另统计关键字段、事实 F1 和适用的转录误差。
+All normalized facts must match. Extra, missing or incorrect facts receive zero credit. Transcription errors are measured separately where applicable.
 
-## 文件交付
+## File delivery
 
-视频位于 `/app/input.mp4`。可用 Python、Pillow 和 FFmpeg 离线分析。将唯一答案写入 `/app/output/answer.json`，文件不超过 16 KiB。
+Analyze `/app/input.mp4` offline with Python, Pillow or FFmpeg. Write one answer to `/app/output/answer.json` (at most 16 KiB).

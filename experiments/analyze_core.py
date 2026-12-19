@@ -1,5 +1,6 @@
 """Reconstruct every diagnostic request and re-score without MLX, GPU or model weights."""
 
+from m2m.grade import KEYS
 import argparse
 import json
 import math
@@ -50,7 +51,7 @@ def check_fields(record, expected, *, choice=False):
 def checked_records(path, split, prompts, model="qwen"):
     config = WEIGHTS.get(model, {"model": MODEL, "revision": REVISION})
     with tempfile.TemporaryDirectory() as tmp, path.open(encoding="utf-8") as stream:
-        for expected, _, prompt in requests(split, Path(tmp)):
+        for expected, _, prompt in requests(split, Path(tmp), archived=True):
             if model != "qwen" and expected["condition"] not in PANEL_CONDITIONS:
                 continue
             prompts[expected["prompt_sha256"]] = prompt
@@ -93,7 +94,7 @@ def grade(case, condition, raw):
                 if (1 <= len(digits) <= 4 and digits.isascii() and digits.isdigit())
                 else None
             )
-        raw = encode_answer(case["profile"].split("-")[0], raw.strip())
+        raw = encode_answer(case["profile"].split("-")[0], raw.strip(), archived=True)
     metrics = score(case, raw.encode())
     prediction = None
     if metrics["valid"]:
@@ -105,7 +106,7 @@ def grade(case, condition, raw):
 def sequences(rows):
     """Assess length and token errors on multi-digit messages, separately from singletons."""
     values = [
-        (r["facts"]["号码"], r["prediction"] or "") for r in rows if len(r["facts"]["号码"]) > 1
+        (r["facts"][KEYS["number"]], r["prediction"] or "") for r in rows if len(r["facts"][KEYS["number"]]) > 1
     ]
     if not values:
         return None
@@ -119,7 +120,7 @@ def sequences(rows):
         "edits": sum(distance(ref, pred) for ref, pred in values),
     }
     if "relaxed_digits" in rows[0]:
-        relaxed = [dict(r, exact=int(r["relaxed_digits"] == r["facts"]["号码"])) for r in rows]
+        relaxed = [dict(r, exact=int(r["relaxed_digits"] == r["facts"][KEYS["number"]])) for r in rows]
         pairs = joint(relaxed, ("pair", "take", "mode"), ("side",), {("A",), ("B",)})
         result["relaxed_all_lengths"] = {
             "n": len(rows),

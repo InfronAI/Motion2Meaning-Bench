@@ -63,7 +63,7 @@ test('incomplete, mismatched, human or control cohorts never silently pair', () 
     ),
     null,
   );
-  const changed = all.map((t, i) => (i ? t : { ...t, facts: { ...t.facts, 数量: '999' } }));
+  const changed = all.map((t, i) => (i ? t : { ...t, facts: { ...t.facts, '数量': '999' } }));
   assert.equal(align(l, r, changed), null);
   const mixed = all.map((t) => (t.suite === l.suite ? { ...t, split: 'test' } : t));
   assert.equal(align(l, r, mixed), null);
@@ -99,7 +99,7 @@ test('links retain trial filters, empty views never show an unrelated answer', (
       diagnostic: {
         text_match: true,
         failure: i % 2 ? null : 'unknown_keys',
-        fields: i % 2 ? { 数量: 'wrong' } : {},
+        fields: i % 2 ? { '数量': 'wrong' } : {},
       },
     },
   }));
@@ -184,9 +184,9 @@ test('synchronized media keeps sides, versions, splits and human rounds separate
 });
 
 test('offline drill-down handles Chinese Harbor job names and never fetches missing URLs', async () => {
-  const path = '/api/runs/示例实验-1';
+  const path = '/api/runs/Example experiment-1';
   const data = {
-    json: { [path]: { id: '示例实验-1' } },
+    json: { [path]: { id: 'Example experiment-1' } },
     media: { '/media/a': 'data:video/mp4;base64,AAA' },
   };
   globalThis.document = {
@@ -264,11 +264,11 @@ test('scene labels, credits and temporal alignment reflect the actual input', as
     const { hasTrace } = await import('../m2m/webui/player.js');
     const { clipPosition } = await import('../m2m/webui/sync.js');
     const d = fixture('tasks-digits');
-    assert.equal(stimulus(d.find((t) => t.stimulus === 'sequence')), '真人片段拼接');
+    assert.equal(stimulus(d.find((t) => t.stimulus === 'sequence')), 'Concatenated recordings');
     assert.equal(d.filter(hasTrace).length, 8);
-    const sign = { ...fixture('tasks-sign')[0], title: '台湾手语', note: '词条说明' };
-    assert.equal(modeLabel(sign), '台湾手语');
-    assert.equal(modeLabel(fixture('tasks-grid')[0]), '英语唇读');
+    const sign = { ...fixture('tasks-sign')[0], title: 'Taiwan Sign Language', note: 'Term explanation' };
+    assert.equal(modeLabel(sign), 'Taiwan Sign Language');
+    assert.equal(modeLabel(fixture('tasks-grid')[0]), 'English lip reading');
     assert.equal(canTranscribe('gesture'), false);
     assert.equal(canTranscribe('sign'), false);
     assert.equal(canTranscribe('all'), true);
@@ -279,10 +279,10 @@ test('scene labels, credits and temporal alignment reflect the actual input', as
       familiesIn({ suites: cards }).map(([s]) => s.family),
       ['tasks-digits', 'tasks-lip', 'tasks-sign', 'tasks-gesture', 'tasks-grid', 'tasks'],
     );
-    const quote = { accepted: ['鼓掌'], references: [{ title: '来源标题', link: 'https://example.org' }] };
+    const quote = { accepted: ['鼓掌'], references: [{ title: 'Source title', link: 'https://example.org' }] };
     const ui = { text: (s) => s, icon: () => '' };
-    assert.doesNotMatch(creditsPanel(sign, sign, quote, true, ui), /鼓掌|来源标题|example\.org/);
-    assert.match(creditsPanel(sign, sign, quote, false, ui), /来源标题/);
+    assert.doesNotMatch(creditsPanel(sign, sign, quote, true, ui), /鼓掌|Source title|example\.org/);
+    assert.match(creditsPanel(sign, sign, quote, false, ui), /Source title/);
     assert.equal(clipPosition(2, 1, 4, true), 0.5);
     assert.equal(clipPosition(2, 1, 4, false), 1);
     assert.equal(clipPosition(0.25, 1, 4, false), 0.25);
@@ -335,12 +335,12 @@ test('the same word links to exactly one utterance, stroke sequence and sign', a
   const words = fixture('tasks-words', 'test'),
     csl = fixture('tasks-csl-sparse');
   const t = words.find((x) => x.mode === 'sign');
-  assert.equal(modeLabel(t), '国家通用手语');
-  assert.equal(stimulus(t), '实拍抽帧');
+  assert.equal(modeLabel(t), 'Chinese National Sign Language');
+  assert.equal(stimulus(t), 'Sampled frames');
   assert.equal(hasViews(t), false);
   assert.equal(hasViews(csl[0]), true);
-  assert.ok(recordingLabel(csl[0]).includes('手语者 04'));
-  assert.equal(viewLabel('left'), '左侧');
+  assert.ok(recordingLabel(csl[0]).includes('Signer 04'));
+  assert.equal(viewLabel('left'), 'Left');
   assert.equal(relatedVideos(t, [...words, ...csl]).modes.length, 3);
   assert.equal(triadsOf(words.map((item) => ({ item, status: 'pass' }))).length, 12);
 });
@@ -434,10 +434,10 @@ test('scene overview ranks per family and track, preserves ties and exports only
     assert.equal(out.split('\r\n').length, 6);
     assert.doesNotMatch(out, /oracle|partial|t5/);
     assert.match(out, /"'\+not-a-formula"/);
-    assert.equal(scoreCount(runs[0].report.overall, 'pair'), '6 / 12 对');
-    assert.equal(scoreCount(runs[0].report.overall, 'accuracy'), '12 / 24 题');
-    assert.equal(scoreCount({ three_way: { n: 8, accuracy: 0.25 } }, 'three_way'), '2 / 8 组');
-    assert.equal(scoreCount({ two_view: { n: 6, accuracy: 0 } }, 'two_view'), '0 / 6 组');
+    assert.equal(scoreCount(runs[0].report.overall, 'pair'), '6 / 12 pairs');
+    assert.equal(scoreCount(runs[0].report.overall, 'accuracy'), '12 / 24 tasks');
+    assert.equal(scoreCount({ three_way: { n: 8, accuracy: 0.25 } }, 'three_way'), '2 / 8 groups');
+    assert.equal(scoreCount({ two_view: { n: 6, accuracy: 0 } }, 'two_view'), '0 / 6 groups');
   } finally {
     delete globalThis.document;
   }
@@ -508,63 +508,63 @@ test('pair filters keep the two members together, including the counterpart with
 });
 
 test('reference groups expose distinct normalized mistakes without counting absent and malformed answers', () => {
-  const rows = ['图书馆', '体育馆', '图书馆', null, undefined, '今天'].map((answer, i) => ({
-    item: { target: '词义', facts: { 词义: '今天' }, name: String(i) },
+  const rows = ['Library', 'Gymnasium', 'Library', null, undefined, 'Today'].map((answer, i) => ({
+    item: { target: 'Meaning', facts: { 'Meaning': 'Today' }, name: String(i) },
     status: answer === undefined ? 'invalid' : i === 5 ? 'pass' : 'miss',
     trial: {
       metrics: { valid: Number(answer !== undefined), target_hit: Number(i === 5) },
-      facts: answer ? { 词义: answer } : {},
-      diagnostic: { fields: { 词义: i === 5 ? 'match' : answer ? 'wrong' : 'missing' } },
+      facts: answer ? { 'Meaning': answer } : {},
+      diagnostic: { fields: { 'Meaning': i === 5 ? 'match' : answer ? 'wrong' : 'missing' } },
     },
   }));
   const other = {
-    item: { target: '词义', facts: { 词义: '昨天' }, name: 'other' },
-    trial: { metrics: { valid: 1, target_hit: 1 }, facts: { 词义: '昨天' } },
+    item: { target: 'Meaning', facts: { 'Meaning': 'Yesterday' }, name: 'other' },
+    trial: { metrics: { valid: 1, target_hit: 1 }, facts: { 'Meaning': 'Yesterday' } },
   };
   const all = rows.concat(other);
   const grouped = targetGroups(all);
-  assert.equal(grouped.field, '词义');
+  assert.equal(grouped.field, 'Meaning');
   assert.equal(grouped.rows.length, 2);
   assert.deepEqual(grouped.rows[0], {
-    value: '今天',
+    value: 'Today',
     total: 6,
     match: 1,
     missing: 1,
     invalid: 1,
     wrong: 3,
     errors: [
-      ['图书馆', 2],
-      ['体育馆', 1],
+      ['Library', 2],
+      ['Gymnasium', 1],
     ],
   });
-  assert.equal(selectTrials(all, 'other', 'field/词义/wrong', 'by_target/今天').items.length, 3);
-  assert.equal(selectTrials(all, 'other', 'invalid', 'by_target/今天').items.length, 1);
-  assert.equal(inGroup(other.item, 'by_target/今天'), false);
-  assert.equal(inGroup({ target: '号码', facts: { 号码: '01/2' } }, 'by_target/01/2'), true);
-  assert.equal(targetGroups(rows.concat({ item: { target: '数量', facts: { 数量: 1 } } })), null);
+  assert.equal(selectTrials(all, 'other', 'field/Meaning/wrong', 'by_target/Today').items.length, 3);
+  assert.equal(selectTrials(all, 'other', 'invalid', 'by_target/Today').items.length, 1);
+  assert.equal(inGroup(other.item, 'by_target/Today'), false);
+  assert.equal(inGroup({ target: 'Number', facts: { 'Number': '01/2' } }, 'by_target/01/2'), true);
+  assert.equal(targetGroups(rows.concat({ item: { target: 'Quantity', facts: { 'Quantity': 1 } } })), null);
   assert.equal(targetGroups([{ item: other.item }]), null);
   assert.equal(targetGroups([]), null);
 });
 
 test('reported answers retain hits and misses and allow drill-down from a single reference', () => {
-  const entries = ['妙', '李', '柳', '妙', '李', '柳'].map((target, index) => ({
-    item: { name: 'u' + index, target: '词义', facts: { 词义: target } },
+  const entries = ['magic', 'Li', 'will', 'magic', 'Li', 'will'].map((target, index) => ({
+    item: { name: 'u' + index, target: 'Meaning', facts: { 'Meaning': target } },
     trial: {
       metrics: { valid: index !== 3, target_hit: index === 0 },
-      facts: index === 4 ? {} : { 词义: index === 5 ? 'a/b&c?' : '妙' },
+      facts: index === 4 ? {} : { 'Meaning': index === 5 ? 'a/b&c?' : 'magic' },
     },
   }));
   const { predictions } = targetGroups(entries);
   assert.deepEqual(predictions, [
-    { value: '妙', total: 3, match: 1 },
+    { value: 'magic', total: 3, match: 1 },
     { value: 'a/b&c?', total: 1, match: 0 },
   ]);
-  assert.equal(selectTrials(entries, '', 'answer/妙').items.length, 3);
-  const result = selectTrials(entries, 'u0', 'answer/妙', 'by_target/柳');
+  assert.equal(selectTrials(entries, '', 'answer/magic').items.length, 3);
+  const result = selectTrials(entries, 'u0', 'answer/magic', 'by_target/will');
   assert.deepEqual(result.items, [entries[2]]);
   assert.equal(result.entry, entries[2]);
   assert.equal(selectTrials(entries, '', 'answer/null').items.length, 0);
-  const url = trialHash('#/runs/unit/u5', 'answer/a/b&c?', 'by_target/柳');
+  const url = trialHash('#/runs/unit/u5', 'answer/a/b&c?', 'by_target/will');
   const params = new URLSearchParams(url.slice(url.indexOf('?')));
   assert.deepEqual(selectTrials(entries, '', params.get('filter'), params.get('scope')).items, [entries[5]]);
 });
@@ -642,21 +642,21 @@ test('crossed results distinguish a zero ceiling and uninformative permutations'
       permutations_per_mode: 2,
     },
   };
-  const markup = crossedMarkup(run, { lip: '唇读' }, String);
-  assert.match(markup, /最多 0 条/);
-  assert.match(markup, /重排结果恒定/);
-  assert.match(markup, /退化/);
+  const markup = crossedMarkup(run, { lip: 'Lip reading' }, String);
+  assert.match(markup, /at most 0/);
+  assert.match(markup, /Reordered results are constant/);
+  assert.match(markup, /collapses to a point/);
   assert.doesNotMatch(markup, /p = null|undefined/);
   assert.equal(crossedMarkup({}, {}, String), '');
-  assert.doesNotMatch(markup, /换人后/);
+  assert.doesNotMatch(markup, /After changing participants/);
   const hits = { n: 8, first: 6, second: 6, both: 5, first_only: 1, second_only: 1, neither: 1 };
   run.crossed.content_pairs = 8;
   run.crossed.paired_takes = {
     by_mode: { lip: { messages: hits, pairs: hits } }, three_way: hits, all_cells: hits,
   };
-  const repeated = crossedMarkup(run, { lip: '唇读' }, String);
-  assert.match(repeated, /同一号码换人后/);
-  assert.match(repeated, /A\/B 三路<\/th><td>6 \/ 8<\/td><td>6 \/ 8<\/td>\s*<td>5 \/ 8/);
+  const repeated = crossedMarkup(run, { lip: 'Lip reading' }, String);
+  assert.match(repeated, /Same number across participants/);
+  assert.match(repeated, /A\/B across all three<\/th><td>6 \/ 8<\/td><td>6 \/ 8<\/td>\s*<td>5 \/ 8/);
   assert.doesNotMatch(repeated, /undefined|null/);
 });
 
@@ -761,8 +761,8 @@ async function studyModule(name) {
 
 test('word review joins only the held-out subject, both conditions and one assignment', async () => {
   const { wordSelection, classify } = await studyModule('newwords');
-  assert.equal(classify(['甲', '乙'], [null, null]), '无匹配');
-  assert.equal(classify(['甲', '乙'], [0, 0]), '并列');
+  assert.equal(classify(['甲', '乙'], [null, null]), 'No match');
+  assert.equal(classify(['甲', '乙'], [0, 0]), 'Tie');
   assert.equal(classify(['甲', '乙'], [null, -1]), '乙');
   const read = (path) => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
   const rows = (p) => read(p).trim().split('\n').map((s) => JSON.parse(s));

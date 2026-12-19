@@ -1,5 +1,5 @@
-# Motion2Meaning · 素材来源
+# Motion2Meaning · Sources
 
 [NationalCSL-DP · Pics · v3](https://figshare.com/articles/media/NationalCSL-DP/27261843/3) · Siyuan Jing · Leshan Normal University · 2025 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-cn-01-front-0575 · 按原序将公开抽帧图像编码为 H.264，保留 256 × 256，每幅展示 0.4 秒。 词义取自 gloss.csv，去除义项编号。 词条 0575，手语者 01，正面。
+cn-01-front-0575 · Encoded the original sequence of 256 × 256 frames as H.264 at 0.4 seconds per frame. Glosses omit sense numbers from gloss.csv. Gloss 0575, signer 01, front view.

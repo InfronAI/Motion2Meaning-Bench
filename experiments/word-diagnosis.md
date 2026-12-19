@@ -1,12 +1,12 @@
-# 事后追查口型结果对冲突处理方式的敏感性
+# Sensitivity of post-hoc lip reading results to conflict resolution strategies
 
-2026 年 12 月 18 日。在新词主分析完成后发现，同训练量下口型的两次都对从 9/50 增加到平均 13.1667/50，保留全部人去掉“饿”后则从 16/54 变成 15.65/54。两条路径同时改变了样本、词表、训练者和人数。以下分析只定位本批数据中的差异，不是独立验证，不更换主结果。
+December 18, 2026. After completion of the primary analysis, it was found that, under the same training volume, the lip-reading performance improved from 9/50 to an average of 13.1667/50. When all participants were excluded and the character "starving" was removed, the score dropped from 16/54 to 15.65/54. Both pathways involved changes in samples, vocabulary, trainers, and participant numbers. The following analysis focuses solely on differences within this batch of data and does not constitute independent validation; the primary results remain unchanged.
 
-仍只比较原条件与等量混合。逐步保持其他环节不变，分别报告两种方法的命中率和差值。各步之后均不使用冲突片，预先排除的正常配对片也不使用。
+Compare only the original condition with equal-mix. Keep all other steps unchanged, and report hit rates and differences for both methods at each step. Do not use conflicting frames; neither use pre-excluded normal pairs.
 
-1. 重现 5 人 10 字。保留训练与输出层，仅在统计时排除“饿”，使后续几步评测固定为原 5 人乘余下 9 字。
-2. 保留十字拟合，仅在选择最高分时屏蔽“饿”。再从训练和输出中去掉“饿”，重训九字。额外对其他九字各做一次同样的去字重训，检查此变化是否普遍。
-3. 仍按原 5 人分别留出，其余 4 位训练者中的一位由此前排除的 Fwml 替换。穷举 4 种替换再等权平均。训练规模、测试人员、测试字、条件组合数均保持固定。此处 Fwml 的所有九字均有正确标注。另列每次剔除一名训练者的汇总，分母包含不同的留出人员。
-4. 原 5 人仍然留一，其余人和 Fwml 都参加训练。训练人员变为 5 位，平衡分配由 6 种变为 20 种。最后将 Fwml 的留一结果也纳入统计，核对能否精确重现 6 人 9 字的敏感性分析。
+1. reproduce 5 people 10 characters. retain training and output layers, exclude "hun" during statistics, fix subsequent evaluation steps to 5 people × 9 characters.
+2. Keep cross-fit; mask "hè" only when highest score is selected. Remove "hè" from training and output, retrain nine characters. Perform the same removal and retraining for each of the other nine characters individually, and verify if the change is consistent.
+3. Leave 5 speakers separately, replace one of the remaining 4 trainees previously excluded (Fwml), exhaustively try 4 substitutions and average equally. Keep training scale, test speakers, test characters, and condition combinations fixed. All nine characters of Fwml are correctly annotated. Additionally list cumulative results for each exclusion, with denominator varying by left-out speaker.
+4. Original 5 remain with one held out; others and Fwml participate in training. Training set becomes 5, balanced splits increase from 6 to 20. Finally, Fwml's hold-out result is included for verification if 6-person, 9-character sensitivity analysis can be precisely reproduced.
 
-只用已固定的 v0.4 口型算法。每折每项先判断两次是否都对。任何剔除均按事先给定的标注或全枚举顺序执行，不寻找最优子集。步骤顺序可能影响归因。
+Use only the fixed v0.4 lip-reading algorithm. For each fold and each item, verify correctness twice. Any exclusion follows predefined annotations or full enumeration order, without seeking optimal subsets. Step order may affect attribution.

@@ -1,17 +1,14 @@
-# 见意 · 无声视频理解
+# Motion2Meaning · Silent video understanding
 
-观察一段隔空操作手势，用中文简述动作。facts 只填「动作」和「方向」。以观看者的画面为准，忽略预备和收手，判断主要动作。「动作」选 手掌滑动、双指滑动、平掌升降、推拉 中的一种。「方向」选 左、右、上、下、靠近、远离 中的一种。靠近表示手向镜头运动，远离表示手离开镜头。手掌基本朝向镜头时在画面内平移为手掌滑动，掌面朝上或朝下时沿竖直方向移动为平掌升降。沿镜头轴运动为推拉，伸出食指和中指划动为双指滑动。
+Describe the main touchless gesture briefly in Chinese from the viewer's perspective. Ignore preparation and retraction. Use only action and direction in facts. A palm swipe moves across the image with the palm facing the camera. A two-finger swipe uses the index and middle fingers. A flat palm facing up or down moves vertically for a lift or drop. A push or pull moves along the camera axis. Use the Chinese values in the supplied vocabulary.
 
-只根据这一段视频独立作答，不查找题库、标签、参考答案或其他样本。只输出一个 UTF-8 JSON 对象，恰有 text 与 facts 两个字段。text 是你的转录、翻译或动作描述，不超过 512 字符。facts 是题目指定的事实对象，每项只填一个字符串值，不超过 64 字符。禁止 Markdown 围栏、推理过程和候选列表。
+Use only this clip. Do not look up the dataset, labels, references or other examples.
+Return one UTF-8 JSON object with exactly two fields. Write the full transcription, translation or description in `text` (at most 512 characters). In `facts`, give one string value per required field (at most 64 characters each). Omit unstated information, reasoning, code fences and alternatives.
 
-格式示例（与本题视频无关）
+Use `/app/response-gesture-v1.json` for an unrelated format example and any fixed vocabulary.
 
-```json
-{"text":"双指向画面右侧滑动","facts":{"动作":"双指滑动","方向":"右"}}
-```
+All normalized facts must match. Extra, missing or incorrect facts receive zero credit. Transcription errors are measured separately where applicable.
 
-整题得分要求指定事实全部匹配，多填或漏填均不得分。唇读和书写另计转录误差。
+## File delivery
 
-## 文件交付
-
-视频位于 `/app/input.mp4`。可用 Python、Pillow 和 FFmpeg 离线分析。将唯一答案写入 `/app/output/answer.json`，不超过 16 KiB。
+Analyze `/app/input.mp4` offline with Python, Pillow or FFmpeg. Write one answer to `/app/output/answer.json` (at most 16 KiB).

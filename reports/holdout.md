@@ -1,69 +1,69 @@
-# 用同一批十字识别器复查另一组人员
+# Testing the same ten-character classifiers on new participants
 
-[评分前方案](../experiments/holdout-protocol.md) · [新样本索引](../data/holdout/index.jsonl) · [全部候选分数](holdout-scores.jsonl) · [按人、字和配置统计](holdout.json) · [逐条查看](http://127.0.0.1:8765/#/data/newwords?phase=holdout&mode=lip&word=撸&method=balanced)
+[Prespecified protocol](../experiments/holdout-protocol.md) · [Sample index](../data/holdout/index.jsonl) · [Candidate scores](holdout-scores.jsonl) · [Results by participant, character and configuration](holdout.json) · [Inspect individual clips](http://127.0.0.1:8765/#/data/newwords?phase=holdout&mode=lip&word=撸&method=balanced)
 
-**新组中，两路分别考查时，等量混合的改善方向都保留了。但单看这两个均值会漏掉同一字在两路之间的取舍。** 固定口型为等量混合，再把手语从原条件训练换成等量混合，手语自身两次命中平均增加 2.458/20。两路共同命中却从 4.344/80 降至 2.979/80。只从计分中去掉“撸”，后一项比较就反转。这项跨路检查是在看到单路结果后做的。
+**On new participants, equal-size mixed training improved average performance in both modalities, yet fewer characters were correct in both.** With lip reading held at equal-size mixing, switching signing to equal-size mixing improved its mean by 2.458/20 but reduced joint hits from 4.344/80 to 2.979/80. Excluding lu from scoring reversed the comparison. We examined joint results after seeing the separate modality scores.
 
-## 新的人和旧的模型分别指什么
+## Which participants and models were used?
 
-首批[十字实验](newwords.md)在每一折留一人测试，其他人训练。这次取同一公开语料中余下的四位说话人 Fdx、Fhy、Mccy、Mdyf 和四位国家通用手语者 01–04。这八人未参与任何一个十字识别器的拟合，但曾在早期研究中出现，裁剪窗沿用旧值。术语“另组”仅针对本批模型。两路没有使用新招募的参与者。
+The [first ten-character study](newwords.md) held out one participant per fold and trained on the rest. Here we use four additional speakers (Fdx, Fhy, Mccy and Mdyf) and four Chinese National Sign Language signers (01–04). None of the eight took part in fitting these ten-character models. They appeared in earlier studies, and their original crop settings remain in use. They are new to these fits only. We did not recruit anyone.
 
-先按[正式素材目录](../data/scenes/assets.json)核对路径。原题用过这四人普通读音的门、柳、李、肉和四位手语者的我。每路排除出现过的字，两条件同时去掉。剩下口型 6 字、手语 9 字，各人各字两种条件，共 48 + 72 = 120 段。[120 项原件](../experiments/holdout-sources.jsonl)都与词表相符。所选原件与成片的 SHA-256 与正式题、历次换人研究和第一批十字实验均无重复。主分析预先选定两路共同的也、嫩、撸、耳、饿，共 80 段。
+We checked paths against the [official asset index](../data/scenes/assets.json). The original tasks used normal speech clips of men, liu, li and rou from these speakers and wo from these signers. We removed each reused character from both conditions in its modality. That left 6 lip-reading and 9 sign characters, or 48 + 72 = 120 clips across participants and conditions. All [120 originals](../experiments/holdout-sources.jsonl) matched the vocabulary. Neither originals nor rendered clips shared a SHA-256 hash with official tasks, earlier transfer studies or the first ten-character study. The prespecified analysis used the 80 clips for the five shared characters ye, nen, lu, er and e.
 
-保留首批识别器的训练材料、训练分配、参数和候选表。每个模型都从像素重新拟合，先在原留一人员的样本上复核逐个候选分数，再给另组四人打分。原留一者在这次拟合中仍从训练中省去。两个测试条件使用同一个识别器，只给当前这一片，不透露是哪位表达者、哪种条件或这批只测哪些字。口型为普通发音与耳语，手语为正面与左侧。后两者可能拍到同一次动作。
+Retain training materials, training assignment, parameters, and candidate lists from the first set of recognizers. Each model is refitted from pixels: first validated per candidate score on a leave-one-speaker's samples, then scored by another group of four. The leave-one-speaker remains excluded from training in this refitting. Two test conditions use the same recognizer, applied only to the current subset, without revealing the signer, condition, or which characters are tested. Lip movements: normal speech and whispering; sign language: front and left views. The latter two may capture the same action.
 
-## 一路内，两种条件都能认对吗
+## Can it recognize correctly under both conditions?
 
-一个人一个字计一次。每次必须是同一模型在两种条件下均唯一答对。每种方法对省去的训练人员和条件分配等权平均。小数表示期望命中数。以口型为例，原条件在每折用 4 人的普通发音。等量混合选择其中任意 2 人改用耳语，每折 6 种分法。手语每折用 5 人，其中 2 人或 3 人改为左侧，共 20 种分法。二者训练量各自不变。
+One person, one character per trial. Each trial requires the same model to uniquely and correctly predict under two conditions. Each method equally weights saved training personnel and condition allocation. Decimal values represent expected hits. For lip-reading, the original condition uses 4 speakers with normal speech per fold; an equal mixture randomly selects 2 of them to speak in whispers, yielding 6 combinations per fold. For sign language, 5 signers are used per fold, with 2 or 3 of them switching to left-hand signing, resulting in 20 combinations. Training volume remains unchanged for both.
 
-| 识别器与计分范围 | 表达 | 首批原训练 → 等量混合 | 另组原训练 → 等量混合 | 另组变化百分点 | 另组各配置变化范围 |
+| Recognizer and scoring range | Modality | First batch original training → Equal mixture | Another original training → Equal-weight mixture | another change in percentage points | another set of configuration variation ranges |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 十类，共有 5 字 | 口型 | 2 → 4.833 / 25 | 1.4 → 2.7 / 20 | +6.5 | −10 至 +25 |
-| 十类，共有 5 字 | 手语 | 10 → 10.2 / 30 | 5.5 → 7.958 / 20 | +12.292 | −10 至 +35 |
-| 十类，只在计分时去掉饿 | 口型 | 2 → 4 / 20 | 1.4 → 2.433 / 16 | +6.458 | −12.5 至 +25 |
-| 十类，只在计分时去掉饿 | 手语 | 6 → 5.95 / 24 | 2.833 → 4.583 / 16 | +10.938 | −18.75 至 +37.5 |
-| 九类，重训后共有 4 字 | 口型 | 6 → 4.8 / 24 | 1 → 2.6 / 16 | +10 | −12.5 至 +37.5 |
-| 九类，重训后共有 4 字 | 手语 | 6 → 7.15 / 24 | 4.667 → 5.517 / 16 | +5.313 | −18.75 至 +37.5 |
-| 十类，本路全部可用字 | 口型 | 5 → 7.333 / 30 | 1.4 → 2.867 / 24 | +6.111 | −8.333 至 +20.833 |
-| 十类，本路全部可用字 | 手语 | 12 → 12 / 54 | 6.667 → 9.908 / 36 | +9.005 | −8.333 至 +25 |
+| Ten classes, five shared characters | Lip reading | 2 → 4.833 / 25 | 1.4 → 2.7 / 20 | +6.5 | −10 to +25 |
+| Ten classes, five shared characters | Sign language | 10 → 10.2 / 30 | 5.5 → 7.958 / 20 | +12.292 | −10 to +35 |
+| Ten classes, exclude e4 at scoring only | Lip reading | 2 → 4 / 20 | 1.4 → 2.433 / 16 | +6.458 | −12.5 to +25 |
+| Ten classes, exclude e4 at scoring only | Sign language | 6 → 5.95 / 24 | 2.833 → 4.583 / 16 | +10.938 | −18.75 to +37.5 |
+| Nine classes, four shared characters after retraining | Lip reading | 6 → 4.8 / 24 | 1 → 2.6 / 16 | +10 | −12.5 to +37.5 |
+| Nine classes, four shared characters after retraining | Sign language | 6 → 7.15 / 24 | 4.667 → 5.517 / 16 | +5.313 | −18.75 to +37.5 |
+| Ten classes, all available characters in this modality | Lip reading | 5 → 7.333 / 30 | 1.4 → 2.867 / 24 | +6.111 | −8.333 to +20.833 |
+| Ten classes, all available characters in this modality | Sign language | 12 → 12 / 54 | 6.667 → 9.908 / 36 | +9.005 | −8.333 to +25 |
 
-九类模型沿用首批对标注不一致的处理。去掉“饿”后保留全部六位训练候选说话人，口型每折用其中五位。去掉“饿”还会改变分类器要区分的候选。十类只改计分范围一行可以帮助分清这两步。首批九类口型在共同四字上下降 5 个百分点，另组却提高 10 个百分点。另组在四项事先关注的对比中都上升，跨组方向依然有差异。
+The nine-model approach retains the handling of initial annotation inconsistencies. After removing "starving," all six training candidate speakers are preserved, with five speakers used per lip-reading segment. Removing "starving" also alters the candidates the classifier must distinguish. For the ten-model, modifying only one line of scoring range can help clarify these two steps. The initial nine-model lip-reading results show a 5-point drop on the common four-character set, while the other group shows a 10-point increase. In all four pre-specified comparisons, the latter group shows improvement, though directional differences between groups remain.
 
-| 十类共有字 | 原条件对 | 改变后对 | 两次都对 | 两次都错 | 相对原训练保留 / 新增 / 失去 |
+| ten categories of common characters | Original hits | after change | Both correct | wrong twice | vs original training retained / added / lost |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 口型原条件 | 5.2 | 7.2 | 1.4 | 9 | 1.4 / 0 / 0 |
-| 口型等量混合 | 5.9 | 5.767 | 2.7 | 11.033 | 0.5 / 2.2 / 0.9 |
-| 口型双份原条件 | 5.4 | 7.4 | 1.4 | 8.6 | 1.2 / 0.2 / 0.2 |
-| 口型完整混合 | 8.4 | 7.2 | 3.6 | 8 | 0.6 / 3 / 0.8 |
-| 口型仅新条件 | 6.4 | 5.6 | 3.6 | 11.6 | 0.4 / 3.2 / 1 |
-| 手语原条件 | 15.167 | 5.833 | 5.5 | 4.5 | 5.5 / 0 / 0 |
-| 手语等量混合 | 14.783 | 9.967 | 7.958 | 3.208 | 2.983 / 4.975 / 2.517 |
-| 手语双份原条件 | 15 | 5.5 | 4.833 | 4.333 | 4.667 / 0.167 / 0.833 |
-| 手语完整混合 | 16.167 | 11.833 | 11.167 | 3.167 | 3.333 / 7.833 / 2.167 |
-| 手语仅新条件 | 5.167 | 12.333 | 3.833 | 6.333 | 0.167 / 3.667 / 5.333 |
+| Lip reading · Original | 5.2 | 7.2 | 1.4 | 9 | 1.4 / 0 / 0 |
+| Lip reading · Balanced mix | 5.9 | 5.767 | 2.7 | 11.033 | 0.5 / 2.2 / 0.9 |
+| Lip reading · Original twice | 5.4 | 7.4 | 1.4 | 8.6 | 1.2 / 0.2 / 0.2 |
+| Lip reading · Full mix | 8.4 | 7.2 | 3.6 | 8 | 0.6 / 3 / 0.8 |
+| Lip reading · Changed only | 6.4 | 5.6 | 3.6 | 11.6 | 0.4 / 3.2 / 1 |
+| Sign language · Original | 15.167 | 5.833 | 5.5 | 4.5 | 5.5 / 0 / 0 |
+| Sign language · Balanced mix | 14.783 | 9.967 | 7.958 | 3.208 | 2.983 / 4.975 / 2.517 |
+| Sign language · Original twice | 15 | 5.5 | 4.833 | 4.333 | 4.667 / 0.167 / 0.833 |
+| Sign language · Full mix | 16.167 | 11.833 | 11.167 | 3.167 | 3.333 / 7.833 / 2.167 |
+| Sign language · Changed only | 5.167 | 12.333 | 3.833 | 6.333 | 0.167 / 3.667 / 5.333 |
 
-每行分母 20。口型等量混合既增加两次都对，也增加两次都错，耳语单项反而下降。30 种配置有 21 种提高、3 种持平、6 种下降，四人各自平均变化为正。手语 120 种配置中 105 种提高、9 种持平、6 种下降，四人各自平均变化为 +29.333、+1.167、−0.5、+19.167 个百分点。完整混合训练片数加倍。以上范围反映训练选择的差异，不能当置信区间。
+Each row has a denominator of 20. Equal-size mixing increased both double hits and double misses for lip reading, while whisper accuracy fell. Of 30 configurations, 21 improved, 3 tied and 6 declined. All four speakers improved on average. For signing, 105 of 120 configurations improved, 9 tied and 6 declined. Mean changes by signer were +29.333, +1.167, −0.5 and +19.167 percentage points. Full mixing doubles the training set. The ranges reflect training choices and are not confidence intervals.
 
-## 两路能否认对同一个字
+## Can two speakers correctly identify the same character?
 
-[事后方案](../experiments/holdout-overlap.md) · [逐字贡献与整列重排](holdout-overlap.json)
+[Post hoc analysis plan](../experiments/holdout-overlap.md) · [Per-character contribution and column reordering](holdout-overlap.json)
 
-给每个字配一位说话人和一位手语者，四个输入全部正确才算通过。五个字，每字 4 × 4 种人员组合。两字全对使用同一对人员和各自相同的模型，考察所有无序两字组合的八个输入。这里没有合成笔杆。将原件重复配对不能产生新人员或独立观察。重排参照保留每个人、每个模型在各个字上的两次判断，只打乱手语与口型的字如何对应，共 120 种对应。
+Assign one speaker and one signer per character; all four inputs must be correct. Five characters, 4×4 = 16 speaker-signer pairs per character. For two-character sequences, use the same speaker and signer pair and identical models, evaluate all 8 unordered two-character combinations. No synthesized pen. Repeating original pairings does not introduce new speakers or enable independent observation. Reorder references preserves each speaker and model's two judgments per character, only randomizes the mapping between lip and hand gestures, yielding 120 permutations.
 
-| 口型训练 | 手语训练 | 同字四项全对 / 80 | 重排均值 | “撸”贡献 | 计分去掉“撸” / 64 | 两字八项全对 / 160 |
+| lip training | Sign language training | all four correct / 80 | mean pooling | “Lü” contributes | scoring removes "lǚ" / 64 | two-character eight-item correct / 160 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| 原条件 | 原条件 | 0.433 | 1.54 | 0.433 | 0 | 0 |
-| 原条件 | 等量混合 | 1.44 | 2.228 | 0.16 | 1.28 | 0 |
-| 等量混合 | 原条件 | 4.344 | 2.97 | 3.611 | 0.733 | 0.1 |
-| 等量混合 | 等量混合 | 2.979 | 4.298 | 1.333 | 1.646 | 0.154 |
+| Original | Original | 0.433 | 1.54 | 0.433 | 0 | 0 |
+| Original | Balanced mix | 1.44 | 2.228 | 0.16 | 1.28 | 0 |
+| Balanced mix | Original | 4.344 | 2.97 | 3.611 | 0.733 | 0.1 |
+| Balanced mix | Balanced mix | 2.979 | 4.298 | 1.333 | 1.646 | 0.154 |
 
-两路都混合相对两路都用原条件增加 2.546 组。打散字对应后平均也会增加 2.758 组。若只看手语改变的增量，固定口型混合后，变化为 −1.366 组。“撸”本身减少 2.278 组，其他四字合计增加 0.912 组。九类模型在四个共同字上也从 5.333/64 降至 2.595/64，去掉“撸”则从 0.422/48 变成 0.984/48。这里的省字只影响统计，没有重新拟合。两个字一起考察时方向又有差别，绝对命中很少，不能据此选系统。
+Both two-modalities are mixed, with the original conditions increased by 2.546 groups. After randomizing the character correspondences, the average increase is also 2.758 groups. If only considering the incremental change in sign language, after mixing with fixed lip-reading, the change is −1.366 groups. The character "lǚ" itself decreases by 2.278 groups, while the other four characters collectively increase by 0.912 groups. Among the nine categories of models, the scores on four shared characters drop from 5.333/64 to 2.595/64; removing "lǚ" results in a shift from 0.422/48 to 0.984/48. These omitted characters only affect the statistics and no re-fitting was performed. When examining two characters together, the direction differs, and absolute matches are extremely rare, so no system can be selected based on this.
 
-这批结果提示应**同时报告每路的双命中、具体词条的共同命中和整对结果**。个别词能改变比较方向。下一轮换词前应固定共同结局与省字分析，用独立材料和熟练读者审核词义。不能从单音节推断理解了“撸”的特定义项，也不能从两个机位的差异单独推断手语语义能力。
+These results suggest that the report should **simultaneously include double matches per modality, specific lexical item co-occurrences, and paired clip outcomes**. Individual words can alter the direction of comparison. Prior to the next round of word substitution, common endings and character analysis should be fixed, and word meanings should be reviewed using independent materials and proficient signers. Inference of the specific semantic content of "lǚ" cannot be drawn from a single syllable, nor can hand gesture semantic competence be inferred solely from differences between two camera views.
 
-## 如何复算
+## How to recalculate
 
-在项目根目录使用锁定环境、FFmpeg 和 ffprobe。第一条核对来源和预测。第二条再从像素拟合 482 次，逐类核对旧的 9,064 次单片预测和本批的 27,744 次预测。第三条用字计数乘积和人员组合枚举两条路径核对交集。次数表示计算量。
+At the project root directory, use a locked environment, FFmpeg, and ffprobe. First, verify the source and predictions. Second, perform pixel-level fitting 482 times, and for each category, cross-check the previous 9,064 individual predictions against the current batch of 27,744 predictions. Third, enumerate the intersection of two paths using word count products and personnel combinations; the number of times represents computational load.
 
 ```bash
 .venv/bin/python -m experiments.holdout
@@ -71,7 +71,7 @@
 .venv/bin/python -m experiments.holdout_overlap
 ```
 
-本批与[首批](../docs/newwords.md#来源署名与可选重建)取自同两套公开语料。材料由 Jian Zhou 的 [An Audio-Visual Whisper Database in Chinese v2](https://zenodo.org/records/17424107) 与 Siyuan Jing 的 [NationalCSL-DP v3](https://figshare.com/articles/media/NationalCSL-DP/27261843/3) 派生，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名。口型保留每一帧，沿用各人的固定裁剪区，去掉音轨。手语从 Pics 的 front 与 left 照片按顺序生成视频。两路均编码为无声 H.264。上游的这八个 ZIP 只提取必要成员并核验，未校验完整远端压缩包。若已备齐原件，可用下列命令另行重建，保留原始成片。
+This batch, together with [the first batch](../docs/newwords.md#source-attribution-and-optional-reconstruction), is derived from the same two publicly available corpora. The materials are derived from Jian Zhou's [An Audio-Visual Whisper Database in Chinese v2](https://zenodo.org/records/17424107) and Siyuan Jing's [NationalCSL-DP v3](https://figshare.com/articles/media/NationalCSL-DP/27261843/3), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Lip reading retains each frame, using each individual's fixed cropping region and removing audio tracks. Sign language is generated from Pics' front and left photographs in sequence to produce video clips. Both modalities are encoded as silent H.264. The eight ZIP files from upstream only extract necessary components and verify them, without full validation of the remote compressed packages. If the original files are already available, the following command can be used to reconstruct them separately, preserving the original clips.
 
 ```bash
 .venv/bin/python scripts/transfer_sources.py --holdout build/other-people --archives build/archives

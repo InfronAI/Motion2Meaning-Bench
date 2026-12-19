@@ -1,28 +1,28 @@
-# 同词换人实验的人员复验方案
+# Replication with new participants
 
-2026-12-18，在首批 208 段的实验和口型选型之后、计算新增人员成绩之前确定。此方案复用[首轮设计](transfer-protocol.md)的词表、A/B、判分、重排与分母。标注来自公开语料。操作者会核对标注并查看起始帧以设置每人固定的嘴部裁剪框。该工作不具备盲测或外部预注册条件。
+On 2026-12-18, after the initial experiment and lip selection for the first 208 segments, and prior to computing the scores for newly added participants, this scheme reuses the vocabulary, A/B, scoring, re-ranking, and denominator from [first-round design](transfer-protocol.md). Annotations originate from publicly available corpora. Operators will verify the annotations and review the starting frame to establish a fixed lip cropping region for each individual. This procedure does not have blind testing or external pre-registration conditions.
 
-## 留出人员和主要问题
+## Allocate personnel and primary issues
 
-用普通话语料未参与首轮的 6 位说话人 Flrm、Fpxj、Fwml、Mlt、Mpc、Mwq，国家通用手语另 5 位手语者 06 至 10，以及无标记笔杆另两组变换 P5、P6。每种来源覆盖相同 16 个词。预计有 96 段口型、80 段手语、32 段书写。每词 60 组人员与渲染组合。每组对同一人、同一 A/B 的两侧分别打分，三路共有 960 个组合，六项共有 480 个组合。独立内容仍然只有 8 对。转录有冲突、原片缺失或无法呈现完整内容时暂停核实，不按模型成绩剔除人员或词条。
+6 speakers (Flrm, Fpxj, Fwml, Mlt, Mpc, Mwq) from ordinary speech data not involved in the first round, 5 signers (06–10) from national general sign language, and two additional pen variations (P5, P6). Each source covers the same 16 words. Expected: 96 lip videos, 80 sign videos, 32 writing videos. 60 person-render combinations per word. Each group scores both sides (A/B) of the same signer. Total: 960 combinations across three tracks, 480 across six tasks. Independent content remains at 8 pairs. Transcription conflicts, missing original clips, or incomplete content halt verification; personnel or word entries are not excluded based on model performance.
 
-主要问题是原时间金字塔分类器的口型瓶颈，在相同的 32 个开发口型样本上训练、换 6 位新说话人后是否仍然存在。主统计量为闭集 16 选 1 单题命中数，先报告分人结果，再对照另外两路。重复首轮的五个条件，保持训练集和字典不动。单项并列最高判为平分，不给分。辅助任务只在评分阶段比较配对的两类，不将其解释成独立识别。
+Main issue: bottleneck in the original temporal pyramid classifier due to lip movement limitations. Does the bottleneck persist when trained on 32 development lip movements and evaluated on 6 new speakers? Primary metric: closed-set 16-select-1 single-item hit rate. Report per-speaker results first, then compare against the other two streams. Repeat the first round's five conditions, keeping the training set and dictionary unchanged. Tied individual scores count as a tie—no points awarded. Auxiliary task only compared at pairing level during scoring; not interpreted as independent recognition.
 
-## 探索性改进
+## Exploratory improvements
 
-下面四个额外条件允许用首轮的开发和测试数据共同训练。禁止使用新增人员的标注或测试帧拟合模型。
+The following four additional conditions permit joint training using the development and testing data from the first round. Annotation or model fitting using frames from new participants is strictly prohibited.
 
-1. 扩大训练集，使用同一时间金字塔。口型、书写、手语分别用 4、4、5 组训练样本。
-2. 同样扩大训练集，只用无序运动能量。
-3. 针对三种表达分别处理。口型采用 64 段首轮口型的留一说话人验证中闭集命中最高的选项。27 个试验条件、选型结果与复算程序一并保存。依据像素亮度变化、首帧色差和中心位置估计口部区域，保留相对首帧有明显变化的区间，各取 16 个时刻。把 5 × 3 亮度及色差时间序列分别居中和归一化，以带宽 4 的动态时间规整计算代价。取训练样本间平均距离为尺度，将负距离的指数相似度矩阵加 0.25 倍单位阵求解线性方程，预测 16 类分数。手语采用扩大训练的无序运动能量。书写用固定阈值笔影检测，将居中归一的触点轨迹与按 0.5 加权的归一接触序列合并，和各词训练模板取内积均值。书写训练及测试共享相同笔顺与等时预算。
-4. 对上项使用固定乱序的测试帧，置换规则与首轮一致。手语特征必须不变。书写的逐帧检测不使用邻帧，等价地重排逐帧测量后再比较轨迹。口型在定位前乱序，可能同时影响首帧先验、片段边界和时序特征。
+1. Expand training set using temporal pyramid. Use 4, 4, 5 groups of training samples for lip reading, writing, and sign language respectively.
+2. Expand training set using only unordered motion energy
+3. Handle three modalities separately. For lip movements: use 64-frame initial lip segment with the option achieving highest closed-set hit rate in speaker-level verification. Store 27 experimental conditions, selection results, and recalculation scripts together. Estimate the mouth region via pixel brightness change, first-frame color difference, and central position; retain intervals with significant variation from the first frame, selecting 16 time points. Center and normalize 5×3 brightness and color-difference time series; compute cost with dynamic time warping using bandwidth 4. Scale by average distance between training samples; solve linear equations using exponential similarity matrix with 0.25×identity added; predict 16-class scores. For sign language: use expanded training with unordered motion energy. For writing: employ fixed-threshold pen shadow detection; merge centered and normalized touch trajectories with 0.5-weighted normalized contact sequences, then compute mean inner product with per-word training templates. Writing training and testing share identical stroke order and time budget.
+4. Use a fixed random ordering of test frames, with the same permutation rule as the first round. The hand gesture features must remain unchanged. For the frame-by-frame detection of writing, adjacent frames are not used; instead, the frame-by-frame measurements are reordered equivalently and then compared. Lip-reading is randomly reordered prior to localization, which may simultaneously affect the prior of the first frame, segment boundaries, and temporal features.
 
-专用方法主要与同训练量时间金字塔比较，不把新增训练数据与处理方法的影响混合。按人、按词和 A/B 同报。保留不利结果。重排结合三路按人枚举，不能用其组合数估算独立二项区间。差异只用于提出下一轮假设。
+Special methods primarily compared to temporal pyramid with same training volume, without mixing effects from additional training data and processing. Per-person, per-word, and A/B reporting. Retain negative results. Reorder with triple enumeration per person; cannot use combination count to estimate independent binomial intervals. Differences used only for proposing next-round hypotheses.
 
-## 评分前的标注修订记录
+## Annotation revision log before scoring
 
-查验 160 份逐条 TextGrid 后发现 1 处冲突。普通话语料的配套词表 `corpus.docx` 将第 79 条列为“鹅 e2”，第 81 条列为“饿 e4”。Fwml 的第 79 条逐条标注为 e4。无法从无声片段可靠裁定，故隔离该段，保留源摘要与异常记录，不更改原标注。其余 159 份与相应词表带调拼音一致。修订在计算复验成绩前确定，无模型输出参与选择。
+Audit of 160 TextGrid entries revealed 1 conflict. The Mandarin corpus lexicon `corpus.docx` lists entry 79 as "ge e2" and entry 81 as "e4". Fwml's annotation for entry 79 is e4. Unable to resolve reliably from silent segments, the segment is isolated, original summary and anomaly record retained, no original annotations modified. The remaining 159 entries align with corresponding lexicon and tonal pinyin. Revision determined prior to performance revalidation, no model output involved in selection.
 
-- 扩展分集实际收入 207 段。以 5 位词表完整的说话人、2 种渲染、5 位手语者、全部 16 词为主分析。共 192 段、800 个三路组合和 400 个六项组合。另一位说话人的 15 条有效片段不进入这个平衡比较。
-- 敏感性分析在所有人、所有路上同时排除 w03 整对（鹅、驴）。保留 6 位说话人、2 种渲染和 5 位手语者，共 14 词、182 段、840 个三路组合和 420 个六项组合。16 类原分数保持不变，未缩减候选词表。
-- 另列 95 段有效口型的单题计数，不给没有配对的片段补答案。未评分的源片不随附。裁剪按每人多段起始画面确定单一窗口，未根据分类结果移动窗口。
+- development split: 207 segments   speaker: 5 speaking, 2 renderings, 5 signers, 16-character vocabulary   total: 192 segments, 800 triple combinations, 400 six-way combinations   excluded: 15 valid segments from another speaker   not included in balance comparison
+- Sensitivity analysis excludes w03 for all speakers and all routes (geese, donkeys). Retains 6 speakers, 2 renderings, and 5 signers, totaling 14 words, 182 segments, 840 triple-route combinations, and 420 six-route combinations. 16 original scores remain unchanged; candidate word list is not reduced.
+- List 95 valid lip-reading questions per segment, do not provide answers for unpaired clips. Unrated source clips are not included. Trimming follows a single window determined by each person's multiple segment start frames; window is not adjusted based on classification results.

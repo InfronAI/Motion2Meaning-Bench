@@ -1,4 +1,6 @@
 """Audit page layouts with exact pair-position counts and deterministic simulations only."""
+from m2m.provenance import receipt_digest
+
 
 import argparse
 import hashlib
@@ -169,7 +171,7 @@ def simulate():
             if pair_counts(n, limit) != enumerate_counts(n, limit):
                 raise ValueError("Inclusion-exclusion and enumeration differ")
     result = {
-        "protocol_sha256": hashlib.sha256(PLAN.read_bytes()).hexdigest(),
+        "protocol_sha256": receipt_digest(PLAN),
         "status": "layout_only",
         "triplets_per_cell": DRAWS,
         "sizes": {str(n): {m: measure(m, n, DRAWS) for m in METHODS} for n in SIZES},

@@ -1,14 +1,14 @@
-# 事后实验 · 统一画布后，笔迹识别还剩多少
+# Post-hoc experiment · After unified canvas, how much handwriting recognition remains?
 
-2026 年 12 月 18 日。已查看[等帧实验](video-protocol.md)的开发与测试结果，知道工具图在合成书写号码上的表现及全部图像尺寸。只用开发图的宽度就可在测试集猜对 24/24 条号码的位数。此前 Qwen 工具图命中 23/24 条、Gemma 命中 13/24 条，对应白图的预测长度各自固定为两位、三位。这一捷径的存在并不表示模型使用了它。以下是追加调用前写下的控制方案，未留出新数据。
+December 18, 2026. Viewed [Frame-aligned experiment](video-protocol.md) Development and test results show the tool image's performance on synthesized handwriting digits and full image sizes. Using only the development image width, 24/24 digit positions are correctly predicted on the test set. Previously, Qwen achieved 23/24 matches and Gemma achieved 13/24, with fixed prediction lengths of two and three digits respectively for white images. This shortcut does not imply model usage. Below is the control scheme written before additional calls, with no new data reserved.
 
-只取全部 8 条开发与 24 条测试的合成书写号码。每个模型、每个分集依次独立处理每条的四种输入，不给前缀、不额外提示变化。沿用相同匿名题面、单字数字分支、量化权重、贪心解码和 64 个生成令牌上限，共 256 次。不改变原等帧实验的调用与结果。
+Take only the synthesized writing numbers from all 8 development and 24 test samples. Each model and each split processes each of the four inputs independently, without prefixes, without additional hints about changes. Retain the same anonymous question prompt, single-digit character branches, quantified weights, greedy decoding, and 64-generation token limit, for a total of 256 trials. Do not alter the original frame-level experiment calls or results.
 
-1. 原图原样重放，核对与首轮的回答、分支分数、提示与像素张量摘要。报告不一致次数。不得根据差异择优。
-2. 固定画布。把原图按整数坐标居中贴在 1408 × 448 的白底上。两个边长为覆盖已知最长边和最高边的 64 倍数。奇数空隙时左上少放一个像素。不得缩放、裁剪、改动笔迹颜色或加入边框。所有输入在模型处理前形状一致。
-3. 外接矩形。仍在相同固定画布，将全部非白像素的最小轴对齐外接矩形内部涂满原笔迹颜色。只保留横纵范围、位置和颜色，去掉内部笔画。该对照仍可能含有位数或单个数字信息。
-4. 全白。相同形状，不保留任何笔迹。各题输入和提示应一致。
+1. Play original frame by frame, verify against first response, branch scores, prompts, and pixel tensor summary. Report number of inconsistencies. Do not prioritize based on differences.
+2. Fixed canvas. Paste the original image centered on a 1408 × 448 white background using integer coordinates. Extend borders to cover the longest and tallest dimensions by multiples of 64. When gaps are odd, omit one pixel on the top-left. No scaling, cropping, color changes to strokes, or border addition. All inputs have consistent shape before model processing.
+3. External rectangular boundary. On the same fixed canvas, fill the entire minimum axis-aligned bounding rectangle that encompasses all non-white pixels with the original stroke color. Retain only the horizontal and vertical ranges, positions, and colors; remove internal stroke details. This reference may still contain digit or single-digit information.
+4. All white. Same shape, no stroke retained. Consistent input and prompt per question.
 
-主要查看**固定画布下每个系统完整答对的号码、整对命中、从本轮原图保留和失去的数量**。补充各条件的位数命中、输出长度分布、同答、新增和失去、令牌预算，并按原号码长度列出。另审计固定画布的实际笔迹宽度最近邻能否猜位数。只根据开发集的笔迹宽度取测试集绝对差最小的开发样本，平局按样本均分，和首轮图宽规则一样。两系统均报告，不合并分集，不按结果挑选阈值。
+Evaluate per-system correct number counts, full pair matches, retained/lost frame counts under fixed canvas. Supplement with position accuracy, output length distribution, identical responses, new/lost entries, token budget, and number-by-length. Audit nearest-neighbor palm width prediction accuracy on test set using development set width as reference; tiebreak by equal sample distribution, same as first-round frame width rule. Report from both systems, no merging, no threshold selection based on results.
 
-同一条的形状、留白比例、位置和视觉处理器缩放可能一起变化。统一画布只移除外图尺寸线索，无法去掉内容本身的宽度、书写节奏、画面分辨率或工具先验。外接矩形是分布外输入。本实验不能判定模型内部使用哪条特征。
+The shape, whitespace ratio, position, and visual processor scaling may change together. A unified canvas only removes outer plot size cues and cannot eliminate intrinsic content width, writing rhythm, frame resolution, or tool priors. External rectangles are out-of-distribution inputs. This experiment cannot determine which features are used internally by the model.

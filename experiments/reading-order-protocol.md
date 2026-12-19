@@ -1,23 +1,23 @@
-# 阅读包的顺序检查
+# Checking the order of clips in reader packets
 
-2026-12-18。设计来自对已有阅读包的检查，未接触真人答案。以下在大批量生成前写定。研究对象是同一任务族、一路、一个录次的三份页面。同一内容的 A 和 B 各有一段，每份页面均含全部内容。不会记录浏览行为，也不改变计分。
+2026-12-18. Designed from review of existing reading packages, no human reference answers involved. Fixed prior to bulk generation. Study subjects: three pages from the same task group, same session, one recording. Each page contains full content; A and B each have one segment. No browsing behavior recorded, no score alteration.
 
-## 三种排法
+## Three arrangements
 
-1. **独立乱序**。各自均匀打乱全部片段，作为当前默认对照。
-2. **固定半程**。先随机排列内容对，一侧放在前半，另一侧按相同顺序放在后半。用作间隔很长却完全泄露位置的对照，不能用于发包。
-3. **随机间隔**。以同对两侧索引差的绝对值为距离。每包至少 12 段时距离至少 3，6 至 10 段时至少 2，2 或 4 段时不设间隔限制。独立抽取每份包的均匀排列，不满足距离时整份重抽。每份最多 256 次，失败就报错。后两种排法对每个内容对独立地在三人中均匀抽取一个有两种先后顺序的分配，共六种。实际发包使用系统随机源。
+1. **Independent shuffling**. Shuffle all clips uniformly independently, as current default baseline.
+2. **Fixed half**. Randomly assign content pairs, placing one side in the first half and the other in the second half in the same order. Serves as a control with a long gap but fully revealed positions; not suitable for packaging.
+3. **Random spacing**. Distance defined as absolute difference of side indices. At least 3 when package has ≥12 segments, at least 2 when 6–10 segments, no spacing limit for 2 or 4 segments. Uniformly random permutation per package; if distance not met, entire package re-draw. Maximum 256 trials per package; error on failure. Last two methods assign one of two sequential orders uniformly at random to each content pair across three signers, yielding six variants. Actual package distribution uses system random source.
 
-主要检查每种长度的同对相邻次数和三份都先列同一侧的次数。所有排法必须完整保留题目与三份覆盖。对于随机间隔，要求三份先列侧不全相同，且至少 6 段的包里同对不相邻。也报告距离为 2 的次数、两侧都落在同一半的次数和尝试次数。4 段时若强制不相邻，第一段只能与第三段配对，第二段只能与第四段配对，因此这里保留间隔的不确定性。
+Check pairwise adjacent counts for each length and triple counts for same-side occurrences. All arrangements must fully preserve questions and threefold coverage. For random intervals, require side patterns to not be fully identical and at least 6 segments with non-adjacent pairs. Report counts for distance 2, both sides in the same half, and attempt counts. At 4 segments, if forced non-adjacent, first segment pairs only with third, second with fourth, thus retaining interval uncertainty.
 
-## 位置本身能告诉观察者什么
+## The position itself can tell the observer what.
 
-位置观察者只知道包长、排法和一段在本页的序号，不看视频、题目、文件名、答卷或其他页面。锚点在整页中均匀选择。对每个锚点，猜最有可能与之配对的位置，计算精确期望命中率。另报最容易的锚点。按一页上所有许可的无标号完全匹配等权计数。固定半程恰有一种匹配，独立乱序的理论基准为 1/(段数−1)。用 2 至 12 段的逐一枚举核验计数。
+Observer knows only segment length, layout, and a sequence number within the page, without seeing video, questions, filenames, answer sheets, or other pages. Anchor points are uniformly selected across the page. For each anchor, predict the most likely matching position; compute exact expected hit rate. Also report the easiest anchor. Count all permitted unlabelled perfect matches equally weighted per page. Fixed half has exactly one match; independent random baseline is 1/(number of segments − 1). Verify counts by enumeration for 2 to 12 segments.
 
-在 4、8、12、16、24、36、48 段上，每种排法、每种长度各取 4,096 组三份页面。使用 Python 3.12 的 `random.Random` 和 `m2m-order-1/排法/段数` 字符串作为各组随机流起点。每个锚点记录实际配对位置频数。把模拟频率和理论概率逐位置对照，另用理论最优位置预测模拟配对，并列取序号最小者。保存所有排列的滚动 SHA-256 和汇总，不读本机计划，不用读者数据。若发现配对位置固定、间隔违规或生成失败，记录原因并暂停相应发包选项。
+For each ordering and length of 4, 8, 12, 16, 24, 36 or 48 clips, generate 4,096 sets of three pages. Seed each stream using Python 3.12 `random.Random` and the string `m2m-order-1/{layout}/{count}`. Record partner positions for each anchor. Compare simulated frequencies with theoretical probabilities at each position and predict the partner from the theoretical optimum, breaking ties by the lowest index. Save a rolling SHA-256 digest of the permutations and a summary. Do not read local plans or reader data. Record fixed partner positions, spacing violations and generation failures and suspend the affected distribution option.
 
-## 读者回收后的描述
+## Readers' post-recall descriptions
 
-先在组织者工作台核对实际页面，未收齐前只展示排题与进度。收齐后按表达与录次分别统计先列、后列命中数，弃答计未中。在三份包都先列同一侧的对上，无法固定同一段比较，另列可比数。对每一条可比视频，分别算先列它的读者和后列它的读者的命中比例，再等权平均各视频的后列减先列差。长消息以整组规范化事实为准。
+First, verify the actual page on the organizer's workbench. Before all materials are collected, only display the task assignment and progress. After collection is complete, count the number of hits for both the pilot and follow-up sequences, separately by expression and recording session; responses that are abandoned are counted as misses. For pairs of clips where all three packages have the pilot side aligned, a fixed segment comparison cannot be established; thus, alternative comparable pairs are identified. For each comparable video, calculate the hit ratio for readers who were in the pilot sequence and those in the follow-up sequence, then take the arithmetic average of the differences (follow-up minus pilot) across all videos. For long messages, the standardized factual record of the entire group shall prevail.
 
-顺序指页面初始顺序。允许回看、跳题，实际看到的次序未知。上述比较也混有读者差异、片段间隔和疲劳等因素。只作描述，不作为因果效应、独立样本检验、纳排或修改原始成绩的依据。
+The order refers to the initial sequence on the page. Retrospection and skipping questions are allowed, and the actual viewing sequence is unknown. The above comparisons also incorporate reader differences, inter-clip intervals, and fatigue factors. This description is solely for descriptive purposes and shall not be used as evidence of causal effects, independent sample tests, inclusion or exclusion criteria, or as a basis for modifying original scores.

@@ -159,22 +159,22 @@ function pairedTakeTable(x, modes) {
   if (!r) return '';
   const row = (label, s) => `<tr><th scope="row">${label}</th><td>${s.first} / ${s.n}</td><td>${s.second} / ${s.n}</td>
     <td>${s.both} / ${s.n}</td><td>${s.first_only}</td><td>${s.second_only}</td><td>${s.neither}</td></tr>`;
-  const lines = x.mode_order.map(m => row(modes[m] + ' · 单条', r.by_mode[m].messages)
+  const lines = x.mode_order.map(m => row(modes[m] + ' · Single track', r.by_mode[m].messages)
     + row(modes[m] + ' · A/B', r.by_mode[m].pairs)).join('');
-  return `<h3>同一号码换人后还能答对吗？</h3>
-    <p>每组各有一位口型、一位书写和一位手语表达者。按同一号码或同一对号码取交集。两组的 A/B 三路都对，要求同一对的 12 段视频全部答对。</p>
-    <div class="table-scroll"><table><thead><tr><th>检验</th><th>第一组</th><th>第二组</th><th>两组都对</th><th>仅第一组</th><th>仅第二组</th><th>两组都未通过</th></tr></thead>
-    <tbody>${lines}${row('单条三路', r.three_way)}${row('A/B 三路', r.all_cells)}</tbody></table></div>`;
+  return `<h3>Same number across participants?</h3>
+    <p>One lip-reading, one handwriting, and one sign language speaker per group. Intersection by same ID or same pair ID. A/B across all three correct: all 12 video segments of the same pair must be answered correctly.</p>
+    <div class="table-scroll"><table><thead><tr><th>Evaluation</th><th>First group</th><th>Second group</th><th>Both groups correct</th><th>Only the first group</th><th>Only group 2</th><th>Both groups failed</th></tr></thead>
+    <tbody>${lines}${row('Single track, three-way', r.three_way)}${row('A/B across all three', r.all_cells)}</tbody></table></div>`;
 }
 
 export function crossedMarkup(run, modes, pct) {
   const ci = run.content_interval;
   if (!ci) return '';
   const interval = ci.ci_95.map(pct).join(' – ');
-  const note = ci.ci_95[0] === ci.ci_95[1] ? ' 当前重采样范围退化为一点，不能据此认定总体无不确定性。' : '';
+  const note = ci.ci_95[0] === ci.ci_95[1] ? ' The bootstrap interval collapses to a point. This does not rule out uncertainty in the population.' : '';
   const links = ci.source_linkage;
-  const caution = links ? `<p class="notice">${links.shared_recordings} 段源片被不同事实对复用。按共享片段相连，${links.fact_contrasts} 对内容组成 ${links.components} 个连通分量。上述区间未处理跨对复用，不能据此判断总体精度。</p>` : '';
-  const intro = `<p class="tiny">成对全对率 ${pct(ci.estimate)} · 按 ${ci.clusters} 种事实对聚类，95% 自助区间 ${interval}。同一事实对的人员、机位和表达一起抽样。${note}</p>` + caution;
+  const caution = links ? `<p class="notice">${links.shared_recordings} Segment source pieces are reused with different facts. Linked by shared segments, ${links.fact_contrasts} Content composition ${links.components} A connected component. The above interval does not handle cross-pair reuse and cannot be used to assess overall accuracy..</p>` : '';
+  const intro = `<p class="tiny">Pair accuracy ${pct(ci.estimate)} · by ${ci.clusters} Fact for clustering, 95% bootstrap interval ${interval}.Sample speaker, camera, and expression together from the same fact.${note}</p>` + caution;
   const x = run.crossed;
   if (!x) return intro;
   const t = x.three_way;
@@ -182,17 +182,17 @@ export function crossedMarkup(run, modes, pct) {
   const lines = x.mode_order.map(m => {
     const a = x.alignment[m], b = x.by_mode[m];
     const test = a.status === 'informative' ? 'p = ' + a.p_two_sided
-      : a.status === 'no_exchangeable_pairs' ? '层内无可交换对' : '重排结果恒定';
+      : a.status === 'no_exchangeable_pairs' ? 'No exchangeable pairs in this stratum' : 'Reordered results are constant';
     return `<tr><th scope="row">${modes[m]}</th><td>${b.valid} / ${b.n}</td>
       <td>${b.exact} / ${b.n}</td><td>${b.exact_pairs} / ${b.pairs}</td>
       <td>${a.expected.toFixed(2)}</td><td>${test}</td></tr>`;
   }).join('');
   return intro + `<details class="target-report" open>
-    <summary>三路交叉诊断 <span>三路全对 ${t.exact} / ${t.n} · 六题全对 ${six.exact} / ${six.n}</span></summary>
-    <p>${x.paired_takes ? '共 ' + x.content_pairs + ' 个内容对，每对两组人分别表达。' : ''}共 ${t.n} ${x.paired_takes ? '个消息与人员组合' : '条消息'}，${t.valid} 组的三份回答均格式合格。结合最低单路命中数，三路全对最多 ${t.ceiling} 条。六题全对要求 A、B 的三种表达都正确。</p>
-    <div class="table-scroll"><table><thead><tr><th>表达</th><th>格式合格</th><th>事实全对</th><th>成对全对</th>
-    <th>重排后三路全对均值</th><th>双侧检验</th></tr></thead><tbody>${lines}</tbody></table></div>
-    <p class="tiny">每次只重排一行对应的表达，整对移动，保持 A/B 顺序。按变化类型和号码长度分层，每路 ${x.permutations_per_mode} 种配法（含原配组）。无变化时无法判断配组增益。探索性结果，未校正多重比较。</p>
+    <summary>Cross-modal accuracy <span>All three correct ${t.exact} / ${t.n} · All six correct ${six.exact} / ${six.n}</span></summary>
+    <p>${x.paired_takes ? 'Two groups recorded the same ' + x.content_pairs + ' pairs. ' : ''}All three responses were valid for ${t.valid} of ${t.n} items. The least accurate modality limits the number of joint hits to at most ${t.ceiling}. A pair earns full credit only if all three modalities are correct for both A and B.</p>
+    <div class="table-scroll"><table><thead><tr><th>Expression</th><th>Valid format</th><th>All facts correct</th><th>Both correct</th>
+    <th>Expected joint hits</th><th>Two-sided test</th></tr></thead><tbody>${lines}</tbody></table></div>
+    <p class="tiny">Shuffle one modality at a time within change type and digit length. Keep A and B together and in order. Each modality has ${x.permutations_per_mode} arrangements, including the original. A constant result cannot establish an alignment effect. These exploratory tests do not adjust for multiple comparisons.</p>
     ${pairedTakeTable(x, modes)}
   </details>`;
 }

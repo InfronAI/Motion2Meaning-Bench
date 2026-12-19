@@ -171,7 +171,7 @@ class ContinuousTest(unittest.TestCase):
                 for packet in manifest["packets"]:
                     name = "continuous-{mode}-take{take}-{slot}.html".format(**packet)
                     html = (study / name).read_text()
-                    self.assertNotIn("橙色", html)
+                    self.assertNotIn("orange", html)
                     self.assertNotIn('"facts"', html)
                     self.assertEqual(len(packet["items"]), 16)
                     self.assertEqual(
@@ -278,7 +278,7 @@ class ContinuousTest(unittest.TestCase):
             for r in rows[:3]:
                 files = task_files(dict(r, source="human", name="test"))
                 self.assertNotIn(r["text"], files["instruction.md"])
-                self.assertNotIn("橙色", files["instruction.md"])
+                self.assertNotIn("orange", files["instruction.md"])
                 self.assertNotIn("participant", str(files))
                 self.assertNotIn("solution/SOURCES.md", files)
                 gold = json.loads(files["tests/gold.json"])

@@ -3,14 +3,14 @@ import { canTranscribe, hasViews, familiesIn, glyph } from './scenes.js';
 
 export const rankTracks = ['native', 'agent', 'supervised'];
 export const measures = {
-  pair: '成对全对率',
-  accuracy: '单题全对率',
-  target_accuracy: '关键命中率',
-  fact_f1: '事实 F1',
-  text_accuracy: '转录全对率',
-  cer: '字符错误率',
-  three_way: '三路全对率',
-  two_view: '双视角全对率',
+  pair: 'Pair accuracy',
+  accuracy: 'Pair accuracy',
+  target_accuracy: 'Target accuracy',
+  fact_f1: 'Fact F1',
+  text_accuracy: 'Transcription accuracy',
+  cer: 'Character error rate',
+  three_way: 'Three-way accuracy',
+  two_view: 'Two-view accuracy',
 };
 export function measure(d, key) {
   if (!d) return null;
@@ -122,10 +122,10 @@ export function scoreCount(d, key) {
   if (v == null) return '';
   if (['pair', 'three_way', 'two_view'].includes(key)) {
     const n = d[key].n;
-    return `${Math.round(n * v)} / ${n} ${key === 'pair' ? '对' : '组'}`;
+    return `${Math.round(n * v)} / ${n} ${key === 'pair' ? 'pairs' : 'groups'}`;
   }
-  if (['accuracy', 'target_accuracy'].includes(key)) return `${Math.round(v * d.n)} / ${d.n} 题`;
-  return `格式 ${d.valid} / ${d.n}`;
+  if (['accuracy', 'target_accuracy'].includes(key)) return `${Math.round(v * d.n)} / ${d.n} tasks`;
+  return `Format ${d.valid} / ${d.n}`;
 }
 
 export function matrixMarkup(data, split, metric, u) {
@@ -142,8 +142,8 @@ export function matrixMarkup(data, split, metric, u) {
   const score = ({ run: r }) => {
     const d = r.report.overall;
     const value = measure(d, metric);
-    const description = text(r.track === 'supervised' ? '开发集训练 · ' + d.n + ' 道测试题' : jobName(r));
-    return `<a class="matrix-score ${r.track}" href="${jobLink(r)}" title="${text(r.id)}" aria-label="${text(r.id)} · ${measures[metric]} ${pct(value)} · 查看实验">
+    const description = text(r.track === 'supervised' ? 'Development split training · ' + d.n + ' Test question' : jobName(r));
+    return `<a class="matrix-score ${r.track}" href="${jobLink(r)}" title="${text(r.id)}" aria-label="${text(r.id)} · ${measures[metric]} ${pct(value)} · View experiment">
         <span><b>${text(method(r))}</b><small>${description}</small></span>
         <span class="matrix-number"><b>${pct(value)}</b><small>${scoreCount(d, metric)}</small></span>
       </a>`;
@@ -154,29 +154,29 @@ export function matrixMarkup(data, split, metric, u) {
     const status = running
       .map(
         (r) =>
-          `<a class="matrix-progress" href="${jobLink(r)}">${icon('activity')} ${text(method(r))} · ${r.done} / ${r.total} 题</a>`,
+          `<a class="matrix-progress" href="${jobLink(r)}">${icon('activity')} ${text(method(r))} · ${r.done} / ${r.total} tasks</a>`,
       )
       .join('');
     const inner = jobs.map(score).join('') + status;
-    return `<td data-track="${tracks[track]}" ${inner ? '' : 'class="matrix-none"'}>${inner || '<span aria-label="暂无对应实验">—</span>'}</td>`;
+    return `<td data-track="${tracks[track]}" ${inner ? '' : 'class="matrix-none"'}>${inner || '<span aria-label="No corresponding experiment">—</span>'}</td>`;
   };
   const line = ({ s, rows }) => `<tr>
     <th scope="row"><a class="matrix-family" href="#/board?suite=${s.id.slice(0, 12)}&track=all&metric=${metric}">
     <b>${icon(glyph[s.coverage] || 'layers')}${text(fmtFamily(s.family))}${icon('arrow-up-right')}</b>
-    <small>${s.n} 题 · ${s.n / 2} 对</small></a></th>
+    <small>${s.n} tasks · ${s.n / 2} pairs</small></a></th>
     ${columns.map((k) => cell(s, rows, k)).join('')}</tr>`;
-  const columnNames = { native: '单次原片直读', agent: '允许工具和代码', supervised: '仅在开发集训练' };
+  const columnNames = { native: 'One video request', agent: 'Tools and code allowed', supervised: 'Train only on development split' };
   const columnHeader = (k) =>
     `<th scope="col"><span class="tag ${k}">${tracks[k]}</span>${columnNames[k]}</th>`;
   return `<div class="board matrix-page">
-    <div class="page-title"><div><h1>排行榜</h1><span class="minor">${groups.length} 个任务集 · ${count} 项成绩</span></div>
-    <div class="actions">${u.getAction('guide', 'info', '排名规则')}${count ? u.getAction('matrix-csv', 'download', '导出 CSV', 'button primary') : ''}</div></div>
+    <div class="page-title"><div><h1>Leaderboard</h1><span class="minor">${groups.length} task families · ${count} results</span></div>
+    <div class="actions">${u.getAction('guide', 'info', 'Ranking rules')}${count ? u.getAction('matrix-csv', 'download', 'Export CSV', 'button primary') : ''}</div></div>
     <div class="board-filter">
-      <div>${u.segments('matrix-split', splits, split, 'splits')}${u.select('matrix-metric', '总览指标', metricMenu, metric)}</div>
-      <span class="minor">点任务集看分榜，点成绩看逐题记录。各场景与赛道独立计分。</span>
+      <div>${u.segments('matrix-split', splits, split, 'splits')}${u.select('matrix-metric', 'Overview metrics', metricMenu, metric)}</div>
+      <span class="minor">Select a task family to view its leaderboard or a score to inspect individual trials. Scores are independently calculated per scenario and track..</span>
     </div>
-    <div class="panel matrix-panel"><table class="matrix"><thead><tr><th scope="col">评测场景</th>${columns.map(columnHeader).join('')}</tr></thead>
+    <div class="panel matrix-panel"><table class="matrix"><thead><tr><th scope="col">Scenes</th>${columns.map(columnHeader).join('')}</tr></thead>
       <tbody>${groups.map(line).join('')}</tbody></table></div>
-    <p class="minor">同一配置的多次运行均保留。仅展示适用当前指标的任务集。破折号表示暂无对应实验，运行中的实验仅显示进度。${metric === 'cer' ? '字符错误率越低越好，可超过 100%。' : ''}</p>
+    <p class="minor">Multiple runs with the same configuration are retained. Only task sets relevant to the current metric are displayed. Dash indicates no corresponding experiment; running experiments show only progress..${metric === 'cer' ? 'Lower character error rate is better, can exceed 100%.' : ''}</p>
     </div>`;
 }
